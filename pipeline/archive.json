@@ -1178,6 +1178,13 @@
 "sev": "critical",
 "summary": "CISA added CVE-2026-111560, an OS command injection flaw affecting Barracuda ESG, Load Balancer, ADC, BMA, WCC, WAF, and WSG, to the KEV catalog. Authenticated administrators can inject OS commands executing with root privileges via crafted timezone values. Combined with CVE-2026-116606, it enables unauthenticated root compromise. Federal patch deadline is November 13, 2026."
 },
+"259243c742": {
+"cves": [],
+"date": "2026-11-28",
+"headline": "College Board confirms data breach after unauthorized password changes",
+"sev": "high",
+"summary": "College Board suffered a data breach with threat actors gaining access to account registration and financial aid application systems. Students discovered unauthorized password changes on Thanksgiving. The breach affected the organization's core systems used for college applications and financial aid processing. Students should reset passwords and monitor accounts for suspicious activity."
+},
 "25c3eda20c": {
 "cves": [],
 "date": "2026-11-05",
