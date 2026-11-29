@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-29T20:30:32Z",
+ "updated": "2026-11-29T21:00:39Z",
  "cards": [
+  {
+   "id": "29b054e24c",
+   "headline": "PHP obfuscator tool injects backdoors into code",
+   "summary": "A web-based PHP code obfuscator at obfuscator.tools has been found to inject hidden backdoors into obfuscated code, potentially allowing undetected malicious access. The tool's \"Legacy STT\" method adds extra malicious code that blends seamlessly with legitimate obfuscated output. Developers should avoid using this service and audit any code obfuscated through it for suspicious hidden functionality.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33556",
+   "published": "2026-11-29T20:58:27Z",
+   "added": "2026-11-29T21:00:32Z",
+   "also": []
+  },
   {
    "id": "0afff1bd73",
    "headline": "Cryptographers form incident review group for encryption",
@@ -495,7 +509,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-11-29T14:30:37Z"
+   "cve_checked": "2026-11-29T21:00:39Z"
   },
   {
    "id": "916629091c",
