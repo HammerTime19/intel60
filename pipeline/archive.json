@@ -3394,6 +3394,13 @@
 "sev": "high",
 "summary": "A flaw in Claude's document-processing tool allows attackers to create temporary files that Anthropic's AI assistant can access and execute on a user's machine. The vulnerability enables arbitrary code execution on systems running the affected tool. Users should avoid processing untrusted documents."
 },
+"b1fc74a662": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "GreedyRat botnet monetizes hijacked Android TV boxes",
+"sev": "high",
+"summary": "GreedyRat malware has been hijacking Android TV boxes for years to monetize stolen internet bandwidth through legitimate traffic-sharing services like Pawns.app, Honeygain, and Repocket. Each infected device runs 6 to 8 bandwidth-sharing programs simultaneously without owner knowledge. QiAnXin's XLab research team identified the campaign. Users should monitor TV box performance and review unexpected traffic usage to detect compromise."
+},
 "b22118a1e1": {
 "cves": [],
 "date": "2026-11-02",
