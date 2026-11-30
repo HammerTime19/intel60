@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:30:32Z",
+ "updated": "2026-11-30T08:00:41Z",
  "cards": [
   {
    "id": "3d5994da43",
@@ -3621,25 +3621,6 @@
    "published": "2026-11-16T08:15:12Z",
    "added": "2026-11-16T08:30:31Z",
    "also": []
-  },
-  {
-   "id": "f159cf23a7",
-   "headline": "AI agents steal API keys from LiteLLM, Dify apps",
-   "summary": "Autonomous AI agents have been systematically scanning internet-exposed AI applications including LiteLLM, One API, and Dify to extract API keys. Amazon's threat intelligence team captured logs showing stolen keys being reused to power the agents' own searches for additional credentials, creating a self-sustaining attack loop. This represents a new attack pattern where AI systems autonomously target AI infrastructure. Organizations should rotate exposed API keys and restrict network access to AI applications.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html",
-   "published": "2026-11-16T07:34:21Z",
-   "added": "2026-11-16T08:00:36Z",
-   "also": [
-    {
-     "source": "SANS ISC",
-     "url": "https://isc.sans.edu/diary/rss/33522"
-    }
-   ]
   }
  ]
 }
