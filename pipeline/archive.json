@@ -380,6 +380,14 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-125812": {
+"cvss": 9.8,
+"date": "2026-11-30",
+"desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
+"epss": 0.01307,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-126325": {
 "cvss": 9.0,
 "date": "2026-11-12",
@@ -2799,6 +2807,15 @@
 "sev": "high",
 "summary": "Fashion retailer Resolve disclosed a breach exposing customer payment card information. The company targets Millennial and Generation Z consumers. No details were provided about the number of affected cardholders, breach timeline, or attribution. Customers should monitor accounts for unauthorized charges and consider payment card replacement."
 },
+"852a324e96": {
+"cves": [
+"CVE-2026-125812"
+],
+"date": "2026-11-30",
+"headline": "WP Rocket WordPress plugin critical flaw actively exploited",
+"sev": "critical",
+"summary": "A critical vulnerability, CVE-2026-125812, in the WP Rocket caching plugin allows attackers to execute arbitrary PHP code on WordPress sites. The flaw is being actively exploited in the wild. Site administrators should immediately update to the patched version and audit their sites for unauthorized code execution or backdoors."
+},
 "855a50efe0": {
 "cves": [],
 "date": "2026-11-22",
@@ -2884,6 +2901,13 @@
 "headline": "US sanctions Prince Group scam center affiliates",
 "sev": "info",
 "summary": "The US government imposed sanctions on four individuals and 41 companies affiliated with Prince Group, a Cambodian operation running a billion-dollar scam scheme. The action targets financial networks supporting the fraudulent enterprise. Prince Group has been identified as a major organized crime operation exploiting victims globally. Organizations should monitor for connections to sanctioned entities and report suspicious transactions."
+},
+"8ba2d9ec8f": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "BilimClass education platform suffers second cyberattack in Kazakhstan",
+"sev": "high",
+"summary": "BilimClass, a widely used Kazakh education software platform, was breached over the weekend in a second attack, prompting a temporary shutdown. The incident affected students. No details on exposed data or attacker identity have been disclosed. Schools should ensure they have backup access methods and monitor for credential compromise."
 },
 "8c37ef3c27": {
 "cves": [],
@@ -3024,6 +3048,13 @@
 "headline": "CISA adds Drupal Core RCE flaw to KEV catalog",
 "sev": "critical",
 "summary": "CISA added CVE-2026-132165, an unauthenticated RCE in Drupal Core, to the Known Exploited Vulnerabilities catalog. The flaw in Drupal's installer could allow attackers to reinstall Drupal and execute arbitrary code on affected sites. Federal agencies must patch by November 27, 2026, following BOD 26-04 guidance. Organizations should prioritize patching or discontinue use if mitigations are unavailable."
+},
+"97af748c92": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "TrojanPony malware targets AI coding tools, poisons 400+ repos",
+"sev": "high",
+"summary": "TrojanPony malware is compromising AI coding tools and plugins to poison software repositories and spread malware across the supply chain. The campaign affects over 400 repositories. MopsStealer infections continue spreading concurrently. Organizations should audit coding-agent skills and plugins for unauthorized modifications and monitor for supply chain contamination."
 },
 "97d7db0e7e": {
 "cves": [],

@@ -1,6 +1,61 @@
 {
- "updated": "2026-11-30T16:00:44Z",
+ "updated": "2026-11-30T16:30:56Z",
  "cards": [
+  {
+   "id": "852a324e96",
+   "headline": "WP Rocket WordPress plugin critical flaw actively exploited",
+   "summary": "A critical vulnerability, CVE-2026-125812, in the WP Rocket caching plugin allows attackers to execute arbitrary PHP code on WordPress sites. The flaw is being actively exploited in the wild. Site administrators should immediately update to the patched version and audit their sites for unauthorized code execution or backdoors.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-125812"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+   "published": "2026-11-30T16:20:14Z",
+   "added": "2026-11-30T16:30:40Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-125812": {
+     "kev": false,
+     "epss": 0.01307,
+     "pct": 0.70681,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2."
+    }
+   },
+   "cve_checked": "2026-11-30T16:30:41Z"
+  },
+  {
+   "id": "8ba2d9ec8f",
+   "headline": "BilimClass education platform suffers second cyberattack in Kazakhstan",
+   "summary": "BilimClass, a widely used Kazakh education software platform, was breached over the weekend in a second attack, prompting a temporary shutdown. The incident affected students. No details on exposed data or attacker identity have been disclosed. Schools should ensure they have backup access methods and monitor for credential compromise.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+   "published": "2026-11-30T15:55:00Z",
+   "added": "2026-11-30T16:30:40Z",
+   "also": []
+  },
+  {
+   "id": "97af748c92",
+   "headline": "TrojanPony malware targets AI coding tools, poisons 400+ repos",
+   "summary": "TrojanPony malware is compromising AI coding tools and plugins to poison software repositories and spread malware across the supply chain. The campaign affects over 400 repositories. MopsStealer infections continue spreading concurrently. Organizations should audit coding-agent skills and plugins for unauthorized modifications and monitor for supply chain contamination.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "published": "2026-11-30T15:48:50Z",
+   "added": "2026-11-30T16:30:40Z",
+   "also": []
+  },
   {
    "id": "9540e50fd1",
    "headline": "Programmer behind Russian Post 2021 hack receives psychiatric treatment order",
@@ -155,7 +210,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
    "published": "2026-11-30T08:53:56Z",
    "added": "2026-11-30T09:00:41Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    }
+   ]
   },
   {
    "id": "53c93a9854",
@@ -711,7 +771,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-11-30T10:00:58Z"
+   "cve_checked": "2026-11-30T16:30:54Z"
   },
   {
    "id": "916629091c",
