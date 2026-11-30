@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:00:44Z",
+ "updated": "2026-11-30T19:30:36Z",
  "cards": [
   {
    "id": "b4b4304da4",
@@ -3677,20 +3677,6 @@
    "url": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
    "published": "2026-11-16T19:56:05Z",
    "added": "2026-11-16T21:00:40Z",
-   "also": []
-  },
-  {
-   "id": "9c11c754ea",
-   "headline": "Sleeper Agent malware hides in open-weight AI models",
-   "summary": "Security researchers discovered malware can be embedded in open-weight AI models using a \"sleeper agent\" technique, occupying less than 0.00001% of a neural network's parameters. The payload remains dormant until triggered, making detection extremely difficult. This attack vector poses a significant supply chain risk for organizations deploying public AI models. Users should implement model verification and sandboxing practices before deploying external models in production environments.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-   "published": "2026-11-16T19:10:03Z",
-   "added": "2026-11-16T19:30:42Z",
    "also": []
   }
  ]
