@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-30T10:30:35Z",
+ "updated": "2026-11-30T11:00:38Z",
  "cards": [
+  {
+   "id": "1a7aa26c3e",
+   "headline": "RubyGems critical flaw enables registry remote code execution",
+   "summary": "RubyGems.org patched a critical vulnerability allowing any account with a push-capable API key to upload malicious regular expressions in gem metadata. Researchers chained this with a memory corruption bug in Ruby's regexp compiler to achieve remote code execution on the registry. The flaw has been fixed. Gem developers should ensure API keys are properly secured and monitor for suspicious gem uploads.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+   "published": "2026-11-30T10:43:14Z",
+   "added": "2026-11-30T11:00:37Z",
+   "also": []
+  },
   {
    "id": "a16c980f95",
    "headline": "Jagex RuneScape breach compromises player account data",

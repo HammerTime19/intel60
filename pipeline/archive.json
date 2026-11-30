@@ -1061,6 +1061,13 @@
 "sev": "critical",
 "summary": "Threat actor BO Team exploited Log4Shell vulnerability in VMware vCenter to compromise a Russian software developer's network. The months-long intrusion gave attackers access to the company's development infrastructure and code-signing server, allowing potential supply chain attacks. Kaspersky's ICS CERT discovered the breach after being contacted by the affected developer in June 2025. Organizations using vCenter should verify their code-signing certificates and review build integrity."
 },
+"1a7aa26c3e": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "RubyGems critical flaw enables registry remote code execution",
+"sev": "critical",
+"summary": "RubyGems.org patched a critical vulnerability allowing any account with a push-capable API key to upload malicious regular expressions in gem metadata. Researchers chained this with a memory corruption bug in Ruby's regexp compiler to achieve remote code execution on the registry. The flaw has been fixed. Gem developers should ensure API keys are properly secured and monitor for suspicious gem uploads."
+},
 "1b4f07400f": {
 "cves": [],
 "date": "2026-10-29",
