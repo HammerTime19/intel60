@@ -1,6 +1,22 @@
 {
- "updated": "2026-11-30T08:30:44Z",
+ "updated": "2026-11-30T09:00:41Z",
  "cards": [
+  {
+   "id": "5d885b0f56",
+   "headline": "easyDNS breach exposes customer data and AWS keys",
+   "summary": "Canadian domain registrar easyDNS disclosed a data breach affecting customer personal information and AWS access keys after attackers compromised its AWS account last week. The scope includes stolen credentials that could enable unauthorized cloud infrastructure access. Affected customers should immediately rotate their AWS keys and review account activity for unauthorized changes.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+   "published": "2026-11-30T08:53:56Z",
+   "added": "2026-11-30T09:00:41Z",
+   "also": []
+  },
   {
    "id": "3d5994da43",
    "headline": "Erlang/OTP TLS flaw enables server impersonation attacks",
@@ -3586,25 +3602,6 @@
    "published": "2026-11-16T09:30:04Z",
    "added": "2026-11-16T09:30:36Z",
    "also": []
-  },
-  {
-   "id": "aaca3d274a",
-   "headline": "Tor 0.4.9.17 patches DoS defenses for IPv6 relays",
-   "summary": "Tor released version 0.4.9.17 to address security issues related to denial-of-service protections in IPv6 relay handling. The update strengthens defenses against ongoing relay attacks targeting the Tor network. Administrators should upgrade to the latest version to maintain network stability and security against DoS threats.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/tor-updates-dos-defenses-again-as-relay-attacks-continue/",
-   "published": "2026-11-16T08:55:32Z",
-   "added": "2026-11-16T09:00:37Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/tor-releases-emergency-update-amid-ongoing-ddos-attack/"
-    }
-   ]
   }
  ]
 }
