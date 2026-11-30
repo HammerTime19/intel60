@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:30:34Z",
+ "updated": "2026-11-30T10:00:58Z",
  "cards": [
   {
    "id": "5d885b0f56",
@@ -566,7 +566,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-11-30T03:30:39Z"
+   "cve_checked": "2026-11-30T10:00:58Z"
   },
   {
    "id": "916629091c",
@@ -3588,20 +3588,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/uber-notifies-drivers-of-data-breach-affecting-nearly-150-000-people/"
     }
    ]
-  },
-  {
-   "id": "f0b3319bef",
-   "headline": "SANSAR Linux cryptominer hides GPU activity with modified NVIDIA library",
-   "summary": "REF3364, a financially motivated threat actor, deployed SANSAR, a Rust-based malware that orchestrates CPU and GPU mining operations while concealing GPU workloads from detection. The malware receives commands via TOR and tampers with system monitoring to avoid discovery. Organizations running Linux infrastructure should monitor for unusual GPU resource consumption and analyze network traffic for TOR communications.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
-   "published": "2026-11-16T09:32:57Z",
-   "added": "2026-11-16T11:00:41Z",
-   "also": []
   }
  ]
 }
