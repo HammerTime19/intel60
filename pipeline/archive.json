@@ -4031,6 +4031,13 @@
 "sev": "critical",
 "summary": "Hackers exploited a vulnerability in GL.iNet's cloud remote management services to install malware on customers' routers and KVM devices. Affected users discovered backdoors and reverse shells providing attackers remote access to their infrastructure. The vulnerability has been confirmed by GL.iNet. Customers should immediately audit their devices, check for unauthorized access, and apply available patches to secure their systems against active exploitation."
 },
+"e8786a8927": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "React2Keys AI-powered campaign steals 50000 credentials",
+"sev": "high",
+"summary": "An automated AI-powered credential theft campaign called React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations globally. The campaign appears to be actively targeting enterprise environments. Organizations should immediately audit credential usage, reset exposed passwords, and implement enhanced credential monitoring. Review access logs for suspicious activity from compromised credentials and strengthen multi-factor authentication deployment."
+},
 "e89c57c6d5": {
 "cves": [],
 "date": "2026-11-09",
