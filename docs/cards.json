@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:00:41Z",
+ "updated": "2026-11-30T09:30:34Z",
  "cards": [
   {
    "id": "5d885b0f56",
@@ -15,6 +15,20 @@
    "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
    "published": "2026-11-30T08:53:56Z",
    "added": "2026-11-30T09:00:41Z",
+   "also": []
+  },
+  {
+   "id": "53c93a9854",
+   "headline": "Godfather Tech malware targets 182 banks across 56 countries",
+   "summary": "Godfather Tech, an Android banking and cryptocurrency malware, is designed to impersonate 182 banks across 56 countries and 38 crypto and payment platforms. Researchers at CloudSEK discovered the commercial malware offering through an exposed folder containing development files. The malware uses AI to identify victims with the most money. Financial institutions and users in affected regions should monitor for suspicious mobile applications and implement mobile security controls.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+   "published": "2026-11-30T08:51:11Z",
+   "added": "2026-11-30T09:30:34Z",
    "also": []
   },
   {
@@ -3587,20 +3601,6 @@
    "url": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
    "published": "2026-11-16T09:32:57Z",
    "added": "2026-11-16T11:00:41Z",
-   "also": []
-  },
-  {
-   "id": "7d4f6584a3",
-   "headline": "NoisyTCP Linux kernel DoS affects Nginx, Apache, SSH",
-   "summary": "An 11-year-old Linux kernel vulnerability allows unauthenticated attackers to crash systems running common services like Nginx, Apache, and SSH with default configurations. The flaw affects nearly all Linux distributions. No patch status or exploitation details provided in the story. Defenders should monitor affected services and apply kernel updates when available.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/linux/new-noisytcp-linux-kernel-flaw-lets-attackers-crash-servers/",
-   "published": "2026-11-16T09:30:04Z",
-   "added": "2026-11-16T09:30:36Z",
    "also": []
   }
  ]
