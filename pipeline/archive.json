@@ -372,6 +372,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-124286": {
+"cvss": 9.1,
+"date": "2026-11-30",
+"desc": "Improper Verification of Cryptographic Signature vulnerability in Erlang OTP ssl (ssl_handshake module) allows an on-path attacker to impersonate any server to a TLS 1.2 or DTLS client. When a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authenticated key exchange, so the handshake completes for the ecdhe_rsa, ecdhe_ecdsa, dhe_rsa and dhe_dss…",
+"epss": 0.00368,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-126325": {
 "cvss": 9.0,
 "date": "2026-11-12",
@@ -1539,6 +1547,15 @@
 "headline": "PostgreSQL MySQL Oracle vulnerable to low-privilege RCE",
 "sev": "critical",
 "summary": "A researcher demonstrated memory-corruption vulnerabilities in PostgreSQL, MySQL, Oracle, and ClickHouse that allow low-privilege database accounts to execute arbitrary code on the database server. The exploits target engine-level flaws exploitable through ordinary SQL queries. Proof-of-concept code has been published. Database administrators should review access controls and consider applying patches when available."
+},
+"3d5994da43": {
+"cves": [
+"CVE-2026-124286"
+],
+"date": "2026-11-30",
+"headline": "Erlang/OTP TLS flaw enables server impersonation attacks",
+"sev": "critical",
+"summary": "A critical vulnerability in Erlang/OTP's TLS implementation (CVE-2026-124286, CVSS 9.1) allows attackers to impersonate legitimate HTTPS/TLS servers and intercept encrypted communications. The flaw affects TLS 1.2 clients configured with full server authentication. Organizations using Erlang/OTP for secure communications should apply available patches immediately to prevent man-in-the-middle attacks."
 },
 "3dfcf9840f": {
 "cves": [],
