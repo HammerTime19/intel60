@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-30T18:00:41Z",
+ "updated": "2026-11-30T18:30:38Z",
  "cards": [
+  {
+   "id": "b4b4304da4",
+   "headline": "Weight2Shell technique hides AI backdoors in model weights",
+   "summary": "Security researchers disclosed Weight2Shell, a technique that causes AI models with identical weights to behave differently, potentially hiding backdoors that activate on specific hardware. The demonstration by CertiK highlights a vulnerability in assumptions about model consistency. This research reveals supply chain risks in AI deployment, particularly for Web3 and critical systems. Defenders should scrutinize AI model provenance and validate model behavior across deployment environments.",
+   "severity": "high",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+   "published": "2026-11-30T17:53:41Z",
+   "added": "2026-11-30T18:30:38Z",
+   "also": []
+  },
   {
    "id": "b1fc74a662",
    "headline": "GreedyRat botnet monetizes hijacked Android TV boxes",

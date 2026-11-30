@@ -3431,6 +3431,13 @@
 "sev": "high",
 "summary": "Hackers compromised iRhythm third-party-hosted business applications, stealing personal information and account and device data. An HHS filing disclosed the breach affects 8.2 million individuals. iRhythm is a medical device company providing remote cardiac monitoring solutions. Affected individuals should monitor for identity theft and consider credit monitoring services."
 },
+"b4b4304da4": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "Weight2Shell technique hides AI backdoors in model weights",
+"sev": "high",
+"summary": "Security researchers disclosed Weight2Shell, a technique that causes AI models with identical weights to behave differently, potentially hiding backdoors that activate on specific hardware. The demonstration by CertiK highlights a vulnerability in assumptions about model consistency. This research reveals supply chain risks in AI deployment, particularly for Web3 and critical systems. Defenders should scrutinize AI model provenance and validate model behavior across deployment environments."
+},
 "b5262f310e": {
 "cves": [],
 "date": "2026-11-09",
