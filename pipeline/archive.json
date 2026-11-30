@@ -3145,6 +3145,13 @@
 "sev": "critical",
 "summary": "A security vulnerability in Web3Auth, which powers Google and Apple sign-in for Keplr crypto wallet, was exploited to steal funds from users who created wallets through those methods. Web3Auth discovered the breach and proactively emptied other at-risk wallets to prevent further theft. Users should secure their accounts and enable additional authentication factors."
 },
+"a16c980f95": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "Jagex RuneScape breach compromises player account data",
+"sev": "high",
+"summary": "Jagex, developer of RuneScape and Old School RuneScape, disclosed a breach in which attackers stole player data. The company advised all players to change their passwords immediately. No details on the number of affected accounts or types of data compromised have been disclosed. Players should update credentials and enable two-factor authentication if available."
+},
 "a2076d4177": {
 "cves": [],
 "date": "2026-11-17",
