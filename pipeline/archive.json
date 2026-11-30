@@ -741,6 +741,13 @@
 "sev": "critical",
 "summary": "A SQL injection vulnerability in WHMCS's billing and automation platform allows unauthenticated attackers to retrieve customer records and administrator password hashes from affected databases without authentication. WHMCS disclosed the flaw along with two additional vulnerabilities requiring logged-in access. The platform is widely used by web hosting companies for business operations. Organizations running WHMCS should update immediately to patched versions."
 },
+"0715aeece2": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "Czechia takes government portals offline after cyberattack",
+"sev": "high",
+"summary": "Czech authorities suspended three major digital government services including digital ID functionality following an attempted cyberattack over the weekend. The incident coincides with similar attacks targeting public institutions across Europe. Services remain offline as authorities investigate. No details about the threat actor or attack method have been released."
+},
 "073e03d22d": {
 "cves": [],
 "date": "2026-11-09",
@@ -3226,6 +3233,13 @@
 "sev": "high",
 "summary": "A crypto-mining campaign targeting Hugging Face models returned shortly after takedown, compromising GPU servers and installing backdoors. One malicious model was downloaded over 28,000 times. Separately, a fake Solana starter kit on GitHub targets AI coding agents with NetSupport RAT installation. Organizations should vet open-source models and monitor GPU resource usage for anomalies."
 },
+"a884b4e436": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "Pacific Blue Cross investigates major cyberattack incident",
+"sev": "high",
+"summary": "Canadian insurance provider Pacific Blue Cross is investigating a significant cyber incident that affected internal systems and took its website offline. The scope and nature of the attack remain under investigation. No details about the threat actors, ransomware involvement, or data exposure have been disclosed yet. The organization is working to restore services."
+},
 "a9021fd433": {
 "cves": [],
 "date": "2026-11-11",
@@ -3392,6 +3406,13 @@
 "headline": "eMudhra revokes 8 more CAs after key compromise",
 "sev": "high",
 "summary": "eMudhra has revoked 8 additional intermediate certificate authorities following its October key compromise incident. Although the 8 CAs' private keys were not directly weakened, a malicious in-house Python script affected them. The company had initially declared these CAs unaffected but subsequently revoked them. This represents an escalating impact from the initial compromise event."
+},
+"b831fe007c": {
+"cves": [],
+"date": "2026-11-30",
+"headline": "RabbitMQ OAuth2 flaw allows unauthenticated admin access",
+"sev": "critical",
+"summary": "A critical vulnerability in RabbitMQ's management plugin OAuth2 login allows attackers with access to the management port to mint privileged tokens without credentials. The flaw (GHSA-cfvg-5q96-8mhm) affects deployments using OAuth2 authentication. Fixed versions 4.4.1 and 4.3.8 were released November 16. Organizations should upgrade immediately to prevent unauthorized administrative access to message broker systems."
 },
 "b86930e183": {
 "cves": [
