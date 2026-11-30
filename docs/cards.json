@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-30T20:00:43Z",
+ "updated": "2026-11-30T20:30:47Z",
  "cards": [
+  {
+   "id": "673003d00d",
+   "headline": "German drugstore dm customers exposed via Bazaarvoice breach",
+   "summary": "German drugstore chain dm disclosed that customer personal information was exposed in a data breach affecting Bazaarvoice, a third-party service dm uses to manage product reviews. The breach compromised data stored on Bazaarvoice's platform. Affected customers should monitor accounts for unauthorized activity and consider changing passwords.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+   "published": "2026-11-30T20:18:59Z",
+   "added": "2026-11-30T20:30:39Z",
+   "also": []
+  },
   {
    "id": "b4b4304da4",
    "headline": "Weight2Shell technique hides AI backdoors in model weights",
@@ -285,6 +299,60 @@
     }
    },
    "cve_checked": "2026-11-30T06:30:33Z"
+  },
+  {
+   "id": "c6956696e2",
+   "headline": "Rejetto HTTP File Server RCE added to CISA KEV",
+   "summary": "Rejetto HTTP File Server (HFS) contains a cryptographically weak random number generator flaw that allows unauthenticated remote attackers to forge administrator session cookies and execute arbitrary code. CISA added CVE-2026-61500 to its known exploited vulnerabilities catalog with a federal patching deadline of December 3, 2026. Organizations should prioritize patching or discontinuing use per BOD 26-04 guidance.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-11-30T20:30:39Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-61500": {
+     "kev": true,
+     "epss": 0.02274,
+     "pct": 0.8382,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature."
+    }
+   },
+   "cve_checked": "2026-11-30T20:30:39Z"
+  },
+  {
+   "id": "5f54df98e3",
+   "headline": "TYPO3 CMS information disclosure flaw added to KEV",
+   "summary": "TYPO3 CMS contains an information disclosure vulnerability that exposes upload storage paths and public URLs of attacker-uploaded files, potentially enabling cross-site scripting attacks. CISA added CVE-2026-125160 to its known exploited vulnerabilities catalog with a federal patching deadline of December 14, 2026. Organizations should apply vendor mitigations or discontinue use.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-125160"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "published": "2026-11-30T00:00:00Z",
+   "added": "2026-11-30T20:30:39Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-125160": {
+     "kev": true,
+     "epss": 0.00524,
+     "pct": 0.37827,
+     "cvss": 6.3,
+     "sev": "medium",
+     "desc": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form. If a form allows uploading files that browsers can execute, such as…"
+    }
+   },
+   "cve_checked": "2026-11-30T20:30:45Z"
   },
   {
    "id": "29b054e24c",
@@ -3622,20 +3690,6 @@
      "url": "https://cyberscoop.com/california-ag-rob-bonta-sues-openai/"
     }
    ]
-  },
-  {
-   "id": "460686b6b1",
-   "headline": "Match Group fined $10 million for Tinder privacy violations",
-   "summary": "Ireland's data protection regulator fined Match Group $10 million over Tinder's alleged failure to provide users with their personal data upon request. The penalty addresses privacy violations related to user data access rights. Users should verify their data requests are fulfilled when dealing with dating platforms.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/ireland-tinder-privacy-fine",
-   "published": "2026-11-16T20:15:00Z",
-   "added": "2026-11-16T20:30:38Z",
-   "also": []
   }
  ]
 }
