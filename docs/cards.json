@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T18:30:36Z",
+ "updated": "2026-12-01T19:00:42Z",
  "cards": [
+  {
+   "id": "b66418eba9",
+   "headline": "Cook County Illinois and Alabama pension system disrupted",
+   "summary": "Cook County Circuit Court in Illinois experienced a cyberattack over Thanksgiving, forcing system disruptions. Alabama's state pension system independently took its site offline following a separate cybersecurity incident. Both incidents affected government services; details on the attack methods and scope remain unclear. Affected organizations are working to restore operations and assess the impact.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+   "published": "2026-12-01T18:39:00Z",
+   "added": "2026-12-01T19:00:41Z",
+   "also": []
+  },
   {
    "id": "45b0dd984a",
    "headline": "Anthropic faces backlash over cryptography research disclosure",
@@ -3709,34 +3723,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/japan-takes-fugaku-supercomputer-offlline-after-cyberattack/",
    "published": "2026-11-17T20:51:21Z",
    "added": "2026-11-17T21:00:37Z",
-   "also": []
-  },
-  {
-   "id": "3910748ba8",
-   "headline": "Chinese state group develops automated AI attack tool",
-   "summary": "Google's AI Threat Tracker report identifies a Chinese state-sponsored threat actor developing autonomous multi-agent offensive frameworks including Artex, CAIRN, CyberStrikeAI, and PentAGI for multi-stage intrusions. These tools enable faster, more complex cyberattacks with minimal manual intervention. Organizations should enhance detection for multi-stage campaigns and implement AI-aware threat hunting capabilities.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/chinese-state-group-developing-automated-attack-tool-espionage",
-   "published": "2026-11-17T18:50:00Z",
-   "added": "2026-11-17T19:00:38Z",
-   "also": []
-  },
-  {
-   "id": "e7c273fee4",
-   "headline": "Compromised Fireworks key exposes Cursor data, credentials",
-   "summary": "A threat actor used a compromised API key issued to AI infrastructure provider Fireworks to gain unauthorized access to Cursor's systems and credentials. The breach was traced to a third-party provider. Cursor users may face credential compromise risks. Organizations should review third-party access controls and monitor for unauthorized activity in their environments.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
-   "published": "2026-11-17T18:38:37Z",
-   "added": "2026-11-17T19:00:38Z",
    "also": []
   }
  ]
