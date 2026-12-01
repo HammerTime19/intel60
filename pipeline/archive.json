@@ -2896,6 +2896,13 @@
 "sev": "high",
 "summary": "Threat actors targeted Qlik Sense servers with PowerShell reverse shell commands during a narrow window in October 2026, primarily against E.U.-based customers. The campaign attempted to stage exploits for Apache ActiveMQ and Veeam but was unsuccessful in delivering payloads. Organizations should monitor Qlik Sense deployments for suspicious activity and ensure patching of underlying vulnerabilities."
 },
+"7fd544ad9b": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Italian security firm fined for worker geolocation tracking",
+"sev": "info",
+"summary": "Italy's Privacy Guarantor fined Sicuritalia, a security provider, for automatically tracking workers' geographic locations every two minutes without adequate disclosure or consent. The violation breaches worker protection and privacy laws. Organizations should review employee monitoring practices and ensure compliance with privacy regulations and worker notification requirements."
+},
 "80496ac214": {
 "cves": [],
 "date": "2026-11-10",
