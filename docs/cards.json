@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-01T11:30:38Z",
+ "updated": "2026-12-01T12:00:48Z",
  "cards": [
+  {
+   "id": "bb161343e7",
+   "headline": "Microsoft Entra ID blocks automated MFA fraud attacks",
+   "summary": "Microsoft is rolling out new defenses in Entra ID to block automated fraud targeting accounts using telephony-based multifactor authentication. The update aims to prevent attackers from bypassing MFA protections through automated attack methods. Organizations using Entra ID should enable the new protections to defend against fraud campaigns exploiting phone-based MFA channels.",
+   "severity": "high",
+   "category": "Policy",
+   "cves": [],
+   "watch": [
+    "Entra"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "published": "2026-12-01T11:56:28Z",
+   "added": "2026-12-01T12:00:47Z",
+   "also": []
+  },
   {
    "id": "6c6175be1a",
    "headline": "Canadian government services offline after AI-assisted attack",
@@ -102,7 +118,12 @@
    "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
    "published": "2026-12-01T02:29:47Z",
    "added": "2026-12-01T03:30:33Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat"
+    }
+   ]
   },
   {
    "id": "eb66c0fe07",

@@ -3659,6 +3659,13 @@
 "sev": "high",
 "summary": "Apple released security updates addressing multiple iMessage vulnerabilities affecting iPhone XS, XS Max, XR and iPad (7th generation). One flaw could allow a remote attacker to join a group chat and receive messages; another could let added members access previously sent messages. Updates are available across affected devices. Users should install patches immediately."
 },
+"bb161343e7": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Microsoft Entra ID blocks automated MFA fraud attacks",
+"sev": "high",
+"summary": "Microsoft is rolling out new defenses in Entra ID to block automated fraud targeting accounts using telephony-based multifactor authentication. The update aims to prevent attackers from bypassing MFA protections through automated attack methods. Organizations using Entra ID should enable the new protections to defend against fraud campaigns exploiting phone-based MFA channels."
+},
 "bb2efaa9d0": {
 "cves": [
 "CVE-2026-87268"
