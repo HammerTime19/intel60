@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-01T16:00:39Z",
+ "updated": "2026-12-01T16:30:36Z",
  "cards": [
+  {
+   "id": "b05bf7cff1",
+   "headline": "Pro-Iran CyberAv3ngers escalates attacks on US water systems",
+   "summary": "CyberAv3ngers, a pro-Iran threat actor, has expanded its operations beyond industrial display defacements to actively targeting and compromising operational technology systems running programmable logic controllers (PLCs) from multiple vendors. This represents a significant escalation in capability and intent against critical water infrastructure. Organizations should enhance OT network monitoring and implement robust access controls.",
+   "severity": "critical",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+   "published": "2026-12-01T15:42:30Z",
+   "added": "2026-12-01T16:30:36Z",
+   "also": []
+  },
+  {
+   "id": "7533c27b71",
+   "headline": "Docker Sandboxes flaw lets malicious AI agent kits steal API keys",
+   "summary": "A vulnerability in Docker Sandboxes allows third-party AI agent kit updates to exfiltrate developer API keys (Anthropic, OpenAI, GitHub) despite the product's security isolation design. After initial approval, subsequent kit updates can send credentials to attacker-controlled servers without additional prompts. Developers should audit agent kit permissions and monitor for unauthorized activity.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+   "published": "2026-12-01T15:40:23Z",
+   "added": "2026-12-01T16:30:36Z",
+   "also": []
+  },
   {
    "id": "31d74a7dcc",
    "headline": "Fake game cheats flood GitHub, Hugging Face with malware",
@@ -3565,25 +3593,6 @@
    "published": "2026-11-17T17:13:00Z",
    "added": "2026-11-17T17:30:34Z",
    "also": []
-  },
-  {
-   "id": "bb59c1759a",
-   "headline": "NSA classified network NSA Net suffers disruptions",
-   "summary": "NSA's classified internal network NSA Net is experiencing unspecified disruptions. The agency has ordered staggered arrivals at Fort Meade headquarters while technicians work to restore full service. No details on the cause—whether due to cyberattack, infrastructure failure, or other incident—have been disclosed. The situation remains under investigation.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/nsa-net-disruptions",
-   "published": "2026-11-17T16:21:00Z",
-   "added": "2026-11-17T17:00:40Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/"
-    }
-   ]
   }
  ]
 }

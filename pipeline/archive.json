@@ -2505,6 +2505,13 @@
 "sev": "high",
 "summary": "Researchers at Technische Universität Berlin discovered that TPM lockout protection for Windows Hello and BitLocker PINs on AMD and some Intel PCs can be reset by physically opening the case. In lab tests, attackers successfully cracked a four-digit Hello PIN and a six-digit BitLocker PIN within days. Users should use longer PINs and ensure physical device security."
 },
+"7533c27b71": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Docker Sandboxes flaw lets malicious AI agent kits steal API keys",
+"sev": "high",
+"summary": "A vulnerability in Docker Sandboxes allows third-party AI agent kit updates to exfiltrate developer API keys (Anthropic, OpenAI, GitHub) despite the product's security isolation design. After initial approval, subsequent kit updates can send credentials to attacker-controlled servers without additional prompts. Developers should audit agent kit permissions and monitor for unauthorized activity."
+},
 "759d50b400": {
 "cves": [
 "CVE-2026-134624"
@@ -3498,6 +3505,13 @@
 "headline": "Claude document-processing flaw enables Linux code execution",
 "sev": "high",
 "summary": "A flaw in Claude's document-processing tool allows attackers to create temporary files that Anthropic's AI assistant can access and execute on a user's machine. The vulnerability enables arbitrary code execution on systems running the affected tool. Users should avoid processing untrusted documents."
+},
+"b05bf7cff1": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Pro-Iran CyberAv3ngers escalates attacks on US water systems",
+"sev": "critical",
+"summary": "CyberAv3ngers, a pro-Iran threat actor, has expanded its operations beyond industrial display defacements to actively targeting and compromising operational technology systems running programmable logic controllers (PLCs) from multiple vendors. This represents a significant escalation in capability and intent against critical water infrastructure. Organizations should enhance OT network monitoring and implement robust access controls."
 },
 "b1fc74a662": {
 "cves": [],
