@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T07:00:33Z",
+ "updated": "2026-12-01T07:30:36Z",
  "cards": [
+  {
+   "id": "2319b562f8",
+   "headline": "Canada military export permit system breached AI-assisted",
+   "summary": "Threat actors breached Canada's New Export Controls Online (NEXCOL) system for military and strategic export permits, with unauthorized access ongoing for weeks. Global Affairs Canada suspects the attack used AI-enabled tools. The system was taken offline and restored Saturday. This affects government control over sensitive defense exports and requires investigation of compromised data and system access.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "published": "2026-12-01T06:26:48Z",
+   "added": "2026-12-01T07:30:36Z",
+   "also": []
+  },
   {
    "id": "2f015bd83c",
    "headline": "Claude AI finds theoretical quantum attack on ML-KEM ML-DSA",
@@ -113,7 +127,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
    "published": "2026-11-30T16:20:14Z",
    "added": "2026-11-30T16:30:40Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    }
+   ],
    "cve_info": {
     "CVE-2026-125812": {
      "kev": false,
@@ -3574,25 +3593,6 @@
    "published": "2026-11-17T11:07:31Z",
    "added": "2026-11-17T12:00:39Z",
    "also": []
-  },
-  {
-   "id": "d51a92f2bc",
-   "headline": "Kazakh ransomware affiliate extradited to US, faces 27 years",
-   "summary": "A Kazakh national was extradited from Italy to face US charges for ransomware attacks targeting schools, hospitals, and healthcare entities. The suspect is a ransomware affiliate accused of targeting critical infrastructure and sensitive institutions. Extradition and prosecution represent law enforcement efforts against ransomware operators. Organizations should maintain incident response plans and backup isolation strategies.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/alleged-inc-lynx-ransomware-affiliate-extradited-to-us-faces-27-years-in-prison/",
-   "published": "2026-11-17T07:25:44Z",
-   "added": "2026-11-17T07:30:34Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/kazakh-suspected-extradited-charges-8-digits-team-inc-lynx"
-    }
-   ]
   }
  ]
 }
