@@ -1153,6 +1153,13 @@
 "sev": "critical",
 "summary": "Microsoft's Entra Connect Health service was exploited by attackers to access administrator email addresses and tenant configuration information from multiple organizations. The flaw allowed unauthorized access to sensitive data. Organizations using Entra Connect Health should review access logs, reset credentials for affected accounts, and apply patches when available. Microsoft has not disclosed CVE details or remediation timeline."
 },
+"1ed1fff284": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Azerbaijan government-linked hackers target political prisoners' spouses",
+"sev": "high",
+"summary": "Hackers believed to work for the Azerbaijani government used custom malware to spy on spouses of political prisoners and regional civil society figures. The perpetrators posed as human rights organizations advocating for imprisoned husbands to deliver eavesdropping malware. Access Now, Citizen Lab, and Qurium documented the campaign, noting the malware exploited victims' love and advocacy structures meant to support prisoners of conscience."
+},
 "1ef65dbe39": {
 "cves": [],
 "date": "2026-11-17",

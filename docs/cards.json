@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T09:00:33Z",
+ "updated": "2026-12-01T09:30:34Z",
  "cards": [
+  {
+   "id": "1ed1fff284",
+   "headline": "Azerbaijan government-linked hackers target political prisoners' spouses",
+   "summary": "Hackers believed to work for the Azerbaijani government used custom malware to spy on spouses of political prisoners and regional civil society figures. The perpetrators posed as human rights organizations advocating for imprisoned husbands to deliver eavesdropping malware. Access Now, Citizen Lab, and Qurium documented the campaign, noting the malware exploited victims' love and advocacy structures meant to support prisoners of conscience.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+   "published": "2026-12-01T09:00:00Z",
+   "added": "2026-12-01T09:30:34Z",
+   "also": []
+  },
   {
    "id": "a9d6daf829",
    "headline": "Linux kernel USB2Shell RCE gains root without login",
@@ -213,7 +227,12 @@
    "url": "https://therecord.media/japan-jera-cyberattack-energy",
    "published": "2026-11-30T13:30:00Z",
    "added": "2026-11-30T14:00:35Z",
-   "also": []
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+   ]
   },
   {
    "id": "0715aeece2",
