@@ -1378,6 +1378,13 @@
 "sev": "high",
 "summary": "Cybercriminals are deploying phishing sites that serve legitimate-looking 'suspended' pages to visitors who return, while showing phishing content to first-time visitors. Over 200 sites used this evasion technique. This prevents automated takedown systems and security researchers from detecting the phishing infrastructure. Organizations should educate users to verify bank URLs directly and enable MFA to mitigate phishing risks."
 },
+"2f015bd83c": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Claude AI finds theoretical quantum attack on ML-KEM ML-DSA",
+"sev": "info",
+"summary": "Anthropic's Claude models discovered a quantum algorithm that theoretically solves mathematical problems underlying ML-KEM and ML-DSA faster than previously known methods as key sizes increase. These are NIST-standardized post-quantum cryptography schemes designed to protect against future quantum threats. An independent cryptographer review found the approach lacks practical implementation feasibility. The finding highlights theoretical vulnerabilities in emerging quantum-resistant standards."
+},
 "2f99e3ac26": {
 "cves": [],
 "date": "2026-11-24",

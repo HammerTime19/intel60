@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T03:02:00Z",
+ "updated": "2026-12-01T03:30:33Z",
  "cards": [
+  {
+   "id": "2f015bd83c",
+   "headline": "Claude AI finds theoretical quantum attack on ML-KEM ML-DSA",
+   "summary": "Anthropic's Claude models discovered a quantum algorithm that theoretically solves mathematical problems underlying ML-KEM and ML-DSA faster than previously known methods as key sizes increase. These are NIST-standardized post-quantum cryptography schemes designed to protect against future quantum threats. An independent cryptographer review found the approach lacks practical implementation feasibility. The finding highlights theoretical vulnerabilities in emerging quantum-resistant standards.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "published": "2026-12-01T02:29:47Z",
+   "added": "2026-12-01T03:30:33Z",
+   "also": []
+  },
   {
    "id": "eb66c0fe07",
    "headline": "Anthropic quantum algorithm theory faster than known methods",
