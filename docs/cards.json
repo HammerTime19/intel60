@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:00:37Z",
+ "updated": "2026-12-01T05:30:33Z",
  "cards": [
   {
    "id": "2f015bd83c",
@@ -380,7 +380,12 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
    "published": "2026-11-30T00:00:00Z",
    "added": "2026-11-30T20:30:39Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    }
+   ],
    "cve_info": {
     "CVE-2026-61500": {
      "kev": true,
