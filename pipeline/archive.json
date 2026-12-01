@@ -2160,6 +2160,13 @@
 "sev": "critical",
 "summary": "CISA added CVE-2023-25915, an improper input validation vulnerability in Danfoss AK-SM 800A Series refrigeration controllers, to its Known Exploited Vulnerabilities catalog. The flaw allows remote attackers to execute arbitrary commands on affected systems. Organizations must apply vendor mitigations by November 28, 2026, per CISA BOD 26-04 guidance."
 },
+"55646f42a8": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+"sev": "high",
+"summary": "Malicious applications disguised as two-factor authentication tools and an AI image upscaler were distributed through the Microsoft Store from September to November. The fake apps contained backdoors. Microsoft has removed them. Users should verify the legitimacy of security applications before installation and check for suspicious account activity."
+},
 "56ef05760e": {
 "cves": [],
 "date": "2026-10-29",
