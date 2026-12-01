@@ -16,10 +16,12 @@
 
 - **Reads the security press for you.** Every 30 minutes it checks 8 sources (BleepingComputer, The Hacker News, SecurityWeek, Krebs on Security, Dark Reading, The Record, CyberScoop, SANS ISC) plus CISA's Known Exploited Vulnerabilities catalog.
 - **Writes a 60-word card per story.** An LLM (Claude Haiku) writes the headline and summary, rates severity (critical / high / info), assigns a category, and merges duplicate coverage when several outlets report the same incident.
-- **Adds vulnerability context.** Cards that mention CVEs show the CVSS score (NVD), the probability of exploitation in the next 30 days (FIRST EPSS), and an **Exploited** tag for CVEs on CISA's KEV list.
-- **Alerts you choose.** Readers turn on web push notifications and pick what they want: critical stories, newly exploited vulnerabilities, trending stories (3+ outlets) or stories about their watchlist vendors, as they happen or as a morning summary. No account or email: only an anonymous device subscription is stored, in a Cloudflare Worker.
+- **Adds vulnerability context.** Cards that mention CVEs show the CVSS score (NVD), the probability of exploitation in the next 30 days (FIRST EPSS), and an **Exploited** tag for CVEs on CISA's KEV list. Stories describing attacks are tagged with up to 2 **MITRE ATT&CK** techniques, which the AI picks from a fixed list of real IDs and which link to MITRE's pages.
+- **Alerts you choose.** Readers turn on web push notifications and pick what they want: critical stories, newly exploited vulnerabilities, exploit risk jumps, trending stories (3+ outlets) or stories about their watchlist vendors, as they happen or as a morning summary. No account or email: only an anonymous device subscription is stored, in a Cloudflare Worker.
 - **A page for every story and CVE.** Static story pages and CVE pages (NVD description, CVSS, EPSS, KEV status and every related story), plus a sitemap, so search engines can find them and shared links preview with their own headline.
 - **Personal and shareable.** Each reader can set a private **My watchlist** (vendors and products, stored only on their device) to get a filtered feed with ★ tags, and every card has a share button that links to that story's page.
+- **Patch first.** A [ranked list](https://intel60.app/patch) of this week's vulnerabilities in the order to fix them: exploited (CISA KEV) first, then by EPSS, then by CVSS. The top 5 also lead the Deadlines tab.
+- **Exploit risk jumps.** Every 6 hours EPSS scores are refreshed for every CVE in the feed. When one rises 20 points or more since the story broke, the CVE is marked ↑ and readers who chose that alert get a notification, often before attacks are confirmed.
 - **Patch deadlines.** A Deadlines tab lists every vulnerability CISA added to its exploited catalog in the last 30 days, with a countdown to the federal patch date, linked to the matching card.
 - **Trends.** A Trends tab shows the past 7 days at a glance: stories per day by severity, the most-mentioned vendors (tap one to filter the feed) and the category split.
 - **Explain mode.** Key terms in summaries (RCE, zero-day, KEV, lateral movement and more) get a dotted underline; tap one for a plain-English definition. It can be switched off in the info menu.
@@ -68,7 +70,8 @@ Python (requests, feedparser, pywebpush) · GitHub Actions · GitHub Pages · Cl
 | Path | What it is |
 |---|---|
 | `pipeline/brief.py` | The pipeline: fetch, filter, summarize, enrich CVEs, alert, write cards |
-| `pipeline/pages.py` | Writes a static page per story and per CVE, the CVE index, `sitemap.xml` and `robots.txt` |
+| `pipeline/pages.py` | Writes a static page per story and per CVE, the CVE index, the Patch first page, `sitemap.xml` and `robots.txt` |
+| `pipeline/attack.py` | The MITRE ATT&CK techniques the AI may tag stories with |
 | `pipeline/push.py` | Sends web push alerts after each deploy, matched to each subscriber's choices |
 | `pipeline/config.py` | Feeds, watchlist, filters, alert and budget settings |
 | `pipeline/state.json` | Stories already processed, feed health, monthly usage |

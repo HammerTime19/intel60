@@ -140,7 +140,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
       <div class="chips">
         <span class="chip">Headline (≤10 words)</span><span class="chip">60-word summary</span>
         <span class="chip">Severity: critical / high / info</span><span class="chip">Category</span>
-        <span class="chip">CVE IDs</span><span class="chip">Duplicate check</span>
+        <span class="chip">CVE IDs</span><span class="chip">MITRE ATT&amp;CK techniques</span><span class="chip">Duplicate check</span>
       </div>
       <div class="note">When several outlets cover the same incident, they're <b>merged into one card</b>. Once <b>3 or more</b> outlets cover it, the story is marked 🔥 <b>trending</b>. Each story is summarized <b>once for everyone</b>, so more readers don't cost more.</div>
     </div>
@@ -155,6 +155,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
         <span class="chip">What it is (NVD description)</span><span class="chip">CVSS score (NVD)</span>
         <span class="chip">Exploit chance (FIRST EPSS)</span><span class="chip">"Exploited" tag and patch deadline (CISA KEV)</span>
       </div>
+      <div class="note">Exploit chances change daily, so every <b>6 hours</b> they're refreshed for every CVE in the feed. If one rises <b>20 points or more</b> since the story broke, it's marked as an <b>exploit risk jump</b> &uarr;, which often comes before attacks are confirmed.</div>
     </div>
   </div>
 
@@ -162,9 +163,9 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
     <div class="rail"><div class="num">7</div><div class="line"></div></div>
     <div class="card">
       <h2>📄 Build a page for every story and CVE <span class="pill free">FREE</span></h2>
-      <p>Each story gets its own page, and each CVE gets a page combining its description, scores, exploitation status and every story that mentions it. A sitemap tells Google about all of them.</p>
+      <p>Each story gets its own page, and each CVE gets a page combining its description, scores, exploitation status and every story that mentions it. The <b>Patch first</b> page ranks this week's vulnerabilities: exploited first, then by exploit chance, then by severity. A sitemap tells Google about all of them.</p>
       <div class="chips">
-        <span class="chip"><a href="cve/">intel60.app/cve/</a></span><span class="chip">intel60.app/story/…</span><span class="chip">sitemap.xml</span>
+        <span class="chip"><a href="patch">intel60.app/patch</a></span><span class="chip"><a href="cve/">intel60.app/cve/</a></span><span class="chip">intel60.app/story/…</span><span class="chip">sitemap.xml</span>
       </div>
       <div class="note">Pages stay up after a story leaves the 2-week feed, so links from search engines and shares <b>never break</b>.</div>
     </div>
@@ -188,7 +189,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
     </div>
     <div class="out" style="--c: var(--alert)">
       <h3>🔔 Alerts on your device</h3>
-      <p>Each new story is matched to every reader's choices, then sent as a notification. Sent only after publishing, so a tap always opens a live story.</p>
+      <p>Each new story and exploit risk jump is matched to every reader's choices, then sent as a notification. Sent only after publishing, so a tap always opens a live story.</p>
       <div class="who">Readers who <a href="./#alerts">turned on alerts</a></div>
     </div>
     <div class="out" style="--c: var(--admin)">

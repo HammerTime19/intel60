@@ -100,6 +100,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .top { display: flex; align-items: center; gap: 0.625rem; padding: 0.875rem 1rem 0.625rem; }
 .brand-wrap { display: grid; line-height: 1.1; }
 .tagline { font-size: 0.6875rem; color: var(--muted); margin-top: 0.125rem; white-space: nowrap; }
+.sheet .tagline { white-space: normal; }  /* sheet intros are sentences: let them wrap on phones */
 @media (max-width: 22rem) { .tagline { display: none; } }
 .icon-btn {
   align-self: center; width: 1.75rem; height: 1.75rem; border-radius: 50%; padding: 0; display: grid; place-items: center;
@@ -577,6 +578,13 @@ a.cve-id { color: inherit; text-decoration: underline dotted; text-underline-off
 .score[data-level="high"] { color: var(--high); }
 .score[data-level="medium"] { color: var(--medium); }
 .score.kev { color: var(--on-sev); background: var(--critical); padding: 0 0.375rem; border-radius: 4px; }
+.score.jump { color: var(--high); }
+.tag.attack { text-decoration: none; }
+.tag.attack b { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 700; color: var(--ink); }
+.pf { text-decoration: none; }
+.pf .flags .ex { border-color: var(--critical); color: var(--critical); }
+.pf .flags .up { border-color: var(--high); color: var(--high); }
+.pf-all { display: block; width: 100%; text-align: center; text-decoration: none; margin: 0.25rem 0 0.5rem; }
 
 /* screen between days */
 .daybreak {
@@ -838,11 +846,11 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5v.01"/></svg></span>
           <h3>Severity first</h3><p>Every story is rated Critical, High or Info with a threat meter, so priorities are clear at a glance.</p></div>
         <div class="feat" style="--c:var(--high)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
-          <h3>CVE context</h3><p>CVSS from NVD, exploit probability from FIRST EPSS, and an Exploited tag for bugs on CISA's KEV list. Every CVE has <a href="cve/">its own page</a>.</p></div>
+          <h3>CVE context</h3><p>CVSS from NVD, exploit probability from FIRST EPSS, and an Exploited tag for bugs on CISA's KEV list. Every CVE has <a href="cve/">its own page</a>, and attacks are tagged with MITRE ATT&amp;CK techniques.</p></div>
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg></span>
           <h3>Duplicates merged</h3><p>When five outlets cover the same breach, you get one card that links to all of them.</p></div>
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>
-          <h3>Patch deadlines</h3><p>A countdown for every vulnerability CISA confirms attackers are exploiting.</p></div>
+          <h3>Patch first</h3><p>This week's vulnerabilities <a href="patch">ranked by what to fix first</a>, plus a countdown to CISA's patch deadline for every exploited bug.</p></div>
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
           <h3>Trends</h3><p>The week at a glance: the busiest days, the most-hit vendors and the most-covered stories.</p></div>
         <div class="feat" style="--c:var(--high)"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
@@ -850,7 +858,7 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg></span>
           <h3>Explain mode</h3><p>Click a dotted term like RCE or KEV for a plain-English definition.</p></div>
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
-          <h3>Search and alerts</h3><p>Search by vendor, CVE or keyword. Get a notification for critical stories, newly exploited bugs or your own vendors.</p></div>
+          <h3>Search and alerts</h3><p>Search by vendor, CVE or keyword. Get a notification for critical stories, newly exploited bugs, sudden jumps in exploit risk or your own vendors.</p></div>
       </div>
     </section>
 
@@ -862,8 +870,8 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
       <div class="steps">
         <div class="step"><h3>Collect</h3><p>8 security outlets and CISA's Known Exploited Vulnerabilities catalog.</p></div>
         <div class="step"><h3>Filter</h3><p>Drops stories already seen, older than 48 hours, ads and webinars.</p></div>
-        <div class="step"><h3>Summarize</h3><p>Claude writes the headline and 60-word brief, rates severity and merges duplicate coverage.</p></div>
-        <div class="step"><h3>Enrich</h3><p>Each CVE gets its NVD description and CVSS score, exploit probability (FIRST EPSS), KEV status and its own page.</p></div>
+        <div class="step"><h3>Summarize</h3><p>Claude writes the headline and 60-word brief, rates severity, tags MITRE ATT&amp;CK techniques and merges duplicate coverage.</p></div>
+        <div class="step"><h3>Enrich</h3><p>Each CVE gets its NVD description and CVSS score, exploit probability (FIRST EPSS, rechecked every 6 hours), KEV status and its own page.</p></div>
         <div class="step"><h3>Publish</h3><p>Cards go live here, and alerts go out to the devices that asked for them.</p></div>
       </div>
     </section>
@@ -961,6 +969,9 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
         <details><summary>Can I trust AI-written summaries?</summary><p>They're a fast way to triage, not a replacement for the source. Every card links to the original reporting, and CVE scores come straight from NVD, FIRST and CISA, not from the AI. Check the original before acting.</p></details>
         <details><summary>How do I get alerts?</summary><p>Choose <b>Get alerts</b> and pick what you want: critical stories, newly exploited vulnerabilities, trending stories or stories about your watchlist vendors, as they happen or as one summary each morning. On iPhone, add Intel60 to your Home Screen first, then turn alerts on from there.</p></details>
         <details><summary>Where can I see everything about a CVE?</summary><p>Tap any CVE ID on a story, or browse <a href="cve/">every CVE in the news</a>. Each one has a page with its official description, CVSS and EPSS scores, whether it's being exploited, its patch deadline and every Intel60 story that mentions it.</p></details>
+        <details><summary>What should I patch first?</summary><p>The <a href="patch">Patch first</a> list ranks this week's vulnerabilities in the news: ones attackers are already exploiting (CISA KEV) come first, then the rest by their chance of exploitation (EPSS), then by severity (CVSS). The top 5 are also at the top of the Deadlines tab. It's a guide: you know which systems you actually run.</p></details>
+        <details><summary>What is an exploit risk jump?</summary><p>FIRST's EPSS score estimates the chance a vulnerability is exploited in the next 30 days, and it's updated daily. Intel60 rechecks it every 6 hours, and when a score rises 20 points or more above where it was when the story broke, the CVE gets an &uarr; mark and readers who chose that alert get a notification. A jump often comes before attacks are confirmed.</p></details>
+        <details><summary>What are the T-numbers on some stories?</summary><p>They're MITRE ATT&amp;CK techniques, the standard way security teams describe attacker behavior, for example T1566 Phishing. Tap one to open MITRE's page with how the technique works and how to detect it. The AI suggests them from the story and can only choose from a fixed list of real techniques; stories with no attacker activity get none.</p></details>
         <details><summary>Can I use it on my phone?</summary><p>Yes. Open intel60.app on your phone for the swipeable card app, then choose Add to Home Screen (iPhone) or Install app (Android).</p></details>
       </div>
 
@@ -991,9 +1002,9 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
       <li>Written by AI from 8 trusted security sources and CISA, updated every 30 minutes.</li>
     </ul>
     <ul>
-      <li><b>Deadlines</b> counts down to the patch date for every bug CISA confirms is being exploited.</li>
+      <li><b>Deadlines</b> ranks this week's bugs by what to patch first and counts down to the patch date for every bug CISA confirms is being exploited.</li>
       <li><b>Trends</b> shows the week at a glance: the busiest days and the most-hit vendors.</li>
-      <li><b>Alerts</b> notify you about critical, exploited, trending or your own vendors' stories.</li>
+      <li><b>Alerts</b> notify you about critical, exploited, trending or your own vendors' stories, and sudden jumps in exploit risk.</li>
     </ul>
     <label class="switch"><input type="checkbox" id="explain-toggle" checked> Explain security terms (tap a dotted word)</label>
     <div id="install-help"></div>
@@ -1017,6 +1028,7 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
       <legend>Alert me about</legend>
       <label><input type="checkbox" name="alert-type" value="critical" checked><span><b>Critical stories</b><small>Exploited zero-days and major breaches. A few a day.</small></span></label>
       <label><input type="checkbox" name="alert-type" value="exploited"><span><b>Newly exploited vulnerabilities</b><small>When CISA confirms attacks in the wild.</small></span></label>
+      <label><input type="checkbox" name="alert-type" value="epss"><span><b>Exploit risk jumps</b><small>When a vulnerability in the news suddenly becomes much more likely to be attacked, often before attacks are confirmed.</small></span></label>
       <label><input type="checkbox" name="alert-type" value="trending"><span><b>Trending stories</b><small>When 3 or more outlets are covering the same story.</small></span></label>
       <label><input type="checkbox" name="alert-type" value="vendors"><span><b>My watchlist vendors</b><small id="alert-vendors">Any story that mentions them.</small></span></label>
     </fieldset>
@@ -1258,6 +1270,16 @@ function chipCards() {
   return data.cards.filter((c) => c.category === filter);
 }
 
+function pctText(p) {
+  const pct = p * 100;
+  return `${pct < 1 ? pct.toFixed(1) : Math.round(pct)}%`;
+}
+
+// MITRE ATT&CK technique chip, linked to MITRE's page (the AI picks them from a fixed list)
+function attackHTML(t) {
+  return `<a class="tag attack" href="https://attack.mitre.org/techniques/${esc(t.id)}/" target="_blank" rel="noopener" data-track="attack" title="MITRE ATT&amp;CK technique, suggested by AI from the story"><b>${esc(t.id)}</b> ${esc(t.name)}</a>`;
+}
+
 // CVE chip: ID, CVSS score (NVD), exploit probability (FIRST EPSS) and CISA KEV status
 function cveHTML(cve, info) {
   const parts = [`<a class="cve-id" href="/cve/${esc(cve)}" data-track="cve-page" title="What this vulnerability is, its scores and every story about it">${esc(cve)}</a>`];
@@ -1265,8 +1287,8 @@ function cveHTML(cve, info) {
     parts.push(`<b class="score" data-term="cvss" role="button" tabindex="0" data-level="${esc(info.sev || "")}" title="CVSS base score (NVD)">CVSS ${esc(Number(info.cvss).toFixed(1))}</b>`);
   }
   if (info.epss != null) {
-    const pct = info.epss * 100;
-    parts.push(`<b class="score" data-term="epss" role="button" tabindex="0" title="Chance of exploitation in the next 30 days (FIRST EPSS)">EPSS ${esc(pct < 1 ? pct.toFixed(1) : Math.round(pct))}%</b>`);
+    const up = info.jump ? ` (up from ${pctText(info.jump.from)} when first reported)` : "";
+    parts.push(`<b class="score${info.jump ? " jump" : ""}" data-term="epss" role="button" tabindex="0" title="Chance of exploitation in the next 30 days (FIRST EPSS)${esc(up)}">EPSS ${info.jump ? "↑ " : ""}${esc(pctText(info.epss))}</b>`);
   }
   if (info.kev) parts.push(`<b class="score kev" data-term="exploited" role="button" tabindex="0" title="In CISA's Known Exploited Vulnerabilities catalog">Exploited</b>`);
   return `<span class="tag cve">${parts.join("")}</span>`;
@@ -1295,6 +1317,7 @@ function cardHTML(c, n) {
     ...(c.watch || []).filter((w) => !mine.some((m) => m.toLowerCase() === w.toLowerCase()))
       .map((w) => `<span class="tag">${esc(w)}</span>`),
     ...(c.cves || []).map((v) => cveHTML(v, (c.cve_info || {})[v] || {})),
+    ...(c.attack || []).map(attackHTML),
   ].join("");
   const level = SEV_LEVEL[c.severity] || 1;
   const meter = `<span class="meter" aria-hidden="true">${[1, 2, 3].map((n) => `<i${n <= level ? ' class="on"' : ""}></i>`).join("")}</span>`;
@@ -1511,14 +1534,42 @@ function deadlineRow(x) {
     <span class="flags">${flags.join("")}</span></span></button>`;
 }
 
+// Patch first: this week's CVEs, exploited (KEV) first, then by EPSS, then by CVSS (same order as /patch)
+function patchFirst() {
+  const since = new Date(Date.now() - 7 * DAY).toISOString().slice(0, 10);  // whole days, like the /patch page
+  const seen = new Map();
+  for (const c of [...data.cards].sort((a, b) => b.published.localeCompare(a.published))) {
+    if (c.published.slice(0, 10) < since) continue;
+    for (const cve of c.cves || []) if (!seen.has(cve)) seen.set(cve, { cve, info: (c.cve_info || {})[cve] || {}, card: c });
+  }
+  return [...seen.values()].sort((a, b) => (!!b.info.kev - !!a.info.kev)
+    || ((b.info.epss || 0) - (a.info.epss || 0)) || ((b.info.cvss || 0) - (a.info.cvss || 0)));
+}
+
+function patchRow(x, rank) {
+  const flags = [];
+  if (x.info.kev) flags.push('<span class="ex">Exploited</span>');
+  if (x.info.epss != null) flags.push(`<span${x.info.jump ? ' class="up"' : ""}>EPSS ${x.info.jump ? "↑ " : ""}${esc(pctText(x.info.epss))}</span>`);
+  if (x.info.cvss != null) flags.push(`<span>CVSS ${esc(Number(x.info.cvss).toFixed(1))}</span>`);
+  return `<a class="dl pf" href="/cve/${esc(x.cve)}" data-track="patch-first"><span class="pill${rank <= 3 ? " soon" : ""}"><b>${rank}</b>${rank === 1 ? "first" : "next"}</span><span>
+    <span class="what">${esc(x.card.headline)}</span>
+    <span class="cve-line" style="display:block">${esc(x.cve)}</span>
+    <span class="flags">${flags.join("")}</span></span></a>`;
+}
+
 function renderDeadlines() {
   const el = $("view-deadlines");
   if (!deadlines) { el.innerHTML = emptyHTML("Loading deadlines", "One moment.", ""); return; }
   const items = deadlines.items;
   const open = items.filter((x) => daysUntil(x.due) >= 0).sort((a, b) => a.due.localeCompare(b.due));
   const past = items.filter((x) => daysUntil(x.due) < 0);
+  const ranked = patchFirst();
   el.innerHTML = `<h2>Patch deadlines</h2>
     <p class="intro">Bugs CISA confirmed attackers are exploiting (last 30 days), with the US federal patch deadline. If it has passed and you haven't patched, you're behind.</p>
+    ${ranked.length ? `<h3>Patch first this week</h3>
+    <p class="note" style="margin:0 0 0.625rem">This week's vulnerabilities in the order to fix them: exploited first, then by chance of exploitation (EPSS), then by severity (CVSS).</p>
+    ${ranked.slice(0, 5).map((x, i) => patchRow(x, i + 1)).join("")}
+    <a class="btn pf-all" href="/patch" data-track="patch-first">See all ${ranked.length}, ranked &rarr;</a>` : ""}
     ${open.length ? `<h3>Due soon &middot; ${open.length}</h3>${open.map(deadlineRow).join("")}` : `<p class="note">Nothing due right now.</p>`}
     ${past.length ? `<h3>Deadline passed &middot; still patch &middot; ${past.length}</h3>${past.slice(0, showAllPast ? past.length : 8).map(deadlineRow).join("")}
       ${!showAllPast && past.length > 8 ? `<button class="btn" data-action="more-deadlines" style="width:100%">Show ${past.length - 8} more</button>` : ""}` : ""}
@@ -1613,6 +1664,7 @@ function webCardHTML(c, lead) {
     ...mine.map((w) => `<span class="tag mine">★ ${esc(w)}</span>`),
     ...(c.watch || []).filter((w) => !mine.some((m) => m.toLowerCase() === w.toLowerCase())).map((w) => `<span class="tag">${esc(w)}</span>`),
     ...(c.cves || []).map((v) => cveHTML(v, (c.cve_info || {})[v] || {})),
+    ...(c.attack || []).map(attackHTML),
   ].join("");
   const also = (c.also || []).map((a) => `<a href="${esc(safeUrl(a.url))}" target="_blank" rel="noopener">${esc(a.source)}</a>`).join(", ");
   return `<article class="scard${lead ? " lead" : ""}"${lead ? "" : ` id="w-${esc(c.id)}"`} data-sev="${esc(c.severity)}">

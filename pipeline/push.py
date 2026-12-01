@@ -1,7 +1,8 @@
 """Intel60 web push alerts.
 
 Runs after the site is deployed, so a tapped notification always opens a live story.
-Reads the new card ids (PUSH_IDS), stories that just became trending (PUSH_TRENDING) and, once a day, the morning-summary window (PUSH_DIGEST_SINCE)
+Reads the new card ids (PUSH_IDS), stories that just became trending (PUSH_TRENDING), CVEs whose exploit chance just
+jumped (PUSH_EPSS) and, once a day, the morning-summary window (PUSH_DIGEST_SINCE)
 from the update job, matches them against each subscriber's choices, and sends notifications.
 Subscribers whose browser has dropped the subscription are removed.
 """
@@ -74,6 +75,38 @@ def messages(items, digest=False):
             for c, why in items]
 
 
+def pct(p):
+    p *= 100
+    return f"{p:.1f}%" if p < 1 else f"{round(p)}%"
+
+
+def epss_jumps(cards, cves=None, since=None):
+    """(cve, cve_info entry, card) for CVEs whose exploit chance jumped: the ones named, or those that jumped after since."""
+    found = {}
+    for c in sorted(cards, key=lambda c: c["published"], reverse=True):
+        for cve, entry in (c.get("cve_info") or {}).items():
+            jump = entry.get("jump")
+            if not jump or cve in found or entry.get("kev"):
+                continue
+            if (cves is not None and cve in cves) or (since and jump["at"] > since):
+                found[cve] = (cve, entry, c)
+    return list(found.values())
+
+
+def epss_messages(jumps, digest=False):
+    """Exploit-risk jump alerts: one per CVE, or one bundle when there are several (always one in the morning summary)."""
+    line = lambda cve, e: f"{cve}: {pct(e['jump']['from'])} → {pct(e['epss'])}"
+    if digest or len(jumps) > BUNDLE_AFTER:
+        n = len(jumps)
+        return [{"title": f"Exploit risk jumped for {n} {'vulnerability' if n == 1 else 'vulnerabilities'}",
+                 "body": "\n".join("• " + line(cve, e) for cve, e, _ in jumps[:3]) + "\nChance of exploitation in the next 30 days (FIRST EPSS).",
+                 "url": "/patch", "tag": "intel60-epss"}]
+    return [{"title": f"Exploit risk jump: {cve}",
+             "body": f"Chance of exploitation in the next 30 days rose from {pct(e['jump']['from'])} to {pct(e['epss'])} (FIRST EPSS). {c['headline']}",
+             "url": f"/cve/{cve}", "tag": f"intel60-epss-{cve}"}
+            for cve, e, c in jumps]
+
+
 def send(sub, msg):
     """Sends one notification: "sent", "dead" (the browser dropped the subscription) or "failed"."""
     try:
@@ -102,9 +135,10 @@ def send_test():
 def main():
     ids = {i for i in os.environ.get("PUSH_IDS", "").split(",") if i}
     trending_ids = {i for i in os.environ.get("PUSH_TRENDING", "").split(",") if i}
+    epss_ids = {i for i in os.environ.get("PUSH_EPSS", "").split(",") if i}
     digest_since = os.environ.get("PUSH_DIGEST_SINCE", "")
     test = os.environ.get("PUSH_TEST") == "true"
-    if not (ids or trending_ids or digest_since or test):
+    if not (ids or trending_ids or epss_ids or digest_since or test):
         return log("push: nothing to send")
     if not (PUSH_API and os.environ.get("PUSH_ADMIN_TOKEN") and os.environ.get("VAPID_PRIVATE_KEY")):
         return log("push: not configured (PUSH_API, PUSH_ADMIN_TOKEN, VAPID_PRIVATE_KEY)")
@@ -115,20 +149,27 @@ def main():
     new = [c for c in cards if c["id"] in ids]
     newly_trending = [c for c in cards if c["id"] in trending_ids and c["id"] not in ids]
     recent = [c for c in cards if digest_since and c["added"] > digest_since]
+    jumps_now = epss_jumps(cards, cves=epss_ids) if epss_ids else []
+    jumps_recent = epss_jumps(cards, since=digest_since) if digest_since else []
     subs = admin("GET", "/list")["subscriptions"]
-    log(f"push: {len(new)} new cards, {len(newly_trending)} newly trending, "
+    log(f"push: {len(new)} new cards, {len(newly_trending)} newly trending, {len(jumps_now)} exploit-risk jumps, "
         f"{len(recent) if digest_since else 0} for the summary, {len(subs)} subscribers")
 
     sent, dead = 0, []
     for sub in subs:
+        wants_epss = "epss" in sub["t"]
         if sub.get("d"):  # morning summary only
             mine = [(c, r) for c in recent if (r := reason(c, sub, trending=outlets(c) >= config.TRENDING_SOURCES))]
             batch = messages(mine, digest=True) if mine and digest_since else []
+            if wants_epss and jumps_recent:
+                batch += epss_messages(jumps_recent, digest=True)
         else:
             mine = [(c, r) for c in new if (r := reason(c, sub, trending=c["id"] in trending_ids))]
             # an older story that just became trending; skip it if it already alerted as critical, exploited or watchlist
             mine += [(c, "Trending") for c in newly_trending if reason(c, sub, trending=True) == "Trending"]
             batch = messages(mine) if mine else []
+            if wants_epss and jumps_now:
+                batch += epss_messages(jumps_now)
         for msg in batch:
             result = send(sub, msg)
             if result == "dead":

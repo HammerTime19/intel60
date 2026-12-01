@@ -18,6 +18,7 @@ from zoneinfo import ZoneInfo
 import feedparser
 import requests
 
+import attack
 import config
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -39,7 +40,7 @@ You receive JSON with:
 - stories: new stories to process, each with an index i
 
 Return only a JSON object, with no prose and no code fences:
-{"cards": [{"i": 0, "skip": false, "duplicate_of": null, "headline": "...", "summary": "...", "severity": "high", "category": "Vulnerability", "cves": ["CVE-2026-12345"]}]}
+{"cards": [{"i": 0, "skip": false, "duplicate_of": null, "headline": "...", "summary": "...", "severity": "high", "category": "Vulnerability", "cves": ["CVE-2026-12345"], "attack": ["T1190"]}]}
 
 Return exactly one entry per story, in the same order.
 
@@ -54,7 +55,9 @@ Fields:
   - "info": research, analysis, arrests and sentencing, policy and regulation, industry news.
   When unsure between two levels, choose the lower one.
 - category: one of "Vulnerability", "Breach", "Ransomware", "Malware", "Threat actor", "Policy", "Research".
-- cves: CVE IDs mentioned in the story, or an empty list."""
+- cves: CVE IDs mentioned in the story, or an empty list.
+- attack: at most 2 MITRE ATT&CK technique IDs for attacker behavior the story actually describes (for example phishing emails, exploiting an internet-facing server, encrypting files for ransom). Choose only from the list below. Use an empty list when the story describes no attacker activity (a patch with no known attacks, policy, arrests, most research) or when you are unsure; never guess.
+""" + attack.prompt_list()
 
 
 # ---------- helpers ----------
@@ -239,6 +242,7 @@ CARDS_TOOL = {
                 "severity": {"type": "string", "description": "critical, high or info"},
                 "category": {"type": "string", "description": ", ".join(CATEGORIES)},
                 "cves": {"type": "array", "items": {"type": "string"}},
+                "attack": {"type": "array", "items": {"type": "string"}, "description": "MITRE ATT&CK technique IDs from the list, at most 2"},
             },
             "required": ["i", "skip"],
         }}},
@@ -642,6 +646,46 @@ def enrich_cves(cards):
     log(f"CVE details: {looked_up} NVD lookups, {len(epss)} EPSS scores")
 
 
+def refresh_epss(cards, state):
+    """EPSS scores change daily. Every few hours, refresh them for every CVE in the feed and
+    return the CVEs whose chance of exploitation just jumped (config.EPSS_JUMP or more above
+    the score when Intel60 first reported them). Each CVE alerts once; exploited (KEV) CVEs
+    are marked but don't alert, since their attacks are already confirmed."""
+    last = state.get("epss_checked")
+    if last and last > iso(now() - dt.timedelta(hours=config.EPSS_REFRESH_HOURS)):
+        return []
+    entries = [(cve, entry) for c in cards for cve, entry in (c.get("cve_info") or {}).items()]
+    cves = sorted({cve for cve, _ in entries})
+    scores = {}
+    for start in range(0, len(cves), 50):  # keeps the request URL short
+        scores.update(epss_scores(set(cves[start:start + 50])))
+    if not scores:
+        return []  # FIRST is down: try again next run
+    first_check = last is None  # don't alert on everything that moved before this feature existed
+    state["epss_checked"] = iso(now())
+    alerted = state.setdefault("epss_alerted", {})
+    jumps = []
+    for cve, entry in entries:
+        if cve not in scores:
+            continue
+        new, pct = scores[cve]
+        if entry.get("epss") is not None:
+            entry.setdefault("epss0", entry["epss"])
+        else:
+            entry["epss0"] = new
+        entry["epss"], entry["pct"] = new, pct
+        if new - entry["epss0"] >= config.EPSS_JUMP and not entry.get("jump"):
+            entry["jump"] = {"from": entry["epss0"], "at": iso(now())}
+            if cve not in alerted:
+                alerted[cve] = iso(now())
+                if not entry.get("kev") and not first_check:
+                    jumps.append(cve)
+    keep = iso(now() - dt.timedelta(days=60))
+    state["epss_alerted"] = {k: v for k, v in alerted.items() if v >= keep}
+    log(f"EPSS refresh: {len(scores)} scores, {len(jumps)} new jumps" + (" (first check, no alerts)" if first_check else ""))
+    return jumps
+
+
 # ---------- main ----------
 
 def main():
@@ -754,6 +798,9 @@ def main():
                 "source": it["source"], "url": it["url"],
                 "published": it["published"], "added": iso(now()), "also": [],
             }
+            techniques = attack.clean_ids(r.get("attack"))
+            if techniques:
+                card["attack"] = techniques
             made[i] = card
             by_id[card["id"]] = card
             cards.append(card)
@@ -769,6 +816,7 @@ def main():
                     state, key="ai", every_hours=6)
 
     enrich_cves(cards)
+    epss_jumps = refresh_epss(cards, state)
     write_deadlines(cards)
 
     local = now().astimezone(ZoneInfo(config.TIMEZONE))
@@ -785,7 +833,8 @@ def main():
     log(f"Month to date: {usage['calls']} calls, {usage['input']:,} in / {usage['output']:,} out tokens, ${cost:.2f}")
 
     if not first_run:
-        github_output(push_ids=",".join(c["id"] for c in new_cards), push_trending=",".join(trending_now))
+        github_output(push_ids=",".join(c["id"] for c in new_cards), push_trending=",".join(trending_now),
+                      push_epss=",".join(epss_jumps))
         send_alerts(new_cards, local)
         send_teams_stories(new_cards)
     send_digest(cards, state, local)
