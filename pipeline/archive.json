@@ -687,6 +687,14 @@
 "name": "GitLab Community Edition and Enterprise Edition Integer Overflow or Wraparound Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-97631": {
+"cvss": 9.5,
+"date": "2026-12-01",
+"desc": "EDK2 contains a vulnerability in BIOS where a user may cause “Out-of-bounds Write”, Classic Buffer Overflow, and “Incorrect Calculation of Buffer Size” by remote access. Successful exploitation of this vulnerability can lead to arbitrary code execution. It could also impact Confidentiality, Integrity, and Availability.",
+"epss": 0.01418,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-98432": {
 "cvss": 9.8,
 "date": "2026-11-03",
@@ -3826,6 +3834,15 @@
 "sev": "critical",
 "summary": "Rejetto HTTP File Server (HFS) contains a cryptographically weak random number generator flaw that allows unauthenticated remote attackers to forge administrator session cookies and execute arbitrary code. CISA added CVE-2026-61500 to its known exploited vulnerabilities catalog with a federal patching deadline of December 3, 2026. Organizations should prioritize patching or discontinuing use per BOD 26-04 guidance."
 },
+"c91957f115": {
+"cves": [
+"CVE-2026-97631"
+],
+"date": "2026-12-01",
+"headline": "Google, Anthropic find 18-year-old UEFI Secure Boot bypass",
+"sev": "critical",
+"summary": "Google and Anthropic AI models independently discovered CVE-2026-97631, an 18-year-old critical flaw in EDK II's network-boot code that allows attackers on the network during system boot to execute code before the OS loads, bypassing Secure Boot. The vulnerability was disclosed in October. Organizations should apply available patches to UEFI firmware immediately to prevent pre-boot exploitation."
+},
 "c9d200a425": {
 "cves": [],
 "date": "2026-11-10",
@@ -4630,6 +4647,13 @@
 "headline": "Polymarket breach drains $2.5M via compromised third-party service",
 "sev": "high",
 "summary": "Prediction market platform Polymarket suspended trading after attackers compromised a third-party service to inject cryptocurrency-draining JavaScript. Approximately $2.5 million in assets have been traced to a suspected attacker wallet. The incident highlights third-party supply chain risks. Users should verify account integrity and monitor for unauthorized transactions."
+},
+"ffca7fb09d": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Chinese-linked hackers test Android malware in Romania, UAE",
+"sev": "high",
+"summary": "ESET researchers discovered hackers with Chinese-language backgrounds testing new Android malware with broad capabilities targeting devices in Romania and the UAE. The attackers appear to have financial motivations. The malware demonstrates sophisticated functionality and poses a significant threat to Android users in these regions. Organizations should monitor for indicators of compromise and advise users to keep devices updated and avoid untrusted sources."
 }
 }
 }
