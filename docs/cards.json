@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:00:46Z",
+ "updated": "2026-12-01T18:30:36Z",
  "cards": [
   {
    "id": "45b0dd984a",
@@ -245,7 +245,12 @@
    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
    "published": "2026-12-01T06:26:48Z",
    "added": "2026-12-01T07:30:36Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/"
+    }
+   ]
   },
   {
    "id": "2f015bd83c",
@@ -3732,22 +3737,6 @@
    "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach",
    "published": "2026-11-17T18:38:37Z",
    "added": "2026-11-17T19:00:38Z",
-   "also": []
-  },
-  {
-   "id": "a2076d4177",
-   "headline": "Hugging Face account hijacked for Kokoro AI model",
-   "summary": "Researchers exploited Hugging Face's lack of ownership verification to hijack the account controlling Kokoro, a popular text-to-speech AI model used by Google, NVIDIA, AMD, Intel, and AWS. The unauthorized access demonstrates supply chain risks in AI model repositories. Hugging Face and affected organizations should implement stronger account security controls.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/researchers-hijack-hugging-face-account-for-popular-kokoro-ai-model/",
-   "published": "2026-11-17T18:21:24Z",
-   "added": "2026-11-17T18:26:05Z",
    "also": []
   }
  ]
