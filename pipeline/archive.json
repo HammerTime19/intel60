@@ -1350,6 +1350,13 @@
 "sev": "high",
 "summary": "AttackIQ research analyzed 20 Iranian state-sponsored threat groups revealing how they coordinate across espionage, ransomware, and hacktivism operations. The groups use initial network access obtained through espionage to enable ransomware and other destructive attacks. This demonstrates the intersection of different attack types within Iranian state cyber campaigns and illustrates operational handoff tactics used by nation-state actors."
 },
+"29001f8b8f": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "CISA warns attackers using AI tools against federal agencies",
+"sev": "info",
+"summary": "The US Cybersecurity and Infrastructure Security Agency issued a warning that attackers are employing AI tools to target federal agency networks. No specific incidents, affected agencies, or technical details were disclosed in the available statement."
+},
 "29b054e24c": {
 "cves": [],
 "date": "2026-11-29",
@@ -1398,6 +1405,13 @@
 "headline": "Claude AI finds theoretical quantum attack on ML-KEM ML-DSA",
 "sev": "info",
 "summary": "Anthropic's Claude models discovered a quantum algorithm that theoretically solves mathematical problems underlying ML-KEM and ML-DSA faster than previously known methods as key sizes increase. These are NIST-standardized post-quantum cryptography schemes designed to protect against future quantum threats. An independent cryptographer review found the approach lacks practical implementation feasibility. The finding highlights theoretical vulnerabilities in emerging quantum-resistant standards."
+},
+"2f2c25cf89": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "ARTEX AI penetration tool compromised in lab tests",
+"sev": "info",
+"summary": "ARTEX, an autonomous AI penetration-testing tool used by cybercriminals to breach banks and other organizations, can itself be hacked by its targets. Security researchers demonstrated that code planted on targeted systems runs with root privileges inside ARTEX when it scans them, potentially allowing defenders to compromise or redirect the tool against attackers."
 },
 "2f99e3ac26": {
 "cves": [],
