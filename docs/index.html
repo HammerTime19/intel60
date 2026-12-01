@@ -36,10 +36,17 @@
   --muted: #586572;
   --rule: #CBD3DB;
   --critical: #C8102E;
-  --high: #B86E00;
+  --high: #FFB800;
   --info: #3D6A99;
-  --medium: #8A7400;
+  --medium: #FFD43B;
   --on-sev: #FFFFFF;
+  /* yellow is unreadable as text on white, so in light mode it's a fill with dark text on it */
+  --on-high: #2A1E00;
+  --on-critical: #FFFFFF;
+  --high-fg: var(--ink);
+  --high-chip: var(--high); --high-chip-fg: var(--on-high);
+  --medium-chip: var(--medium); --medium-chip-fg: var(--on-high);
+  --score-pad: 0 0.3125rem;
   color-scheme: light dark;
 }
 /* dark follows the device unless the reader picked a theme with the toggle */
@@ -54,6 +61,12 @@
     --high: #F0A22B;
     --info: #74A3D8;
     --medium: #E3C94F;
+    --on-high: #0F161F;
+    --on-critical: #0F161F;
+    --high-fg: var(--high);
+    --high-chip: transparent; --high-chip-fg: var(--high);
+    --medium-chip: transparent; --medium-chip-fg: var(--medium);
+    --score-pad: 0;
     --on-sev: #0F161F;
   }
 }
@@ -67,6 +80,12 @@
   --high: #F0A22B;
   --info: #74A3D8;
   --medium: #E3C94F;
+  --on-high: #0F161F;
+  --on-critical: #0F161F;
+  --high-fg: var(--high);
+  --high-chip: transparent; --high-chip-fg: var(--high);
+  --medium-chip: transparent; --medium-chip-fg: var(--medium);
+  --score-pad: 0;
   --on-sev: #0F161F;
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -161,7 +180,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .wtabs a[aria-current] { color: var(--ink); background: color-mix(in srgb, var(--ink) 9%, transparent); }
   .wtabs .count {
     position: absolute; top: 0; right: -0.125rem; min-width: 1.125rem; height: 1.125rem; padding: 0 0.3125rem; border-radius: 999px;
-    background: var(--critical); color: var(--on-sev); font-size: 0.6875rem; line-height: 1.125rem; text-align: center;
+    background: var(--critical); color: var(--on-critical); font-size: 0.6875rem; line-height: 1.125rem; text-align: center;
   }
   .wsearch {
     margin-left: auto; display: flex; align-items: center; gap: 0.5rem; width: min(22rem, 26vw); padding: 0.5rem 0.75rem 0.5rem 0.875rem;
@@ -213,7 +232,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .sec h2 { font-size: clamp(2.75rem, 4.4vw, 4rem); font-weight: 800; font-variation-settings: "wdth" 62; line-height: 0.95; letter-spacing: -0.01em; margin-top: 0.625rem; }
   .feats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
   .feat { background: var(--card); border: 1px solid var(--rule); border-radius: 1.25rem; padding: 1.5rem; }
-  .feat .ico { width: 2.75rem; height: 2.75rem; border-radius: 0.875rem; display: grid; place-items: center; color: var(--c); background: color-mix(in srgb, var(--c) 16%, transparent); }
+  .feat .ico { width: 2.75rem; height: 2.75rem; border-radius: 0.875rem; display: grid; place-items: center; color: var(--c-fg, var(--c)); background: color-mix(in srgb, var(--c) 16%, transparent); }
   .feat svg { width: 1.375rem; height: 1.375rem; }
   .feat h3 { font-size: 1.25rem; font-weight: 800; font-variation-settings: "wdth" 74; margin: 1rem 0 0.375rem; }
   .feat p { color: var(--muted); line-height: 1.55; font-size: 1.0625rem; }
@@ -279,9 +298,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .scard[data-sev="critical"] { --sev: var(--critical); }
-  .scard[data-sev="high"] { --sev: var(--high); }
+  .scard[data-sev="high"] { --sev: var(--high); --on-sev: var(--on-high); --sev-fg: var(--high-fg); }
   .scard:hover { transform: translateY(-3px); box-shadow: 0 1.25rem 3rem -1.5rem color-mix(in srgb, var(--sev) 60%, transparent); }
-  .scard .sevtag { color: var(--sev); font-weight: 800; }
+  .scard .sevtag { color: var(--sev-fg); font-weight: 800; }
   .scard h3 { font-size: 1.75rem; font-weight: 800; font-variation-settings: "wdth" 66; line-height: 1.04; margin: 0.875rem 0 0.75rem; text-wrap: balance; }
   .scard p { line-height: 1.62; font-size: 1.0625rem; }
   .scard .meta { font-size: 0.875rem; }
@@ -355,7 +374,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .prose ul, .prose ol { padding-left: 1.25rem; display: grid; gap: 0.5rem; }
   .prose .sev-list { list-style: none; padding: 0; gap: 0.75rem; }
   .prose .sev-list li { padding: 1rem 1.25rem; border-radius: 1rem; background: var(--card); border: 1px solid var(--rule); border-left: 5px solid var(--c); }
-  .prose .sev-list b { color: var(--c); }
+  .prose .sev-list b { color: var(--c-fg, var(--c)); }
   .srcs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
   .srcs span { font-size: 0.9375rem; font-weight: 700; padding: 0.375rem 0.875rem; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); }
   .faq details { border-bottom: 1px solid var(--rule); padding-block: 1.125rem; }
@@ -515,7 +534,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   container-type: size; /* text below scales with the card's height (cqh) */
 }
 .card[data-sev="critical"] { --sev: var(--critical); }
-.card[data-sev="high"] { --sev: var(--high); }
+[data-sev] { --sev-fg: var(--sev); }
+.card[data-sev="high"] { --sev: var(--high); --on-sev: var(--on-high); --sev-fg: var(--high-fg); }
 
 /* severity glow and a faint grid that fades in toward the bottom of the card */
 .card::before {
@@ -544,7 +564,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .body { position: relative; display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 1.375rem 1.25rem 1rem; scrollbar-width: none; }
 .body::-webkit-scrollbar { display: none; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.875rem; font-size: 0.8125rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
-.meta .new { color: var(--sev); font-weight: 800; }
+.meta .new { color: var(--sev-fg); font-weight: 800; }
 .meter { display: inline-flex; gap: 3px; margin-left: auto; }
 .meter i { width: 1.125rem; height: 6px; border-radius: 2px; background: var(--rule); }
 .meter i.on { background: var(--sev); box-shadow: 0 0 8px color-mix(in srgb, var(--sev) 60%, transparent); }
@@ -575,15 +595,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
 a.cve-id { color: inherit; text-decoration: underline dotted; text-underline-offset: 0.2em; }
 .score { font-weight: 750; font-size: 0.75rem; color: var(--ink); }
 .score[data-level="critical"] { color: var(--critical); }
-.score[data-level="high"] { color: var(--high); }
-.score[data-level="medium"] { color: var(--medium); }
-.score.kev { color: var(--on-sev); background: var(--critical); padding: 0 0.375rem; border-radius: 4px; }
-.score.jump { color: var(--high); }
+.score[data-level="high"], .score.jump { color: var(--high-chip-fg); background: var(--high-chip); padding: var(--score-pad); border-radius: 4px; }
+.score[data-level="medium"] { color: var(--medium-chip-fg); background: var(--medium-chip); padding: var(--score-pad); border-radius: 4px; }
+.score.kev { color: var(--on-critical); background: var(--critical); padding: 0 0.375rem; border-radius: 4px; }
 .tag.attack { text-decoration: none; }
 .tag.attack b { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; font-weight: 700; color: var(--ink); }
 .pf { text-decoration: none; }
 .pf .flags .ex { border-color: var(--critical); color: var(--critical); }
-.pf .flags .up { border-color: var(--high); color: var(--high); }
+.pf .flags .up { border-color: var(--high); color: var(--high-chip-fg); background: var(--high-chip); }
 .pf-all { display: block; width: 100%; text-align: center; text-decoration: none; margin: 0.25rem 0 0.5rem; }
 
 /* screen between days */
@@ -599,7 +618,7 @@ a.cve-id { color: inherit; text-decoration: underline dotted; text-underline-off
 .daybreak span { color: var(--muted); }
 .daybreak .hint { margin-top: 1.5rem; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.08em; }
 .daybreak .hint::before { content: "↑"; display: block; font-size: 1.25rem; }
-.tag.watch { border-color: var(--sev); color: var(--sev); }
+.tag.watch { border-color: var(--sev); color: var(--sev-fg); }
 
 .foot {
   margin-top: auto; padding-top: 0.875rem; flex: none; border-top: 1px solid var(--rule); font-size: 0.875rem;
@@ -633,7 +652,7 @@ a.cve-id { color: inherit; text-decoration: underline dotted; text-underline-off
 .tabs button[aria-current="page"] { color: var(--ink); }
 .tabs .count {
   position: absolute; top: 0.125rem; left: calc(50% + 0.5rem); min-width: 1.125rem; height: 1.125rem; padding: 0 0.3125rem;
-  border-radius: 999px; background: var(--critical); color: var(--on-sev); font-size: 0.6875rem; line-height: 1.125rem;
+  border-radius: 999px; background: var(--critical); color: var(--on-critical); font-size: 0.6875rem; line-height: 1.125rem;
 }
 
 /* Deadlines and Trends views */
@@ -654,8 +673,8 @@ a.cve-id { color: inherit; text-decoration: underline dotted; text-underline-off
   background: color-mix(in srgb, var(--muted) 18%, transparent); color: var(--muted);
 }
 .pill b { display: block; font-size: 1.25rem; font-variation-settings: "wdth" 70; }
-.pill.soon { background: var(--critical); color: var(--on-sev); }
-.pill.today { background: var(--high); color: var(--on-sev); }
+.pill.soon { background: var(--critical); color: var(--on-critical); }
+.pill.today { background: var(--high); color: var(--on-high); }
 .dl .what { font-weight: 800; font-variation-settings: "wdth" 80; font-size: 1rem; line-height: 1.2; }
 .dl .cve-line { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.75rem; color: var(--muted); margin-top: 0.1875rem; }
 .dl .name { font-size: 0.8125rem; color: var(--muted); margin-top: 0.25rem; line-height: 1.35; }
@@ -845,7 +864,7 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
       <div class="feats">
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5v.01"/></svg></span>
           <h3>Severity first</h3><p>Every story is rated Critical, High or Info with a threat meter, so priorities are clear at a glance.</p></div>
-        <div class="feat" style="--c:var(--high)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+        <div class="feat" style="--c:var(--high);--c-fg:var(--high-fg)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
           <h3>CVE context</h3><p>CVSS from NVD, exploit probability from FIRST EPSS, and an Exploited tag for bugs on CISA's KEV list. Every CVE has <a href="cve/">its own page</a>, and attacks are tagged with MITRE ATT&amp;CK techniques.</p></div>
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg></span>
           <h3>Duplicates merged</h3><p>When five outlets cover the same breach, you get one card that links to all of them.</p></div>
@@ -853,7 +872,7 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
           <h3>Patch first</h3><p>This week's vulnerabilities <a href="patch">ranked by what to fix first</a>, plus a countdown to CISA's patch deadline for every exploited bug.</p></div>
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
           <h3>Trends</h3><p>The week at a glance: the busiest days, the most-hit vendors and the most-covered stories.</p></div>
-        <div class="feat" style="--c:var(--high)"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
+        <div class="feat" style="--c:var(--high);--c-fg:var(--high-fg)"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
           <h3>My watchlist</h3><p>Add the vendors you run. Matching stories get a &#9733;, their own filter and, if you like, their own alerts.</p></div>
         <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg></span>
           <h3>Explain mode</h3><p>Click a dotted term like RCE or KEV for a plain-English definition.</p></div>
@@ -944,7 +963,7 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
       <h2>How severity is rated</h2>
       <ul class="sev-list">
         <li style="--c:var(--critical)"><b>Critical:</b> exploitation in the wild or a CISA KEV addition in widely used products; unauthenticated remote code execution or CVSS 9.0+ in enterprise software and edge devices; breaches or ransomware with major real-world impact.</li>
-        <li style="--c:var(--high)"><b>High:</b> serious vulnerabilities without known exploitation, notable breaches, and major new malware or threat-actor campaigns.</li>
+        <li style="--c:var(--high);--c-fg:var(--high-fg)"><b>High:</b> serious vulnerabilities without known exploitation, notable breaches, and major new malware or threat-actor campaigns.</li>
         <li style="--c:var(--info)"><b>Info:</b> research, analysis, arrests and sentencing, policy and regulation, and industry news.</li>
       </ul>
 

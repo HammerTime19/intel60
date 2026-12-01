@@ -75,18 +75,21 @@ def json_ld(data):
 STYLE = """
 :root {
   --paper: #E7ECF0; --card: #F8FAFB; --ink: #17212B; --muted: #586572; --rule: #CBD3DB;
-  --critical: #C8102E; --high: #B86E00; --info: #3D6A99; --medium: #8A7400; --on-sev: #FFFFFF;
+  --critical: #C8102E; --high: #FFB800; --info: #3D6A99; --medium: #FFD43B; --on-sev: #FFFFFF;
+  --on-high: #2A1E00; --high-fg: var(--ink); --high-chip: var(--high); --high-chip-fg: var(--on-high); --score-pad: 0.0625rem 0.375rem;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --paper: #0F161F; --card: #18222D; --ink: #E5EAEF; --muted: #94A2AF; --rule: #2B3746;
     --critical: #F04A5E; --high: #F0A22B; --info: #74A3D8; --medium: #E3C94F; --on-sev: #0F161F;
+  --on-high: #0F161F; --high-fg: var(--high); --high-chip: transparent; --high-chip-fg: var(--high); --score-pad: 0;
   }
 }
 :root[data-theme="dark"] {
   --paper: #0F161F; --card: #18222D; --ink: #E5EAEF; --muted: #94A2AF; --rule: #2B3746;
   --critical: #F04A5E; --high: #F0A22B; --info: #74A3D8; --medium: #E3C94F; --on-sev: #0F161F;
+  --on-high: #0F161F; --high-fg: var(--high); --high-chip: transparent; --high-chip-fg: var(--high); --score-pad: 0;
   color-scheme: dark;
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -103,8 +106,8 @@ header.top .wrap { display: flex; align-items: center; justify-content: space-be
 main { padding: 2.5rem 0 3rem; }
 .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.875rem; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
 .sev { padding: 0.25rem 0.625rem; border-radius: 6px; background: var(--sev, var(--info)); color: var(--on-sev); letter-spacing: 0.1em; }
-[data-sev="critical"] { --sev: var(--critical); } [data-sev="high"] { --sev: var(--high); }
-[data-sev="info"] { --sev: var(--info); } [data-sev="medium"] { --sev: var(--medium); }
+[data-sev="critical"] { --sev: var(--critical); } [data-sev="high"] { --sev: var(--high); --on-sev: var(--on-high); }
+[data-sev="info"] { --sev: var(--info); } [data-sev="medium"] { --sev: var(--medium); --on-sev: var(--on-high); }
 h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.02; font-weight: 800; font-variation-settings: "wdth" 75; margin: 1rem 0 1.25rem; letter-spacing: -0.01em; }
 .lede { font-size: 1.1875rem; line-height: 1.65; }
 section { margin-top: 2.25rem; }
@@ -114,8 +117,8 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .list a { font-weight: 700; }
 .chip { font-size: 0.8125rem; font-weight: 700; padding: 0.125rem 0.5rem; border-radius: 6px; border: 1px solid var(--rule); color: var(--muted); }
 .chip.kev { border-color: var(--critical); color: var(--critical); }
-.chip.jump { border-color: var(--high); color: var(--high); }
-.tile .up { display: block; margin-top: 0.375rem; color: var(--high); font-weight: 700; }
+.chip.jump { border-color: var(--high); color: var(--high-chip-fg); background: var(--high-chip); }
+.tile .up { display: inline-block; margin-top: 0.375rem; padding: var(--score-pad); border-radius: 5px; color: var(--high-chip-fg); background: var(--high-chip); font-weight: 700; }
 .rank { list-style: none; padding: 0; border-top: 1px solid var(--rule); counter-reset: rank; }
 .rank li { counter-increment: rank; border-bottom: 1px solid var(--rule); padding: 1rem 0 1rem 3rem; position: relative; }
 .rank li::before { content: counter(rank); position: absolute; left: 0; top: 0.875rem; width: 2.125rem; height: 2.125rem; border-radius: 8px;

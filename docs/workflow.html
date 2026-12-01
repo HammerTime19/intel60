@@ -11,20 +11,20 @@
 :root {
   --bg: #F3F5F8; --panel: #FFFFFF; --ink: #17212B; --muted: #5A6774; --rule: #D5DCE3;
   --trigger: #64748B; --run: #2F6FB3; --source: #0E8A7E; --filter: #7A6A00;
-  --ai: #6D4FC2; --enrich: #B86E00; --pages: #0B7285; --store: #2E7D32; --alert: #C8102E; --admin: #475569;
+  --ai: #6D4FC2; --enrich: #FFB800; --on-enrich: #2A1E00; --pages: #0B7285; --store: #2E7D32; --alert: #C8102E; --admin: #475569;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0F161F; --panel: #18222D; --ink: #E5EAEF; --muted: #94A2AF; --rule: #2B3746;
     --trigger: #94A3B8; --run: #74A3D8; --source: #3CC2B3; --filter: #E3C94F;
-    --ai: #A88BFA; --enrich: #F0A22B; --pages: #4CC3D9; --store: #6CCB72; --alert: #F04A5E; --admin: #A3B1C2;
+    --ai: #A88BFA; --enrich: #F0A22B; --on-enrich: #fff; --pages: #4CC3D9; --store: #6CCB72; --alert: #F04A5E; --admin: #A3B1C2;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0F161F; --panel: #18222D; --ink: #E5EAEF; --muted: #94A2AF; --rule: #2B3746;
   --trigger: #94A3B8; --run: #74A3D8; --source: #3CC2B3; --filter: #E3C94F;
-  --ai: #A88BFA; --enrich: #F0A22B; --pages: #4CC3D9; --store: #6CCB72; --alert: #F04A5E; --admin: #A3B1C2;
+  --ai: #A88BFA; --enrich: #F0A22B; --on-enrich: #fff; --pages: #4CC3D9; --store: #6CCB72; --alert: #F04A5E; --admin: #A3B1C2;
   color-scheme: dark;
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -42,6 +42,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
 .step { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 14px; }
 .rail { display: flex; flex-direction: column; align-items: center; }
 .num { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: #fff; background: var(--c); flex: none; }
+.step[style*="--enrich"] .num { color: var(--on-enrich); }  /* dark number on the bright yellow step */
 .line { flex: 1; width: 2px; background: var(--rule); margin: 4px 0; min-height: 18px; }
 .card { background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 12px; padding: 14px 16px; margin-bottom: 14px; }
 .card h2 { font-size: 17px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
