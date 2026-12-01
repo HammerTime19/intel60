@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T11:00:42Z",
+ "updated": "2026-12-01T11:30:38Z",
  "cards": [
+  {
+   "id": "6c6175be1a",
+   "headline": "Canadian government services offline after AI-assisted attack",
+   "summary": "Canada's Office of the Chief Information Officer detected suspected AI-assisted cyberattack activity over several weeks, with potential service outages expected. The attack targeted government infrastructure. Officials warn some services may go offline as the incident is investigated and mitigated. Defenders should monitor government announcements and prepare contingency plans for critical service disruptions.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
+   "published": "2026-12-01T11:11:46Z",
+   "added": "2026-12-01T11:30:38Z",
+   "also": []
+  },
   {
    "id": "29001f8b8f",
    "headline": "CISA warns attackers using AI tools against federal agencies",
@@ -206,6 +220,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/"
     }
    ],
    "cve_info": {
@@ -325,6 +343,10 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
     }
    ]
   },
@@ -3644,34 +3666,6 @@
    "url": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
    "published": "2026-11-17T12:14:36Z",
    "added": "2026-11-17T12:30:36Z",
-   "also": []
-  },
-  {
-   "id": "5e43b1695a",
-   "headline": "GitDoor and GraphDoor backdoors abuse GitHub, SharePoint",
-   "summary": "Kaspersky identified Operation ShadowCloud, a campaign targeting government sectors in Asia and Africa using previously undocumented backdoors: GitDoor and GraphDoor. The malware abuses Microsoft SharePoint and GitHub as covert command-and-control channels. The campaign was active since early 2026. Organizations should monitor for suspicious activity on GitHub and SharePoint accounts.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-   "published": "2026-11-17T11:20:18Z",
-   "added": "2026-11-17T12:00:39Z",
-   "also": []
-  },
-  {
-   "id": "cb74b2746c",
-   "headline": "Apple tightens macOS app permissions for AI agents",
-   "summary": "Apple introduced granular data access controls in macOS 27.3 beta 2, allowing users to restrict app permissions for Device Control, Data Access, and Full Disk Access. The changes address security risks from AI agents that may require broad system access. Users will gain more transparency and control over what data applications can access on their devices.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-   "published": "2026-11-17T11:07:31Z",
-   "added": "2026-11-17T12:00:39Z",
    "also": []
   }
  ]

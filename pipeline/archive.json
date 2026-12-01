@@ -2382,6 +2382,13 @@
 "sev": "high",
 "summary": "Intel and AMD released patches addressing more than 200 vulnerabilities in November Patch Tuesday. Intel's patches include critical flaws in TDX software, while AMD addresses numerous graphics processor bugs. Organizations running Intel or AMD processors should prioritize updates for TDX and GPU-related patches to mitigate potential privilege escalation and system compromise risks."
 },
+"6c6175be1a": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Canadian government services offline after AI-assisted attack",
+"sev": "high",
+"summary": "Canada's Office of the Chief Information Officer detected suspected AI-assisted cyberattack activity over several weeks, with potential service outages expected. The attack targeted government infrastructure. Officials warn some services may go offline as the incident is investigated and mitigated. Defenders should monitor government announcements and prepare contingency plans for critical service disruptions."
+},
 "6c623452a1": {
 "cves": [],
 "date": "2026-11-20",
