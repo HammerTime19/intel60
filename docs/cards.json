@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:00:43Z",
+ "updated": "2026-12-01T15:30:36Z",
  "cards": [
   {
    "id": "31d74a7dcc",
@@ -3584,66 +3584,6 @@
      "url": "https://www.securityweek.com/classified-communications-network-at-the-national-security-agency-goes-down-defense-official-says/"
     }
    ]
-  },
-  {
-   "id": "7a7b2eaa4a",
-   "headline": "Oracle patches 11 Java flaws including critical RCE",
-   "summary": "Oracle is releasing patches for 11 vulnerabilities in Java SE, all remotely exploitable without authentication. CVE-2026-114938, a critical OpenJDK RCE flaw, is being reported alongside 10 other flaws with a maximum CVSS score of 8.1. Administrators should apply Oracle's November 17 patches to Java SE installations immediately to prevent exploitation.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-114938"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-   "published": "2026-11-17T15:17:36Z",
-   "added": "2026-11-17T19:30:39Z",
-   "also": [
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/java4shell-critical-java-flaw-openjdk/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-114938": {
-     "kev": false,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "Vulnerability in the Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition product of Oracle Java SE (component: Compiler). Supported versions that are affected are Oracle Java SE: 8u511b33-perf, 17.0.21.0.3, 21.0.13.0.3, 25.0.5.0.3, 27.0.1.0.3; Oracle GraalVM for JDK: 17.0.21.0.3 and 21.0.13.0.3; Oracle GraalVM Enterprise Edition: 21.3.20.0.3. Difficult to exploit vulnerability allows unauthenticated attacker with network access via multiple protocols to compromise Oracle Java SE, Oracle GraalVM for JDK, Oracle GraalVM Enterprise Edition. Successful attacks of this…"
-    }
-   },
-   "cve_checked": "2026-11-18T02:00:43Z"
-  },
-  {
-   "id": "033b7c10af",
-   "headline": "Trigram campaign targets devs with AI, blockchain infostealers",
-   "summary": "A large-scale phishing campaign called Trigram impersonates about 50 brands in the AI and blockchain sectors to trick developers into executing infostealer malware. The campaign targets developers across Europe and the U.S. Organizations should train staff to verify brand authenticity and avoid executing suspicious code, particularly when contacted about software tools.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-   "published": "2026-11-17T15:17:28Z",
-   "added": "2026-11-17T19:30:39Z",
-   "also": []
-  },
-  {
-   "id": "148f7e8fc3",
-   "headline": "Phishing kits steal and replay Microsoft 365 session tokens",
-   "summary": "Huntress researchers analyzed phishing kits including EvilTokens, Knight Office, and Kali365 that target Microsoft 365 users by capturing and replaying session tokens. These tools automate credential theft and session hijacking attacks. Defenders should enforce conditional access policies, monitor for suspicious token usage, and educate users on phishing indicators to prevent token compromise.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [
-    "Microsoft 365"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/inside-modern-phishing-kits-built-to-steal-microsoft-365-sessions/",
-   "published": "2026-11-17T15:01:11Z",
-   "added": "2026-11-17T15:30:39Z",
-   "also": []
   }
  ]
 }
