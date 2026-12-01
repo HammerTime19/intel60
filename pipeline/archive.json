@@ -1464,6 +1464,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability in the legacy Idunno.AntiCsrf ASP.NET library (CVE-2026-131914, CVSS 9.3) is being exploited in the wild. The flaw affects versions 0.9.1.0 and 0.9.1 Beta and allows unauthenticated remote code execution. Users should immediately discontinue use of this library. Organizations using affected versions should isolate vulnerable systems and apply alternative CSRF protection mechanisms."
 },
+"31d74a7dcc": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Fake game cheats flood GitHub, Hugging Face with malware",
+"sev": "high",
+"summary": "Attackers deployed over 5,000 malicious fake game-cheat pages on Hugging Face Spaces and GitHub, luring users to download password-stealing malware. The recovered Windows payload targets browser passwords, cookies, and gaming session data. JFrog identified 3,501 compromised Hugging Face Spaces linked to 1,559 repositories. Users should avoid downloading cheats from untrusted sources and monitor for credential compromise."
+},
 "32c90d2f09": {
 "cves": [
 "CVE-2026-58868"
