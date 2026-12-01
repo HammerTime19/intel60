@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T08:00:35Z",
+ "updated": "2026-12-01T08:30:34Z",
  "cards": [
+  {
+   "id": "a9d6daf829",
+   "headline": "Linux kernel USB2Shell RCE gains root without login",
+   "summary": "A vulnerability in the Linux kernel allows a malicious USB device to execute arbitrary commands as root when plugged in, even before user login. The flaw, dubbed USB2Shell, is triggered during automatic USB storage device scanning. The kernel fix was released in September 2026. Administrators should ensure systems are patched and enforce USB device policies to restrict unauthorized hardware access.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+   "published": "2026-12-01T07:38:25Z",
+   "added": "2026-12-01T08:30:33Z",
+   "also": []
+  },
   {
    "id": "2319b562f8",
    "headline": "Canada military export permit system breached AI-assisted",

@@ -3362,6 +3362,13 @@
 "sev": "high",
 "summary": "Malicious GitHub projects disguised as legitimate security tools are targeting cybersecurity professionals with backdoor and information stealer malware. Developers downloading these compromised repositories risk system compromise and credential theft. Security teams should audit GitHub project dependencies, verify tool authenticity before use, and scan systems for indicators of backdoor or infostealer infections."
 },
+"a9d6daf829": {
+"cves": [],
+"date": "2026-12-01",
+"headline": "Linux kernel USB2Shell RCE gains root without login",
+"sev": "critical",
+"summary": "A vulnerability in the Linux kernel allows a malicious USB device to execute arbitrary commands as root when plugged in, even before user login. The flaw, dubbed USB2Shell, is triggered during automatic USB storage device scanning. The kernel fix was released in September 2026. Administrators should ensure systems are patched and enforce USB device policies to restrict unauthorized hardware access."
+},
 "aabd8e14b2": {
 "cves": [],
 "date": "2026-10-29",
