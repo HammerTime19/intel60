@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:00:33Z",
+ "updated": "2026-12-01T21:30:35Z",
  "cards": [
   {
    "id": "55646f42a8",
@@ -227,7 +227,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
    "published": "2026-12-01T10:47:28Z",
    "added": "2026-12-01T11:00:42Z",
-   "also": []
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/"
+    }
+   ]
   },
   {
    "id": "2f2c25cf89",
@@ -245,6 +250,10 @@
     {
      "source": "CyberScoop",
      "url": "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
     }
    ]
   },
@@ -3721,20 +3730,6 @@
      "url": "https://www.darkreading.com/vulnerabilities-threats/java4shell-flaw-threatens-global-java-application-ecosystem"
     }
    ]
-  },
-  {
-   "id": "ddec81ba80",
-   "headline": "Leaked Docker Hub credentials exploited within seconds",
-   "summary": "Attackers are automatically extracting and exploiting credentials exposed in public Docker Hub images within eight seconds of publication. Cloud API keys and access secrets in container images are immediately harvested and used for unauthorized access. Organizations must scan images for sensitive data before pushing to registries and implement secret management solutions to prevent credential exposure.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cloud-keys-leaked-in-docker-hub-images-are-stolen-within-seconds/",
-   "published": "2026-11-17T21:27:17Z",
-   "added": "2026-11-17T21:30:33Z",
-   "also": []
   }
  ]
 }
