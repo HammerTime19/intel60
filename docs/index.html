@@ -785,9 +785,15 @@ dialog.sheet { border-radius: 0; }
 /* ---------- home: ticker, column grid, story in the hero ---------- */
 .ticker { display: none; }
 @media (min-width: 48rem) {
-  .ticker { display: block; overflow: hidden; white-space: nowrap; border-bottom: 1px solid var(--rule);
-    -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
-  .tk-track { display: inline-flex; animation: tick 110s linear infinite; }
+  .ticker { display: flex; align-items: stretch; overflow: hidden; white-space: nowrap; border-bottom: 1px solid var(--rule); }
+  .tk-tag { flex: none; display: inline-flex; align-items: center; gap: 0.5rem; padding: 0 1rem 0 2.5rem; background: var(--critical); color: #fff;
+    font-size: 0.75rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; position: relative; z-index: 1; }
+  .tk-tag::after { content: ""; position: absolute; right: -0.75rem; top: 0; bottom: 0; width: 0.75rem; background: var(--critical); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+  .tk-tag i { width: 0.4375rem; height: 0.4375rem; border-radius: 50%; background: #fff; animation: tk-blink 1.4s ease-in-out infinite; }
+  @keyframes tk-blink { 50% { opacity: 0.25; } }
+  .tk-view { flex: 1; min-width: 0; overflow: hidden; padding-left: 1.75rem;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 2.5rem, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 2.5rem, #000 96%, transparent); }
+  .tk-track { display: inline-flex; animation: tick 95s linear infinite; }
   .ticker:hover .tk-track, .ticker:focus-within .tk-track { animation-play-state: paused; }
   @keyframes tick { to { transform: translateX(-50%); } }
   .tk { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6875rem 2.25rem 0.6875rem 0; border: 0; background: none; color: var(--ink);
@@ -807,7 +813,8 @@ dialog.sheet { border-radius: 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .tk-track { animation: none; }
-  .ticker { overflow-x: auto; }
+  .tk-track .tk[aria-hidden] { display: none; }
+  .tk-tag i { animation: none; }
 }
 /* ---------- hero background: real CVE IDs scrolling up and down, random ones glowing red ---------- */
 @media (min-width: 48rem) {
@@ -1858,7 +1865,7 @@ function renderCveFeed() {
 let cveGlowTimer = 0;
 function startCveGlow(el) {
   clearInterval(cveGlowTimer);
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  // the glow is a soft colour fade, not movement, so it also runs when animations are turned off
   cveGlowTimer = setInterval(() => {
     if (document.hidden || !el.isConnected || !el.offsetParent) return;
     const box = el.getBoundingClientRect();
@@ -1875,16 +1882,26 @@ function startCveGlow(el) {
         break;
       }
     }
-  }, 3500);
+  }, 2500);
 }
 
 // Headlines scrolling under the menu; the list is doubled so the loop is seamless
+let tickerTimer = 0;
 function renderTicker() {
   const el = $("ticker");
   if (!el || !data.cards.length) return;
   const item = (c, copy) => `<button class="tk" data-sev="${esc(c.severity)}" data-open-card="${esc(c.id)}"${copy ? ' aria-hidden="true" tabindex="-1"' : ""}><i></i><b>${esc(SEV_LABEL[c.severity] || "Info")}</b>${esc(c.headline)}</button>`;
   const list = data.cards.slice(0, 14);
-  el.innerHTML = `<div class="tk-track">${list.map((c) => item(c)).join("")}${list.map((c) => item(c, true)).join("")}</div>`;
+  el.innerHTML = `<span class="tk-tag"><i></i>Latest</span><div class="tk-view"><div class="tk-track">${list.map((c) => item(c)).join("")}${list.map((c) => item(c, true)).join("")}</div></div>`;
+  // with animations turned off, show one headline at a time and swap every 5 seconds instead of scrolling
+  clearInterval(tickerTimer);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const items = [...el.querySelectorAll(".tk:not([aria-hidden])")];
+    let n = 0;
+    const show = () => items.forEach((x, k) => { x.hidden = k !== n; });
+    show();
+    tickerTimer = setInterval(() => { if (!el.matches(":hover")) { n = (n + 1) % items.length; show(); } }, 5000);
+  }
 }
 
 function renderRail() {
