@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T06:30:29Z",
+ "updated": "2026-12-02T07:00:39Z",
  "cards": [
+  {
+   "id": "53e617a375",
+   "headline": "South Africa welfare fraud exploits insecure API",
+   "summary": "Fraudsters exploited API security weaknesses in an application process to claim nearly half of all accounts for young adults in a Social Security program in South Africa. The attack compromised the welfare system through insecure API endpoints. Authorities should audit API authentication and access controls, implement rate limiting, and monitor for unusual account creation patterns to prevent further fraud.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "published": "2026-12-02T07:00:00Z",
+   "added": "2026-12-02T07:00:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
   {
    "id": "55646f42a8",
    "headline": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
@@ -3539,25 +3559,6 @@
    "published": "2026-11-18T08:24:18Z",
    "added": "2026-11-18T08:30:37Z",
    "also": []
-  },
-  {
-   "id": "1df53018af",
-   "headline": "Microsoft Agent Framework PyPI package compromised, steals credentials",
-   "summary": "Attackers compromised Microsoft's agent-framework package on PyPI, pushing malicious versions 1.26.1 and 1.26.2 to steal cloud credentials. The packages execute a credential stealer on every Python start. Published 33 minutes apart on November 17, 2026, the compromise was detected by multiple security firms including Wiz and Endor Labs. Developers using these versions should immediately update to a patched release and rotate cloud credentials.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/attackers-compromise-microsofts-agent.html",
-   "published": "2026-11-18T06:45:26Z",
-   "added": "2026-11-18T07:30:36Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/"
-    }
-   ]
   }
  ]
 }

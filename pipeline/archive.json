@@ -2137,6 +2137,13 @@
 "sev": "high",
 "summary": "Godfather Tech, an Android banking and cryptocurrency malware, is designed to impersonate 182 banks across 56 countries and 38 crypto and payment platforms. Researchers at CloudSEK discovered the commercial malware offering through an exposed folder containing development files. The malware uses AI to identify victims with the most money. Financial institutions and users in affected regions should monitor for suspicious mobile applications and implement mobile security controls."
 },
+"53e617a375": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "South Africa welfare fraud exploits insecure API",
+"sev": "critical",
+"summary": "Fraudsters exploited API security weaknesses in an application process to claim nearly half of all accounts for young adults in a Social Security program in South Africa. The attack compromised the welfare system through insecure API endpoints. Authorities should audit API authentication and access controls, implement rate limiting, and monitor for unusual account creation patterns to prevent further fraud."
+},
 "54d68ac6d4": {
 "cves": [],
 "date": "2026-11-30",
