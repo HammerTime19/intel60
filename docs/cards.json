@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T18:39:16Z",
+ "updated": "2026-12-02T19:00:44Z",
  "cards": [
+  {
+   "id": "1264dbf91a",
+   "headline": "Accenture and Foxconn confirm ransomware breaches",
+   "summary": "Ransomware gangs claimed attacks against technology consulting firm Accenture and electronics manufacturer Foxconn, with both companies confirming data theft. The incident represents a significant compromise of two major global corporations. Details on the scope of stolen data and ransom demands remain unclear. Organizations should monitor for exposed credentials or sensitive information from these breaches and strengthen incident response plans.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
+   "published": "2026-12-02T18:30:00Z",
+   "added": "2026-12-02T19:00:43Z",
+   "also": []
+  },
   {
    "id": "eec77e5451",
    "headline": "pCloud Pass confirms encrypted vault data exposed",
@@ -3551,34 +3565,6 @@
      "url": "https://therecord.media/dozens-of-credit-unions-hit-by-supplier-breach"
     }
    ]
-  },
-  {
-   "id": "ad35669340",
-   "headline": "NGINX critical integer underflow enables remote code execution",
-   "summary": "Five vulnerabilities discovered in NGINX, used by roughly one-third of all websites. The most severe, CVE-2026-123007 (CVSS 9.2), is an integer underflow in HTTP/2 allowing unauthenticated remote code execution. Researchers demonstrated chaining it with a Linux kernel flaw for complete machine compromise. F5 released patches Tuesday. Administrators should apply updates immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-123007"
-   ],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/nginx-critical-vulnerabilities-exploits/",
-   "published": "2026-11-18T18:54:12Z",
-   "added": "2026-11-18T19:00:40Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-123007": {
-     "kev": false,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…",
-     "epss0": 0.46134,
-     "epss": 0.46134,
-     "pct": 0.98837
-    }
-   },
-   "cve_checked": "2026-11-18T19:00:45Z"
   }
  ]
 }
