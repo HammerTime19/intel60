@@ -2757,6 +2757,13 @@
 "sev": "critical",
 "summary": "Oracle is releasing patches for 11 vulnerabilities in Java SE, all remotely exploitable without authentication. CVE-2026-114938, a critical OpenJDK RCE flaw, is being reported alongside 10 other flaws with a maximum CVSS score of 8.1. Administrators should apply Oracle's November 17 patches to Java SE installations immediately to prevent exploitation."
 },
+"7aac286178": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "Canada confirms 125,000 documents stolen in cyberattack",
+"sev": "high",
+"summary": "Canada's Foreign Affairs Ministry confirmed that approximately 125,000 documents were stolen in a cyberattack. The breach involved government data, with details of the incident still under investigation. Officials are warning of increasing AI-enabled threats against critical government infrastructure as part of broader cybersecurity concerns."
+},
 "7aba46b2e2": {
 "cves": [],
 "date": "2026-11-19",
@@ -4278,6 +4285,13 @@
 "sev": "critical",
 "summary": "Drupal Security Team released a patch for a critical remote code execution vulnerability that allows attackers to execute arbitrary code and take over vulnerable Drupal sites. The flaw poses significant risk as exploits may surface quickly following the patch release. Site administrators should apply the security update immediately to prevent compromise."
 },
+"df77ac038d": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "Telegram and WhatsApp urge iPhone users to update",
+"sev": "high",
+"summary": "WhatsApp and Telegram are urging users running vulnerable iOS versions to immediately update their applications due to a surge in malware infections affecting older iPhones. Users on legacy iOS versions face increased risk of infection through malicious websites. Updating to the latest iOS and app versions is recommended to protect against active malware threats."
+},
 "dfcd48a830": {
 "cves": [],
 "date": "2026-11-18",
@@ -4677,6 +4691,13 @@
 "headline": "Wireshark 4.6.10 fixes 39 vulnerabilities and 14 bugs",
 "sev": "high",
 "summary": "Wireshark released version 4.6.10 addressing 39 vulnerabilities and 14 bugs. The update enhances security for the widely-used network protocol analyzer. Organizations using Wireshark should upgrade to the latest version to patch the identified vulnerabilities and improve system stability."
+},
+"f7c4262e95": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "HPE patches 21 flaws in Networking COP platform",
+"sev": "critical",
+"summary": "HPE released security updates for 21 vulnerabilities in its Networking Central On-Premises management platform, including two maximum-severity hardcoded credentials flaws. The hardcoded credentials could allow unauthenticated attackers to gain access to affected systems. Organizations using HPE Networking COP should apply the patches immediately to prevent exploitation."
 },
 "f7cf57082e": {
 "cves": [],
