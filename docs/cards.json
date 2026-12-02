@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T13:00:38Z",
+ "updated": "2026-12-02T13:30:39Z",
  "cards": [
+  {
+   "id": "c0a83b3421",
+   "headline": "Proliance Surgeons and Omni Insurance breached",
+   "summary": "Proliance Surgeons suffered a breach affecting 1.69 million individuals, claimed by threat actor Payouts King. Separately, Omni Insurance reported a breach impacting 1.49 million people. Both incidents represent significant healthcare and insurance sector data exposures. Affected parties should monitor for identity theft and fraudulent activity. Organizations should review security controls and notify impacted individuals with credit monitoring services.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+   "published": "2026-12-02T13:11:38Z",
+   "added": "2026-12-02T13:30:39Z",
+   "also": []
+  },
   {
    "id": "df77ac038d",
    "headline": "Telegram and WhatsApp urge iPhone users to update",
@@ -13,7 +27,12 @@
    "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
    "published": "2026-12-02T11:50:57Z",
    "added": "2026-12-02T12:00:44Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
+    }
+   ],
    "attack": [
     {
      "id": "T1189",
@@ -3563,25 +3582,6 @@
    "published": "2026-11-18T13:33:47Z",
    "added": "2026-11-18T14:00:41Z",
    "also": []
-  },
-  {
-   "id": "58112a1964",
-   "headline": "Cyberattack hits Norwegian energy giant Equinor",
-   "summary": "Equinor, a major Norwegian energy company, experienced a cyberattack affecting its IT systems. The company reports no impact to oil and gas production. The attack's scope, attackers, and specific systems compromised remain undisclosed. Defenders at critical energy infrastructure should monitor for indicators of compromise and review incident response protocols.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/norway-equinor-cyberattack-energy",
-   "published": "2026-11-18T13:30:00Z",
-   "added": "2026-11-18T14:00:41Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/in-other-news-norwegian-energy-firm-cyberattacks-supercomputer-hack-new-nightmare-eclipse-exploit/"
-    }
-   ]
   }
  ]
 }
