@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:30:41Z",
+ "updated": "2026-12-02T18:38:24Z",
  "cards": [
   {
    "id": "eec77e5451",
@@ -3579,43 +3579,6 @@
     }
    },
    "cve_checked": "2026-11-18T19:00:45Z"
-  },
-  {
-   "id": "fb8b318a04",
-   "headline": "NGINX HTTP/2 flaw enables unauthenticated RCE",
-   "summary": "A decade-old flaw in NGINX's HTTP/2 support, CVE-2026-123007 dubbed \"nginx2root,\" allows unauthenticated attackers to execute arbitrary code on servers with HTTP/2 enabled. Present since NGINX 1.9.5 released in September 2015, fixed versions 1.31.9 and 1.30.7 were released November 18, 2026. Organizations should upgrade NGINX immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-123007"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/10-year-old-nginx-http2-flaw-lets.html",
-   "published": "2026-11-18T18:31:17Z",
-   "added": "2026-11-18T19:30:51Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/f5-patches-critical-nginx2root-flaws-as-poc-exploits-go-public/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-nginx-nginx2root-bugs-let-attackers-hijack-servers/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-123007": {
-     "kev": false,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…",
-     "epss0": 0.46134,
-     "epss": 0.46134,
-     "pct": 0.98837
-    }
-   },
-   "cve_checked": "2026-11-18T19:30:59Z"
   }
  ]
 }
