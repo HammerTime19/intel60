@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:00:47Z",
+ "updated": "2026-12-02T15:30:50Z",
  "cards": [
   {
    "id": "afe5aa8706",
@@ -139,7 +139,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
    "published": "2026-12-02T11:31:04Z",
    "added": "2026-12-02T12:00:44Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1552",
@@ -275,7 +280,12 @@
    "url": "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/",
    "published": "2026-12-01T16:58:35Z",
    "added": "2026-12-01T17:11:16Z",
-   "also": []
+   "also": [
+    {
+     "source": "Krebs on Security",
+     "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    }
+   ]
   },
   {
    "id": "72366b3fa0",
@@ -3571,20 +3581,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/f5-releases-emergency-patches-for-critical-big-ip-rce-flaws/"
     }
    ]
-  },
-  {
-   "id": "9611180895",
-   "headline": "Russian cyber-espionage group impersonates contacts via stolen cloud data",
-   "summary": "Russian state-backed hackers are leveraging stolen cloud account information to impersonate trusted contacts and conduct espionage attacks against victims' professional networks, according to Google research. The threat actors use compromised credentials to gain initial access, then exploit trust relationships to target broader organizational networks. Organizations should enforce multi-factor authentication, monitor for suspicious cloud account activity, and educate users about unusual contact requests.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/russia-cyber-espionage-google",
-   "published": "2026-11-18T15:15:00Z",
-   "added": "2026-11-18T16:00:37Z",
-   "also": []
   }
  ]
 }
