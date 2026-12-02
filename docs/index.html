@@ -158,7 +158,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .page { display: none; }
   .web { display: block; }
   html { font-size: 106.25%; }  /* 17px: the website reads at arm's length, not phone distance */
-  .wrap { max-width: 80rem; margin: 0 auto; padding-inline: 2.5rem; }
+  .wrap { --gutter: 2.5rem; max-width: 80rem; margin: 0 auto; padding-inline: var(--gutter); }
   .wrap.narrow { max-width: 60rem; }
   .wpage { min-height: calc(100vh - 14rem); }
 
@@ -199,7 +199,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   /* home */
   .whero-band { position: relative; isolation: isolate; overflow: hidden; }
   .whero-band::before { display: none; }
-  .home-hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: center; padding-block: 6rem 5rem; }
+  .home-hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 4rem; align-items: center; padding-block: 5rem 3rem; }
   .home-hero h1 { font-size: clamp(4.25rem, 7vw, 7rem); font-weight: 800; font-variation-settings: "wdth" 62; line-height: 0.86; letter-spacing: -0.015em; margin-top: 1.25rem; }
   .home-hero h1 em { font-style: normal; color: var(--critical); }
   .home-hero .lede { font-size: 1.375rem; line-height: 1.55; color: var(--muted); max-width: 36rem; margin-top: 1.75rem; }
@@ -411,15 +411,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   #web-feed .wstrip { font-size: 1.125rem; }
   #web-feed .wbody { padding: 2rem 0 1.75rem; }
   #web-feed .big b { font-size: 6rem; }
-  #web-feed .big.lvl span { height: 4.5rem; }
-  #web-feed .big.lvl i { width: 16px; }
+
   #web-feed .scard .meta { font-size: 0.9375rem; }
   #web-feed .scard h3 { font-size: clamp(2.25rem, 3.2vw, 3.125rem); line-height: 0.98; margin: 0.75rem 0 1.25rem; max-width: 42rem; }
   #web-feed .scard .wbody > p { font-size: 1.25rem; line-height: 1.6; max-width: 46rem; margin-bottom: 1.5rem; }
   html:has(.wpage[data-route="news"]:not([hidden])) { scroll-snap-type: y proximity; }
 }
 @media (min-width: 48rem) and (max-width: 80rem) and (min-height: 30rem) {
-  .wrap { padding-inline: 1.75rem; }
+  .wrap { --gutter: 1.75rem; padding-inline: var(--gutter); }
   .wmain { grid-template-columns: minmax(0, 1fr) 17.5rem; gap: 2rem; }
   .wtabs { margin-left: 0; }
   .wnav .live { display: none; }
@@ -748,10 +747,11 @@ dialog.sheet::backdrop { background: rgba(5, 10, 16, 0.6); }
 .big { text-align: right; line-height: 0.82; flex: none; }
 .big b { display: block; font-size: calc(clamp(3.25rem, min(17vw, 10cqh), 4.75rem) * var(--fit, 1)); font-weight: 800; font-variation-settings: "wdth" 62; letter-spacing: -0.02em; color: var(--sev-fg); }
 .big small { display: block; margin-top: 0.4375rem; font-size: 0.625rem; font-weight: 800; letter-spacing: 0.14em; color: var(--muted); }
-.big.lvl span { display: flex; align-items: flex-end; gap: 4px; height: 3rem; justify-content: flex-end; }
-.big.lvl i { width: 12px; background: var(--rule); }
-.big.lvl i:nth-child(1) { height: 40%; } .big.lvl i:nth-child(2) { height: 70%; } .big.lvl i:nth-child(3) { height: 100%; }
-.big.lvl i.on { background: var(--sev); }
+/* three severity bars, as in the first design, scaled up for the corner */
+.big.segs span { display: flex; gap: 5px; justify-content: flex-end; padding-top: 0.5rem; }
+.big.segs i { width: 2rem; height: 0.5rem; border-radius: 2px; background: var(--rule); }
+.big.segs i.on { background: var(--sev); }
+.big.segs small { margin-top: 0.625rem; }
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-top: 1.125rem; border-top: 1px solid var(--ink); flex: none; }
 .stats > div { padding-top: 0.5rem; min-width: 0; }
 .stats small { display: block; font-size: 0.625rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
@@ -782,6 +782,48 @@ dialog.sheet { border-radius: 0; }
   .scard h3 { margin-top: 0.875rem; }
   .scard .stats strong { font-size: 1.5rem; }
 }
+/* ---------- home: ticker, column grid, story in the hero ---------- */
+.ticker { display: none; }
+@media (min-width: 48rem) {
+  .ticker { display: block; overflow: hidden; white-space: nowrap; border-bottom: 1px solid var(--rule);
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent); }
+  .tk-track { display: inline-flex; animation: tick 110s linear infinite; }
+  .ticker:hover .tk-track, .ticker:focus-within .tk-track { animation-play-state: paused; }
+  @keyframes tick { to { transform: translateX(-50%); } }
+  .tk { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6875rem 2.25rem 0.6875rem 0; border: 0; background: none; color: var(--ink);
+    font: inherit; font-size: 0.875rem; font-weight: 600; white-space: nowrap; cursor: pointer; }
+  .tk i { width: 0.5rem; height: 0.5rem; background: var(--sev); flex: none; }
+  .tk b { font-size: 0.6875rem; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .tk:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .tk[data-sev="critical"] { --sev: var(--critical); } .tk[data-sev="high"] { --sev: var(--high); } .tk[data-sev="info"] { --sev: var(--info); }
+
+  .hero-line { margin-top: 2rem; font-size: 1rem; color: var(--muted); }
+  .hero-line b { color: var(--ink); font-weight: 800; font-size: 1.125rem; }
+  .hero-line b.hot { color: var(--critical); }
+  .hero-line i { font-style: normal; margin: 0 0.75rem; color: var(--rule); }
+  #home-now { display: block; }
+  .latest { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; border-top: 2px solid var(--ink); }
+  .latest .rrow:nth-child(-n+2) { border-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tk-track { animation: none; }
+  .ticker { overflow-x: auto; }
+}
+/* ---------- hero background: real CVE IDs scrolling up and down, random ones glowing red ---------- */
+@media (min-width: 48rem) {
+  .hero-bg { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
+  .cvefeed { position: absolute; inset: 0; display: flex; justify-content: space-between; padding-inline: 1.5rem;
+    font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 0.8125rem; letter-spacing: 0.02em;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 78%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 78%, transparent); }
+  .feedcol { display: flex; flex-direction: column; gap: 1.05rem; animation: feed-up linear infinite; will-change: transform; }
+  .feedcol.down { animation-name: feed-down; }
+  .feedcol span { color: color-mix(in srgb, var(--ink) 4%, transparent); transition: color 1.2s ease, text-shadow 1.2s ease; white-space: nowrap; }
+  .feedcol span.glow { color: color-mix(in srgb, var(--critical) 55%, transparent); text-shadow: 0 0 12px color-mix(in srgb, var(--critical) 55%, transparent);
+    transition-duration: 0.35s; }
+  @keyframes feed-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+  @keyframes feed-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
+}
+@media (prefers-reduced-motion: reduce) { .feedcol { animation: none; } }
 </style>
 </head>
 <body>
@@ -849,10 +891,12 @@ dialog.sheet { border-radius: 0; }
       <button class="btn primary" data-action="alerts" data-alerts-label>Get alerts</button>
     </div>
   </header>
+  <div class="ticker" id="ticker" aria-label="Latest stories"></div>
 
   <!-- Home -->
   <div class="wpage" data-route="home">
     <div class="whero-band">
+      <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
       <section class="wrap home-hero">
         <div>
           <p class="kicker">Cybersecurity news, every 30 minutes</p>
@@ -862,14 +906,14 @@ dialog.sheet { border-radius: 0; }
             <a class="btn primary big" href="#/news">Read today's briefs &rarr;</a>
             <button class="btn big" data-action="alerts">Get critical alerts</button>
           </div>
+          <p class="hero-line" id="hero-line"></p>
         </div>
-        <div class="hstats" id="hero-stats"></div>
       </section>
     </div>
 
     <section class="wrap sec reveal" aria-labelledby="now-title">
       <div class="sec-head">
-        <div><p class="kicker">Right now</p><h2 id="now-title">The story to know</h2></div>
+        <div><p class="kicker">Today</p><h2 id="now-title">Latest stories</h2></div>
         <p><a href="#/news">See all of today's news &rarr;</a></p>
       </div>
       <div class="now" id="home-now"></div>
@@ -878,39 +922,17 @@ dialog.sheet { border-radius: 0; }
     <section class="wrap sec reveal" aria-labelledby="feat-title">
       <div class="sec-head">
         <div><p class="kicker">What it does</p><h2 id="feat-title">Built for how defenders read</h2></div>
-        <p>No sign-up, no ads, no paywall. Your watchlist and settings stay in your browser, and alerts need no email or account.</p>
+        <p>No sign-up, no ads, no paywall. <a href="#/about">How Intel60 works &rarr;</a></p>
       </div>
       <div class="feats">
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17.5v.01"/></svg></span>
-          <h3>Severity first</h3><p>Every story is rated Critical, High or Info with a threat meter, so priorities are clear at a glance.</p></div>
+          <h3>Severity first</h3><p>Every story is rated Critical, High or Info, and duplicate coverage from several outlets is merged into one brief.</p></div>
         <div class="feat" style="--c:var(--high);--c-fg:var(--high-fg)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
-          <h3>CVE context</h3><p>CVSS from NVD, exploit probability from FIRST EPSS, and an Exploited tag for bugs on CISA's KEV list. Every CVE has <a href="cve/">its own page</a>, and attacks are tagged with MITRE ATT&amp;CK techniques.</p></div>
-        <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="13" rx="2"/><path d="M8 4h11a2 2 0 0 1 2 2v11"/></svg></span>
-          <h3>Duplicates merged</h3><p>When five outlets cover the same breach, you get one card that links to all of them.</p></div>
+          <h3>CVE context</h3><p>CVSS, exploit odds and CISA's exploited status on every vulnerability, plus <a href="cve/">a page for each CVE</a> and MITRE ATT&amp;CK tags.</p></div>
         <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg></span>
-          <h3>Patch first</h3><p>This week's vulnerabilities <a href="patch">ranked by what to fix first</a>, plus a countdown to CISA's patch deadline for every exploited bug.</p></div>
-        <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
-          <h3>Trends</h3><p>The week at a glance: the busiest days, the most-hit vendors and the most-covered stories.</p></div>
-        <div class="feat" style="--c:var(--high);--c-fg:var(--high-fg)"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span>
-          <h3>My watchlist</h3><p>Add the vendors you run. Matching stories get a &#9733;, their own filter and, if you like, their own alerts.</p></div>
-        <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/></svg></span>
-          <h3>Explain mode</h3><p>Click a dotted term like RCE or KEV for a plain-English definition.</p></div>
-        <div class="feat" style="--c:var(--critical)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span>
-          <h3>Search and alerts</h3><p>Search by vendor, CVE or keyword. Get a notification for critical stories, newly exploited bugs, sudden jumps in exploit risk or your own vendors.</p></div>
-      </div>
-    </section>
-
-    <section class="wrap sec reveal" aria-labelledby="how-title">
-      <div class="sec-head">
-        <div><p class="kicker">How it works</p><h2 id="how-title">From headline to brief in about a minute</h2></div>
-        <p>A fully automated pipeline runs every 30 minutes. <a href="#/about">More about how it works &rarr;</a></p>
-      </div>
-      <div class="steps">
-        <div class="step"><h3>Collect</h3><p>8 security outlets and CISA's Known Exploited Vulnerabilities catalog.</p></div>
-        <div class="step"><h3>Filter</h3><p>Drops stories already seen, older than 48 hours, ads and webinars.</p></div>
-        <div class="step"><h3>Summarize</h3><p>Claude writes the headline and 60-word brief, rates severity, tags MITRE ATT&amp;CK techniques and merges duplicate coverage.</p></div>
-        <div class="step"><h3>Enrich</h3><p>Each CVE gets its NVD description and CVSS score, exploit probability (FIRST EPSS, rechecked every 6 hours), KEV status and its own page.</p></div>
-        <div class="step"><h3>Publish</h3><p>Cards go live here, and alerts go out to the devices that asked for them.</p></div>
+          <h3>Patch first</h3><p>This week's vulnerabilities <a href="patch">ranked by what to fix first</a>, with a countdown to CISA's patch deadlines.</p></div>
+        <div class="feat" style="--c:var(--info)"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+          <h3>Alerts and watchlist</h3><p>Add the vendors you run and get notified about them, critical stories or sudden jumps in exploit risk. No account needed.</p></div>
       </div>
     </section>
 
@@ -1119,7 +1141,7 @@ const FILTERS = [
   ["Threat actor", "Threat actors"], ["Policy", "Policy"], ["Research", "Research"],
 ];
 const SEV_LABEL = { critical: "Critical", high: "High", info: "Info" };
-const SEV_LEVEL = { critical: 3, high: 2, info: 1 };
+const SEV_LEVEL = { critical: 3, high: 2, info: 1 };  // filled bars in the corner when a story has no scored CVE
 const LAST_SEEN_KEY = "intel60:lastSeen";
 const WELCOMED_KEY = "intel60:welcomed";
 const WATCHLIST_KEY = "intel60:watchlist";
@@ -1341,15 +1363,15 @@ function topCve(c) {
 }
 
 // Severity, category and time on the left; the CVSS score as a big number on the right
-// (or, for stories with no scored CVE, a large threat-level mark)
+// (or, for stories with no scored CVE, three severity bars)
 function heroHTML(c) {
   const v = topCve(c);
-  const level = SEV_LEVEL[c.severity] || 1;
   const isNew = lastSeen && c.added > lastSeen;
   const n = outlets(c);
-  const big = v && v.cvss != null
+  const scored = v && v.cvss != null;  // big CVSS number when there is one, otherwise the three severity bars
+  const big = scored
     ? `<div class="big" data-term="cvss" role="button" tabindex="0" title="CVSS score of ${esc(v.id)} (NVD)"><b>${esc(Number(v.cvss).toFixed(1))}</b><small>CVSS</small></div>`
-    : `<div class="big lvl" aria-hidden="true"><span>${[1, 2, 3].map((k) => `<i${k <= level ? ' class="on"' : ""}></i>`).join("")}</span><small>THREAT</small></div>`;
+    : `<div class="big segs" role="img" aria-label="Severity: ${esc(SEV_LABEL[c.severity] || "Info")}"><span>${[1, 2, 3].map((k) => `<i${k <= (SEV_LEVEL[c.severity] || 1) ? ' class="on"' : ""}></i>`).join("")}</span><small>SEVERITY</small></div>`;
   return `<div class="hero">
     <div class="idx"><b><i></i>${esc(SEV_LABEL[c.severity] || "Info")}</b><span>${esc(c.category)}</span>
       <span>${isNew ? '<span class="new">New</span>' : ""}<time datetime="${esc(c.published)}">${esc(ago(c.published))}</time>${n >= 3 ? ` · <span class="hot" title="Reported by ${n} outlets">\u{1F525} ${n} outlets</span>` : ""}</span></div>
@@ -1805,15 +1827,64 @@ function renderHome() {
   if (!SITE.matches || !data.cards.length) return;
   const { exploited } = weekStats();
   const today = data.cards.filter((c) => dayKey(c.published) === todayKey());
-  $("hero-stats").innerHTML = `
-    <div class="hstat"><b>${today.length}</b><span>stories so far today, 60 words each</span></div>
-    <div class="hstat hot"><b>${today.filter((c) => c.severity === "critical").length}</b><span>rated critical today</span></div>
-    <div class="hstat hot"><b>${deadlines ? exploited : "&ndash;"}</b><span>newly exploited bugs this week, confirmed by CISA</span></div>`;
-  const recent = data.cards.filter((c) => Date.now() - new Date(c.published) < 2 * DAY);
-  const lead = recent.find((c) => c.severity === "critical") || data.cards[0];
-  const next = data.cards.filter((c) => c !== lead && c.severity !== "info").slice(0, 5);
-  $("home-now").innerHTML = webCardHTML(lead, true) + `<div class="rbox"><h3>Also new <a href="#/news">All news &rarr;</a></h3>${next.map((c) =>
+  const crit = today.filter((c) => c.severity === "critical").length;
+  $("hero-line").innerHTML = `<b>${today.length}</b> stories today<i>/</i><b class="hot">${crit}</b> critical<i>/</i><b class="hot">${deadlines ? exploited : "&ndash;"}</b> newly exploited this week`;
+  const next = data.cards.filter((c) => c.severity !== "info").slice(0, 6);
+  $("home-now").innerHTML = `<div class="latest">${next.map((c) =>
     `<button class="rrow" data-open-card="${esc(c.id)}"><span class="pill${c.severity === "critical" ? " soon" : " today"}"><b>${c.severity === "critical" ? "!" : "&bull;"}</b>${esc(SEV_LABEL[c.severity])}</span><span><b>${esc(c.headline)}</b><small>${esc(c.source)} &middot; ${esc(ago(c.published))}</small></span></button>`).join("")}</div>`;
+  renderTicker();
+  renderCveFeed();
+}
+
+// Hero background: every CVE in the news plus every one CISA confirmed as exploited in the last 30 days,
+// in columns scrolling up and down. Rebuilt only when the list changes, so the scrolling never jumps.
+function renderCveFeed() {
+  const el = $("hero-bg");
+  if (!el) return;
+  const ids = [...new Set([...data.cards.flatMap((c) => c.cves || []), ...((deadlines && deadlines.items) || []).map((x) => x.cve)])];
+  const sig = ids.join(",");
+  if (el.dataset.sig === sig) return;
+  el.dataset.sig = sig;
+  if (!ids.length) { el.innerHTML = ""; return; }
+  const col = (k) => {
+    const list = Array.from({ length: 22 }, (_, i) => ids[(i * 11 + k * 7) % ids.length]);
+    return `<div class="feedcol${k % 2 ? " down" : ""}" style="animation-duration:${80 + (k % 3) * 25}s">${[...list, ...list].map((id) => `<span>${esc(id)}</span>`).join("")}</div>`;
+  };
+  el.innerHTML = `<div class="cvefeed">${Array.from({ length: 8 }, (_, k) => col(k)).join("")}</div>`;
+  startCveGlow(el);
+}
+
+// Every few seconds one random CVE on screen glows red for a moment, never behind the hero text
+let cveGlowTimer = 0;
+function startCveGlow(el) {
+  clearInterval(cveGlowTimer);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  cveGlowTimer = setInterval(() => {
+    if (document.hidden || !el.isConnected || !el.offsetParent) return;
+    const box = el.getBoundingClientRect();
+    if (el.querySelector(".glow")) return;  // one glow at a time
+    const spans = el.querySelectorAll(".cvefeed span:not(.glow)");
+    const busy = [...document.querySelectorAll(".home-hero .kicker, .home-hero h1, .home-hero .lede, .hero-ctas, .hero-line")].map((e) => e.getBoundingClientRect());
+    const clear = (r) => busy.every((t) => r.right < t.left - 12 || r.left > t.right + 12 || r.bottom < t.top - 8 || r.top > t.bottom + 8);
+    for (let tries = 0; tries < 40; tries++) {
+      const sp = spans[Math.floor(Math.random() * spans.length)];
+      const r = sp && sp.getBoundingClientRect();
+      if (r && r.top > box.top + box.height * 0.12 && r.bottom < box.top + box.height * 0.82 && r.left > box.left && r.right < box.right && clear(r)) {
+        sp.classList.add("glow");
+        setTimeout(() => sp.classList.remove("glow"), 2200);
+        break;
+      }
+    }
+  }, 3500);
+}
+
+// Headlines scrolling under the menu; the list is doubled so the loop is seamless
+function renderTicker() {
+  const el = $("ticker");
+  if (!el || !data.cards.length) return;
+  const item = (c, copy) => `<button class="tk" data-sev="${esc(c.severity)}" data-open-card="${esc(c.id)}"${copy ? ' aria-hidden="true" tabindex="-1"' : ""}><i></i><b>${esc(SEV_LABEL[c.severity] || "Info")}</b>${esc(c.headline)}</button>`;
+  const list = data.cards.slice(0, 14);
+  el.innerHTML = `<div class="tk-track">${list.map((c) => item(c)).join("")}${list.map((c) => item(c, true)).join("")}</div>`;
 }
 
 function renderRail() {
