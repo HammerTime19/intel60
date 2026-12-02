@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:27:34Z",
+ "updated": "2026-12-02T19:30:37Z",
  "cards": [
   {
    "id": "cb83bb2e80",
@@ -22,6 +22,20 @@
    ]
   },
   {
+   "id": "fe698d9f7d",
+   "headline": "NSO Group had full access to Polish officials spyware data",
+   "summary": "Polish PM Donald Tusk disclosed that NSO Group's Pegasus spyware gave the Israeli company full access to data collected on political opponents, including data on Tusk's wife, daughter and lawyer. The revelation indicates that NSO maintained direct access to information intercepted through its zero-click spyware deployments against Polish government targets. This underscores ongoing concerns about NSO's access to surveillance data and accountability for spyware misuse.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/spyware-pegasus-poland-israel",
+   "published": "2026-12-02T19:15:00Z",
+   "added": "2026-12-02T19:30:36Z",
+   "also": []
+  },
+  {
    "id": "1264dbf91a",
    "headline": "Accenture and Foxconn confirm ransomware breaches",
    "summary": "Ransomware gangs claimed attacks against technology consulting firm Accenture and electronics manufacturer Foxconn, with both companies confirming data theft. The incident represents a significant compromise of two major global corporations. Details on the scope of stolen data and ransom demands remain unclear. Organizations should monitor for exposed credentials or sensitive information from these breaches and strengthen incident response plans.",
@@ -33,7 +47,12 @@
    "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
    "published": "2026-12-02T18:30:00Z",
    "added": "2026-12-02T19:00:43Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    }
+   ]
   },
   {
    "id": "eec77e5451",
