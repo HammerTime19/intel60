@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-02T14:00:42Z",
+ "updated": "2026-12-02T14:30:42Z",
  "cards": [
+  {
+   "id": "afe5aa8706",
+   "headline": "UK AI Security Institute warns AI cyberattacks growing more capable",
+   "summary": "Britain's AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra models in a cyber range simulation and reported they successfully completed cyberattack challenges in every test run. The findings underscore the increasing sophistication of AI-driven attack capabilities. Organizations should consider AI-assisted threats in security planning.",
+   "severity": "high",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
+   "published": "2026-12-02T14:02:00Z",
+   "added": "2026-12-02T14:30:41Z",
+   "also": []
+  },
+  {
+   "id": "a04bb0b61f",
+   "headline": "Chrome 158 patches 229 vulnerabilities including 14 critical",
+   "summary": "Google released Chrome 158 with fixes for 229 security vulnerabilities, 101 of which were use-after-free bugs. Fourteen vulnerabilities received critical severity ratings. Users should update immediately to patch these flaws. Use-after-free bugs are memory corruption issues that attackers can exploit to execute arbitrary code on affected systems.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
+   "published": "2026-12-02T13:59:24Z",
+   "added": "2026-12-02T14:30:41Z",
+   "also": []
+  },
   {
    "id": "f44e1daaaf",
    "headline": "INIT Cloud Solutions cyberattack disrupts German transit apps",
@@ -3539,20 +3567,6 @@
    "url": "https://therecord.media/british-hacker-gets-six-year-sentence-scattered-spider",
    "published": "2026-11-18T14:48:00Z",
    "added": "2026-11-18T15:30:35Z",
-   "also": []
-  },
-  {
-   "id": "55016e2da8",
-   "headline": "Chinese APT rebuilds EggStreme malware to target Philippines",
-   "summary": "A suspected Chinese APT group has updated its EggStreme malware toolkit to evade security detection while targeting government organizations in the Philippines. The group rotates file hashes and infrastructure after exposure to maintain operational effectiveness. Organizations should monitor for evolved variants and strengthen detection mechanisms focusing on behavioral indicators rather than static signatures.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/eggstreme-hackers-rebuild-malware-with.html",
-   "published": "2026-11-18T14:11:28Z",
-   "added": "2026-11-18T15:00:39Z",
    "also": []
   }
  ]
