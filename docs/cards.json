@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T19:00:44Z",
+ "updated": "2026-12-02T19:27:34Z",
  "cards": [
+  {
+   "id": "cb83bb2e80",
+   "headline": "SSH bots target claude, openclaw AI agent accounts",
+   "summary": "SSH brute-force bots have significantly increased password guessing attempts against AI agent account names claude and openclaw on Linux servers. The claude username saw 1.4 million login attempts in 2026, ranking 20th on ISC's top attacked usernames, while openclaw reached 445,000 attempts after the project's February 2026 rename. Administrators hosting AI agents should enforce strong passwords, disable password authentication, and use SSH keys.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33570",
+   "published": "2026-12-02T19:16:07Z",
+   "added": "2026-12-02T19:27:34Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1110",
+     "name": "Brute Force"
+    }
+   ]
+  },
   {
    "id": "1264dbf91a",
    "headline": "Accenture and Foxconn confirm ransomware breaches",
