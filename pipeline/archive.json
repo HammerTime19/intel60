@@ -4569,6 +4569,13 @@
 "sev": "high",
 "summary": "Russia-linked cyber espionage group Cold Relic (also known as COLDRIVER and UNC4057) has compromised a second U.S. organization by weaponizing stolen Google Workspace credentials from an initial cloud compromise. The group used the breached account as a launchpad for follow-on intrusions. Google Mandiant and GTIG investigated the 2026 incident. Organizations should prioritize securing cloud credentials and monitoring for lateral movement from compromised accounts."
 },
+"eec77e5451": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "pCloud Pass confirms encrypted vault data exposed",
+"sev": "high",
+"summary": "pCloud Pass notified users that encrypted copies of their password vault data were accessed during a recent cyberattack. The exposure affects users of the pCloud password manager service. The company has confirmed the breach and users should consider changing passwords for critical accounts. Those using pCloud Pass should review account activity and enable additional security measures."
+},
 "ef3cecb6fd": {
 "cves": [],
 "date": "2026-11-19",
