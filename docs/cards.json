@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T15:30:50Z",
+ "updated": "2026-12-02T16:00:42Z",
  "cards": [
+  {
+   "id": "67b632145e",
+   "headline": "Russian hackers target Kyiv electric utility amid power outages",
+   "summary": "Russian hackers targeted the Kyiv electricity distribution company's website during widespread power outages caused by Russian strikes on Ukraine's energy infrastructure. The attack disrupted a service residents relied on for navigation during the outages. This represents continued targeting of Ukrainian critical infrastructure by Russian threat actors amid ongoing military operations.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
+   "published": "2026-12-02T15:45:00Z",
+   "added": "2026-12-02T16:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "afe5aa8706",
    "headline": "UK AI Security Institute warns AI cyberattacks growing more capable",
