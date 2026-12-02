@@ -3525,6 +3525,13 @@
 "sev": "critical",
 "summary": "Two vulnerabilities in Barracuda's Email Security Gateway can be chained to grant unauthenticated attackers root-level command execution. CVE-2026-116606, an authorization bypass, allows unauthorized access without login. Barracuda released patches Monday; watchTowr disclosed full attack details Thursday. Organizations running the appliance should apply patches immediately to prevent remote compromise."
 },
+"a3ec891cb2": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "Google fixes Android RCE flaws in QPR2 patch",
+"sev": "critical",
+"summary": "Google patched three security vulnerabilities in Android 17 QPR2 that could allow unauthenticated remote code execution without user interaction, among 85 total fixes disclosed. The flaws affect the video decoder and IMS components. Devices are protected with the December 1, 2026 security patch level or later. Users should update to QPR2 immediately to close these critical attack vectors."
+},
 "a4fa5d886e": {
 "cves": [
 "CVE-2026-102895"

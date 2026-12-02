@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:42:32Z",
+ "updated": "2026-12-02T17:00:54Z",
  "cards": [
   {
    "id": "eec77e5451",
@@ -27,6 +27,26 @@
    "url": "https://therecord.media/russia-kyiv-cyberattack-electricity",
    "published": "2026-12-02T15:45:00Z",
    "added": "2026-12-02T16:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "a3ec891cb2",
+   "headline": "Google fixes Android RCE flaws in QPR2 patch",
+   "summary": "Google patched three security vulnerabilities in Android 17 QPR2 that could allow unauthenticated remote code execution without user interaction, among 85 total fixes disclosed. The flaws affect the video decoder and IMS components. Devices are protected with the December 1, 2026 security patch level or later. Users should update to QPR2 immediately to close these critical attack vectors.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+   "published": "2026-12-02T15:30:43Z",
+   "added": "2026-12-02T17:00:53Z",
    "also": [],
    "attack": [
     {
