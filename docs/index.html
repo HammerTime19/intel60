@@ -810,6 +810,14 @@ dialog.sheet { border-radius: 0; }
   #home-now { display: block; }
   .latest { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; border-top: 2px solid var(--ink); }
   .latest .rrow:nth-child(-n+2) { border-top: 0; }
+  /* severity in the latest list: the card's three bars, small, with the name under them */
+  .lrow { grid-template-columns: 4.25rem 1fr; align-items: start; padding: 0.875rem 0; }
+  .lrow[data-sev="critical"] { --sev: var(--critical); } .lrow[data-sev="high"] { --sev: var(--high); } .lrow[data-sev="info"] { --sev: var(--info); }
+  .sevmark { display: grid; gap: 0.375rem; padding-top: 0.3125rem; }
+  .sevmark > span { display: flex; gap: 3px; }
+  .sevmark i { width: 1.125rem; height: 0.3125rem; border-radius: 1px; background: var(--rule); }
+  .sevmark i.on { background: var(--sev); }
+  .sevmark small { margin: 0; font-size: 0.625rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 }
 @media (prefers-reduced-motion: reduce) {
   .tk-track { animation: none; }
@@ -1838,7 +1846,7 @@ function renderHome() {
   $("hero-line").innerHTML = `<b>${today.length}</b> stories today<i>/</i><b class="hot">${crit}</b> critical<i>/</i><b class="hot">${deadlines ? exploited : "&ndash;"}</b> newly exploited this week`;
   const next = data.cards.filter((c) => c.severity !== "info").slice(0, 6);
   $("home-now").innerHTML = `<div class="latest">${next.map((c) =>
-    `<button class="rrow" data-open-card="${esc(c.id)}"><span class="pill${c.severity === "critical" ? " soon" : " today"}"><b>${c.severity === "critical" ? "!" : "&bull;"}</b>${esc(SEV_LABEL[c.severity])}</span><span><b>${esc(c.headline)}</b><small>${esc(c.source)} &middot; ${esc(ago(c.published))}</small></span></button>`).join("")}</div>`;
+    `<button class="rrow lrow" data-sev="${esc(c.severity)}" data-open-card="${esc(c.id)}"><span class="sevmark" aria-label="${esc(SEV_LABEL[c.severity])}"><span>${[1, 2, 3].map((k) => `<i${k <= (SEV_LEVEL[c.severity] || 1) ? ' class="on"' : ""}></i>`).join("")}</span><small>${esc(SEV_LABEL[c.severity])}</small></span><span><b>${esc(c.headline)}</b><small>${esc(c.source)} &middot; ${esc(ago(c.published))}</small></span></button>`).join("")}</div>`;
   renderTicker();
   renderCveFeed();
 }
