@@ -397,6 +397,13 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-124827": {
+"cvss": 8.8,
+"date": "2026-12-02",
+"desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-125160": {
 "cvss": 6.3,
 "date": "2026-11-30",
@@ -2041,6 +2048,15 @@
 "headline": "Nexus identity theft service stole 150M driver licenses",
 "sev": "critical",
 "summary": "An identity theft service called Nexus sold over 150 million American driver licenses, 600,000 medical cards, and military Common Access Cards stolen from a major identity verification company. The breach exposed data on more than 100 million people and included information on high-ranking U.S. military and intelligence officials. Bipartisan lawmakers are pressing five identity verification companies—IDScan.net, Persona, CLEAR, Intellicheck, and ID.me—about their data handling practices. The FBI is investigating."
+},
+"4eefd27f19": {
+"cves": [
+"CVE-2026-124827"
+],
+"date": "2026-12-02",
+"headline": "Django4Shell critical RCE flaw patched",
+"sev": "critical",
+"summary": "Django maintainers released versions 6.1.4, 6.0.11, and 5.2.20 to fix seven security vulnerabilities, including a critical flaw tracked as CVE-2026-124827 with a CVSS score of 9.0. The vulnerability, dubbed Django4Shell, enables remote code execution via GeoDjango form validation. This is an incomplete fix for a prior vulnerability. Administrators should update Django immediately."
 },
 "4f4cc6f190": {
 "cves": [],
