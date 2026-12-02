@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T10:00:36Z",
+ "updated": "2026-12-02T10:30:35Z",
  "cards": [
+  {
+   "id": "5266672921",
+   "headline": "FBI warns of venture capitalist impersonation fraud scheme",
+   "summary": "Criminals are impersonating European venture capitalists to target US technology startups in a fraud campaign. The FBI has issued a warning to alert victims and defenders of this threat. Organizations should verify the identity of potential investors through independent channels and be cautious of unsolicited investment offers. No specific victims or financial losses are mentioned in the alert.",
+   "severity": "info",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "published": "2026-12-02T10:16:28Z",
+   "added": "2026-12-02T10:30:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ]
+  },
   {
    "id": "09d7315346",
    "headline": "Osaic Wealth breach affects 3.3 million individuals",
