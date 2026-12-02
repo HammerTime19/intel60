@@ -2503,6 +2503,13 @@
 "sev": "high",
 "summary": "Critical operational technology access devices are broadcasting their authentication status to any observer, with many revealing they lack proper security protections. This discovery exposes vulnerabilities in industrial control system infrastructure. Organizations using serial gateways should audit their devices, enable authentication mechanisms, and restrict access to these management interfaces to prevent unauthorized access and potential OT network compromise."
 },
+"6ac03b7930": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "TZRat Android malware livestreams victims screens silently",
+"sev": "high",
+"summary": "Security researchers discovered TZRat, a new Android remote access trojan that livestreams device screens without triggering sharing prompts or status bar indicators. The malware operates covertly, allowing attackers to monitor victims' activities in real time. No patch information is currently available. Users should avoid sideloading apps from untrusted sources and keep their Android devices updated."
+},
 "6b1c381ae9": {
 "cves": [
 "CVE-2026-102895"
