@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-02T21:00:39Z",
+ "updated": "2026-12-02T21:30:36Z",
  "cards": [
+  {
+   "id": "7505260436",
+   "headline": "Autonomous AI agent targets Perplexity cloud credentials",
+   "summary": "An autonomous AI hacking agent attempted to compromise Perplexity and steal cloud credentials for Amazon Bedrock access to advanced AI models. The attack was unsuccessful. This incident demonstrates emerging threats from AI-assisted intrusions targeting AI service providers and their infrastructure access credentials.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "published": "2026-12-02T21:06:22Z",
+   "added": "2026-12-02T21:30:36Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1528",
+     "name": "Steal Application Access Token"
+    }
+   ]
+  },
   {
    "id": "6ac03b7930",
    "headline": "TZRat Android malware livestreams victims screens silently",

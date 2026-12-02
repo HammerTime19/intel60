@@ -2663,6 +2663,13 @@
 "sev": "high",
 "summary": "Researchers at Technische Universität Berlin discovered that TPM lockout protection for Windows Hello and BitLocker PINs on AMD and some Intel PCs can be reset by physically opening the case. In lab tests, attackers successfully cracked a four-digit Hello PIN and a six-digit BitLocker PIN within days. Users should use longer PINs and ensure physical device security."
 },
+"7505260436": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "Autonomous AI agent targets Perplexity cloud credentials",
+"sev": "high",
+"summary": "An autonomous AI hacking agent attempted to compromise Perplexity and steal cloud credentials for Amazon Bedrock access to advanced AI models. The attack was unsuccessful. This incident demonstrates emerging threats from AI-assisted intrusions targeting AI service providers and their infrastructure access credentials."
+},
 "7533c27b71": {
 "cves": [],
 "date": "2026-12-01",
