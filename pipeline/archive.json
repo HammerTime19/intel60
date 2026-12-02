@@ -3539,6 +3539,13 @@
 "sev": "critical",
 "summary": "Google patched three security vulnerabilities in Android 17 QPR2 that could allow unauthenticated remote code execution without user interaction, among 85 total fixes disclosed. The flaws affect the video decoder and IMS components. Devices are protected with the December 1, 2026 security patch level or later. Users should update to QPR2 immediately to close these critical attack vectors."
 },
+"a496ac4bfb": {
+"cves": [],
+"date": "2026-12-02",
+"headline": "CyberStrikeAI pentest tool used to breach ISP Linux servers",
+"sev": "high",
+"summary": "Hackers exploited the CyberStrikeAI penetration-testing framework to breach an internet service provider's Linux systems, accessing subscriber records and installing PHP web shells. The attack demonstrates how legitimate security tools can be weaponized for unauthorized access. Organizations using CyberStrikeAI and other pentest frameworks should audit system access logs and patch vulnerable Linux servers to prevent similar breaches."
+},
 "a4fa5d886e": {
 "cves": [
 "CVE-2026-102895"

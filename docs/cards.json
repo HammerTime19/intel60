@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-02T19:30:37Z",
+ "updated": "2026-12-02T19:32:01Z",
  "cards": [
+  {
+   "id": "a496ac4bfb",
+   "headline": "CyberStrikeAI pentest tool used to breach ISP Linux servers",
+   "summary": "Hackers exploited the CyberStrikeAI penetration-testing framework to breach an internet service provider's Linux systems, accessing subscriber records and installing PHP web shells. The attack demonstrates how legitimate security tools can be weaponized for unauthorized access. Organizations using CyberStrikeAI and other pentest frameworks should audit system access logs and patch vulnerable Linux servers to prevent similar breaches.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "published": "2026-12-02T19:30:57Z",
+   "added": "2026-12-02T19:32:00Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1505",
+     "name": "Server Software Component"
+    }
+   ]
+  },
   {
    "id": "cb83bb2e80",
    "headline": "SSH bots target claude, openclaw AI agent accounts",
