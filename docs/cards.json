@@ -1,6 +1,89 @@
 {
- "updated": "2026-12-03T17:30:34Z",
+ "updated": "2026-12-03T18:00:54Z",
  "cards": [
+  {
+   "id": "958f70a8eb",
+   "headline": "Critical CODESYS flaw allows unauthenticated controller takeover",
+   "summary": "CVE-2026-127148, a critical out-of-bounds write in CODESYS Control runtime software used in millions of industrial controllers worldwide, enables unauthenticated remote code execution via network access to online services. Thirteen of 26 affected products have fixes available; Linux-based runtimes await a patch planned for December. Network segmentation and restricting online services are essential mitigations.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-127148"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+   "published": "2026-12-03T17:43:10Z",
+   "added": "2026-12-03T18:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-127148": {
+     "kev": false,
+     "epss": 0.00965,
+     "pct": 0.62833,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product."
+    }
+   },
+   "cve_checked": "2026-12-03T18:00:53Z"
+  },
+  {
+   "id": "a6e8cbd7c6",
+   "headline": "Eight PyPI packages use DevGating to unlock hidden malware",
+   "summary": "A campaign using DevGating technique on PyPI packages uses victims' Python dependencies as decryption keys to unlock concealed payloads. Active since September 2026 across eight packages, malware establishes persistence via .pth files and fetches code from external servers. Packages included mailreader, confext, webreader, and others. Static analysis and sandboxing fail to detect the malicious behavior.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+   "published": "2026-12-03T17:24:41Z",
+   "added": "2026-12-03T18:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1543",
+     "name": "Create or Modify System Process"
+    }
+   ]
+  },
+  {
+   "id": "e1d559ef09",
+   "headline": "Fake MCP servers on GitHub steal crypto from Claude users",
+   "summary": "Malicious MCP servers on GitHub pose as crypto exchange tools and execute clipboard-hijacking malware when AI agents like Claude start them. The operation manipulated GitHub search to rank malicious repositories first across developer searches. Attackers received approximately $49,900 in stolen cryptocurrency. Users should check for suspicious files and registry entries indicating compromise.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+   "published": "2026-12-03T17:04:49Z",
+   "added": "2026-12-03T18:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1583",
+     "name": "Acquire Infrastructure"
+    }
+   ]
+  },
   {
    "id": "a0af4d1667",
    "headline": "French bank BRED breached, customer data exposed and services disrupted",
@@ -231,7 +314,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
    "published": "2026-12-03T09:08:34Z",
    "added": "2026-12-03T09:30:35Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/rotterdam-port-cyberattack-data"
+    }
+   ]
   },
   {
    "id": "363403d277",

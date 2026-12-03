@@ -440,6 +440,14 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-127148": {
+"cvss": 9.8,
+"date": "2026-12-03",
+"desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
+"epss": 0.00965,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-129243": {
 "cvss": 8.6,
 "date": "2026-11-25",
@@ -3370,6 +3378,15 @@
 "sev": "high",
 "summary": "Russian-linked threat actors conducted large-scale watering hole attacks targeting iOS and Android users through compromised websites and fake portals impersonating legitimate services. The attacks exploited n-day vulnerabilities in zero-click attack chains. Users visiting compromised or spoofed sites face infection risk. Defenders should implement network-based threat detection, educate users on phishing risks, and ensure devices run latest security patches."
 },
+"958f70a8eb": {
+"cves": [
+"CVE-2026-127148"
+],
+"date": "2026-12-03",
+"headline": "Critical CODESYS flaw allows unauthenticated controller takeover",
+"sev": "critical",
+"summary": "CVE-2026-127148, a critical out-of-bounds write in CODESYS Control runtime software used in millions of industrial controllers worldwide, enables unauthenticated remote code execution via network access to online services. Thirteen of 26 affected products have fixes available; Linux-based runtimes await a patch planned for December. Network segmentation and restricting online services are essential mitigations."
+},
 "959698f193": {
 "cves": [],
 "date": "2026-11-18",
@@ -3670,6 +3687,13 @@
 "headline": "Hugging Face malware campaign hijacks GPUs for crypto mining",
 "sev": "high",
 "summary": "A crypto-mining campaign targeting Hugging Face models returned shortly after takedown, compromising GPU servers and installing backdoors. One malicious model was downloaded over 28,000 times. Separately, a fake Solana starter kit on GitHub targets AI coding agents with NetSupport RAT installation. Organizations should vet open-source models and monitor GPU resource usage for anomalies."
+},
+"a6e8cbd7c6": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Eight PyPI packages use DevGating to unlock hidden malware",
+"sev": "high",
+"summary": "A campaign using DevGating technique on PyPI packages uses victims' Python dependencies as decryption keys to unlock concealed payloads. Active since September 2026 across eight packages, malware establishes persistence via .pth files and fetches code from external servers. Packages included mailreader, confext, webreader, and others. Static analysis and sandboxing fail to detect the malicious behavior."
 },
 "a884b4e436": {
 "cves": [],
@@ -4502,6 +4526,13 @@
 "headline": "ArcticRAT malware expands to full device control with AI",
 "sev": "high",
 "summary": "ArcticRAT, an Android malware, has evolved beyond cryptocurrency theft to achieve complete device control. The cybercrime gang now uses AI to profile and analyze stolen financial information from victims. The malware's expanded capabilities represent an increased threat to mobile device security and financial data protection. Users should apply security patches and avoid installing apps from untrusted sources."
+},
+"e1d559ef09": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Fake MCP servers on GitHub steal crypto from Claude users",
+"sev": "high",
+"summary": "Malicious MCP servers on GitHub pose as crypto exchange tools and execute clipboard-hijacking malware when AI agents like Claude start them. The operation manipulated GitHub search to rank malicious repositories first across developer searches. Attackers received approximately $49,900 in stolen cryptocurrency. Users should check for suspicious files and registry entries indicating compromise."
 },
 "e1ea851135": {
 "cves": [
