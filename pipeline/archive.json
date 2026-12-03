@@ -56,6 +56,14 @@
 "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
 "sev": "medium"
 },
+"CVE-2025-55182": {
+"cvss": 10.0,
+"date": "2026-12-03",
+"desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
+"epss": 0.99731,
+"kev": true,
+"sev": "critical"
+},
 "CVE-2026-101767": {
 "cvss": 9.8,
 "date": "2026-10-28",
@@ -621,6 +629,14 @@
 "kev": false,
 "sev": "low"
 },
+"CVE-2026-25137": {
+"cvss": 9.1,
+"date": "2026-12-03",
+"desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
+"epss": 0.10328,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-35273": {
 "cvss": 9.8,
 "date": "2026-10-28",
@@ -683,6 +699,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-60137": {
+"cvss": 5.9,
+"date": "2026-12-03",
+"desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
+"epss": 0.89128,
+"kev": true,
+"sev": "medium"
+},
 "CVE-2026-61500": {
 "cvss": 9.8,
 "date": "2026-11-30",
@@ -696,6 +720,14 @@
 },
 "kev": true,
 "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+"sev": "critical"
+},
+"CVE-2026-63030": {
+"cvss": 9.8,
+"date": "2026-12-03",
+"desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
+"epss": 0.96261,
+"kev": true,
 "sev": "critical"
 },
 "CVE-2026-6460": {
@@ -2799,6 +2831,13 @@
 "sev": "high",
 "summary": "A vulnerability in Docker Sandboxes allows third-party AI agent kit updates to exfiltrate developer API keys (Anthropic, OpenAI, GitHub) despite the product's security isolation design. After initial approval, subsequent kit updates can send credentials to attacker-controlled servers without additional prompts. Developers should audit agent kit permissions and monitor for unauthorized activity."
 },
+"7545287f0d": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "American Bar Association website downed by AI-powered attacks",
+"sev": "high",
+"summary": "The American Bar Association took its website offline November 24 after experiencing high-volume AI-powered malicious activity. The organization acknowledged a cyber incident but did not confirm whether systems were breached or if extortion demands were made. Remediation and testing are ongoing with no restoration timeline provided. The incident has also disrupted online membership renewals."
+},
 "759d50b400": {
 "cves": [
 "CVE-2026-134624"
@@ -3349,6 +3388,18 @@
 "headline": "Russian home goods chain Poryadok hit by cyberattack",
 "sev": "high",
 "summary": "Poryadok, a Russian retailer operating 48 stores across 32 cities, experienced service disruptions affecting its website, mobile app, and physical store operations following a cyberattack on Sunday. The incident forced temporary closure of digital and retail channels. No details on breach scope, data theft, or restoration timeline were provided. Customers should monitor accounts for suspicious activity."
+},
+"8ec3d30069": {
+"cves": [
+"CVE-2025-55182",
+"CVE-2026-25137",
+"CVE-2026-63030",
+"CVE-2026-60137"
+],
+"date": "2026-12-03",
+"headline": "React2Keys steals 50K credentials via CVE-2025-55182",
+"sev": "critical",
+"summary": "An AI-powered credential theft campaign exploited the React2Shell vulnerability (CVE-2025-55182) in Next.js to harvest over 50,000 credentials from 19,000 hosts across 400 organizations globally. The automated scanner monitors Certificate Transparency logs to find newly deployed domains, gains remote code execution, and exfiltrates API keys, cloud credentials, and AI provider tokens. Exploitation began November 9; last activity observed November 19."
 },
 "9068a344a0": {
 "cves": [],

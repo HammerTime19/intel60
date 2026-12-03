@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T21:30:36Z",
+ "updated": "2026-12-03T22:01:06Z",
  "cards": [
+  {
+   "id": "7545287f0d",
+   "headline": "American Bar Association website downed by AI-powered attacks",
+   "summary": "The American Bar Association took its website offline November 24 after experiencing high-volume AI-powered malicious activity. The organization acknowledged a cyber incident but did not confirm whether systems were breached or if extortion demands were made. Remediation and testing are ongoing with no restoration timeline provided. The incident has also disrupted online membership renewals.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "published": "2026-12-03T21:39:06Z",
+   "added": "2026-12-03T22:00:41Z",
+   "also": []
+  },
   {
    "id": "af273c212a",
    "headline": "European Commission: Meta violated Digital Services Act with scam ads",
@@ -29,7 +43,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
    "published": "2026-12-03T19:21:39Z",
    "added": "2026-12-03T19:30:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -48,6 +67,74 @@
     }
    },
    "cve_checked": "2026-12-03T19:30:41Z"
+  },
+  {
+   "id": "8ec3d30069",
+   "headline": "React2Keys steals 50K credentials via CVE-2025-55182",
+   "summary": "An AI-powered credential theft campaign exploited the React2Shell vulnerability (CVE-2025-55182) in Next.js to harvest over 50,000 credentials from 19,000 hosts across 400 organizations globally. The automated scanner monitors Certificate Transparency logs to find newly deployed domains, gains remote code execution, and exfiltrates API keys, cloud credentials, and AI provider tokens. Exploitation began November 9; last activity observed November 19.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [
+    "CVE-2025-55182",
+    "CVE-2026-25137",
+    "CVE-2026-63030",
+    "CVE-2026-60137"
+   ],
+   "watch": [
+    "Entra",
+    "Exchange",
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+   "published": "2026-12-03T17:45:35Z",
+   "added": "2026-12-03T22:00:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2025-55182": {
+     "kev": true,
+     "epss": 0.99731,
+     "pct": 0.99952,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints."
+    },
+    "CVE-2026-25137": {
+     "kev": false,
+     "epss": 0.10328,
+     "pct": 0.95831,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…"
+    },
+    "CVE-2026-63030": {
+     "kev": true,
+     "epss": 0.96261,
+     "pct": 0.99875,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution."
+    },
+    "CVE-2026-60137": {
+     "kev": true,
+     "epss": 0.89128,
+     "pct": 0.9978,
+     "cvss": 5.9,
+     "sev": "medium",
+     "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter."
+    }
+   },
+   "cve_checked": "2026-12-03T22:01:05Z"
   },
   {
    "id": "958f70a8eb",
@@ -317,6 +404,10 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/ransomware-united-kingdom-ban"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
     }
    ]
   },
