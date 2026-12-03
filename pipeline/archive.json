@@ -3872,6 +3872,13 @@
 "sev": "critical",
 "summary": "Attackers used device-code phishing to register over 400 rogue Windows devices across 305 organizations' Microsoft Entra ID environments, gaining persistent access to 326 identities. The campaign began in November, with attackers obtaining valid tokens and Primary Refresh Tokens enabling SSO access to OneDrive, SharePoint, and Exchange. Organizations should immediately delete rogue devices, revoke sessions, reset credentials, and block device-code authentication via Conditional Access policies."
 },
+"af273c212a": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "European Commission: Meta violated Digital Services Act with scam ads",
+"sev": "high",
+"summary": "The European Commission found Meta likely broke the Digital Services Act by failing to protect users from billions of fraudulent advertisements on Facebook and Instagram. Meta allegedly did not adequately assess risks, neglected to analyze scam tactics including AI-generated fake endorsements, and failed to deploy effective countermeasures. Violations can result in fines up to 6% of annual turnover. Meta retains the right to respond before final determination."
+},
 "afe5aa8706": {
 "cves": [],
 "date": "2026-12-02",
