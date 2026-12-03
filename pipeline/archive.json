@@ -3478,6 +3478,13 @@
 "sev": "high",
 "summary": "An attacker used AI-generated scripts to breach a US retailer after hand-typed commands failed to compromise the network. The AI scripts achieved lateral movement across the target's systems in minutes. The incident demonstrates how threat actors are leveraging AI to automate and accelerate attack chains. Defenders should enhance detection of suspicious scripting activity and implement behavioral analysis to identify anomalous lateral movement patterns."
 },
+"9b96157153": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Chinese espionage campaign targets 23 countries via GitHub",
+"sev": "high",
+"summary": "A Chinese-linked threat actor conducted a two-year espionage campaign targeting organizations across 23 countries, using GitHub and SharePoint repositories to hide command-and-control traffic. The group deployed GraphDoor and GitDoor backdoors against victims in Asia, Africa, and the Americas, including US federal contractors, Philippine government entities, and Taiwan's political parties and military suppliers. Over 80,000 commands recovered from public commit histories reveal regional team operations."
+},
 "9c11c754ea": {
 "cves": [],
 "date": "2026-11-16",
@@ -3575,6 +3582,13 @@
 "headline": "Chrome 158 patches 229 vulnerabilities including 14 critical",
 "sev": "critical",
 "summary": "Google released Chrome 158 with fixes for 229 security vulnerabilities, 101 of which were use-after-free bugs. Fourteen vulnerabilities received critical severity ratings. Users should update immediately to patch these flaws. Use-after-free bugs are memory corruption issues that attackers can exploit to execute arbitrary code on affected systems."
+},
+"a0af4d1667": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "French bank BRED breached, customer data exposed and services disrupted",
+"sev": "high",
+"summary": "French cooperative bank BRED Banque Populaire suffered a cyberattack exposing personal and banking information for fewer than 3% of its 1.7 million customers. The breach disrupted online banking services and certain transaction types for 24 hours. No financial losses or fraudulent transactions were confirmed. BRED filed a criminal complaint with French authorities; the attack's origin remains under investigation."
 },
 "a16c980f95": {
 "cves": [],

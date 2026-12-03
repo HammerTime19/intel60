@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-03T16:00:37Z",
+ "updated": "2026-12-03T16:30:45Z",
  "cards": [
+  {
+   "id": "a0af4d1667",
+   "headline": "French bank BRED breached, customer data exposed and services disrupted",
+   "summary": "French cooperative bank BRED Banque Populaire suffered a cyberattack exposing personal and banking information for fewer than 3% of its 1.7 million customers. The breach disrupted online banking services and certain transaction types for 24 hours. No financial losses or fraudulent transactions were confirmed. BRED filed a criminal complaint with French authorities; the attack's origin remains under investigation.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattack-bred-breach",
+   "published": "2026-12-03T16:15:00Z",
+   "added": "2026-12-03T16:30:45Z",
+   "also": []
+  },
+  {
+   "id": "9b96157153",
+   "headline": "Chinese espionage campaign targets 23 countries via GitHub",
+   "summary": "A Chinese-linked threat actor conducted a two-year espionage campaign targeting organizations across 23 countries, using GitHub and SharePoint repositories to hide command-and-control traffic. The group deployed GraphDoor and GitDoor backdoors against victims in Asia, Africa, and the Americas, including US federal contractors, Philippine government entities, and Taiwan's political parties and military suppliers. Over 80,000 commands recovered from public commit histories reveal regional team operations.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+   "published": "2026-12-03T16:04:12Z",
+   "added": "2026-12-03T16:30:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1583",
+     "name": "Acquire Infrastructure"
+    },
+    {
+     "id": "T1505",
+     "name": "Server Software Component"
+    }
+   ]
+  },
   {
    "id": "dbeb687fab",
    "headline": "UK NCSC confirms separate new encryption threat",
@@ -3578,20 +3616,6 @@
     }
    },
    "cve_checked": "2026-11-19T18:00:42Z"
-  },
-  {
-   "id": "6ddd580a09",
-   "headline": "UK government served Apple secret encryption notice",
-   "summary": "A British tribunal confirmed that the UK government issued a secret legal notice to Apple targeting iCloud cryptographic protections. The notice, widely reported but officially unacknowledged for nearly two years, marks the government's formal acknowledgment of surveillance capabilities demands. The specific targets and scope of the encrypted data request remain unclear.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/apple-uk-encryption-notice",
-   "published": "2026-11-19T16:15:00Z",
-   "added": "2026-11-19T16:30:44Z",
-   "also": []
   }
  ]
 }
