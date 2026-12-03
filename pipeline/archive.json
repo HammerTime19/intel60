@@ -561,6 +561,13 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-137330": {
+"cvss": 9.8,
+"date": "2026-12-03",
+"desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-19868": {
 "cvss": 7.5,
 "date": "2026-11-06",
@@ -2676,6 +2683,15 @@
 "headline": "Boston Scientific breach exposes personal medical information",
 "sev": "high",
 "summary": "Medical technology company Boston Scientific notified individuals of a cyberattack affecting their systems. The breach compromised personal and medical information. Boston Scientific is sending data breach notices to affected individuals. Patients and customers should monitor their personal information for misuse and consider credit monitoring services as a precautionary measure."
+},
+"7314e865e7": {
+"cves": [
+"CVE-2026-137330"
+],
+"date": "2026-12-03",
+"headline": "vBulletin critical RCE flaw exploited unauthenticated users",
+"sev": "critical",
+"summary": "CVE-2026-137330 in vBulletin allows unauthenticated attackers to execute arbitrary commands via PHP object injection in BBCode attachment processing. CVSS score 9.8. Patch released November 19 for versions 6.2.4 PL1 and earlier branches. Public proof-of-concept published; no confirmed attacks yet. Administrators on older versions must patch immediately; temporary WAF rules offered but untested."
 },
 "7340dbad9c": {
 "cves": [

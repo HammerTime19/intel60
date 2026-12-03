@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-03T09:30:36Z",
+ "updated": "2026-12-03T10:00:49Z",
  "cards": [
+  {
+   "id": "7314e865e7",
+   "headline": "vBulletin critical RCE flaw exploited unauthenticated users",
+   "summary": "CVE-2026-137330 in vBulletin allows unauthenticated attackers to execute arbitrary commands via PHP object injection in BBCode attachment processing. CVSS score 9.8. Patch released November 19 for versions 6.2.4 PL1 and earlier branches. Public proof-of-concept published; no confirmed attacks yet. Administrators on older versions must patch immediately; temporary WAF rules offered but untested.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-137330"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "published": "2026-12-03T09:33:45Z",
+   "added": "2026-12-03T10:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-137330": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands."
+    }
+   },
+   "cve_checked": "2026-12-03T10:00:48Z"
+  },
   {
    "id": "1d57e0dd38",
    "headline": "Port of Rotterdam Authority confirms employee data breach",
@@ -72,7 +103,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
    "published": "2026-12-02T21:06:22Z",
    "added": "2026-12-02T21:30:36Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1528",
@@ -3552,29 +3588,6 @@
    "published": "2026-11-19T10:35:05Z",
    "added": "2026-11-19T11:00:41Z",
    "also": []
-  },
-  {
-   "id": "67401cc888",
-   "headline": "N-able Mail Assure cloud server breached, management disrupted",
-   "summary": "Unknown threat actors gained unauthorized access to an N-able cloud server hosting Mail Assure and Spam Experts, disabling management interfaces and APIs across three regions. The breach disrupted email security management services. N-able has begun mitigation and investigation efforts. Affected customers should verify their email security configurations and monitor for unauthorized changes.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
-   "published": "2026-11-19T09:31:26Z",
-   "added": "2026-11-19T10:30:38Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/n-able-blames-service-disruption-on-cyberattack/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/"
-    }
-   ]
   }
  ]
 }
