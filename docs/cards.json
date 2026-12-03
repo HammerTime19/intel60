@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:00:51Z",
+ "updated": "2026-12-03T08:30:39Z",
  "cards": [
   {
    "id": "363403d277",
@@ -3599,20 +3599,6 @@
      "url": "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/"
     }
    ]
-  },
-  {
-   "id": "3d3c584590",
-   "headline": "PostgreSQL MySQL Oracle vulnerable to low-privilege RCE",
-   "summary": "A researcher demonstrated memory-corruption vulnerabilities in PostgreSQL, MySQL, Oracle, and ClickHouse that allow low-privilege database accounts to execute arbitrary code on the database server. The exploits target engine-level flaws exploitable through ordinary SQL queries. Proof-of-concept code has been published. Database administrators should review access controls and consider applying patches when available.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/researcher-demonstrates-database-rce.html",
-   "published": "2026-11-19T08:14:00Z",
-   "added": "2026-11-19T09:00:36Z",
-   "also": []
   }
  ]
 }
