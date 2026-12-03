@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T22:01:06Z",
+ "updated": "2026-12-03T22:30:41Z",
  "cards": [
+  {
+   "id": "8d874a183f",
+   "headline": "Fake Meta Ad Manager apps on App Store steal Facebook accounts",
+   "summary": "Apple removed 19 fake apps impersonating Meta's Ad Manager from the App Store. The malicious apps, approved between November 18-30, displayed Meta-branded login screens and stole Facebook session cookies via a controlled browser, bypassing two-factor authentication. At least three apps contained code to harvest session tokens. After removal, similar apps quickly returned under different names, suggesting an ongoing campaign exploiting Apple's review process.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "published": "2026-12-03T22:14:03Z",
+   "added": "2026-12-03T22:30:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
   {
    "id": "7545287f0d",
    "headline": "American Bar Association website downed by AI-powered attacks",
@@ -3815,27 +3839,6 @@
     }
    },
    "cve_checked": "2026-11-20T18:01:04Z"
-  },
-  {
-   "id": "df29d71aed",
-   "headline": "SBC Medical Group breach exposes 1.6 million people",
-   "summary": "SBC Medical Group disclosed two cybersecurity incidents that exposed sensitive customer and employee information affecting 1.6 million people. The company filed notice with the U.S. Securities and Exchange Commission. No details were provided on the nature of the incidents, attackers' identities, or what specific data was compromised. Healthcare organizations should review access logs and monitor for identity theft or fraud among affected individuals.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-   "published": "2026-11-19T22:25:42Z",
-   "added": "2026-11-19T22:30:30Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/"
-    }
-   ]
   }
  ]
 }

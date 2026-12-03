@@ -3382,6 +3382,13 @@
 "sev": "critical",
 "summary": "N-able took its hosted N-central environments offline after a security researcher publicly disclosed over 30 zero-day vulnerabilities in the platform, including remote code execution exploits. The company urged on-premises customers to shut down servers immediately. Organizations running N-central should assess exposure and implement mitigation steps."
 },
+"8d874a183f": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Fake Meta Ad Manager apps on App Store steal Facebook accounts",
+"sev": "high",
+"summary": "Apple removed 19 fake apps impersonating Meta's Ad Manager from the App Store. The malicious apps, approved between November 18-30, displayed Meta-branded login screens and stole Facebook session cookies via a controlled browser, bypassing two-factor authentication. At least three apps contained code to harvest session tokens. After removal, similar apps quickly returned under different names, suggesting an ongoing campaign exploiting Apple's review process."
+},
 "8dd5d26e07": {
 "cves": [],
 "date": "2026-10-30",
