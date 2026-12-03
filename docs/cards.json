@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-03T13:30:40Z",
+ "updated": "2026-12-03T14:00:48Z",
  "cards": [
+  {
+   "id": "fb97b99f17",
+   "headline": "US, tech giants urge faster post-quantum cryptography shift",
+   "summary": "NSA, CISA, and major tech companies called for accelerated post-quantum cryptography adoption after AI advances disclosed privately raised security concerns. While agencies assess no immediate threat to current encryption, adversaries are stockpiling encrypted data for future decryption. Organizations should prioritize NIST-approved PQC algorithms and identify vulnerable systems.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
+   "published": "2026-12-03T13:51:00Z",
+   "added": "2026-12-03T14:00:47Z",
+   "also": []
+  },
+  {
+   "id": "63552b4885",
+   "headline": "Microsoft 365 Copilot ReLeak zero-click data theft",
+   "summary": "Three zero-click attacks called ReLeak bypass prompt injection defenses in Microsoft 365 Copilot, extracting confidential emails without user interaction. Malicious emails contain hidden instructions that Copilot parses when processing legitimate requests, exfiltrating data via image URLs, OneDrive links, or direct code execution. Microsoft patched all three paths between September and November.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "published": "2026-12-03T13:30:00Z",
+   "added": "2026-12-03T14:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1114",
+     "name": "Email Collection"
+    }
+   ]
+  },
   {
    "id": "0042b77339",
    "headline": "UK bans public sector ransomware payments",
@@ -13,7 +53,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
    "published": "2026-12-03T11:33:14Z",
    "added": "2026-12-03T12:00:51Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/ransomware-united-kingdom-ban"
+    }
+   ]
   },
   {
    "id": "7314e865e7",

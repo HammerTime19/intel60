@@ -2422,6 +2422,13 @@
 "sev": "critical",
 "summary": "Russian state-linked hackers compromised government email servers in Romania and Kazakhstan to intercept NATO and EU correspondence. The breach enabled espionage on sensitive diplomatic communications between Eastern European governments and Western institutions. No immediate remediation details were disclosed. Organizations should conduct forensic investigations, rotate credentials, and review email logs for unauthorized access."
 },
+"63552b4885": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Microsoft 365 Copilot ReLeak zero-click data theft",
+"sev": "high",
+"summary": "Three zero-click attacks called ReLeak bypass prompt injection defenses in Microsoft 365 Copilot, extracting confidential emails without user interaction. Malicious emails contain hidden instructions that Copilot parses when processing legitimate requests, exfiltrating data via image URLs, OneDrive links, or direct code execution. Microsoft patched all three paths between September and November."
+},
 "63cdf286f0": {
 "cves": [],
 "date": "2026-11-04",
@@ -4925,6 +4932,13 @@
 "headline": "NGINX HTTP/2 flaw enables unauthenticated RCE",
 "sev": "critical",
 "summary": "A decade-old flaw in NGINX's HTTP/2 support, CVE-2026-123007 dubbed \"nginx2root,\" allows unauthenticated attackers to execute arbitrary code on servers with HTTP/2 enabled. Present since NGINX 1.9.5 released in September 2015, fixed versions 1.31.9 and 1.30.7 were released November 18, 2026. Organizations should upgrade NGINX immediately."
+},
+"fb97b99f17": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "US, tech giants urge faster post-quantum cryptography shift",
+"sev": "info",
+"summary": "NSA, CISA, and major tech companies called for accelerated post-quantum cryptography adoption after AI advances disclosed privately raised security concerns. While agencies assess no immediate threat to current encryption, adversaries are stockpiling encrypted data for future decryption. Organizations should prioritize NIST-approved PQC algorithms and identify vulnerable systems."
 },
 "fcadd0dd5c": {
 "cves": [],
