@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:30:39Z",
+ "updated": "2026-12-03T09:00:40Z",
  "cards": [
   {
    "id": "363403d277",
@@ -3578,25 +3578,6 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/"
-    }
-   ]
-  },
-  {
-   "id": "ef3cecb6fd",
-   "headline": "Ruby patches seven regex and string flaws with RCE",
-   "summary": "Ruby released fixes for seven memory-safety vulnerabilities in its regular expression engine and string case-conversion code. Five of the flaws have public proof-of-concept exploits demonstrating remote code execution via crafted input. Ruby maintainers confirmed awareness of working RCE exploits. Applications using affected Ruby versions should update immediately to mitigate exploitation risk.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/ruby-releases-fixes-for-7-regex-and.html",
-   "published": "2026-11-19T08:42:11Z",
-   "added": "2026-11-19T09:00:36Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/ruby-patches-ruby2shell-vulnerability-that-could-lead-to-rce/"
     }
    ]
   }
