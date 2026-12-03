@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:30:36Z",
+ "updated": "2026-12-03T11:00:46Z",
  "cards": [
   {
    "id": "7314e865e7",
@@ -259,7 +259,12 @@
    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
    "published": "2026-12-02T15:30:43Z",
    "added": "2026-12-02T17:00:53Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -409,6 +414,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
     }
    ],
    "attack": [
@@ -3560,34 +3569,6 @@
     }
    },
    "cve_checked": "2026-11-19T13:00:53Z"
-  },
-  {
-   "id": "2aa6fa29c7",
-   "headline": "Splunk patches 140 flaws across three core products",
-   "summary": "Splunk released security updates resolving nearly 140 vulnerabilities across three core products, including critical and high-severity issues. The flaws enable authentication bypass, remote code execution, and privilege escalation. Organizations running affected Splunk products should prioritize patching immediately, particularly for critical and high-severity issues that could allow unauthenticated RCE.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/splunk-patches-nearly-140-flaws-across-three-core-products/",
-   "published": "2026-11-19T10:41:05Z",
-   "added": "2026-11-19T11:00:41Z",
-   "also": []
-  },
-  {
-   "id": "1fc34cf648",
-   "headline": "Windows 11 hotpatch breaks app installation, launch",
-   "summary": "Microsoft's latest Windows 11 hotpatch caused issues with app installations and launches affecting Office and third-party applications. The company has acknowledged the problem and provided a workaround for affected users. No indication of security-related impact or malicious activity. Users experiencing problems should apply the recommended workaround immediately.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-app-installation-launch-issues-after-hotpatch/",
-   "published": "2026-11-19T10:35:05Z",
-   "added": "2026-11-19T11:00:41Z",
-   "also": []
   }
  ]
 }
