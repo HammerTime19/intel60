@@ -843,7 +843,7 @@ dialog.sheet { border-radius: 0; }
   @keyframes feed-up { from { transform: translateY(0); } to { transform: translateY(-50%); } }
   @keyframes feed-down { from { transform: translateY(-50%); } to { transform: translateY(0); } }
 }
-@media (prefers-reduced-motion: reduce) { .feedcol { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .feedcol, .feedcol.down { animation: none; } }
 </style>
 </head>
 <body>
@@ -1868,7 +1868,7 @@ function renderCveFeed() {
   if (!ids.length) { el.innerHTML = ""; return; }
   const col = (k) => {
     const list = Array.from({ length: 22 }, (_, i) => ids[(i * 11 + k * 7) % ids.length]);
-    return `<div class="feedcol${k % 2 ? " down" : ""}" style="animation-duration:${80 + (k % 3) * 25}s">${[...list, ...list].map((id) => `<span>${esc(id)}</span>`).join("")}</div>`;
+    return `<div class="feedcol${k % 2 ? " down" : ""}" style="animation-duration:${40 + (k % 3) * 12}s">${[...list, ...list].map((id) => `<span>${esc(id)}</span>`).join("")}</div>`;
   };
   el.innerHTML = `<div class="cvefeed">${Array.from({ length: 8 }, (_, k) => col(k)).join("")}</div>`;
   startCveGlow(el);
