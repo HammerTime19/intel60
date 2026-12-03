@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:30:45Z",
+ "updated": "2026-12-03T17:00:44Z",
  "cards": [
   {
    "id": "a0af4d1667",
@@ -3588,34 +3588,6 @@
    "published": "2026-11-19T18:20:01Z",
    "added": "2026-11-19T18:30:36Z",
    "also": []
-  },
-  {
-   "id": "648f474625",
-   "headline": "PHP fixes phpAfterShell session object injection flaw",
-   "summary": "PHP patches CVE-2026-126714, a flaw in default file-based session storage that allows attackers to inject chosen objects by interrupting session writes. When combined with gadget chains in applications, the injected objects enable remote code execution. The vulnerability affects PHP's core session handling. Administrators should apply PHP patches immediately.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-126714"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/phpaftershell-explained-how-hackers.html",
-   "published": "2026-11-19T16:59:56Z",
-   "added": "2026-11-19T18:00:41Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-126714": {
-     "kev": false,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "Partially overwritten session files can lead to remote code execution. The files session save handler, which is the default, writes updated session data into the existing session file without first clearing it. If a write is interrupted, the file can contain the beginning of the new session followed by the end of the old one, and bytes of an ordinary string can later be unserialized as objects. An attacker who can influence the session data, for example through session upload progress, and interrupt a write at a suitable point may inject objects, which can lead to code execution when the…",
-     "epss0": 0.316,
-     "epss": 0.316,
-     "pct": 0.98324
-    }
-   },
-   "cve_checked": "2026-11-19T18:00:42Z"
   }
  ]
 }
