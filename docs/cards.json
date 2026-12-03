@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:00:40Z",
+ "updated": "2026-12-03T21:30:36Z",
  "cards": [
   {
    "id": "af273c212a",
@@ -334,7 +334,12 @@
    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
    "published": "2026-12-03T09:33:45Z",
    "added": "2026-12-03T10:00:44Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -3740,20 +3745,6 @@
      "url": "https://www.securityweek.com/sbc-medical-group-data-breach-impacts-over-2-million/"
     }
    ]
-  },
-  {
-   "id": "3797ecb529",
-   "headline": "ASUS Control Center Express critical hard-coded key flaw",
-   "summary": "ASUS released Control Center Express v1.7.29 to address three critical vulnerabilities affecting the management console. The flaws involve hard-coded keys that could allow remote attackers to gain administrative control of the management console and connected devices. Organizations using this software should update immediately to the patched version.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/asus-warns-of-critical-hard-coded-key-flaw-in-control-center-express/",
-   "published": "2026-11-19T21:15:59Z",
-   "added": "2026-11-19T21:30:37Z",
-   "also": []
   }
  ]
 }
