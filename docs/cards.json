@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:30:43Z",
+ "updated": "2026-12-03T15:00:46Z",
  "cards": [
   {
    "id": "aee3105fdb",
@@ -26,6 +26,30 @@
     {
      "id": "T1078",
      "name": "Valid Accounts"
+    }
+   ]
+  },
+  {
+   "id": "91ce0a2644",
+   "headline": "Lunex Stealer targets European hospitality firms via fake Google Translate",
+   "summary": "Lunex, a malware-as-a-service platform, now distributes via obfuscated JScript files masquerading as Google Translate extensions, targeting European hospitality businesses. The infection chain uses PowerShell staging and UAC bypass techniques, with stealer capabilities exfiltrating passwords, cookies, payment cards, and cryptocurrency data. The malware uses an Ethereum smart contract dead-drop for command-and-control, complicating detection and takedown efforts.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+   "published": "2026-12-03T14:13:09Z",
+   "added": "2026-12-03T15:00:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
     }
    ]
   },

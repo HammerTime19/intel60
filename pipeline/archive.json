@@ -3302,6 +3302,13 @@
 "sev": "critical",
 "summary": "Attackers exploited a CVSS 10.0 remote code execution vulnerability in Hex.pm, the package registry for Elixir and Erlang developers, to compromise six production servers. The flaw existed since February 2016. The Hex.pm team patched all affected servers within 15 minutes of detecting the malicious request. Developers should verify package integrity and monitor for supply chain impacts."
 },
+"91ce0a2644": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Lunex Stealer targets European hospitality firms via fake Google Translate",
+"sev": "high",
+"summary": "Lunex, a malware-as-a-service platform, now distributes via obfuscated JScript files masquerading as Google Translate extensions, targeting European hospitality businesses. The infection chain uses PowerShell staging and UAC bypass techniques, with stealer capabilities exfiltrating passwords, cookies, payment cards, and cryptocurrency data. The malware uses an Ethereum smart contract dead-drop for command-and-control, complicating detection and takedown efforts."
+},
 "923e1bc8d6": {
 "cves": [],
 "date": "2026-11-10",
