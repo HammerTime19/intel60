@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:30:35Z",
+ "updated": "2026-12-03T08:00:51Z",
  "cards": [
   {
    "id": "363403d277",
@@ -14,6 +14,37 @@
    "published": "2026-12-03T07:25:58Z",
    "added": "2026-12-03T07:30:35Z",
    "also": []
+  },
+  {
+   "id": "1390fd428f",
+   "headline": "JetBrains TeamCity critical RCE flaw hijacks build agents",
+   "summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), a critical vulnerability in on-premises TeamCity allowing unauthenticated attackers to impersonate build agents over HTTP(S). Exploited, attackers intercept builds, access secrets, and tamper with artifacts; downstream builds executing attacker code. Patches released for versions 2026.1.7, 2026.2.3, 2026.3. No active exploitation reported. Users should update immediately or deploy security patch plugin for earlier versions.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "published": "2026-12-03T06:44:42Z",
+   "added": "2026-12-03T08:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-136858": {
+     "kev": false,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents"
+    }
+   },
+   "cve_checked": "2026-12-03T08:00:50Z"
   },
   {
    "id": "7505260436",

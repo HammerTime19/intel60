@@ -554,6 +554,13 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-136858": {
+"cvss": 9.1,
+"date": "2026-12-03",
+"desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-19868": {
 "cvss": 7.5,
 "date": "2026-11-06",
@@ -1038,6 +1045,15 @@
 "headline": "Java4Shell critical RCE flaw in OpenJDK affects Jenkins, Jira",
 "sev": "critical",
 "summary": "A critical vulnerability in OpenJDK allows unauthenticated remote code execution on enterprise applications including Jenkins, Atlassian Jira, Confluence, and Keycloak. Java4Shell exposes widely deployed software to direct attack. Developers should apply patches immediately when available and prioritize systems running vulnerable versions."
+},
+"1390fd428f": {
+"cves": [
+"CVE-2026-136858"
+],
+"date": "2026-12-03",
+"headline": "JetBrains TeamCity critical RCE flaw hijacks build agents",
+"sev": "critical",
+"summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), a critical vulnerability in on-premises TeamCity allowing unauthenticated attackers to impersonate build agents over HTTP(S). Exploited, attackers intercept builds, access secrets, and tamper with artifacts; downstream builds executing attacker code. Patches released for versions 2026.1.7, 2026.2.3, 2026.3. No active exploitation reported. Users should update immediately or deploy security patch plugin for earlier versions."
 },
 "1413af0079": {
 "cves": [],
