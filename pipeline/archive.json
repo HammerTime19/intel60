@@ -401,6 +401,8 @@
 "cvss": 8.8,
 "date": "2026-12-02",
 "desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
+"epss": 0.02885,
+"epss0": 0.02885,
 "kev": false,
 "sev": "high"
 },
@@ -445,6 +447,7 @@
 "date": "2026-12-03",
 "desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
 "epss": 0.00965,
+"epss0": 0.00965,
 "kev": false,
 "sev": "critical"
 },
@@ -484,7 +487,7 @@
 "date": "2026-11-24",
 "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
 "due": "2026-11-27",
-"epss": 0.13979,
+"epss": 0.14544,
 "epss0": 0.08381,
 "kev": true,
 "name": "Drupal Core Remote Code Execution Vulnerability",
@@ -532,7 +535,7 @@
 "date": "2026-11-23",
 "desc": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.",
 "due": "2026-11-26",
-"epss": 0.6275,
+"epss": 0.62874,
 "epss0": 0.03664,
 "jump": {
 "at": "2026-12-01T17:11:16Z",
@@ -566,6 +569,8 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"epss": 0.0154,
+"epss0": 0.0154,
 "kev": false,
 "sev": "critical"
 },
@@ -573,6 +578,17 @@
 "cvss": 9.8,
 "date": "2026-12-03",
 "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
+"epss": 0.01025,
+"epss0": 0.01025,
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-139281": {
+"cvss": 9.1,
+"date": "2026-12-03",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
+"epss": 0.01045,
+"epss0": 0.01045,
 "kev": false,
 "sev": "critical"
 },
@@ -672,8 +688,12 @@
 "date": "2026-11-30",
 "desc": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
 "due": "2026-12-03",
-"epss": 0.06452,
+"epss": 0.5532,
 "epss0": 0.02274,
+"jump": {
+"at": "2026-12-03T19:30:41Z",
+"from": 0.02274
+},
 "kev": true,
 "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
 "sev": "critical"
@@ -1094,6 +1114,15 @@
 "headline": "JetBrains TeamCity critical RCE flaw hijacks build agents",
 "sev": "critical",
 "summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), a critical vulnerability in on-premises TeamCity allowing unauthenticated attackers to impersonate build agents over HTTP(S). Exploited, attackers intercept builds, access secrets, and tamper with artifacts; downstream builds executing attacker code. Patches released for versions 2026.1.7, 2026.2.3, 2026.3. No active exploitation reported. Users should update immediately or deploy security patch plugin for earlier versions."
+},
+"13f39e1091": {
+"cves": [
+"CVE-2026-139281"
+],
+"date": "2026-12-03",
+"headline": "Critical Linux kernel flaw bypasses firewall rules via IPv6",
+"sev": "critical",
+"summary": "CVE-2026-139281, a 21-year-old Linux Netfilter vulnerability with CVSS 9.1, allows remote attackers to bypass firewall rules using specially crafted IPv6 packets with long extension headers. The flaw causes packet misclassification, letting malicious traffic reach restricted services. Patches are available in Linux kernel 5.10.275+. Administrators should install updates or disable IPv6 as mitigation."
 },
 "1413af0079": {
 "cves": [],
