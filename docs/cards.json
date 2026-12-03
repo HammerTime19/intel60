@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:00:52Z",
+ "updated": "2026-12-03T12:30:38Z",
  "cards": [
   {
    "id": "0042b77339",
@@ -224,6 +224,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
     }
    ]
   },
@@ -578,6 +582,10 @@
     {
      "source": "Krebs on Security",
      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
     }
    ]
   },
@@ -3522,25 +3530,6 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/11/drupal-patches-critical-installer-flaw.html"
-    }
-   ]
-  },
-  {
-   "id": "d02f8572d5",
-   "headline": "Apache Roller, Axis exploited in active attacks",
-   "summary": "Attackers are actively exploiting critical vulnerabilities in Apache Roller and an Axis flaw in Confluence Data Center. Both flaws enable remote code execution. Apache and Atlassian have issued warnings about ongoing attacks. Organizations running these products should prioritize patching immediately and monitor for indicators of compromise.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/critical-apache-roller-axis-vulnerabilities-exploited-in-attacks/",
-   "published": "2026-11-19T12:13:24Z",
-   "added": "2026-11-19T12:30:36Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129448"
     }
    ]
   }
