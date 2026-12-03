@@ -1234,6 +1234,13 @@
 "sev": "critical",
 "summary": "WPIDE file manager and code editor plugin for WordPress versions 3.6.0–3.6.4 contain a CSRF nonce bypass flaw that allows unauthenticated remote code execution. The vulnerability, CVE-2026-124251, results from an incomplete fix to CVE-2026-57766 where nonce validation was scoped too narrowly. Version 3.6.5 patches the issue. Sites running affected versions should update immediately."
 },
+"1d57e0dd38": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Port of Rotterdam Authority confirms employee data breach",
+"sev": "high",
+"summary": "Europe's largest seaport Port of Rotterdam Authority suffered a cyberattack exposing employees' personal data including names, job titles, phone numbers, and email addresses. Operations were not impacted and no customer data was accessed. The authority secured systems immediately and is investigating with external specialists. No details on attackers or timing disclosed."
+},
 "1df53018af": {
 "cves": [],
 "date": "2026-11-18",

@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T09:00:40Z",
+ "updated": "2026-12-03T09:30:36Z",
  "cards": [
+  {
+   "id": "1d57e0dd38",
+   "headline": "Port of Rotterdam Authority confirms employee data breach",
+   "summary": "Europe's largest seaport Port of Rotterdam Authority suffered a cyberattack exposing employees' personal data including names, job titles, phone numbers, and email addresses. Operations were not impacted and no customer data was accessed. The authority secured systems immediately and is investigating with external specialists. No details on attackers or timing disclosed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "published": "2026-12-03T09:08:34Z",
+   "added": "2026-12-03T09:30:35Z",
+   "also": []
+  },
   {
    "id": "363403d277",
    "headline": "Windows boot issues with outdated PxHlpa64.sys driver",
@@ -3559,25 +3573,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/microsoft/n-able-says-recent-security-breach-led-to-major-service-outage/"
-    }
-   ]
-  },
-  {
-   "id": "7aba46b2e2",
-   "headline": "NVIDIA investigating Gentlemen ransomware breach claims",
-   "summary": "NVIDIA is investigating claims of a security breach after Gentlemen ransomware group claimed to have stolen company data and listed NVIDIA on its dark web data leak site. The company has not yet confirmed the breach or provided details on the scope of the incident. Organizations should monitor for further updates and assess potential exposure if customer or partner information is released.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/nvidia-investigating-gentlemen-ransomware-breach-claims/",
-   "published": "2026-11-19T09:23:21Z",
-   "added": "2026-11-19T09:30:40Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/nvidia-responds-to-gentlemen-ransomware-claim/"
     }
    ]
   }
