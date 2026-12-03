@@ -4870,6 +4870,13 @@
 "sev": "critical",
 "summary": "Ruby released fixes for seven memory-safety vulnerabilities in its regular expression engine and string case-conversion code. Five of the flaws have public proof-of-concept exploits demonstrating remote code execution via crafted input. Ruby maintainers confirmed awareness of working RCE exploits. Applications using affected Ruby versions should update immediately to mitigate exploitation risk."
 },
+"ef77bd9e02": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Tens of thousands consumer devices found on critical networks",
+"sev": "high",
+"summary": "A new study reveals tens of thousands of consumer devices including game consoles and smartwatches are connected to operational technology and healthcare networks. These devices create potential security gaps and unauthorized entry points for attackers to exploit. Organizations should conduct network audits to identify and isolate consumer devices from critical infrastructure."
+},
 "efef5bd50b": {
 "cves": [],
 "date": "2026-11-21",
