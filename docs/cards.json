@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T07:00:35Z",
+ "updated": "2026-12-03T07:30:35Z",
  "cards": [
+  {
+   "id": "363403d277",
+   "headline": "Windows boot issues with outdated PxHlpa64.sys driver",
+   "summary": "Microsoft confirmed that Windows 11 updates released since October 2026 cause boot failures on systems with outdated PxHlpa64.sys drivers, commonly installed by disc-burning and Adobe software. Affected systems may experience startup loops, freezing, or Automatic Repair activation when virtualization-based security (VBS) is enabled. Users should update the driver to version 3.1.17 or later, or uninstall associated software before updating Windows.",
+   "severity": "high",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "published": "2026-12-03T07:25:58Z",
+   "added": "2026-12-03T07:30:35Z",
+   "also": []
+  },
   {
    "id": "7505260436",
    "headline": "Autonomous AI agent targets Perplexity cloud credentials",

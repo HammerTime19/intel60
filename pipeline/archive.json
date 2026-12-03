@@ -1617,6 +1617,13 @@
 "sev": "critical",
 "summary": "A vulnerability in APT package manager allows man-in-the-middle attackers to swap verified packages with malicious ones that execute as root. Affecting Debian and Ubuntu systems with default retry behavior, the flaw exploits failed download retries. APT developers have released patches. Users should update APT immediately and ensure secure network configurations."
 },
+"363403d277": {
+"cves": [],
+"date": "2026-12-03",
+"headline": "Windows boot issues with outdated PxHlpa64.sys driver",
+"sev": "high",
+"summary": "Microsoft confirmed that Windows 11 updates released since October 2026 cause boot failures on systems with outdated PxHlpa64.sys drivers, commonly installed by disc-burning and Adobe software. Affected systems may experience startup loops, freezing, or Automatic Repair activation when virtualization-based security (VBS) is enabled. Users should update the driver to version 3.1.17 or later, or uninstall associated software before updating Windows."
+},
 "36b3d0baf9": {
 "cves": [],
 "date": "2026-11-03",
