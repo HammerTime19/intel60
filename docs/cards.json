@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-03T15:00:46Z",
+ "updated": "2026-12-03T15:30:41Z",
  "cards": [
+  {
+   "id": "dbeb687fab",
+   "headline": "UK NCSC confirms separate new encryption threat",
+   "summary": "Britain's National Cyber Security Centre confirmed a newly discovered cryptographic vulnerability affecting algorithms currently in use, distinct from Anthropic's recent quantum attack research. The NSA learned of the threat through classified channels but declined public disclosure. The NCSC stated there is no immediate threat but emphasized post-quantum cryptography migration deadlines by 2030 are mandatory. Approximately 70% of UK internet traffic is already protected by post-quantum encryption.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
+   "published": "2026-12-03T15:15:00Z",
+   "added": "2026-12-03T15:30:41Z",
+   "also": []
+  },
+  {
+   "id": "47ce23f970",
+   "headline": "ClickFix attacks evolve into multi-stage network intrusions",
+   "summary": "Huntress researchers reveal ClickFix malware campaigns escalating from simple infostealer downloads to sophisticated network attacks. Attackers use malvertising and compromised websites to deliver fake CAPTCHA verification pages, tricking users into pasting PowerShell commands that install remote access tools, perform lateral movement to domain controllers, hide payloads in image files, and abuse legitimate software. Defenders should block command pasting from browsers, enforce application allowlisting, and monitor for suspicious process chains and persistence mechanisms.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+   "published": "2026-12-03T15:01:11Z",
+   "added": "2026-12-03T15:30:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
   {
    "id": "aee3105fdb",
    "headline": "Device-code phishing plants rogue devices in 305 Entra tenants",
@@ -3554,37 +3592,6 @@
    "published": "2026-11-19T16:15:00Z",
    "added": "2026-11-19T16:30:44Z",
    "also": []
-  },
-  {
-   "id": "7008c485fa",
-   "headline": "VMware vCenter authentication bypass flaw patched",
-   "summary": "VMware vCenter contains a critical authentication bypass vulnerability (CVSS 9.8) allowing network attackers to gain unauthorized access without credentials. Broadcom released fixed versions for all supported branches with no workaround available. vCenter manages ESX hosts and virtual machines across organizations. Administrators should update immediately to prevent unauthorized system access.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html",
-   "published": "2026-11-19T15:11:06Z",
-   "added": "2026-11-19T15:30:45Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vmware-patches-vcenter-zero-day-exploited-in-attacks-since-september/"
-    },
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/china-armory-castle-vmware-vcenter-zero-day"
-    }
-   ]
   }
  ]
 }
