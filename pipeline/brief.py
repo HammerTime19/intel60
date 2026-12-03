@@ -46,10 +46,10 @@ Return only a JSON object, with no prose and no code fences:
 Return exactly one entry per story, in the same order.
 
 Fields:
-- skip: true if the item is not news: advertising, webinars, product launches, sponsored posts, deals, listicles, or event and podcast promotions. When skip is true, the other fields can be empty.
+- skip: true if the item is not news: advertising, webinars, product launches, sponsored posts, deals, listicles, or event and podcast promotions. Policy, regulation, legislation, government action, arrests and court cases are news: never skip them. When skip is true, the other fields can be empty.
 - duplicate_of: if the story covers the same incident or vulnerability as a card in recent_cards, the id of that card. If it repeats an earlier story in this batch, "i:<index>". Otherwise null. A genuinely new development (patch released, exploitation confirmed, victim count revised) is not a duplicate.
 - headline: at most 10 words. Plain and specific: name the vendor, product or victim. No clickbait, no questions, no trailing period.
-- summary: 60 to 70 words in one paragraph. Cover what happened, who or what is affected, the current status (exploited in the wild, patch available, under investigation), and what defenders should do when there is a clear action. Use only facts in the story; never invent numbers, versions or attributions. Neutral tone.
+- summary: 60 to 70 words in one paragraph, never more than 70: count them. Pick the most important facts; the full article is longer than the card can hold. Cover what happened, who or what is affected, the current status (exploited in the wild, patch available, under investigation), and what defenders should do when there is a clear action. Use only facts in the story; never invent numbers, versions or attributions. Neutral tone.
 - severity:
   - "critical": exploitation in the wild or a CISA KEV addition affecting widely deployed products; unauthenticated RCE or CVSS 9.0+ in widely deployed enterprise software or edge devices; a breach or ransomware attack with major real-world impact (critical infrastructure, healthcare, education systems, or millions of people).
   - "high": serious vulnerabilities without known exploitation; notable breaches; major new malware or threat-actor campaigns; KEV additions for old or niche products.
