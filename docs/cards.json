@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-03T14:00:48Z",
+ "updated": "2026-12-03T14:30:43Z",
  "cards": [
+  {
+   "id": "aee3105fdb",
+   "headline": "Device-code phishing plants rogue devices in 305 Entra tenants",
+   "summary": "Attackers used device-code phishing to register over 400 rogue Windows devices across 305 organizations' Microsoft Entra ID environments, gaining persistent access to 326 identities. The campaign began in November, with attackers obtaining valid tokens and Primary Refresh Tokens enabling SSO access to OneDrive, SharePoint, and Exchange. Organizations should immediately delete rogue devices, revoke sessions, reset credentials, and block device-code authentication via Conditional Access policies.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Entra",
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+   "published": "2026-12-03T14:14:17Z",
+   "added": "2026-12-03T14:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "fb97b99f17",
    "headline": "US, tech giants urge faster post-quantum cryptography shift",
