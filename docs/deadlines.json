@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-03T18:00:53Z",
+ "updated": "2026-12-03T18:30:46Z",
  "items": [
+  {
+   "cve": "CVE-2026-87887",
+   "vendor": "Acronis",
+   "product": "Acronis Backup",
+   "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "added": "2026-12-03",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "07619ea688"
+  },
   {
    "cve": "CVE-2026-125160",
    "vendor": "TYPO3",

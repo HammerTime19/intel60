@@ -738,6 +738,15 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-87887": {
+"cvss": 7.5,
+"date": "2026-12-03",
+"desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
+"due": "2026-12-17",
+"kev": true,
+"name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+"sev": "high"
+},
 "CVE-2026-90436": {
 "cvss": 9.8,
 "date": "2026-11-18",
@@ -903,6 +912,15 @@
 "headline": "Carnegie Endowment breach via Soapbox Engage compromise",
 "sev": "high",
 "summary": "Hackers breached Soapbox Engage, a third-party vendor, and accessed donor information belonging to the Carnegie Endowment for International Peace. The attack resulted in the leak of donation-related data from an unspecified number of donors. The Carnegie Endowment has acknowledged the incident and is working with affected parties."
+},
+"07619ea688": {
+"cves": [
+"CVE-2026-87887"
+],
+"date": "2026-12-03",
+"headline": "Acronis Backup authorization flaw allows information disclosure",
+"sev": "high",
+"summary": "Acronis Backup plugins for cPanel, WHM, and Plesk contain an incorrect authorization vulnerability enabling sensitive information disclosure. CISA added the flaw to its Known Exploited Vulnerabilities catalog. Organizations using affected versions must apply vendor mitigations immediately; federal systems have a due date of December 17, 2026. No known ransomware exploitation reported yet."
 },
 "0946092397": {
 "cves": [],
