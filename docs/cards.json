@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-04T10:30:31Z",
+ "updated": "2026-12-04T11:00:58Z",
  "cards": [
+  {
+   "id": "05b2285dfd",
+   "headline": "Veeam flaws from August now exploited in active attacks",
+   "summary": "Critical Veeam Service Provider Console vulnerabilities CVE-2026-58072 and CVE-2026-58073, patched in August, are now actively exploited in the wild according to Canada's Centre for Cyber Security. CVE-2026-58072 allows remote code execution via arbitrary file writes; CVE-2026-58073 enables unauthenticated credential theft. Administrators must update to version 9.3.0.35057 immediately. Ransomware gangs frequently target Veeam backups to steal data and prevent recovery.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-58072",
+    "CVE-2026-58073"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "published": "2026-12-04T10:50:25Z",
+   "added": "2026-12-04T11:00:49Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-58072": {
+     "kev": false,
+     "epss": 0.00474,
+     "pct": 0.42614,
+     "cvss": 9.0,
+     "sev": "critical",
+     "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+    },
+    "CVE-2026-58073": {
+     "kev": false,
+     "epss": 0.00317,
+     "pct": 0.26577,
+     "cvss": 9.5,
+     "sev": "critical",
+     "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials."
+    }
+   },
+   "cve_checked": "2026-12-04T11:00:58Z"
+  },
   {
    "id": "e4c28b463b",
    "headline": "Woolworths data breach exposes 14 million Australians",
@@ -513,7 +555,12 @@
    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/",
    "published": "2026-12-03T13:51:00Z",
    "added": "2026-12-03T14:00:47Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+    }
+   ]
   },
   {
    "id": "63552b4885",
@@ -565,6 +612,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
     }
    ]
   },
@@ -654,7 +705,12 @@
    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
    "published": "2026-12-03T06:44:42Z",
    "added": "2026-12-03T08:00:45Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -3850,36 +3906,6 @@
     }
    },
    "cve_checked": "2026-11-20T13:00:50Z"
-  },
-  {
-   "id": "2be32b97a1",
-   "headline": "European Commission suffers AI-assisted cyberattack",
-   "summary": "The European Commission experienced a cyberattack leveraging AI assistance that disrupted services, prompting the organization to take affected services offline as a containment measure. No evidence of data breach has been found. The incident highlights evolving threats using artificial intelligence in attack operations.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/european-commission-confirms-ai-assisted-cyberattack-disrupted-services/",
-   "published": "2026-11-20T10:51:42Z",
-   "added": "2026-11-20T11:00:40Z",
-   "also": []
-  },
-  {
-   "id": "b6dced9e8b",
-   "headline": "SonicWall Gen 6 firewalls receive no more security patches",
-   "summary": "SonicWall has ended security support for Generation 6 firewalls and urges customers to retire and replace them immediately. The devices will no longer receive patches even for critical vulnerabilities. With AI-assisted attacks accelerating exploitation of unsupported edge devices, internet-facing Gen 6 firewalls face imminent active targeting. Organizations must decommission these devices or accept elevated security risk.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "SonicWall"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/sonicwall-warns-gen-6-firewalls-wont.html",
-   "published": "2026-11-20T10:38:22Z",
-   "added": "2026-11-20T11:30:35Z",
-   "also": []
   }
  ]
 }
