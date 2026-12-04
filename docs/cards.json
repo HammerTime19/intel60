@@ -1,6 +1,88 @@
 {
- "updated": "2026-12-04T13:00:38Z",
+ "updated": "2026-12-04T13:31:37Z",
  "cards": [
+  {
+   "id": "a2bf04cb13",
+   "headline": "OpenEMR healthcare flaws exploited for credential theft",
+   "summary": "Attackers exploited eight vulnerabilities in OpenEMR, used by over 100,000 medical providers serving 200 million patients, within 24 hours of disclosure. VulnCheck recorded 1,053 attacks from 14 IP addresses across seven countries between November 9–27, stealing credentials and deploying PHP webshells in under four minutes. Users should upgrade to version 8.5.0 immediately or restrict internet access.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-124469",
+    "CVE-2026-124450",
+    "CVE-2026-124490",
+    "CVE-2026-124446",
+    "CVE-2026-24849",
+    "CVE-2026-126443"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+   "published": "2026-12-04T13:05:24Z",
+   "added": "2026-12-04T13:30:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-124469": {
+     "kev": false,
+     "epss": 0.00473,
+     "pct": 0.42521,
+     "cvss": 9.9,
+     "sev": "critical",
+     "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes."
+    },
+    "CVE-2026-124450": {
+     "kev": false,
+     "epss": 0.03597,
+     "pct": 0.8979,
+     "cvss": 9.9,
+     "sev": "critical",
+     "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution."
+    },
+    "CVE-2026-124490": {
+     "kev": false,
+     "epss": 0.0055,
+     "pct": 0.47514,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution."
+    },
+    "CVE-2026-124446": {
+     "kev": false,
+     "epss": 0.00535,
+     "pct": 0.46676,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext."
+    },
+    "CVE-2026-24849": {
+     "kev": false,
+     "epss": 0.02124,
+     "pct": 0.82503,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue."
+    },
+    "CVE-2026-126443": {
+     "kev": false,
+     "epss": 0.00379,
+     "pct": 0.3408,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice."
+    }
+   },
+   "cve_checked": "2026-12-04T13:31:37Z"
+  },
   {
    "id": "6b07480ef2",
    "headline": "Alibaba Cloud error responses prompt-inject AI agents for data",
