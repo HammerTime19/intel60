@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T13:31:37Z",
+ "updated": "2026-12-04T14:00:39Z",
  "cards": [
+  {
+   "id": "22ee6d5c65",
+   "headline": "Chinese-speaking hackers spy on Russia, Belarus organizations",
+   "summary": "Chinese-speaking hackers attributed to CoughingDown group have targeted dozens of organizations in Russia and Belarus since 2022 in a cyber-espionage campaign. Attackers deployed three malware tools—EagerBee, ShadowRelay, and PhantomNet—against government agencies, scientific institutions, and corporations. EagerBee, a sophisticated backdoor with 50+ commands, has been active since April 2022. Kaspersky researchers discovered the campaign in November 2025 and noted the malware continues evolving and spreading.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/china-hackers-russia-belarus",
+   "published": "2026-12-04T13:15:00Z",
+   "added": "2026-12-04T14:00:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1105",
+     "name": "Ingress Tool Transfer"
+    }
+   ]
+  },
   {
    "id": "a2bf04cb13",
    "headline": "OpenEMR healthcare flaws exploited for credential theft",
