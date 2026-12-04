@@ -592,6 +592,13 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-137843": {
+"cvss": 8.1,
+"date": "2026-12-04",
+"desc": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account…",
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-139281": {
 "cvss": 9.1,
 "date": "2026-12-03",
@@ -831,6 +838,40 @@
 },
 "kev": true,
 "name": "Vanderbilt University Research Electronic Data Capture (REDCap) Code Injection Vulnerability",
+"sev": "critical"
+},
+"CVE-2026-93627": {
+"cvss": 7.5,
+"date": "2026-12-04",
+"desc": "An organizer authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to cancel or modify an existing meeting in a recipient's calendar. Zimbra accepts iCalendar CANCEL and REQUEST components without verifying that the email sender is authorized to act as the supplied organizer. An attacker who knows the meeting UID and organizer address can supply a non-outdated sequence number to move the recipient's meeting to Trash or replace its details. Processing occurs automatically during email delivery without recipient…",
+"epss": 0.00319,
+"epss0": 0.00319,
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-93628": {
+"cvss": 5.3,
+"date": "2026-12-04",
+"desc": "An attendee authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to forge another attendee's response to an existing meeting. Zimbra passes a null sender identity when processing iCalendar REPLY components, causing the attendee authorization filter to be skipped. An attacker who knows the meeting UID, organizer address and attendee address can send a non-outdated reply that changes the attendee's participation status in the organizer's calendar. The change occurs automatically during delivery without organizer or…",
+"epss": 0.00319,
+"epss0": 0.00319,
+"kev": false,
+"sev": "medium"
+},
+"CVE-2026-93629": {
+"cvss": 7.5,
+"date": "2026-12-04",
+"desc": "An organizer authentication vulnerability in Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to insert calendar invitations attributed to another user. The email delivery path permits external invitations but does not verify that the message sender is authorized to use the iCalendar ORGANIZER identity. When automatic invitation insertion is enabled, a crafted REQUEST component creates an event containing attacker-selected meeting details and reminders under a forged organizer without recipient interaction. No corresponding event is created in the claimed organizer's…",
+"epss": 0.00344,
+"epss0": 0.00344,
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-93648": {
+"cvss": 9.3,
+"date": "2026-12-04",
+"desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…",
+"kev": false,
 "sev": "critical"
 },
 "CVE-2026-97229": {
@@ -4515,6 +4556,19 @@
 "headline": "British government Department for Work and Pensions hit by AI-enabled cyberattack",
 "sev": "critical",
 "summary": "The UK Department for Work and Pensions suffered a cyberattack last week that Prime Minister Andy Burnham told Parliament was enabled by artificial intelligence. No details were provided about the scope, affected data, or response measures. The attack highlights how state-backed threat actors are leveraging AI capabilities in campaigns against government infrastructure. Organizations should review access controls and monitor for indicators of compromise."
+},
+"d90d73473f": {
+"cves": [
+"CVE-2026-137843",
+"CVE-2026-93648",
+"CVE-2026-93627",
+"CVE-2026-93628",
+"CVE-2026-93629"
+],
+"date": "2026-12-04",
+"headline": "Zimbra flaw persists mailbox access after password reset",
+"sev": "high",
+"summary": "Zimbra Collaboration Suite contains nine unpatched flaws, five without fixes. Attackers exploiting stored XSS vulnerabilities can grant themselves persistent mailbox access via loginAs rights, surviving password changes and session revocation. CVSS scores range 5.3–9.3. Version 10.1.22 patches only NGINX issues. Proof-of-concept code is public. Administrators should update, audit mailbox access control lists, and review for unexpected delegation grants."
 },
 "d9a0f8bfa3": {
 "cves": [],

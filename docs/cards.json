@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-04T07:30:42Z",
+ "updated": "2026-12-04T08:01:15Z",
  "cards": [
+  {
+   "id": "d90d73473f",
+   "headline": "Zimbra flaw persists mailbox access after password reset",
+   "summary": "Zimbra Collaboration Suite contains nine unpatched flaws, five without fixes. Attackers exploiting stored XSS vulnerabilities can grant themselves persistent mailbox access via loginAs rights, surviving password changes and session revocation. CVSS scores range 5.3–9.3. Version 10.1.22 patches only NGINX issues. Proof-of-concept code is public. Administrators should update, audit mailbox access control lists, and review for unexpected delegation grants.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-137843",
+    "CVE-2026-93648",
+    "CVE-2026-93627",
+    "CVE-2026-93628",
+    "CVE-2026-93629"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+   "published": "2026-12-04T07:26:58Z",
+   "added": "2026-12-04T08:00:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-137843": {
+     "kev": false,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account…"
+    },
+    "CVE-2026-93648": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…"
+    },
+    "CVE-2026-93627": {
+     "kev": false,
+     "epss": 0.00319,
+     "pct": 0.26893,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "An organizer authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to cancel or modify an existing meeting in a recipient's calendar. Zimbra accepts iCalendar CANCEL and REQUEST components without verifying that the email sender is authorized to act as the supplied organizer. An attacker who knows the meeting UID and organizer address can supply a non-outdated sequence number to move the recipient's meeting to Trash or replace its details. Processing occurs automatically during email delivery without recipient…",
+     "epss0": 0.00319
+    },
+    "CVE-2026-93628": {
+     "kev": false,
+     "epss": 0.00319,
+     "pct": 0.26893,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "An attendee authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to forge another attendee's response to an existing meeting. Zimbra passes a null sender identity when processing iCalendar REPLY components, causing the attendee authorization filter to be skipped. An attacker who knows the meeting UID, organizer address and attendee address can send a non-outdated reply that changes the attendee's participation status in the organizer's calendar. The change occurs automatically during delivery without organizer or…",
+     "epss0": 0.00319
+    },
+    "CVE-2026-93629": {
+     "kev": false,
+     "epss": 0.00344,
+     "pct": 0.29985,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "An organizer authentication vulnerability in Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to insert calendar invitations attributed to another user. The email delivery path permits external invitations but does not verify that the message sender is authorized to use the iCalendar ORGANIZER identity. When automatic invitation insertion is enabled, a crafted REQUEST component creates an event containing attacker-selected meeting details and reminders under a forged organizer without recipient interaction. No corresponding event is created in the claimed organizer's…",
+     "epss0": 0.00344
+    }
+   },
+   "cve_checked": "2026-12-04T08:01:14Z"
+  },
   {
    "id": "c7c62d4ce6",
    "headline": "DoorDash breached by AI-powered automated attack",
@@ -601,6 +673,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
     }
    ],
    "cve_info": {
@@ -3781,25 +3857,6 @@
    "published": "2026-11-20T10:38:22Z",
    "added": "2026-11-20T11:30:35Z",
    "also": []
-  },
-  {
-   "id": "009f6643a8",
-   "headline": "N0n group leaks data tied to JPMorgan Visa Mastercard",
-   "summary": "JPMorgan Chase, Visa, and Mastercard disclosed that data allegedly tied to their customers was leaked by the N0n extortion group. The companies attribute the incidents to compromised third-party providers rather than direct breaches of their own systems. Organizations should review third-party security practices and monitor for unauthorized access.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/jpmorgan-visa-mastercard-cite-third-party-incidents-amid-data-leak/",
-   "published": "2026-11-20T07:35:46Z",
-   "added": "2026-11-20T08:00:38Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/"
-    }
-   ]
   }
  ]
 }
