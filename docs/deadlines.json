@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:30:36Z",
+ "updated": "2026-12-04T00:00:42Z",
  "items": [
   {
    "cve": "CVE-2026-87887",
@@ -481,17 +481,6 @@
    "name": "Apple Multiple Products Improper Authentication Vulnerability",
    "added": "2026-11-04",
    "due": "2026-11-18",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
-   "card": null
-  },
-  {
-   "cve": "CVE-2026-119977",
-   "vendor": "WordPress",
-   "product": "WordPress Core",
-   "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "added": "2026-11-03",
-   "due": "2026-11-06",
    "ransomware": false,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": null
