@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:55:32Z",
+ "updated": "2026-12-04T19:01:15Z",
  "cards": [
   {
    "id": "7609e1ac96",
@@ -430,6 +430,75 @@
      "name": "Exploit Public-Facing Application"
     }
    ]
+  },
+  {
+   "id": "d82c2a3f31",
+   "headline": "Ping Identity PingIDM privilege escalation flaws",
+   "summary": "Ping Identity PingIDM contains two critical vulnerabilities: improper permissions preservation allowing privilege escalation via managed object copying (CVE-2026-80326), and incorrect permission assignment enabling arbitrary script execution by authenticated users (CVE-2026-80325). Both bypass security controls. CISA added these to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Apply vendor mitigations immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-80326",
+    "CVE-2026-80325"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "published": "2026-12-04T00:00:00Z",
+   "added": "2026-12-04T19:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1548",
+     "name": "Abuse Elevation Control Mechanism"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-80326": {
+     "kev": true,
+     "epss": 0.00605,
+     "pct": 0.5041,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+    },
+    "CVE-2026-80325": {
+     "kev": true,
+     "epss": 0.00697,
+     "pct": 0.54434,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update."
+    }
+   },
+   "cve_checked": "2026-12-04T19:01:02Z"
+  },
+  {
+   "id": "61106af58b",
+   "headline": "Microsoft Azure API Management unauthenticated admin access",
+   "summary": "Microsoft Azure API Management (APIM) Classic instances contain an incorrect authorization vulnerability (CVE-2026-139934) allowing unauthenticated attackers to send crafted requests and perform unauthorized administrative operations including secrets management. CISA added this to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Immediate mitigation required.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-139934"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+   "published": "2026-12-04T00:00:00Z",
+   "added": "2026-12-04T19:00:47Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-139934": {
+     "kev": true,
+     "epss": 0.01499,
+     "pct": 0.75151,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+    }
+   },
+   "cve_checked": "2026-12-04T19:01:13Z"
   },
   {
    "id": "ef77bd9e02",

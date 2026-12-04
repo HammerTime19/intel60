@@ -653,6 +653,16 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-139934": {
+"cvss": 9.8,
+"date": "2026-12-04",
+"desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+"due": "2026-12-07",
+"epss": 0.01499,
+"kev": true,
+"name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
+"sev": "critical"
+},
 "CVE-2026-19868": {
 "cvss": 7.5,
 "date": "2026-11-06",
@@ -838,6 +848,26 @@
 "epss0": 0.00417,
 "kev": true,
 "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
+"sev": "critical"
+},
+"CVE-2026-80325": {
+"cvss": 9.3,
+"date": "2026-12-04",
+"desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+"due": "2026-12-07",
+"epss": 0.00697,
+"kev": true,
+"name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
+"sev": "critical"
+},
+"CVE-2026-80326": {
+"cvss": 9.3,
+"date": "2026-12-04",
+"desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+"due": "2026-12-07",
+"epss": 0.00605,
+"kev": true,
+"name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-81648": {
@@ -2621,6 +2651,15 @@
 "headline": "Citrix and Ivanti patch critical and high-severity flaws",
 "sev": "high",
 "summary": "Citrix and Ivanti have released patches addressing critical and high-severity vulnerabilities. The flaws could allow attackers to tamper with certificate entries, achieve remote code execution, and compromise affected hosts. Details on specific CVEs and affected products are limited in available reporting. Organizations using Citrix and Ivanti solutions should apply patches promptly to mitigate exploitation risks."
+},
+"61106af58b": {
+"cves": [
+"CVE-2026-139934"
+],
+"date": "2026-12-04",
+"headline": "Microsoft Azure API Management unauthenticated admin access",
+"sev": "critical",
+"summary": "Microsoft Azure API Management (APIM) Classic instances contain an incorrect authorization vulnerability (CVE-2026-139934) allowing unauthenticated attackers to send crafted requests and perform unauthorized administrative operations including secrets management. CISA added this to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Immediate mitigation required."
 },
 "61f253ac43": {
 "cves": [],
@@ -4708,6 +4747,16 @@
 "headline": "British government Department for Work and Pensions hit by AI-enabled cyberattack",
 "sev": "critical",
 "summary": "The UK Department for Work and Pensions suffered a cyberattack last week that Prime Minister Andy Burnham told Parliament was enabled by artificial intelligence. No details were provided about the scope, affected data, or response measures. The attack highlights how state-backed threat actors are leveraging AI capabilities in campaigns against government infrastructure. Organizations should review access controls and monitor for indicators of compromise."
+},
+"d82c2a3f31": {
+"cves": [
+"CVE-2026-80326",
+"CVE-2026-80325"
+],
+"date": "2026-12-04",
+"headline": "Ping Identity PingIDM privilege escalation flaws",
+"sev": "critical",
+"summary": "Ping Identity PingIDM contains two critical vulnerabilities: improper permissions preservation allowing privilege escalation via managed object copying (CVE-2026-80326), and incorrect permission assignment enabling arbitrary script execution by authenticated users (CVE-2026-80325). Both bypass security controls. CISA added these to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Apply vendor mitigations immediately."
 },
 "d90d73473f": {
 "cves": [
