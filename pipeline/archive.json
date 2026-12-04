@@ -411,6 +411,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext.",
 "epss": 0.00535,
+"epss0": 0.00535,
 "kev": false,
 "sev": "high"
 },
@@ -419,6 +420,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.",
 "epss": 0.03597,
+"epss0": 0.03597,
 "kev": false,
 "sev": "critical"
 },
@@ -427,6 +429,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes.",
 "epss": 0.00473,
+"epss0": 0.00473,
 "kev": false,
 "sev": "critical"
 },
@@ -435,6 +438,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution.",
 "epss": 0.0055,
+"epss0": 0.0055,
 "kev": false,
 "sev": "critical"
 },
@@ -479,6 +483,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice.",
 "epss": 0.00379,
+"epss0": 0.00379,
 "kev": false,
 "sev": "medium"
 },
@@ -682,6 +687,7 @@
 "date": "2026-12-04",
 "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue.",
 "epss": 0.02124,
+"epss0": 0.02124,
 "kev": false,
 "sev": "medium"
 },
@@ -739,6 +745,7 @@
 "date": "2026-12-04",
 "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
 "epss": 0.00474,
+"epss0": 0.00474,
 "kev": false,
 "sev": "critical"
 },
@@ -747,6 +754,7 @@
 "date": "2026-12-04",
 "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
 "epss": 0.00317,
+"epss0": 0.00317,
 "kev": false,
 "sev": "critical"
 },
@@ -1460,6 +1468,13 @@
 "headline": "Port of Rotterdam Authority confirms employee data breach",
 "sev": "high",
 "summary": "Europe's largest seaport Port of Rotterdam Authority suffered a cyberattack exposing employees' personal data including names, job titles, phone numbers, and email addresses. Operations were not impacted and no customer data was accessed. The authority secured systems immediately and is investigating with external specialists. No details on attackers or timing disclosed."
+},
+"1d8e19e466": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "Roblox-themed malware spreads via 820 YouTube videos",
+"sev": "high",
+"summary": "Attackers distributed eight malicious Chrome extensions through 253 YouTube channels using 820 videos accumulating over 3 million views, targeting Roblox players. Extensions steal session cookies, emails, messaging data, social media accounts, AI service credentials, passwords, payment cards and crypto wallet phrases. Some variants download additional infostealers and use ClickFix tactics to execute malware launchers."
 },
 "1df53018af": {
 "cves": [],
@@ -3653,6 +3668,13 @@
 "sev": "high",
 "summary": "Russian state-backed hackers are leveraging stolen cloud account information to impersonate trusted contacts and conduct espionage attacks against victims' professional networks, according to Google research. The threat actors use compromised credentials to gain initial access, then exploit trust relationships to target broader organizational networks. Organizations should enforce multi-factor authentication, monitor for suspicious cloud account activity, and educate users about unusual contact requests."
 },
+"9632142edc": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "Chrome to untrust P-256 certificates amid post-quantum concerns",
+"sev": "high",
+"summary": "Google will display full-page security warnings on websites using P-256 elliptic-curve certificates starting March 15, 2026, following NSA guidance on accelerating post-quantum cryptography adoption. Bruce Schneier reports unconfirmed speculation that P-256 may be cryptographically broken, though officials stress no immediate threat exists. Website operators must replace affected certificates before the deadline; users should keep software updated."
+},
 "96515b09df": {
 "cves": [],
 "date": "2026-11-02",
@@ -5335,6 +5357,13 @@
 "headline": "CISA adds Microsoft Outlook spoofing flaw to KEV",
 "sev": "high",
 "summary": "CISA added CVE-2026-124194, a missing user interaction vulnerability in Microsoft Office Outlook, to the KEV catalog. The flaw allows unauthorized attackers to perform spoofing attacks over a network. Federal agencies must patch by November 24, 2026 per BOD 26-04 guidance."
+},
+"fe63541689": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "Polish National Institute of Public Health suffers cyber incident",
+"sev": "high",
+"summary": "Poland's National Institute of Public Health detected a cybersecurity incident on November 30 and restricted IT system access, disconnecting from external partners as precaution. No data breach confirmed and core patient services remain operational. Polish authorities are investigating and have filed a criminal complaint. No attribution made and incident details remain undisclosed."
 },
 "fe698d9f7d": {
 "cves": [],

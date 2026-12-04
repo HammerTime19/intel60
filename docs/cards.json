@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-04T14:00:39Z",
+ "updated": "2026-12-04T14:30:43Z",
  "cards": [
+  {
+   "id": "1d8e19e466",
+   "headline": "Roblox-themed malware spreads via 820 YouTube videos",
+   "summary": "Attackers distributed eight malicious Chrome extensions through 253 YouTube channels using 820 videos accumulating over 3 million views, targeting Roblox players. Extensions steal session cookies, emails, messaging data, social media accounts, AI service credentials, passwords, payment cards and crypto wallet phrases. Some variants download additional infostealers and use ClickFix tactics to execute malware launchers.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+   "published": "2026-12-04T14:15:23Z",
+   "added": "2026-12-04T14:30:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ]
+  },
+  {
+   "id": "fe63541689",
+   "headline": "Polish National Institute of Public Health suffers cyber incident",
+   "summary": "Poland's National Institute of Public Health detected a cybersecurity incident on November 30 and restricted IT system access, disconnecting from external partners as precaution. No data breach confirmed and core patient services remain operational. Polish authorities are investigating and have filed a criminal complaint. No attribution made and incident details remain undisclosed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "published": "2026-12-04T14:13:00Z",
+   "added": "2026-12-04T14:30:42Z",
+   "also": []
+  },
+  {
+   "id": "9632142edc",
+   "headline": "Chrome to untrust P-256 certificates amid post-quantum concerns",
+   "summary": "Google will display full-page security warnings on websites using P-256 elliptic-curve certificates starting March 15, 2026, following NSA guidance on accelerating post-quantum cryptography adoption. Bruce Schneier reports unconfirmed speculation that P-256 may be cryptographically broken, though officials stress no immediate threat exists. Website operators must replace affected certificates before the deadline; users should keep software updated.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cryptography-google-chrome-security",
+   "published": "2026-12-04T14:00:00Z",
+   "added": "2026-12-04T14:30:42Z",
+   "also": []
+  },
   {
    "id": "22ee6d5c65",
    "headline": "Chinese-speaking hackers spy on Russia, Belarus organizations",
@@ -62,7 +114,8 @@
      "pct": 0.42521,
      "cvss": 9.9,
      "sev": "critical",
-     "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes."
+     "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes.",
+     "epss0": 0.00473
     },
     "CVE-2026-124450": {
      "kev": false,
@@ -70,7 +123,8 @@
      "pct": 0.8979,
      "cvss": 9.9,
      "sev": "critical",
-     "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution."
+     "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.",
+     "epss0": 0.03597
     },
     "CVE-2026-124490": {
      "kev": false,
@@ -78,7 +132,8 @@
      "pct": 0.47514,
      "cvss": 9.1,
      "sev": "critical",
-     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution."
+     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution.",
+     "epss0": 0.0055
     },
     "CVE-2026-124446": {
      "kev": false,
@@ -86,7 +141,8 @@
      "pct": 0.46676,
      "cvss": 8.8,
      "sev": "high",
-     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext."
+     "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext.",
+     "epss0": 0.00535
     },
     "CVE-2026-24849": {
      "kev": false,
@@ -94,7 +150,8 @@
      "pct": 0.82503,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue."
+     "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue.",
+     "epss0": 0.02124
     },
     "CVE-2026-126443": {
      "kev": false,
@@ -102,7 +159,8 @@
      "pct": 0.3408,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice."
+     "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice.",
+     "epss0": 0.00379
     }
    },
    "cve_checked": "2026-12-04T13:31:37Z"
@@ -198,7 +256,8 @@
      "pct": 0.42614,
      "cvss": 9.0,
      "sev": "critical",
-     "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
+     "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+     "epss0": 0.00474
     },
     "CVE-2026-58073": {
      "kev": false,
@@ -206,7 +265,8 @@
      "pct": 0.26577,
      "cvss": 9.5,
      "sev": "critical",
-     "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials."
+     "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+     "epss0": 0.00317
     }
    },
    "cve_checked": "2026-12-04T11:00:58Z"
