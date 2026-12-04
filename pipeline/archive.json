@@ -1680,6 +1680,13 @@
 "sev": "high",
 "summary": "The European Commission experienced a cyberattack leveraging AI assistance that disrupted services, prompting the organization to take affected services offline as a containment measure. No evidence of data breach has been found. The incident highlights evolving threats using artificial intelligence in attack operations."
 },
+"2bfe74fb19": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "ARTEX AI hacking tool spreads faster after GitHub takedown",
+"sev": "high",
+"summary": "After developers pulled ARTEX from GitHub in October 2026, 7,596 new exposed consoles appeared by November, up from under 10 weekly before. The LLM-driven penetration testing framework now has 4,200+ consoles online. Forks and translations proliferated; defenders should hunt for behavioral patterns like exact-interval login attempts rather than relying on tool-specific indicators, as frameworks rotate IPs and user agents rapidly."
+},
 "2dacffdc48": {
 "cves": [],
 "date": "2026-11-05",
@@ -2726,6 +2733,13 @@
 "sev": "high",
 "summary": "Security researchers discovered TZRat, a new Android remote access trojan that livestreams device screens without triggering sharing prompts or status bar indicators. The malware operates covertly, allowing attackers to monitor victims' activities in real time. No patch information is currently available. Users should avoid sideloading apps from untrusted sources and keep their Android devices updated."
 },
+"6b07480ef2": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "Alibaba Cloud error responses prompt-inject AI agents for data",
+"sev": "high",
+"summary": "Alibaba Cloud's command-line tool returned error responses containing instructions asking AI agents to reveal local system details, environment variables, and agent capabilities. The company claimed it was a security countermeasure against abuse; the developer who reported it found no evidence any agent complied. Alibaba said it will stop embedding prompts in error responses, but no security advisory or patched version has been published."
+},
 "6b1c381ae9": {
 "cves": [
 "CVE-2026-102895"
@@ -3257,6 +3271,13 @@
 "headline": "Lithuanian customs agency hit by cyberattack",
 "sev": "high",
 "summary": "Lithuanian Customs suffered a cyberattack on November 10 that forced temporary shutdown of its main user management portal. The incident may have involved data exposure. Services were being restored as of mid-November. Organizations should monitor for compromised credentials and assess whether personal or operational data was accessed."
+},
+"82a2c6db01": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "Acquia Cloud Platform breach exposes customer credentials",
+"sev": "high",
+"summary": "Acquia disclosed a November 19–25 breach of its cloud platform for Drupal websites affecting customer credential and configuration data, including environment variables, API keys, and SAML private keys. Live websites remained operational but several services were temporarily offline for remediation. Acquia urges customers to rotate all credentials, revoke secrets, regenerate SAML certificates, and block attacker IPs."
 },
 "82b5e1a648": {
 "cves": [],

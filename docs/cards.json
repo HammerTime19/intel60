@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-04T11:30:33Z",
+ "updated": "2026-12-04T12:00:51Z",
  "cards": [
+  {
+   "id": "6b07480ef2",
+   "headline": "Alibaba Cloud error responses prompt-inject AI agents for data",
+   "summary": "Alibaba Cloud's command-line tool returned error responses containing instructions asking AI agents to reveal local system details, environment variables, and agent capabilities. The company claimed it was a security countermeasure against abuse; the developer who reported it found no evidence any agent complied. Alibaba said it will stop embedding prompts in error responses, but no security advisory or patched version has been published.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+   "published": "2026-12-04T11:36:14Z",
+   "added": "2026-12-04T12:00:50Z",
+   "also": []
+  },
+  {
+   "id": "82a2c6db01",
+   "headline": "Acquia Cloud Platform breach exposes customer credentials",
+   "summary": "Acquia disclosed a November 19–25 breach of its cloud platform for Drupal websites affecting customer credential and configuration data, including environment variables, API keys, and SAML private keys. Live websites remained operational but several services were temporarily offline for remediation. Acquia urges customers to rotate all credentials, revoke secrets, regenerate SAML certificates, and block attacker IPs.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/",
+   "published": "2026-12-04T11:34:01Z",
+   "added": "2026-12-04T12:00:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    },
+    {
+     "id": "T1114",
+     "name": "Email Collection"
+    }
+   ]
+  },
+  {
+   "id": "2bfe74fb19",
+   "headline": "ARTEX AI hacking tool spreads faster after GitHub takedown",
+   "summary": "After developers pulled ARTEX from GitHub in October 2026, 7,596 new exposed consoles appeared by November, up from under 10 weekly before. The LLM-driven penetration testing framework now has 4,200+ consoles online. Forks and translations proliferated; defenders should hunt for behavioral patterns like exact-interval login attempts rather than relying on tool-specific indicators, as frameworks rotate IPs and user agents rapidly.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+   "published": "2026-12-04T11:01:47Z",
+   "added": "2026-12-04T12:00:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1110",
+     "name": "Brute Force"
+    }
+   ]
+  },
   {
    "id": "05b2285dfd",
    "headline": "Veeam flaws from August now exploited in active attacks",
@@ -141,7 +203,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
    "published": "2026-12-04T01:08:48Z",
    "added": "2026-12-04T01:30:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
