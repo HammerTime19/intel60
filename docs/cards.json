@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:30:39Z",
+ "updated": "2026-12-04T02:00:42Z",
  "cards": [
   {
    "id": "c7c62d4ce6",
@@ -165,7 +165,8 @@
      "pct": 0.99952,
      "cvss": 10.0,
      "sev": "critical",
-     "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints."
+     "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
+     "epss0": 0.99731
     },
     "CVE-2026-25137": {
      "kev": false,
@@ -173,7 +174,8 @@
      "pct": 0.95831,
      "cvss": 9.1,
      "sev": "critical",
-     "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…"
+     "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
+     "epss0": 0.10328
     },
     "CVE-2026-63030": {
      "kev": true,
@@ -181,7 +183,8 @@
      "pct": 0.99875,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution."
+     "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
+     "epss0": 0.96261
     },
     "CVE-2026-60137": {
      "kev": true,
@@ -189,7 +192,8 @@
      "pct": 0.9978,
      "cvss": 5.9,
      "sev": "medium",
-     "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter."
+     "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
+     "epss0": 0.89128
     }
    },
    "cve_checked": "2026-12-03T22:01:05Z"

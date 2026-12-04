@@ -61,6 +61,7 @@
 "date": "2026-12-03",
 "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
 "epss": 0.99731,
+"epss0": 0.99731,
 "kev": true,
 "sev": "critical"
 },
@@ -634,6 +635,7 @@
 "date": "2026-12-03",
 "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
 "epss": 0.10328,
+"epss0": 0.10328,
 "kev": false,
 "sev": "critical"
 },
@@ -704,6 +706,7 @@
 "date": "2026-12-03",
 "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
 "epss": 0.89128,
+"epss0": 0.89128,
 "kev": true,
 "sev": "medium"
 },
@@ -727,6 +730,7 @@
 "date": "2026-12-03",
 "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
 "epss": 0.96261,
+"epss0": 0.96261,
 "kev": true,
 "sev": "critical"
 },
