@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:01:15Z",
+ "updated": "2026-12-04T19:30:38Z",
  "cards": [
   {
    "id": "7609e1ac96",
@@ -141,7 +141,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
    "published": "2026-12-04T13:05:24Z",
    "added": "2026-12-04T13:30:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -455,7 +460,7 @@
    ],
    "cve_info": {
     "CVE-2026-80326": {
-     "kev": true,
+     "kev": false,
      "epss": 0.00605,
      "pct": 0.5041,
      "cvss": 9.3,
@@ -463,7 +468,7 @@
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
     },
     "CVE-2026-80325": {
-     "kev": true,
+     "kev": false,
      "epss": 0.00697,
      "pct": 0.54434,
      "cvss": 9.3,
@@ -490,7 +495,7 @@
    "also": [],
    "cve_info": {
     "CVE-2026-139934": {
-     "kev": true,
+     "kev": false,
      "epss": 0.01499,
      "pct": 0.75151,
      "cvss": 9.8,
@@ -1073,6 +1078,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
     }
    ],
    "attack": [
