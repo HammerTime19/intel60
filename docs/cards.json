@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:00:47Z",
+ "updated": "2026-12-04T17:30:43Z",
  "cards": [
   {
    "id": "7609e1ac96",
@@ -4091,37 +4091,6 @@
    "published": "2026-11-20T18:51:43Z",
    "added": "2026-11-20T19:00:42Z",
    "also": []
-  },
-  {
-   "id": "cd038ca0a2",
-   "headline": "China-linked hackers use AI tool Cairn to find zero-day",
-   "summary": "Chinese threat actors exploited the open-source AI penetration-testing framework Cairn to attack two universities and discover an apparent zero-day vulnerability in a medical imaging application. The incident demonstrates adversarial use of autonomous AI tools for vulnerability discovery. Defenders should monitor for Cairn misuse and secure medical imaging applications against AI-assisted reconnaissance.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/amazon-research-cairn-ai-university-attacks-possible-zero-day",
-   "published": "2026-11-20T17:30:00Z",
-   "added": "2026-11-20T18:00:54Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-autonomous-ai-tool-cairn-to-find-zero-day-take-over-server/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/amazon-china-linked-hackers-ai-agents-exploited-medical-software-zero-day/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"
-    }
-   ]
   }
  ]
 }
