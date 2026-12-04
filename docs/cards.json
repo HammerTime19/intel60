@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:00:51Z",
+ "updated": "2026-12-04T12:30:35Z",
  "cards": [
   {
    "id": "6b07480ef2",
@@ -508,7 +508,12 @@
    "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
    "published": "2026-12-03T16:04:12Z",
    "added": "2026-12-03T16:30:45Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1583",
@@ -3945,34 +3950,6 @@
     }
    },
    "cve_checked": "2026-11-20T22:36:44Z"
-  },
-  {
-   "id": "f80afcc478",
-   "headline": "Linux KVM flaw leaks host memory on AMD hosts",
-   "summary": "A flaw in KVM (CVE-2026-99312) allows guest virtual machines to read up to 127 GB of host memory on AMD processors with nested virtualization enabled. This affects shared cloud servers where memory could contain other customers' VMs. The vulnerability is specific to AMD hosts. Fixed kernels have been released; users should update their Linux kernel versions immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-99312"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/new-linux-kvm-flaw-cve-2026-99312-lets.html",
-   "published": "2026-11-20T12:20:00Z",
-   "added": "2026-11-20T13:00:49Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-99312": {
-     "kev": false,
-     "epss": 0.00315,
-     "pct": 0.26325,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: KVM: x86: Unconditionally reset MMU context when emulating INIT Force an MMU reset when emulating an INIT even if paging was already disabled, as the MMU page role includes guest_mode (L2), i.e. an INIT while L2 is running with CR0.PG=0 will result in KVM running L1 with a stale MMU context. Alternatively, the reset could be scoped strictly to paging being enabled or L2 being active, but SMM is also encoded in the page role. Even though it _should_ be impossible for the vCPU to be INIT'd while SMM is active, there's zero…",
-     "epss0": 0.00187
-    }
-   },
-   "cve_checked": "2026-11-20T13:00:50Z"
   }
  ]
 }
