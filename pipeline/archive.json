@@ -4278,6 +4278,13 @@
 "sev": "critical",
 "summary": "Rejetto HTTP File Server (HFS) contains a cryptographically weak random number generator flaw that allows unauthenticated remote attackers to forge administrator session cookies and execute arbitrary code. CISA added CVE-2026-61500 to its known exploited vulnerabilities catalog with a federal patching deadline of December 3, 2026. Organizations should prioritize patching or discontinuing use per BOD 26-04 guidance."
 },
+"c7c62d4ce6": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "DoorDash breached by AI-powered automated attack",
+"sev": "high",
+"summary": "DoorDash disclosed a data breach affecting users and delivery drivers (Dashers) after threat actors used automated AI tools to exploit a vulnerability between October 22 and November 25, 2026. Exposed data includes names, email addresses, phone numbers, delivery addresses, and for Dashers, delivery history and referral bonus amounts. Passwords, payment cards, and driver's license information were not compromised. Users should watch for phishing attacks."
+},
 "c91957f115": {
 "cves": [
 "CVE-2026-97631"

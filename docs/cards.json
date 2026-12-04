@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-04T01:00:53Z",
+ "updated": "2026-12-04T01:30:39Z",
  "cards": [
+  {
+   "id": "c7c62d4ce6",
+   "headline": "DoorDash breached by AI-powered automated attack",
+   "summary": "DoorDash disclosed a data breach affecting users and delivery drivers (Dashers) after threat actors used automated AI tools to exploit a vulnerability between October 22 and November 25, 2026. Exposed data includes names, email addresses, phone numbers, delivery addresses, and for Dashers, delivery history and referral bonus amounts. Passwords, payment cards, and driver's license information were not compromised. Users should watch for phishing attacks.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "published": "2026-12-04T01:08:48Z",
+   "added": "2026-12-04T01:30:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "ef77bd9e02",
    "headline": "Tens of thousands consumer devices found on critical networks",
