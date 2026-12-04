@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:00:37Z",
+ "updated": "2026-12-04T07:30:42Z",
  "cards": [
   {
    "id": "c7c62d4ce6",
@@ -470,6 +470,10 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     }
    ]
   },
@@ -3796,20 +3800,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/vendor-data-breach-exposes-chase-visa-mastercard-customer-info/"
     }
    ]
-  },
-  {
-   "id": "ba74506a96",
-   "headline": "ROMULUS ClickFix delivers CNCMachineRMS RAT malware",
-   "summary": "Threat actors are using ROMULUS, a ClickFix malware delivery platform, to distribute CNCMachineRMS, a previously undocumented remote access trojan with capabilities to spy on users and control compromised PCs. The platform also distributes Legion Loader using signed binary sideloading techniques. Organizations should monitor for suspicious ClickFix-related activity and implement email security controls to prevent malware delivery.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/romulus-clickfix-attacks-deliver-rat.html",
-   "published": "2026-11-20T07:11:39Z",
-   "added": "2026-11-20T08:00:38Z",
-   "also": []
   }
  ]
 }
