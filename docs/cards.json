@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-04T16:30:45Z",
+ "updated": "2026-12-04T17:00:47Z",
  "cards": [
+  {
+   "id": "7609e1ac96",
+   "headline": "EAGERBEE backdoor with HiveMind plugin targets Russia Belarus",
+   "summary": "Researchers discovered a new HiveMind plugin for EAGERBEE backdoor deployed against Russian and Belarusian organizations since at least July 2024. The plugin supports 52 commands enabling reconnaissance, lateral movement, file operations, and exfiltration. Linked to China-associated threat actors including Obstinate Mogwai and Cluster Alpha, the malware evolves continuously. Organizations should monitor for EAGERBEE and ShadowRelay indicators and strengthen network defenses against reconnaissance and lateral movement.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+   "published": "2026-12-04T16:16:11Z",
+   "added": "2026-12-04T17:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1082",
+     "name": "System Information Discovery"
+    },
+    {
+     "id": "T1570",
+     "name": "Lateral Tool Transfer"
+    }
+   ]
+  },
   {
    "id": "a16a22d077",
    "headline": "Texas environmental agency TCEQ hit by cyberattack causing outages",
@@ -387,6 +413,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
     }
    ],
    "attack": [
@@ -4092,20 +4122,6 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/ai-agents-flaw-discovery-root-access-11-minutes"
     }
    ]
-  },
-  {
-   "id": "9dbbebdeb6",
-   "headline": "Bazuka Android malware uses fake overlays for theft",
-   "summary": "Bazuka is a previously unknown Android malware framework discovered by ThreatFabric in October 2026. The malware uses fake screen overlays to hide credential theft and device control capabilities, and integrates large language models for scaled victim management. Mobile device users should enable two-factor authentication, avoid untrusted app sources, and keep devices patched.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/bazuka-android-malware-uses-fake-screen.html",
-   "published": "2026-11-20T16:58:16Z",
-   "added": "2026-11-20T17:30:32Z",
-   "also": []
   }
  ]
 }

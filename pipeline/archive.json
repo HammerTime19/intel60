@@ -3009,6 +3009,13 @@
 "sev": "high",
 "summary": "Researchers identified 13 malicious packages on NuGet, Microsoft's package manager, deployed as part of a fake recruitment campaign. The poisoned packages deliver malware to developers' machines, giving attackers system access. .NET developers should audit installed packages, especially those from unknown sources or unusual names, and verify package integrity before deployment."
 },
+"7609e1ac96": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "EAGERBEE backdoor with HiveMind plugin targets Russia Belarus",
+"sev": "high",
+"summary": "Researchers discovered a new HiveMind plugin for EAGERBEE backdoor deployed against Russian and Belarusian organizations since at least July 2024. The plugin supports 52 commands enabling reconnaissance, lateral movement, file operations, and exfiltration. Linked to China-associated threat actors including Obstinate Mogwai and Cluster Alpha, the malware evolves continuously. Organizations should monitor for EAGERBEE and ShadowRelay indicators and strengthen network defenses against reconnaissance and lateral movement."
+},
 "761885e6c0": {
 "cves": [
 "CVE-2026-129975"
