@@ -2464,6 +2464,13 @@
 "sev": "critical",
 "summary": "GMO Group warned customers to shut down computers and disconnect systems after a threat actor breached Onamae Desktop Cloud and threatened a ransomware attack. The company serves millions of customers in Japan and internationally through web hosting and cloud services. Customers are advised to disconnect from networks and power down systems as a precaution against imminent encryption threats."
 },
+"524e2ebfc0": {
+"cves": [],
+"date": "2026-12-04",
+"headline": "G.SKILL website compromised distributes malware backdoor",
+"sev": "high",
+"summary": "G.SKILL's official website was hacked to serve malware through modified software download links. The malware, disguised as Trident Z Lighting Control, abuses a legitimate Twake Desktop executable to run a JavaScript backdoor. The malware establishes persistence, communicates with a command server at privatel1layer.com, and allows remote code execution. Users should avoid G.SKILL downloads, treat affected machines as compromised, and perform clean Windows reinstallation if infected."
+},
 "5263a8e99f": {
 "cves": [],
 "date": "2026-11-05",

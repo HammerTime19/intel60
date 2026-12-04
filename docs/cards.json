@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-04T21:30:51Z",
+ "updated": "2026-12-04T22:00:46Z",
  "cards": [
+  {
+   "id": "524e2ebfc0",
+   "headline": "G.SKILL website compromised distributes malware backdoor",
+   "summary": "G.SKILL's official website was hacked to serve malware through modified software download links. The malware, disguised as Trident Z Lighting Control, abuses a legitimate Twake Desktop executable to run a JavaScript backdoor. The malware establishes persistence, communicates with a command server at privatel1layer.com, and allows remote code execution. Users should avoid G.SKILL downloads, treat affected machines as compromised, and perform clean Windows reinstallation if infected.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "published": "2026-12-04T21:56:42Z",
+   "added": "2026-12-04T22:00:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ]
+  },
   {
    "id": "7609e1ac96",
    "headline": "EAGERBEE backdoor with HiveMind plugin targets Russia Belarus",
@@ -4157,20 +4181,6 @@
    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
    "published": "2026-11-21T00:36:39Z",
    "added": "2026-11-21T01:00:47Z",
-   "also": []
-  },
-  {
-   "id": "f0b8696c25",
-   "headline": "West Virginia Legislature hit with cyber incident",
-   "summary": "The West Virginia Legislature experienced a cybersecurity incident beginning Thursday that disrupted its IT systems and remained ongoing as of Friday. Officials confirmed the disruption was contained to the Legislature and did not spread to other state government entities. The nature of the incident and attack vector have not been disclosed. No information is available about recovery efforts or timeline for restoration.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/west-virginia-legislature-cyberattack",
-   "published": "2026-11-20T21:34:36Z",
-   "added": "2026-11-20T22:00:35Z",
    "also": []
   }
  ]
