@@ -446,7 +446,7 @@
 "cvss": 8.8,
 "date": "2026-12-02",
 "desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
-"epss": 0.02885,
+"epss": 0.03353,
 "epss0": 0.02885,
 "kev": false,
 "sev": "high"
@@ -500,7 +500,7 @@
 "cvss": 9.8,
 "date": "2026-12-03",
 "desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
-"epss": 0.00965,
+"epss": 0.01994,
 "epss0": 0.00965,
 "kev": false,
 "sev": "critical"
@@ -541,7 +541,7 @@
 "date": "2026-11-24",
 "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
 "due": "2026-11-27",
-"epss": 0.14544,
+"epss": 0.14952,
 "epss0": 0.08381,
 "kev": true,
 "name": "Drupal Core Remote Code Execution Vulnerability",
@@ -552,7 +552,7 @@
 "date": "2026-11-24",
 "desc": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
 "due": "2026-11-27",
-"epss": 0.01055,
+"epss": 0.01121,
 "epss0": 0.00411,
 "kev": true,
 "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
@@ -623,7 +623,7 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
-"epss": 0.0154,
+"epss": 0.01352,
 "epss0": 0.0154,
 "kev": false,
 "sev": "critical"
@@ -632,7 +632,7 @@
 "cvss": 9.8,
 "date": "2026-12-03",
 "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
-"epss": 0.01025,
+"epss": 0.01914,
 "epss0": 0.01025,
 "kev": false,
 "sev": "critical"
@@ -641,6 +641,8 @@
 "cvss": 8.1,
 "date": "2026-12-04",
 "desc": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account…",
+"epss": 0.00571,
+"epss0": 0.00571,
 "kev": false,
 "sev": "high"
 },
@@ -648,7 +650,7 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
-"epss": 0.01045,
+"epss": 0.01714,
 "epss0": 0.01045,
 "kev": false,
 "sev": "critical"
@@ -659,6 +661,7 @@
 "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
 "due": "2026-12-07",
 "epss": 0.01499,
+"epss0": 0.01499,
 "kev": true,
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
@@ -705,7 +708,7 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
-"epss": 0.10328,
+"epss": 0.1002,
 "epss0": 0.10328,
 "kev": false,
 "sev": "critical"
@@ -856,6 +859,7 @@
 "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
 "due": "2026-12-07",
 "epss": 0.00697,
+"epss0": 0.00697,
 "kev": true,
 "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
 "sev": "critical"
@@ -866,6 +870,7 @@
 "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
 "due": "2026-12-07",
 "epss": 0.00605,
+"epss0": 0.00605,
 "kev": true,
 "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
 "sev": "critical"
@@ -908,6 +913,8 @@
 "date": "2026-12-03",
 "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
 "due": "2026-12-17",
+"epss": 0.01841,
+"epss0": 0.01841,
 "kev": true,
 "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
 "sev": "high"
@@ -973,6 +980,8 @@
 "cvss": 9.3,
 "date": "2026-12-04",
 "desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…",
+"epss": 0.0059,
+"epss0": 0.0059,
 "kev": false,
 "sev": "critical"
 },
