@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:30:38Z",
+ "updated": "2026-12-04T20:00:53Z",
  "cards": [
   {
    "id": "7609e1ac96",
@@ -460,7 +460,7 @@
    ],
    "cve_info": {
     "CVE-2026-80326": {
-     "kev": false,
+     "kev": true,
      "epss": 0.00605,
      "pct": 0.5041,
      "cvss": 9.3,
@@ -468,7 +468,7 @@
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
     },
     "CVE-2026-80325": {
-     "kev": false,
+     "kev": true,
      "epss": 0.00697,
      "pct": 0.54434,
      "cvss": 9.3,
@@ -495,7 +495,7 @@
    "also": [],
    "cve_info": {
     "CVE-2026-139934": {
-     "kev": false,
+     "kev": true,
      "epss": 0.01499,
      "pct": 0.75151,
      "cvss": 9.8,
@@ -4149,20 +4149,6 @@
    "url": "https://therecord.media/west-virginia-legislature-cyberattack",
    "published": "2026-11-20T21:34:36Z",
    "added": "2026-11-20T22:00:35Z",
-   "also": []
-  },
-  {
-   "id": "edfeced150",
-   "headline": "Container Store restores systems after cyberattack",
-   "summary": "Container Store parent company Neighborhood Intelligence confirmed a cybersecurity incident affecting the retailer over the weekend. Systems and website have been restored to normal operations. No details provided on attack type, data exposure, or extent of disruption. Organizations should monitor for ransom demands or customer data leaks associated with this incident.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/container-store-restores-systems-cyberattack",
-   "published": "2026-11-20T19:32:00Z",
-   "added": "2026-11-20T20:00:37Z",
    "also": []
   }
  ]
