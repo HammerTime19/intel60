@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:00:32Z",
+ "updated": "2026-12-05T09:30:28Z",
  "cards": [
   {
    "id": "bf5b1116b5",
@@ -59,7 +59,8 @@
      "pct": 0.54434,
      "cvss": 9.9,
      "sev": "critical",
-     "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update."
+     "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+     "epss0": 0.00697
     },
     "CVE-2026-80326": {
      "kev": true,
@@ -67,7 +68,8 @@
      "pct": 0.5041,
      "cvss": 8.8,
      "sev": "high",
-     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+     "epss0": 0.00605
     },
     "CVE-2026-139934": {
      "kev": true,
@@ -75,7 +77,8 @@
      "pct": 0.75151,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+     "epss0": 0.01499
     }
    },
    "cve_checked": "2026-12-05T06:01:03Z"
