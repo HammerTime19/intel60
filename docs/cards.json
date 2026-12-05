@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:00:43Z",
+ "updated": "2026-12-05T11:30:36Z",
  "cards": [
   {
    "id": "bf5b1116b5",
@@ -398,7 +398,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
    "published": "2026-12-04T10:50:25Z",
    "added": "2026-12-04T11:00:49Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -4222,34 +4227,6 @@
    "published": "2026-11-21T11:53:07Z",
    "added": "2026-11-21T12:30:33Z",
    "also": []
-  },
-  {
-   "id": "761885e6c0",
-   "headline": "GPGME critical flaw exposes app data via malicious keys",
-   "summary": "A critical memory bug in GPGME, GnuPG's standard library used by many applications, can be triggered by malicious OpenPGP keys with unusually long user IDs. The flaw (CVE-2026-129975) affects GPGME before version 2.3.0 and could allow attackers to steal data from affected applications. GnuPG has released patched versions. Applications using GPGME should update immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-129975"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html",
-   "published": "2026-11-21T11:05:53Z",
-   "added": "2026-11-21T11:30:31Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-129975": {
-     "kev": false,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "A flaw was found in gpgme. When processing crafted input, an early return following memory reallocation can leave internal buffer pointers referencing previously freed memory, resulting in a double-free condition during cleanup. A remote attacker could exploit this vulnerability to corrupt process memory, potentially leading to arbitrary code execution or a Denial of Service (DoS) crash.",
-     "epss0": 0.04764,
-     "epss": 0.04764,
-     "pct": 0.9214
-    }
-   },
-   "cve_checked": "2026-11-23T20:30:31Z"
   }
  ]
 }
