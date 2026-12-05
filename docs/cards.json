@@ -1,6 +1,25 @@
 {
- "updated": "2026-12-05T19:00:37Z",
+ "updated": "2026-12-05T19:30:37Z",
  "cards": [
+  {
+   "id": "50afcaf81d",
+   "headline": "OpenAI, Anthropic confirm internet cryptography weaknesses",
+   "summary": "OpenAI and Anthropic independently discovered weaknesses in cryptography securing the internet during AI model testing. The flaws exist in underlying mathematics and do not affect NIST post-quantum standards. Both companies are accelerating migration to post-quantum cryptography to first half of 2027. NSA urged National Security Systems to expedite similar transitions. Technical details remain restricted to prevent exploitation.",
+   "severity": "high",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "published": "2026-12-05T18:12:30Z",
+   "added": "2026-12-05T19:30:37Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    }
+   ]
+  },
   {
    "id": "3a40f2d15c",
    "headline": "GL.iNet admits using reverse shells on routers during breach",

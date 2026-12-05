@@ -2418,6 +2418,13 @@
 "sev": "high",
 "summary": "Thousands of bomb threats targeting schools across Europe this week were sent from a compromised email account at a Taiwanese university. The hoax threats continue a pattern of attacks on airports and newsrooms using hijacked legitimate institutional email accounts. Investigations remain ongoing as attackers exploit trusted email sources to spread false threats at scale."
 },
+"50afcaf81d": {
+"cves": [],
+"date": "2026-12-05",
+"headline": "OpenAI, Anthropic confirm internet cryptography weaknesses",
+"sev": "high",
+"summary": "OpenAI and Anthropic independently discovered weaknesses in cryptography securing the internet during AI model testing. The flaws exist in underlying mathematics and do not affect NIST post-quantum standards. Both companies are accelerating migration to post-quantum cryptography to first half of 2027. NSA urged National Security Systems to expedite similar transitions. Technical details remain restricted to prevent exploitation."
+},
 "50b7d482cf": {
 "cves": [],
 "date": "2026-11-12",
