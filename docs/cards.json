@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T15:00:39Z",
+ "updated": "2026-12-05T15:30:40Z",
  "cards": [
+  {
+   "id": "3a40f2d15c",
+   "headline": "GL.iNet admits using reverse shells on routers during breach",
+   "summary": "GL.iNet confirmed it remotely accessed customer routers via reverse shells while responding to a November GoodCloud breach that exploited a permission configuration error. The unencrypted connections occurred November 20-21 with root privileges, potentially exposing devices to interception. GL.iNet has not disclosed authorization from customers, how many devices were accessed, or what commands were executed. Customers should update firmware and change exposed credentials.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "published": "2026-12-05T15:05:15Z",
+   "added": "2026-12-05T15:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1133",
+     "name": "External Remote Services"
+    },
+    {
+     "id": "T1059",
+     "name": "Command and Scripting Interpreter"
+    }
+   ]
+  },
   {
    "id": "bf5b1116b5",
    "headline": "Italian UltraMob spyware hid on Apple App Store six months",
@@ -4167,25 +4191,6 @@
    "published": "2026-11-21T18:01:58Z",
    "added": "2026-11-21T18:30:34Z",
    "also": []
-  },
-  {
-   "id": "4b6021947b",
-   "headline": "BADBOX 3.0 botnet resurges with 40 billion daily ad requests",
-   "summary": "BADBOX malware infecting generic Android TV boxes has returned to large-scale ad-fraud operations following disruptions from last year. The botnet generates fraudulent advertising impressions at massive scale, compromising affected devices and generating revenue through fake traffic. Users should update Android TV box firmware and consider factory resets on suspicious devices. Security researchers monitoring the campaign report unprecedented volumes.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/badbox-30-botnet-returns-with-record-breaking-40-billion-daily-ad-requests/",
-   "published": "2026-11-21T15:17:27Z",
-   "added": "2026-11-21T15:30:31Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/badbox-3-0-ad-fraud-operation-generating-40-billion-daily-bid-requests-disrupted/"
-    }
-   ]
   }
  ]
 }

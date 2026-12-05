@@ -1986,6 +1986,13 @@
 "sev": "high",
 "summary": "An Iran state-aligned threat actor called DarkBlinders compromised government cloud environments affecting Israel and the Kurdistan Region of Iraq between August and October 2026. The attack compromised a high-profile Israeli individual and additional government targets. Researchers from Dream Research Labs disclosed the cyber espionage campaign details. The scope and current status of remediation efforts are under investigation."
 },
+"3a40f2d15c": {
+"cves": [],
+"date": "2026-12-05",
+"headline": "GL.iNet admits using reverse shells on routers during breach",
+"sev": "high",
+"summary": "GL.iNet confirmed it remotely accessed customer routers via reverse shells while responding to a November GoodCloud breach that exploited a permission configuration error. The unencrypted connections occurred November 20-21 with root privileges, potentially exposing devices to interception. GL.iNet has not disclosed authorization from customers, how many devices were accessed, or what commands were executed. Customers should update firmware and change exposed credentials."
+},
 "3a73b8fccf": {
 "cves": [],
 "date": "2026-11-06",
