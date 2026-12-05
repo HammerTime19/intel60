@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-05T05:30:40Z",
+ "updated": "2026-12-05T06:01:03Z",
  "cards": [
+  {
+   "id": "a1ce6eda0f",
+   "headline": "CISA warns PingIDM and Azure API Management critical flaws",
+   "summary": "CISA added three critical vulnerabilities to its Known Exploited Vulnerabilities catalog with active exploitation confirmed. PingIDM flaws CVE-2026-80325 and CVE-2026-80326 allow privilege escalation; Azure API Management CVE-2026-139934 permits unauthenticated admin access. Norway reported energy companies targeted. Federal agencies must patch by December 7, 2026. Rotate credentials and investigate suspicious activity.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-80325",
+    "CVE-2026-80326",
+    "CVE-2026-139934"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+   "published": "2026-12-05T05:51:09Z",
+   "added": "2026-12-05T06:00:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-80325": {
+     "kev": true,
+     "epss": 0.00697,
+     "pct": 0.54434,
+     "cvss": 9.9,
+     "sev": "critical",
+     "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update."
+    },
+    "CVE-2026-80326": {
+     "kev": true,
+     "epss": 0.00605,
+     "pct": 0.5041,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application."
+    },
+    "CVE-2026-139934": {
+     "kev": true,
+     "epss": 0.01499,
+     "pct": 0.75151,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+    }
+   },
+   "cve_checked": "2026-12-05T06:01:03Z"
+  },
   {
    "id": "524e2ebfc0",
    "headline": "G.SKILL website compromised distributes malware backdoor",

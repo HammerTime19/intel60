@@ -657,7 +657,7 @@
 },
 "CVE-2026-139934": {
 "cvss": 9.8,
-"date": "2026-12-04",
+"date": "2026-12-05",
 "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
 "due": "2026-12-07",
 "epss": 0.01499,
@@ -855,7 +855,7 @@
 },
 "CVE-2026-80325": {
 "cvss": 9.3,
-"date": "2026-12-04",
+"date": "2026-12-05",
 "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
 "due": "2026-12-07",
 "epss": 0.00697,
@@ -866,7 +866,7 @@
 },
 "CVE-2026-80326": {
 "cvss": 9.3,
-"date": "2026-12-04",
+"date": "2026-12-05",
 "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
 "due": "2026-12-07",
 "epss": 0.00605,
@@ -3956,6 +3956,17 @@
 "headline": "Jagex RuneScape breach compromises player account data",
 "sev": "high",
 "summary": "Jagex, developer of RuneScape and Old School RuneScape, disclosed a breach in which attackers stole player data. The company advised all players to change their passwords immediately. No details on the number of affected accounts or types of data compromised have been disclosed. Players should update credentials and enable two-factor authentication if available."
+},
+"a1ce6eda0f": {
+"cves": [
+"CVE-2026-80325",
+"CVE-2026-80326",
+"CVE-2026-139934"
+],
+"date": "2026-12-05",
+"headline": "CISA warns PingIDM and Azure API Management critical flaws",
+"sev": "critical",
+"summary": "CISA added three critical vulnerabilities to its Known Exploited Vulnerabilities catalog with active exploitation confirmed. PingIDM flaws CVE-2026-80325 and CVE-2026-80326 allow privilege escalation; Azure API Management CVE-2026-139934 permits unauthenticated admin access. Norway reported energy companies targeted. Federal agencies must patch by December 7, 2026. Rotate credentials and investigate suspicious activity."
 },
 "a2076d4177": {
 "cves": [],
