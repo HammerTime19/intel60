@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T06:30:32Z",
+ "updated": "2026-12-05T07:00:38Z",
  "cards": [
+  {
+   "id": "bf5b1116b5",
+   "headline": "Italian UltraMob spyware hid on Apple App Store six months",
+   "summary": "Italian vendor Robco SpA distributed spyware called UltraMob disguised as \"MySupport\" on the Apple App Store for six months, downloaded fewer than 5,000 times. The app used iOS Shortcuts to activate and exploited a patched sandbox escape to access WhatsApp chats. Android version used dropper tactics. Phishing pages mimicked Italian mobile operators and lotto services to distribute Android APK. Apple has removed the app.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+   "published": "2026-12-05T05:55:22Z",
+   "added": "2026-12-05T07:00:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
   {
    "id": "a1ce6eda0f",
    "headline": "CISA warns PingIDM and Azure API Management critical flaws",
