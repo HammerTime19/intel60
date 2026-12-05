@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05T20:30:42Z",
+ "updated": "2026-12-05T21:00:37Z",
  "cards": [
+  {
+   "id": "8483b13783",
+   "headline": "Mixpanel breached via third-party software vulnerability",
+   "summary": "Analytics platform Mixpanel disclosed a security incident this week where threat actors exploited a vulnerability in third-party open-source software to access customer systems. The company patched the flaw, revoked attacker access, signed out all users, and rotated credentials. Mixpanel has not disclosed the specific vulnerability, number of affected customers, or what data was exposed. Customers were advised to watch for phishing emails.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "published": "2026-12-05T20:33:30Z",
+   "added": "2026-12-05T21:00:36Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "50afcaf81d",
    "headline": "OpenAI, Anthropic confirm internet cryptography weaknesses",
