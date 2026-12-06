@@ -1965,6 +1965,13 @@
 "sev": "critical",
 "summary": "ASUS released Control Center Express v1.7.29 to address three critical vulnerabilities affecting the management console. The flaws involve hard-coded keys that could allow remote attackers to gain administrative control of the management console and connected devices. Organizations using this software should update immediately to the patched version."
 },
+"3873e33ee2": {
+"cves": [],
+"date": "2026-12-06",
+"headline": "Monash IVF breached, Australian fertility patient data stolen",
+"sev": "high",
+"summary": "Australian fertility provider Monash IVF Group suffered a data breach after attackers exploited a website vulnerability and used social engineering to gain access. Stolen data includes names, contact details, dates of birth, government IDs, Medicare numbers, and bank account details for an undetermined number of patients. The company is investigating with external forensics experts and has notified Australian authorities. Services and stored biological samples remain unaffected."
+},
 "389f46b9e9": {
 "cves": [],
 "date": "2026-11-17",

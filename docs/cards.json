@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T15:00:35Z",
+ "updated": "2026-12-06T15:30:39Z",
  "cards": [
+  {
+   "id": "3873e33ee2",
+   "headline": "Monash IVF breached, Australian fertility patient data stolen",
+   "summary": "Australian fertility provider Monash IVF Group suffered a data breach after attackers exploited a website vulnerability and used social engineering to gain access. Stolen data includes names, contact details, dates of birth, government IDs, Medicare numbers, and bank account details for an undetermined number of patients. The company is investigating with external forensics experts and has notified Australian authorities. Services and stored biological samples remain unaffected.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "published": "2026-12-06T15:13:25Z",
+   "added": "2026-12-06T15:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1199",
+     "name": "Trusted Relationship"
+    }
+   ]
+  },
   {
    "id": "8483b13783",
    "headline": "Mixpanel breached via third-party software vulnerability",
