@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-06T18:30:33Z",
+ "updated": "2026-12-06T19:00:43Z",
  "cards": [
+  {
+   "id": "79b7166fde",
+   "headline": "Principal Financial Group hit by cyberattack",
+   "summary": "Insurance and retirement services giant Principal Financial Group took all systems offline after detecting suspicious activity on December 2. The outage affected websites, customer portals, mobile apps, and call centers serving 83 million customers. Principal says investigation found no customer data impact, but attack type and compromise method remain undisclosed. Systems restoration ongoing.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+   "published": "2026-12-06T18:36:49Z",
+   "added": "2026-12-06T19:00:43Z",
+   "also": []
+  },
   {
    "id": "3873e33ee2",
    "headline": "Monash IVF breached, Australian fertility patient data stolen",
@@ -4155,29 +4169,6 @@
     }
    },
    "cve_checked": "2026-11-23T21:00:46Z"
-  },
-  {
-   "id": "e84afceb00",
-   "headline": "GL.iNet cloud flaw exploited to backdoor routers, KVM",
-   "summary": "Hackers exploited a vulnerability in GL.iNet's cloud remote management services to install malware on customers' routers and KVM devices. Affected users discovered backdoors and reverse shells providing attackers remote access to their infrastructure. The vulnerability has been confirmed by GL.iNet. Customers should immediately audit their devices, check for unauthorized access, and apply available patches to secure their systems against active exploitation.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/",
-   "published": "2026-11-22T18:45:37Z",
-   "added": "2026-11-22T19:00:36Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/"
-    }
-   ]
   }
  ]
 }
