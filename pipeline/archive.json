@@ -3047,6 +3047,13 @@
 "sev": "high",
 "summary": "An attacker impersonated chatbot services from OpenAI, Anthropic, Meta and others to scan for exposed credentials. The attacker used fake bot identities to search databases and repositories for sensitive data. This technique exploits trust placed in major AI vendors to access information more easily. Organizations should monitor for unusual authentication attempts and review access logs for suspicious bot activity."
 },
+"70d763dd11": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "Reddit agrees £14.4 million fine for child safety failures",
+"sev": "high",
+"summary": "Reddit agreed to pay nearly £19 million to the UK's Information Commissioner's Office for failing to protect children online. The ICO found Reddit lacked robust age verification, allowing children under 13 to access adult content, and failed to lawfully process minors' personal data. Reddit initially disagreed but withdrew its appeal. The company stated it remains committed to privacy and online safety."
+},
 "70f66acc3d": {
 "cves": [],
 "date": "2026-11-25",
@@ -3184,6 +3191,13 @@
 "headline": "AI providers breached, months of prompts stolen undetected",
 "sev": "high",
 "summary": "Researchers discovered attackers stole data from three AI inference providers for months without detection, including prompts marked for zero data retention. OpenRouter, an AI request gateway, dropped the three affected providers. The breach highlights security gaps in AI infrastructure and the need for better monitoring and incident detection at hosting firms."
+},
+"784b618051": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "Greece investigates cyberattack on government tax portal",
+"sev": "high",
+"summary": "Greek authorities are investigating a cyberattack targeting state IT infrastructure supporting online tax services and government applications. The attack forced Greece's myAADE tax portal offline for three hours on Saturday. Officials found no evidence of personal data theft and have not identified the attacker. Citizens are advised to change Taxisnet passwords. Greek cybersecurity agencies suspect Chinese hackers may be responsible."
 },
 "7881f7cab7": {
 "cves": [],
