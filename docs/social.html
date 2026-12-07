@@ -38,6 +38,7 @@
     <button class="primary" id="share" disabled>Share</button>
     <button id="download" disabled>Download</button>
     <button id="copy" disabled>Copy caption</button>
+    <select id="range" aria-label="Stories from"><option value="day">Today</option><option value="week">This week</option></select>
     <select id="count" aria-label="Number of stories"><option>3</option><option selected>5</option><option>7</option></select>
     <select id="theme" aria-label="Theme"><option value="dark">Dark</option><option value="light">Light</option></select>
     <span id="status">Loading stories…</span>
@@ -58,7 +59,15 @@ const SEV_LEVEL = { critical: 3, high: 2, info: 1 };
 const SEV_LABEL = { critical: "CRITICAL", high: "HIGH", info: "INFO" };
 const SEV_EMOJI = { critical: "🔴", high: "🟠", info: "🔵" };
 const MONO = 'ui-monospace, "SF Mono", Menlo, Consolas, monospace';
-let T = THEMES.dark, data = null, canvases = [], picked = [];
+let T = THEMES.dark, data = null, canvases = [], picked = [], WEEK = false;
+// the big date on the cover: "DEC 7", or "DEC 1–7" / "NOV 30–DEC 6" for the week in review
+function bigDate(date) {
+  const md = (d, o) => d.toLocaleDateString("en-US", o).toUpperCase();
+  if (!WEEK) return md(date, { month: "short", day: "numeric" });
+  const start = new Date(date.getTime() - 6 * 864e5);
+  return start.getMonth() === date.getMonth() ? `${md(start, { month: "short", day: "numeric" })}–${date.getDate()}`
+    : `${md(start, { month: "short", day: "numeric" })}–${md(date, { month: "short", day: "numeric" })}`;
+}
 
 // ---------- picking the stories ----------
 const exploited = (c) => Object.values(c.cve_info || {}).some((v) => v.kev);
@@ -68,6 +77,12 @@ function topCve(c) {  // same order as the app: exploited, then exploit odds, th
   return list.sort((a, b) => (!!b.kev - !!a.kev) || ((b.epss || 0) - (a.epss || 0)) || ((b.cvss || 0) - (a.cvss || 0)))[0];
 }
 function pick(cards, n) {
+  if (WEEK) {  // week in review: the stories the most outlets covered, then the most severe
+    const since = new Date(Date.now() - 7 * 864e5).toISOString();
+    return cards.filter((c) => c.published >= since).sort((a, b) => outlets(b) - outlets(a)
+      || (SEV_LEVEL[b.severity] || 1) - (SEV_LEVEL[a.severity] || 1) || exploited(b) - exploited(a)
+      || (b.published > a.published ? 1 : -1)).slice(0, n);
+  }
   const rank = (a, b) => (SEV_LEVEL[b.severity] || 1) - (SEV_LEVEL[a.severity] || 1) || exploited(b) - exploited(a)
     || outlets(b) - outlets(a) || (b.published > a.published ? 1 : -1);
   for (const hours of [24, 36, 48, 72]) {  // widen the window on quiet days
@@ -137,11 +152,11 @@ const pct = (p) => (p * 100 < 1 ? (p * 100).toFixed(1) : Math.round(p * 100)) + 
 // ---------- slides ----------
 function coverSlide(cards, date) {
   const [cv, ctx] = newCanvas();
-  header(ctx, date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase());
+  header(ctx, WEEK ? "WEEK IN REVIEW" : date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase());
   font(ctx, 700, 30, { spacing: "5px" });
-  text(ctx, "TODAY IN CYBERSECURITY", P, 290, T.muted);
+  text(ctx, WEEK ? "THIS WEEK IN CYBERSECURITY" : "TODAY IN CYBERSECURITY", P, 290, T.muted);
   font(ctx, 800, 190, { stretch: "extra-condensed" });
-  text(ctx, date.toLocaleDateString("en-US", { month: "short", day: "numeric" }).toUpperCase(), P - 6, 466, T.ink);
+  text(ctx, bigDate(date), P - 6, 466, T.ink);
   ctx.fillStyle = T.critical; ctx.fillRect(P, 506, 120, 8);
 
   // the biggest headline size (two lines each, then one) that fits the space under the date
@@ -252,13 +267,17 @@ function endSlide() {
 
 // ---------- caption ----------
 function caption(cards, date) {
-  const tags = new Set(["#cybersecurity", "#infosec", "#cybernews", "#threatintel"]);
-  const extra = { Ransomware: "#ransomware", Vulnerability: "#vulnerability", Breach: "#databreach", Malware: "#malware", "Threat actor": "#apt", Policy: "#cyberpolicy" };
-  cards.forEach((c) => extra[c.category] && tags.add(extra[c.category]));
-  cards.some(exploited) && tags.add("#zeroday");
-  ["#soc", "#blueteam", "#hacking", "#tech"].forEach((t) => tags.size < 12 && tags.add(t));
+  // Five focused hashtags (Instagram now favours a few relevant tags plus keywords in the caption):
+  // two broad ones, then the day's two most common topics, then a niche one
+  const tags = new Set(["#cybersecurity", "#infosec"]);
+  const extra = { Ransomware: "#ransomware", Vulnerability: "#vulnerability", Breach: "#databreach", Malware: "#malware", "Threat actor": "#threatactor", Policy: "#cyberpolicy" };
+  const counts = {};
+  cards.forEach((c) => extra[c.category] && (counts[c.category] = (counts[c.category] || 0) + 1));
+  Object.keys(counts).sort((a, b) => counts[b] - counts[a]).slice(0, 2).forEach((k) => tags.add(extra[k]));
+  ["#threatintel", "#cybernews", "#blueteam"].forEach((t) => tags.size < 5 && tags.add(t));
   return [
-    `Today in cybersecurity · ${date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`,
+    WEEK ? `This week in cybersecurity · ${bigDate(date).toLowerCase().replace(/\b[a-z]/g, (m) => m.toUpperCase())}`
+      : `Today in cybersecurity · ${date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`,
     "",
     ...cards.map((c) => `${SEV_EMOJI[c.severity] || "🔵"} ${c.headline}`),
     "",
@@ -275,6 +294,7 @@ const files = () => Promise.all(canvases.map((cv, k) => new Promise((ok) => cv.t
 
 function render() {
   const n = Number($("count").value);
+  WEEK = $("range").value === "week";
   T = THEMES[$("theme").value];
   picked = pick(data.cards, n);
   const date = new Date();
@@ -305,7 +325,7 @@ $("copy").onclick = async () => {
   try { await navigator.clipboard.writeText($("caption").value); $("status").textContent = "Caption copied."; }
   catch (e) { $("caption").select(); }
 };
-$("count").onchange = $("theme").onchange = render;
+$("count").onchange = $("theme").onchange = $("range").onchange = render;
 
 (async () => {
   try {
