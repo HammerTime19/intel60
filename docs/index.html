@@ -183,12 +183,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
     background: var(--critical); color: var(--on-critical); font-size: 0.6875rem; line-height: 1.125rem; text-align: center;
   }
   .wsearch {
-    margin-left: auto; display: flex; align-items: center; gap: 0.5rem; width: min(22rem, 26vw); padding: 0.5rem 0.75rem 0.5rem 0.875rem;
+    margin-left: auto; display: flex; align-items: center; gap: 0.5rem; flex: 0 1 22rem; min-width: 9rem; padding: 0.5rem 0.75rem 0.5rem 0.875rem;
     border-radius: 0; border: 1px solid var(--rule); background: var(--card); cursor: text;
   }
   .wsearch:focus-within { border-color: var(--ink); }
   .wsearch svg { width: 1rem; height: 1rem; color: var(--muted); flex: none; }
-  .wsearch input { flex: 1; min-width: 0; border: 0; background: none; font: inherit; font-size: 1rem; color: var(--ink); outline: none; }
+  .wsearch input { flex: 1; width: 100%; min-width: 0; border: 0; background: none; font: inherit; font-size: 1rem; color: var(--ink); outline: none; }
   .wsearch kbd { font: inherit; font-size: 0.75rem; font-weight: 700; color: var(--muted); padding: 0 0.375rem; border: 1px solid var(--rule); border-radius: 5px; }
   .btn.big { padding: 0.9375rem 1.5rem; font-size: 1.0625rem; }
   .wnav .btn { white-space: nowrap; padding: 0.5rem 1.125rem; }

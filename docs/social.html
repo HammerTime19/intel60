@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Intel60 · Instagram slides</title>
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+  /* Today's top stories as a ready-to-post Instagram carousel (1080 x 1350), drawn in the browser
+     from cards.json. Not linked from the site; open intel60.app/social on a phone and tap Share. */
+  :root { --paper: #0A0A0A; --card: #141414; --ink: #FAFAFA; --muted: #8F8F8F; --rule: #262626; --critical: #FF4D4F; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 "Archivo", system-ui, sans-serif; }
+  main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  h1 { font-size: 2rem; font-weight: 800; font-stretch: 64%; margin: 0; line-height: 1; }
+  h1 span { color: var(--critical); }
+  p { color: var(--muted); margin: 0.5rem 0 1.25rem; }
+  .bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1.25rem; }
+  button, select { font: inherit; font-weight: 700; padding: 0.625rem 1rem; border: 1px solid var(--rule); background: var(--card); color: var(--ink); cursor: pointer; border-radius: 0; }
+  button.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  button:disabled { opacity: 0.5; cursor: default; }
+  .slides { display: grid; grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr)); gap: 0.75rem; }
+  .slides canvas { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+  textarea { width: 100%; min-height: 14rem; margin-top: 1.5rem; padding: 0.875rem; font: 0.9375rem/1.5 ui-monospace, Menlo, Consolas, monospace; background: var(--card); color: var(--ink); border: 1px solid var(--rule); border-radius: 0; }
+  #status { color: var(--muted); font-size: 0.875rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Intel<span>60</span> · Instagram slides</h1>
+  <p>Today's top stories as a carousel. On your phone, tap <b>Share</b> and pick Instagram, then paste the caption.</p>
+  <div class="bar">
+    <button class="primary" id="share" disabled>Share</button>
+    <button id="download" disabled>Download</button>
+    <button id="copy" disabled>Copy caption</button>
+    <select id="count" aria-label="Number of stories"><option>3</option><option selected>5</option><option>7</option></select>
+    <select id="theme" aria-label="Theme"><option value="dark">Dark</option><option value="light">Light</option></select>
+    <span id="status">Loading stories…</span>
+  </div>
+  <div class="slides" id="slides"></div>
+  <textarea id="caption" aria-label="Caption" readonly></textarea>
+</main>
+<script>
+"use strict";
+const W = 1080, H = 1350, P = 96;
+const THEMES = {
+  dark:  { paper: "#0A0A0A", card: "#141414", ink: "#FAFAFA", body: "#D6D6D6", muted: "#8F8F8F", rule: "#2A2A2A",
+           critical: "#FF4D4F", high: "#FFB020", info: "#6AA6F0", onInk: "#0A0A0A" },
+  light: { paper: "#FAFAFA", card: "#FFFFFF", ink: "#0A0A0A", body: "#2B2B2B", muted: "#6B6B6B", rule: "#E2E2E2",
+           critical: "#D9122E", high: "#E5A400", info: "#2F6FB5", onInk: "#FAFAFA" },
+};
+const SEV_LEVEL = { critical: 3, high: 2, info: 1 };
+const SEV_LABEL = { critical: "CRITICAL", high: "HIGH", info: "INFO" };
+const SEV_EMOJI = { critical: "🔴", high: "🟠", info: "🔵" };
+const MONO = 'ui-monospace, "SF Mono", Menlo, Consolas, monospace';
+let T = THEMES.dark, data = null, canvases = [], picked = [];
+
+// ---------- picking the stories ----------
+const exploited = (c) => Object.values(c.cve_info || {}).some((v) => v.kev);
+const outlets = (c) => 1 + (c.also || []).length;
+function topCve(c) {  // same order as the app: exploited, then exploit odds, then CVSS
+  const list = (c.cves || []).map((id) => ({ id, ...((c.cve_info || {})[id] || {}) }));
+  return list.sort((a, b) => (!!b.kev - !!a.kev) || ((b.epss || 0) - (a.epss || 0)) || ((b.cvss || 0) - (a.cvss || 0)))[0];
+}
+function pick(cards, n) {
+  const rank = (a, b) => (SEV_LEVEL[b.severity] || 1) - (SEV_LEVEL[a.severity] || 1) || exploited(b) - exploited(a)
+    || outlets(b) - outlets(a) || (b.published > a.published ? 1 : -1);
+  for (const hours of [24, 36, 48, 72]) {  // widen the window on quiet days
+    const since = new Date(Date.now() - hours * 3600e3).toISOString();
+    const recent = cards.filter((c) => c.published >= since);
+    if (recent.length >= n || hours === 72) return recent.sort(rank).slice(0, n);
+  }
+}
+
+// ---------- drawing helpers ----------
+function font(ctx, weight, size, opts = {}) {
+  ctx.font = `${weight} ${size}px ${opts.mono ? MONO : '"Archivo", system-ui, sans-serif'}`;
+  if ("fontStretch" in ctx) ctx.fontStretch = opts.stretch || "normal";
+  if ("letterSpacing" in ctx) ctx.letterSpacing = opts.spacing || "0px";
+}
+function wrap(ctx, text, width, maxLines) {
+  const words = String(text).split(/\s+/).filter(Boolean), lines = [];
+  let line = "";
+  for (const w of words) {
+    const test = line ? line + " " + w : w;
+    if (ctx.measureText(test).width <= width || !line) line = test;
+    else { lines.push(line); line = w; }
+  }
+  if (line) lines.push(line);
+  if (maxLines && lines.length > maxLines) {
+    const cut = lines.slice(0, maxLines);
+    let last = cut[maxLines - 1];
+    while (last && ctx.measureText(last + "…").width > width) last = last.replace(/\s*\S+$/, "");
+    cut[maxLines - 1] = last + "…";
+    return cut;
+  }
+  return lines;
+}
+function text(ctx, s, x, y, color) { ctx.fillStyle = color; ctx.fillText(s, x, y); return x + ctx.measureText(s).width; }
+function rule(ctx, y, x0 = P, x1 = W - P) { ctx.fillStyle = T.rule; ctx.fillRect(x0, y, x1 - x0, 2); }
+function bars(ctx, sev, x, y, w = 40, h = 10, gap = 8) {  // the app's three severity bars
+  const on = SEV_LEVEL[sev] || 1;
+  for (let k = 0; k < 3; k++) { ctx.fillStyle = k < on ? T[sev] || T.info : T.rule; ctx.fillRect(x + k * (w + gap), y, w, h); }
+  return x + 3 * w + 2 * gap;
+}
+function wordmark(ctx, x, y, size) {
+  font(ctx, 800, size, { stretch: "condensed" });
+  text(ctx, "60", text(ctx, "INTEL", x, y, T.ink), y, T.critical);
+}
+function newCanvas() {
+  const cv = document.createElement("canvas");
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext("2d");
+  ctx.fillStyle = T.paper; ctx.fillRect(0, 0, W, H);
+  ctx.textBaseline = "alphabetic";
+  return [cv, ctx];
+}
+function header(ctx, right) {
+  wordmark(ctx, P, P + 38, 48);
+  font(ctx, 700, 26, { spacing: "3px" });
+  ctx.textAlign = "right"; text(ctx, right, W - P, P + 34, T.muted); ctx.textAlign = "left";
+  rule(ctx, P + 78);
+}
+function footer(ctx, left, right) {
+  rule(ctx, H - P - 58);
+  font(ctx, 700, 28);
+  text(ctx, left, P, H - P, T.muted);
+  if (right) { ctx.textAlign = "right"; text(ctx, right, W - P, H - P, T.ink); ctx.textAlign = "left"; }
+}
+const pct = (p) => (p * 100 < 1 ? (p * 100).toFixed(1) : Math.round(p * 100)) + "%";
+
+// ---------- slides ----------
+function coverSlide(cards, date) {
+  const [cv, ctx] = newCanvas();
+  header(ctx, date.toLocaleDateString("en-US", { weekday: "long" }).toUpperCase());
+  font(ctx, 700, 30, { spacing: "5px" });
+  text(ctx, "TODAY IN CYBERSECURITY", P, 290, T.muted);
+  font(ctx, 800, 190, { stretch: "extra-condensed" });
+  text(ctx, date.toLocaleDateString("en-US", { month: "short", day: "numeric" }).toUpperCase(), P - 6, 466, T.ink);
+  ctx.fillStyle = T.critical; ctx.fillRect(P, 506, 120, 8);
+
+  // the biggest headline size (two lines each, then one) that fits the space under the date
+  let y = 580;
+  const room = H - P - 90 - y, gap = 30;
+  let layout;
+  for (const [size, max] of [[46, 3], [42, 3], [40, 2], [36, 2], [34, 2], [36, 1], [30, 1]]) {
+    font(ctx, 700, size, { stretch: "semi-condensed" });
+    const lines = cards.map((c) => wrap(ctx, c.headline, W - 2 * P - 190, max));
+    const total = lines.reduce((t, l) => t + l.length * size * 1.18 + gap, 0);
+    layout = { size, lines };
+    if (total <= room) break;
+  }
+  const { size, lines } = layout, lh = size * 1.18;
+  cards.forEach((c, i) => {
+    font(ctx, 800, 30, { stretch: "condensed" });
+    text(ctx, String(i + 1).padStart(2, "0"), P, y + size * 0.85, T.muted);
+    bars(ctx, c.severity, P + 70, y + size * 0.85 - 18, 26, 8, 6);
+    font(ctx, 700, size, { stretch: "semi-condensed" });
+    lines[i].forEach((l, k) => text(ctx, l, P + 190, y + size * 0.85 + k * lh, T.ink));
+    y += lines[i].length * lh + gap;
+    if (i < cards.length - 1) rule(ctx, y - gap / 2 - 1, P + 190);
+  });
+  footer(ctx, "Every story in 60 words", "Swipe →");
+  return cv;
+}
+
+function storySlide(c, i, n) {
+  const [cv, ctx] = newCanvas();
+  header(ctx, `${i} / ${n}`);
+  let y = P + 160;
+  const x = bars(ctx, c.severity, P, y - 22) + 20;
+  font(ctx, 800, 28, { spacing: "3px" });
+  const after = text(ctx, SEV_LABEL[c.severity] || "INFO", x, y, T[c.severity] || T.info);
+  font(ctx, 700, 26, { spacing: "3px" });
+  text(ctx, `  ·  ${String(c.category).toUpperCase()}`, after, y, T.muted);
+
+  // the riskiest CVE goes at the bottom, so measure what's left for the text
+  const v = topCve(c), hasStats = v && (v.cvss != null || v.kev || v.epss != null);
+  const textBottom = H - P - 58 - (hasStats ? 190 : 50);
+
+  y += 50;
+  font(ctx, 800, 92, { stretch: "condensed" });
+  const head = wrap(ctx, c.headline, W - 2 * P, 4);
+  head.forEach((l, k) => text(ctx, l, P, y + 80 + k * 92, T.ink));
+  y += 80 + (head.length - 1) * 92 + 44;
+  ctx.fillStyle = T.critical; ctx.fillRect(P, y, 96, 6);
+  y += 40;
+
+  let size = 38, body;
+  for (; size >= 30; size -= 2) {  // shrink the brief until it fits
+    font(ctx, 400, size);
+    body = wrap(ctx, c.summary, W - 2 * P);
+    if (y + body.length * size * 1.42 <= textBottom) break;
+  }
+  font(ctx, 400, size);
+  body = wrap(ctx, c.summary, W - 2 * P, Math.floor((textBottom - y) / (size * 1.42)));
+  body.forEach((l, k) => text(ctx, l, P, y + size + k * size * 1.42, T.body));
+
+  if (hasStats) {
+    const top = H - P - 58 - 170;
+    ctx.fillStyle = T.card; ctx.fillRect(P, top, W - 2 * P, 140);
+    ctx.strokeStyle = T.rule; ctx.lineWidth = 2; ctx.strokeRect(P + 1, top + 1, W - 2 * P - 2, 138);
+    font(ctx, 600, 34, { mono: true });
+    let sx = text(ctx, v.id, P + 32, top + 60, T.ink);
+    if (v.kev) {
+      font(ctx, 800, 24, { spacing: "3px" });
+      ctx.fillStyle = T.critical; const w = ctx.measureText("EXPLOITED").width + 28;
+      ctx.fillRect(sx + 20, top + 32, w, 38);
+      text(ctx, "EXPLOITED", sx + 34, top + 60, "#FFFFFF");
+    }
+    font(ctx, 400, 28);
+    const facts = [v.epss != null ? `${pct(v.epss)} chance of exploitation in 30 days` : null, outlets(c) >= 2 ? `${outlets(c)} outlets` : null].filter(Boolean);
+    text(ctx, facts.join("  ·  ") || "Details at intel60.app", P + 32, top + 108, T.muted);
+    if (v.cvss != null) {
+      ctx.textAlign = "right";
+      font(ctx, 800, 96, { stretch: "condensed" });
+      text(ctx, Number(v.cvss).toFixed(1), W - P - 32, top + 104, Number(v.cvss) >= 9 ? T.critical : Number(v.cvss) >= 7 ? T.high : T.ink);
+      font(ctx, 700, 20, { spacing: "3px" });
+      text(ctx, "CVSS", W - P - 32, top + 130, T.muted);
+      ctx.textAlign = "left";
+    }
+  }
+  footer(ctx, `${c.source} · full brief at intel60.app`, i < n ? "→" : "");
+  return cv;
+}
+
+function endSlide() {
+  const [cv, ctx] = newCanvas();
+  header(ctx, "@INTEL60APP");
+  font(ctx, 800, 250, { stretch: "extra-condensed" });
+  text(ctx, "60", text(ctx, "INTEL", P - 8, 470, T.ink), 470, T.critical);
+  font(ctx, 700, 62, { stretch: "semi-condensed" });
+  ["Every cybersecurity story", "that matters. In 60 words."].forEach((l, k) => text(ctx, l, P, 590 + k * 74, T.ink));
+  font(ctx, 400, 38);
+  ["Free. No login. Works as an app.", "Updated every 30 minutes.", "Alerts the moment a critical threat breaks."].forEach((l, k) => {
+    ctx.fillStyle = T.critical; ctx.fillRect(P, 790 + k * 66 - 14, 24, 6);
+    text(ctx, l, P + 48, 790 + k * 66, T.body);
+  });
+  ctx.fillStyle = T.ink; ctx.fillRect(P, 1010, W - 2 * P, 120);
+  font(ctx, 800, 52, { stretch: "condensed" });
+  text(ctx, "intel60.app", P + 40, 1088, T.onInk);
+  font(ctx, 700, 30, { spacing: "3px" });
+  ctx.textAlign = "right"; text(ctx, "LINK IN BIO ↗", W - P - 40, 1084, T.onInk); ctx.textAlign = "left";
+  footer(ctx, "Follow for the daily brief", "");
+  return cv;
+}
+
+// ---------- caption ----------
+function caption(cards, date) {
+  const tags = new Set(["#cybersecurity", "#infosec", "#cybernews", "#threatintel"]);
+  const extra = { Ransomware: "#ransomware", Vulnerability: "#vulnerability", Breach: "#databreach", Malware: "#malware", "Threat actor": "#apt", Policy: "#cyberpolicy" };
+  cards.forEach((c) => extra[c.category] && tags.add(extra[c.category]));
+  cards.some(exploited) && tags.add("#zeroday");
+  ["#soc", "#blueteam", "#hacking", "#tech"].forEach((t) => tags.size < 12 && tags.add(t));
+  return [
+    `Today in cybersecurity · ${date.toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric" })}`,
+    "",
+    ...cards.map((c) => `${SEV_EMOJI[c.severity] || "🔵"} ${c.headline}`),
+    "",
+    "Swipe for the 60-word briefs. Every story, free and updated every 30 minutes: link in bio → intel60.app",
+    "",
+    [...tags].join(" "),
+  ].join("\n");
+}
+
+// ---------- page ----------
+const $ = (id) => document.getElementById(id);
+const files = () => Promise.all(canvases.map((cv, k) => new Promise((ok) => cv.toBlob((b) =>
+  ok(new File([b], `intel60-${new Date().toISOString().slice(0, 10)}-${k + 1}.png`, { type: "image/png" })), "image/png"))));
+
+function render() {
+  const n = Number($("count").value);
+  T = THEMES[$("theme").value];
+  picked = pick(data.cards, n);
+  const date = new Date();
+  canvases = picked.length ? [coverSlide(picked, date), ...picked.map((c, k) => storySlide(c, k + 1, picked.length)), endSlide()] : [];
+  $("slides").replaceChildren(...canvases);
+  $("caption").value = picked.length ? caption(picked, date) : "";
+  $("status").textContent = picked.length ? `${canvases.length} slides · ${picked.length} stories` : "No stories in the last 3 days.";
+  ["share", "download", "copy"].forEach((id) => ($(id).disabled = !picked.length));
+}
+
+$("share").onclick = async () => {
+  const list = await files();
+  if (navigator.canShare && navigator.canShare({ files: list })) {
+    try { await navigator.share({ files: list }); } catch (e) { /* closed the share sheet */ }
+  } else {
+    $("status").textContent = "This browser can't share images: use Download instead.";
+  }
+};
+$("download").onclick = async () => {
+  for (const f of await files()) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(f); a.download = f.name; a.click();
+    await new Promise((r) => setTimeout(r, 250));
+    URL.revokeObjectURL(a.href);
+  }
+};
+$("copy").onclick = async () => {
+  try { await navigator.clipboard.writeText($("caption").value); $("status").textContent = "Caption copied."; }
+  catch (e) { $("caption").select(); }
+};
+$("count").onchange = $("theme").onchange = render;
+
+(async () => {
+  try {
+    data = await (await fetch("cards.json", { cache: "no-store" })).json();
+  } catch (e) {
+    $("status").textContent = "Couldn't load stories.";
+    return;
+  }
+  // canvas only uses a web font once it has loaded
+  await Promise.all(["400 38px Archivo", "700 38px Archivo", "800 92px Archivo"].map((f) => document.fonts.load(f).catch(() => {})));
+  await document.fonts.ready;
+  render();
+})();
+</script>
+</body>
+</html>
