@@ -462,6 +462,13 @@
 "name": "TYPO3 CMS Information Disclosure Vulnerability",
 "sev": "medium"
 },
+"CVE-2026-125690": {
+"cvss": 10.0,
+"date": "2026-12-07",
+"desc": "A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unauthenticated attacker to achieve remote code execution (RCE). Fixed versions are available for all affected products and platforms. Users are strongly advised to update immediately. Further technical details are withheld temporarily to reduce the risk of exploitation.",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-125812": {
 "cvss": 9.8,
 "date": "2026-11-30",
@@ -1168,6 +1175,15 @@
 "headline": "CISA adds SignalWire FreeSwitch injection to KEV",
 "sev": "critical",
 "summary": "SignalWire FreeSwitch contains a code injection vulnerability enabling credential disclosure, arbitrary call control, and command execution. CISA added CVE-2026-116779 to its Known Exploited Vulnerabilities catalog. Federal agencies must apply vendor mitigations by November 12, 2026, following BOD 26-04 guidance or discontinue use if patches are unavailable. Defenders should prioritize patching this widely-deployed VoIP component."
+},
+"09617e01f3": {
+"cves": [
+"CVE-2026-125690"
+],
+"date": "2026-12-07",
+"headline": "TeamViewer RCE chain CVE-2026-125690 urges immediate patching",
+"sev": "critical",
+"summary": "TeamViewer disclosed a maximum-severity vulnerability chain (CVE-2026-125690) in TeamViewer Remote, Tensor, and ONE allowing unauthenticated remote code execution with low complexity and no user interaction required. No public exploits or in-the-wild exploitation confirmed at publication. Server-side protections deployed; patch immediately or disable TeamViewer until updated."
 },
 "09d7315346": {
 "cves": [],
@@ -5214,6 +5230,13 @@
 "headline": "16-year-old EDK II UEFI flaw enables pre-boot code execution",
 "sev": "critical",
 "summary": "A critical vulnerability in EDK II, the open-source UEFI firmware code used by most hardware manufacturers, allows attackers to execute code before the operating system loads during network boot. The flaw exists for 16 years. Affected organizations should audit UEFI firmware on network-booting servers and review boot security configurations."
+},
+"ec95402e44": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "Polish PM confirms NSO Pegasus gave full data access",
+"sev": "high",
+"summary": "Polish PM Donald Tusk disclosed that NSO Group had complete access to data the previous government collected via Pegasus spyware against political opponents including himself. Nine individuals have been charged. The CBA lacked full control over Pegasus; data transmitted through anonymizing networks managed by NSO outside Polish oversight. Tusk called it among Poland's biggest post-communism scandals."
 },
 "ed421e39d3": {
 "cves": [],
