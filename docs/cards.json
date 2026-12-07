@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T13:00:47Z",
+ "updated": "2026-12-07T13:30:37Z",
  "cards": [
+  {
+   "id": "4df7c60d90",
+   "headline": "LG Energy Solution restarts factories after cyberattack shutdown",
+   "summary": "South Korean battery maker LG Energy Solution shut down worldwide manufacturing after detecting a cyberattack early Sunday, suspected to be ransomware. Seven of 15 U.S. facilities have resumed production after security checks. The company found no evidence of data theft or manufacturing control compromise. Investigation ongoing with authorities; impact assessment underway.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories",
+   "published": "2026-12-07T13:00:00Z",
+   "added": "2026-12-07T13:30:36Z",
+   "also": []
+  },
   {
    "id": "09617e01f3",
    "headline": "TeamViewer RCE chain CVE-2026-125690 urges immediate patching",
@@ -132,7 +146,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-12-07T07:01:00Z"
+   "cve_checked": "2026-12-07T13:30:37Z"
   },
   {
    "id": "a8d91b3007",
@@ -4137,34 +4151,6 @@
      "url": "https://thehackernews.com/2026/11/microsoft-fixes-azure-api-management.html"
     }
    ]
-  },
-  {
-   "id": "cb673b121b",
-   "headline": "binary-parser library code injection enables RCE",
-   "summary": "A critical code injection vulnerability in binary-parser versions before 2.3.1 allows attackers who control parser definitions to execute arbitrary JavaScript code. Tracked as CVE-2026-134814 with a CVSS score of 9.2, the flaw affects applications using untrusted parser definitions. Users should upgrade to version 2.3.1 or later immediately to prevent exploitation.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-134814"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html",
-   "published": "2026-11-23T13:22:20Z",
-   "added": "2026-11-23T14:00:48Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-134814": {
-     "kev": false,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "binary-parser before 2.3.1 contains a code injection vulnerability that allows attackers controlling parser definitions to inject JavaScript through string-typed options passed unvalidated by Context.generateOption(). Attackers can supply crafted length, lengthInBytes, key, tag, offset, or namely() alias values to execute arbitrary JavaScript in the Node.js process when the parser is compiled.",
-     "epss0": 0.02126,
-     "epss": 0.02126,
-     "pct": 0.82579
-    }
-   },
-   "cve_checked": "2026-11-23T14:00:53Z"
   }
  ]
 }
