@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:30:42Z",
+ "updated": "2026-12-07T21:00:48Z",
  "cards": [
   {
    "id": "7eca0abd8d",
@@ -119,7 +119,12 @@
    "url": "https://therecord.media/lg-energy-cyberattack-factories",
    "published": "2026-12-07T13:00:00Z",
    "added": "2026-12-07T13:30:36Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    }
+   ]
   },
   {
    "id": "09617e01f3",
@@ -4196,25 +4201,6 @@
    "published": "2026-11-23T21:32:33Z",
    "added": "2026-11-23T21:59:33Z",
    "also": []
-  },
-  {
-   "id": "f1397973b7",
-   "headline": "KEPCO data breach exposes 1.5 million South Koreans",
-   "summary": "Korea Electric Power Corporation (KEPCO) suffered a network breach exposing customer, employee, and contractor data affecting 1.5 million people. The threat actor accessed two internal systems. No details on data handling or impact timeline were disclosed. Affected individuals should monitor for phishing and identity theft.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "published": "2026-11-23T20:54:51Z",
-   "added": "2026-11-23T21:00:45Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/1-5-million-impacted-by-data-breach-at-south-korean-electric-company-kepco/"
-    }
-   ]
   }
  ]
 }
