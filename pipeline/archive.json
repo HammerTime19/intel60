@@ -4809,6 +4809,13 @@
 "sev": "high",
 "summary": "Researchers at Forever Security discovered that malicious browser extensions running scripts on claude.ai can exploit Claude Dispatch to execute code on users' Claude Desktop instances. Claude Dispatch enables task delegation from mobile devices to the desktop application. The vulnerability remains exploitable. Users should review browser extension permissions and disable unused extensions."
 },
+"cf2ee3bf2e": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "NHN Cloud breached via NVIDIA driver flaws, South Korea",
+"sev": "critical",
+"summary": "NHN Cloud, a major South Korean cloud provider serving 7,200+ customers including banks and government agencies, was breached via NVIDIA GPU driver vulnerabilities. Attackers compromised containers in the Gwangju region starting November 29, installed malware, and established external communications with customer instances. No personal data exfiltration confirmed yet. The company has isolated affected nodes, revoked leaked privileges, and restored services. Customers should monitor suspicious communications with specific attacker IP addresses."
+},
 "d013e25bf4": {
 "cves": [],
 "date": "2026-11-04",
