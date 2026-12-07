@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:30:40Z",
+ "updated": "2026-12-07T13:00:47Z",
  "cards": [
   {
    "id": "09617e01f3",
@@ -60,7 +60,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
    "published": "2026-12-07T11:18:27Z",
    "added": "2026-12-07T11:30:38Z",
-   "also": []
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+    }
+   ]
   },
   {
    "id": "a4330164b8",
@@ -4160,34 +4165,6 @@
     }
    },
    "cve_checked": "2026-11-23T14:00:53Z"
-  },
-  {
-   "id": "33d65726f5",
-   "headline": "ConnectWise ScreenConnect flaw exploited to hijack MSP PCs",
-   "summary": "Threat actors are exploiting CVE-2026-84869, a critical vulnerability in ConnectWise ScreenConnect with CVSS 9.9. The flaw allows an unauthenticated guest to transfer and execute malicious payloads on connecting technician's machines. Exploitation began in November 2026 targeting managed service provider servers. Patches are available; MSPs should prioritize deployment to prevent technician workstations from compromise.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-84869"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html",
-   "published": "2026-11-23T12:41:04Z",
-   "added": "2026-11-23T13:00:37Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-84869": {
-     "kev": true,
-     "epss": 0.01317,
-     "pct": 0.7184,
-     "cvss": 9.9,
-     "sev": "critical",
-     "desc": "A condition in the ScreenConnect client may allow files to be transferred and executed through an active remote session without authorization or Host confirmation in certain circumstances. ScreenConnect servers are not impacted.",
-     "epss0": 0.01173
-    }
-   },
-   "cve_checked": "2026-11-23T13:00:39Z"
   }
  ]
 }
