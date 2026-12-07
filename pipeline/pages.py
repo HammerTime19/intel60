@@ -157,7 +157,7 @@ def page(title, description, path, body, og_type="article", ld=None):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/og-image.png">
+<meta property="og:image" content="{SITE}/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/icons/icon-192.png">
 <script>try {{ const t = localStorage.getItem("intel60:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; }} catch {{}}</script>
@@ -227,7 +227,7 @@ def story_page(c, cves):
         "@context": "https://schema.org", "@type": "NewsArticle",
         "headline": c["headline"], "description": c["summary"],
         "datePublished": c["published"], "dateModified": c.get("added") or c["published"],
-        "url": f"{SITE}/story/{c['id']}", "image": f"{SITE}/og-image.png",
+        "url": f"{SITE}/story/{c['id']}", "image": f"{SITE}/og-image.png?v=2",
         "isBasedOn": [s["url"] for s in sources],
         "publisher": {"@type": "Organization", "name": "Intel60", "url": SITE},
     }
