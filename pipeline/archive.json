@@ -527,7 +527,7 @@
 "cvss": 9.8,
 "date": "2026-12-07",
 "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
-"epss": 0.00926,
+"epss": 0.01899,
 "epss0": 0.00926,
 "kev": false,
 "sev": "critical"
@@ -666,7 +666,7 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
-"epss": 0.01715,
+"epss": 0.01762,
 "epss0": 0.01045,
 "kev": false,
 "sev": "critical"

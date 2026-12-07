@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:30:32Z",
+ "updated": "2026-12-07T18:00:37Z",
  "cards": [
   {
    "id": "1e1c5e767d",
@@ -213,8 +213,8 @@
    "cve_info": {
     "CVE-2026-129817": {
      "kev": false,
-     "epss": 0.00926,
-     "pct": 0.61742,
+     "epss": 0.01899,
+     "pct": 0.8043,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
@@ -397,7 +397,7 @@
     "CVE-2026-80325": {
      "kev": true,
      "epss": 0.03063,
-     "pct": 0.88063,
+     "pct": 0.88074,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
@@ -406,7 +406,7 @@
     "CVE-2026-80326": {
      "kev": true,
      "epss": 0.02527,
-     "pct": 0.85449,
+     "pct": 0.85461,
      "cvss": 8.8,
      "sev": "high",
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
@@ -415,7 +415,7 @@
     "CVE-2026-139934": {
      "kev": true,
      "epss": 0.02827,
-     "pct": 0.8708,
+     "pct": 0.87091,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
@@ -608,7 +608,7 @@
     "CVE-2026-124469": {
      "kev": false,
      "epss": 0.00473,
-     "pct": 0.42477,
+     "pct": 0.42527,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes.",
@@ -617,7 +617,7 @@
     "CVE-2026-124450": {
      "kev": false,
      "epss": 0.03597,
-     "pct": 0.89827,
+     "pct": 0.89835,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.",
@@ -626,7 +626,7 @@
     "CVE-2026-124490": {
      "kev": false,
      "epss": 0.00701,
-     "pct": 0.54632,
+     "pct": 0.54682,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution.",
@@ -635,7 +635,7 @@
     "CVE-2026-124446": {
      "kev": false,
      "epss": 0.00535,
-     "pct": 0.46666,
+     "pct": 0.46717,
      "cvss": 8.8,
      "sev": "high",
      "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext.",
@@ -644,7 +644,7 @@
     "CVE-2026-24849": {
      "kev": false,
      "epss": 0.02124,
-     "pct": 0.82566,
+     "pct": 0.82582,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue.",
@@ -653,7 +653,7 @@
     "CVE-2026-126443": {
      "kev": false,
      "epss": 0.00379,
-     "pct": 0.34021,
+     "pct": 0.34067,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice.",
@@ -764,7 +764,7 @@
     "CVE-2026-58072": {
      "kev": false,
      "epss": 0.00474,
-     "pct": 0.42572,
+     "pct": 0.42623,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
@@ -773,7 +773,7 @@
     "CVE-2026-58073": {
      "kev": false,
      "epss": 0.00317,
-     "pct": 0.26493,
+     "pct": 0.2652,
      "cvss": 9.5,
      "sev": "critical",
      "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
@@ -833,7 +833,7 @@
      "desc": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account…",
      "epss0": 0.00571,
      "epss": 0.00571,
-     "pct": 0.4869
+     "pct": 0.48741
     },
     "CVE-2026-93648": {
      "kev": false,
@@ -842,12 +842,12 @@
      "desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…",
      "epss0": 0.0059,
      "epss": 0.0059,
-     "pct": 0.49676
+     "pct": 0.49727
     },
     "CVE-2026-93627": {
      "kev": false,
      "epss": 0.00319,
-     "pct": 0.26808,
+     "pct": 0.26836,
      "cvss": 7.5,
      "sev": "high",
      "desc": "An organizer authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to cancel or modify an existing meeting in a recipient's calendar. Zimbra accepts iCalendar CANCEL and REQUEST components without verifying that the email sender is authorized to act as the supplied organizer. An attacker who knows the meeting UID and organizer address can supply a non-outdated sequence number to move the recipient's meeting to Trash or replace its details. Processing occurs automatically during email delivery without recipient…",
@@ -856,7 +856,7 @@
     "CVE-2026-93628": {
      "kev": false,
      "epss": 0.00319,
-     "pct": 0.26808,
+     "pct": 0.26836,
      "cvss": 5.3,
      "sev": "medium",
      "desc": "An attendee authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to forge another attendee's response to an existing meeting. Zimbra passes a null sender identity when processing iCalendar REPLY components, causing the attendee authorization filter to be skipped. An attacker who knows the meeting UID, organizer address and attendee address can send a non-outdated reply that changes the attendee's participation status in the organizer's calendar. The change occurs automatically during delivery without organizer or…",
@@ -865,7 +865,7 @@
     "CVE-2026-93629": {
      "kev": false,
      "epss": 0.00344,
-     "pct": 0.29913,
+     "pct": 0.29937,
      "cvss": 7.5,
      "sev": "high",
      "desc": "An organizer authentication vulnerability in Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to insert calendar invitations attributed to another user. The email delivery path permits external invitations but does not verify that the message sender is authorized to use the iCalendar ORGANIZER identity. When automatic invitation insertion is enabled, a crafted REQUEST component creates an event containing attacker-selected meeting details and reminders under a forged organizer without recipient interaction. No corresponding event is created in the claimed organizer's…",
@@ -934,7 +934,7 @@
     "CVE-2026-80326": {
      "kev": true,
      "epss": 0.02527,
-     "pct": 0.85449,
+     "pct": 0.85461,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
@@ -943,7 +943,7 @@
     "CVE-2026-80325": {
      "kev": true,
      "epss": 0.03063,
-     "pct": 0.88063,
+     "pct": 0.88074,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
@@ -980,7 +980,7 @@
     "CVE-2026-139934": {
      "kev": true,
      "epss": 0.02827,
-     "pct": 0.8708,
+     "pct": 0.87091,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
@@ -1094,8 +1094,8 @@
    "cve_info": {
     "CVE-2026-139281": {
      "kev": false,
-     "epss": 0.01715,
-     "pct": 0.78269,
+     "epss": 0.01762,
+     "pct": 0.78863,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
@@ -1149,7 +1149,7 @@
     "CVE-2026-25137": {
      "kev": false,
      "epss": 0.1002,
-     "pct": 0.95754,
+     "pct": 0.95758,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
@@ -1158,7 +1158,7 @@
     "CVE-2026-63030": {
      "kev": true,
      "epss": 0.96261,
-     "pct": 0.99875,
+     "pct": 0.99876,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
@@ -1167,7 +1167,7 @@
     "CVE-2026-60137": {
      "kev": true,
      "epss": 0.89128,
-     "pct": 0.99781,
+     "pct": 0.99782,
      "cvss": 5.9,
      "sev": "medium",
      "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
@@ -1206,7 +1206,7 @@
     "CVE-2026-127148": {
      "kev": false,
      "epss": 0.01994,
-     "pct": 0.81425,
+     "pct": 0.81439,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
@@ -1516,7 +1516,7 @@
      "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
      "epss0": 0.01025,
      "epss": 0.01914,
-     "pct": 0.80575
+     "pct": 0.8059
     }
    },
    "cve_checked": "2026-12-03T10:00:48Z"
@@ -1592,7 +1592,7 @@
      "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
      "epss0": 0.0154,
      "epss": 0.01662,
-     "pct": 0.77559
+     "pct": 0.77576
     }
    },
    "cve_checked": "2026-12-03T08:00:50Z"
@@ -1633,7 +1633,7 @@
      "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
      "epss0": 0.01841,
      "epss": 0.01841,
-     "pct": 0.79779
+     "pct": 0.79794
     }
    },
    "cve_checked": "2026-12-03T18:30:46Z"
@@ -1899,7 +1899,7 @@
      "desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
      "epss0": 0.02885,
      "epss": 0.03353,
-     "pct": 0.89098
+     "pct": 0.89108
     }
    },
    "cve_checked": "2026-12-02T15:00:46Z"
@@ -2173,7 +2173,7 @@
     "CVE-2026-97631": {
      "kev": false,
      "epss": 0.01699,
-     "pct": 0.78036,
+     "pct": 0.78051,
      "cvss": 9.5,
      "sev": "critical",
      "desc": "EDK2 contains a vulnerability in BIOS where a user may cause “Out-of-bounds Write”, Classic Buffer Overflow, and “Incorrect Calculation of Buffer Size” by remote access. Successful exploitation of this vulnerability can lead to arbitrary code execution. It could also impact Confidentiality, Integrity, and Availability.",
@@ -2535,7 +2535,7 @@
     "CVE-2026-125812": {
      "kev": false,
      "epss": 0.07323,
-     "pct": 0.94557,
+     "pct": 0.94562,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
@@ -2793,7 +2793,7 @@
     "CVE-2026-124286": {
      "kev": false,
      "epss": 0.00716,
-     "pct": 0.55159,
+     "pct": 0.55209,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "Improper Verification of Cryptographic Signature vulnerability in Erlang OTP ssl (ssl_handshake module) allows an on-path attacker to impersonate any server to a TLS 1.2 or DTLS client. When a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authenticated key exchange, so the handshake completes for the ecdhe_rsa, ecdhe_ecdsa, dhe_rsa and dhe_dss…",
@@ -2830,7 +2830,7 @@
     "CVE-2026-61500": {
      "kev": true,
      "epss": 0.5532,
-     "pct": 0.99054,
+     "pct": 0.99055,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
@@ -2867,7 +2867,7 @@
     "CVE-2026-125160": {
      "kev": true,
      "epss": 0.0092,
-     "pct": 0.61555,
+     "pct": 0.61593,
      "cvss": 6.3,
      "sev": "medium",
      "desc": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form. If a form allows uploading files that browsers can execute, such as…",
@@ -3101,7 +3101,7 @@
     "CVE-2026-99362": {
      "kev": false,
      "epss": 0.04822,
-     "pct": 0.92239,
+     "pct": 0.92245,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: nfsd: preflight SEQUENCE replies before accepting a slot nfsd4_sequence() narrows the reply buffer to the session's cached reply limit before it accepts the slot seqid. A client may negotiate ca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and nfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A COMPOUND tag can fill that narrowed buffer until it holds the SEQUENCE opcode but not the status word that follows. nfsd4_encode_operation() returns without running nfsd4_encode_sequence(), so cstate.data_offset…",
@@ -3399,7 +3399,7 @@
      "desc": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the…",
      "epss0": 0.2124,
      "epss": 0.40193,
-     "pct": 0.98675
+     "pct": 0.98677
     },
     "CVE-2026-129243": {
      "kev": true,
@@ -3408,7 +3408,7 @@
      "desc": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in…",
      "epss0": 0.71195,
      "epss": 0.38507,
-     "pct": 0.98615
+     "pct": 0.98617
     }
    },
    "cve_checked": "2026-11-30T23:01:04Z"
@@ -3528,7 +3528,7 @@
     "CVE-2026-103406": {
      "kev": true,
      "epss": 0.01822,
-     "pct": 0.79559,
+     "pct": 0.79574,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "An Improper Neutralization of Special Elements used in an OS Command vulnerability in the AutomatedProvisioner in Juniper Networks Session Smart Conductor allows a remote attacker to execute arbitrary commands as root via a specially crafted salt minion ID.",
@@ -3561,7 +3561,7 @@
     "CVE-2026-133323": {
      "kev": true,
      "epss": 0.12422,
-     "pct": 0.96333,
+     "pct": 0.96337,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
@@ -3589,7 +3589,7 @@
     "CVE-2023-25915": {
      "kev": true,
      "epss": 0.02964,
-     "pct": 0.87682,
+     "pct": 0.87693,
      "cvss": 8.8,
      "sev": "high",
      "desc": "Due to improper input validation, an authenticated remote attacker could execute arbitrary commands on the target system.",
@@ -3617,7 +3617,7 @@
     "CVE-2026-133469": {
      "kev": true,
      "epss": 0.33324,
-     "pct": 0.98415,
+     "pct": 0.98417,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "XO (Xen Orchestra) is a solution to visualize, manage, backup and delegate your XCP-ng (or XenServer) infrastructure. Prior to 6.9.2 and 6.10.1, REST cookie parsing turns authenticationToken=j:%7B%7D into {}. REST authentication passes that object to the XO token provider without requiring a string. The token collection treats {} as an unfiltered lookup and returns its first token; the provider authenticates as that token's owner if it is unexpired. The authenticated /rest/v0/users/me/authentication_tokens route then returns reusable login token IDs. This vulnerability is actively exploited…",
@@ -3850,7 +3850,7 @@
      "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
      "epss0": 0.20709,
      "epss": 0.20709,
-     "pct": 0.97604
+     "pct": 0.97608
     }
    },
    "cve_checked": "2026-11-26T11:30:33Z"
@@ -3912,7 +3912,7 @@
     "CVE-2026-87268": {
      "kev": false,
      "epss": 0.00161,
-     "pct": 0.0543,
+     "pct": 0.05405,
      "cvss": 7.8,
      "sev": "high",
      "desc": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.16. Easily exploitable vulnerability allows low privileged attacker with logon to the infrastructure where Oracle VM VirtualBox executes to compromise Oracle VM VirtualBox. Successful attacks of this vulnerability can result in takeover of Oracle VM VirtualBox. Note: This vulnerability applies to Windows host only. CVSS 3.1 Base Score 7.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
@@ -4033,7 +4033,7 @@
      "sev": "critical",
      "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
      "epss": 0.14952,
-     "pct": 0.96814,
+     "pct": 0.96818,
      "epss0": 0.08381
     }
    },
@@ -4063,7 +4063,7 @@
     "CVE-2026-131914": {
      "kev": true,
      "epss": 0.04238,
-     "pct": 0.91326,
+     "pct": 0.91332,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection",
@@ -4091,7 +4091,7 @@
     "CVE-2026-132224": {
      "kev": true,
      "epss": 0.01121,
-     "pct": 0.67355,
+     "pct": 0.67392,
      "cvss": 8.7,
      "sev": "high",
      "desc": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
