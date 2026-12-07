@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:30:30Z",
+ "updated": "2026-12-07T00:00:37Z",
  "cards": [
   {
    "id": "aed2d28d20",
@@ -4137,52 +4137,6 @@
    "published": "2026-11-23T08:24:15Z",
    "added": "2026-11-23T09:00:37Z",
    "also": []
-  },
-  {
-   "id": "5e4209ae37",
-   "headline": "Austrian Foreign Ministry website breached, diplomats' data stolen",
-   "summary": "Hackers breached Austria's Foreign Ministry website and accessed names and official contact information of employees at Vienna headquarters and diplomatic missions abroad. The ministry disclosed the incident late in the week. No details on the breach method, attacker identity, or remediation steps were provided. The exposure of diplomat contact information poses security and privacy risks.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/austrian-foreign-ministry-says-website-hacked",
-   "published": "2026-11-23T00:00:00Z",
-   "added": "2026-11-23T12:30:32Z",
-   "also": []
-  },
-  {
-   "id": "3f1b87c2ef",
-   "headline": "Project MONAI MONAI Label path traversal enables RCE",
-   "summary": "Project MONAI MONAI Label contains a path traversal vulnerability allowing unauthenticated remote attackers to write arbitrary files outside the intended directory, potentially achieving remote code execution. The flaw was added to CISA's Known Exploited Vulnerabilities catalog with a federal patching deadline. Administrators should apply vendor-provided mitigations immediately and evaluate internet exposure of affected systems.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-133968"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
-   "published": "2026-11-23T00:00:00Z",
-   "added": "2026-11-23T21:00:45Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-133968": {
-     "kev": true,
-     "epss": 0.62874,
-     "pct": 0.99218,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "monailabel (aka MONAI Label) before 0.8.6 allows directory traversal, with resultant remote code execution, via the image parameter to the PUT /datastore/image endpoint, as exploited in the wild starting in September 2026.",
-     "epss0": 0.03664,
-     "jump": {
-      "from": 0.03664,
-      "at": "2026-12-01T17:11:16Z"
-     }
-    }
-   },
-   "cve_checked": "2026-11-23T21:00:46Z"
   }
  ]
 }
