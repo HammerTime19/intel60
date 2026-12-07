@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:30:32Z",
+ "updated": "2026-12-07T07:53:22Z",
  "cards": [
   {
    "id": "21cec63788",
@@ -17,7 +17,12 @@
    "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
    "published": "2026-12-07T06:16:21Z",
    "added": "2026-12-07T07:00:58Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",
