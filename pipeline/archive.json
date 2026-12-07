@@ -4082,6 +4082,13 @@
 "sev": "critical",
 "summary": "Google patched three security vulnerabilities in Android 17 QPR2 that could allow unauthenticated remote code execution without user interaction, among 85 total fixes disclosed. The flaws affect the video decoder and IMS components. Devices are protected with the December 1, 2026 security patch level or later. Users should update to QPR2 immediately to close these critical attack vectors."
 },
+"a4330164b8": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "Patchwork targets 123 organizations with BADNEWS backdoor",
+"sev": "high",
+"summary": "India-nexus threat actor Patchwork conducted espionage campaigns targeting government, telecommunications, and ISP entities in Pakistan, China, and Sri Lanka. Attackers used spear-phishing with compromised mailboxes and stolen documents as lures, delivering the BADNEWS backdoor through password-protected RAR archives containing malicious LNK files. The backdoor enables command execution, screenshots, file downloads, and keylogging."
+},
 "a496ac4bfb": {
 "cves": [],
 "date": "2026-12-02",
