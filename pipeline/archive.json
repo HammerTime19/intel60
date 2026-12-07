@@ -521,6 +521,7 @@
 "date": "2026-12-07",
 "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
 "epss": 0.00926,
+"epss0": 0.00926,
 "kev": false,
 "sev": "critical"
 },
@@ -2718,6 +2719,13 @@
 "headline": "Microsoft Azure API Management unauthenticated admin access",
 "sev": "critical",
 "summary": "Microsoft Azure API Management (APIM) Classic instances contain an incorrect authorization vulnerability (CVE-2026-139934) allowing unauthenticated attackers to send crafted requests and perform unauthorized administrative operations including secrets management. CISA added this to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Immediate mitigation required."
+},
+"615ac2f8fe": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "NRG Energy discloses customer data breach",
+"sev": "high",
+"summary": "Fortune 500 energy company NRG Energy disclosed a breach exposing names, addresses, and dates of birth of an unknown number of customers. No financial data or operational systems compromised. Investigation ongoing with external forensics; no ransom demand or threat actor attribution disclosed. Company notified law enforcement and regulators."
 },
 "61f253ac43": {
 "cves": [],

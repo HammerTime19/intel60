@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-07T11:00:38Z",
+ "updated": "2026-12-07T11:30:41Z",
  "cards": [
+  {
+   "id": "615ac2f8fe",
+   "headline": "NRG Energy discloses customer data breach",
+   "summary": "Fortune 500 energy company NRG Energy disclosed a breach exposing names, addresses, and dates of birth of an unknown number of customers. No financial data or operational systems compromised. Investigation ongoing with external forensics; no ransom demand or threat actor attribution disclosed. Company notified law enforcement and regulators.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+   "published": "2026-12-07T11:18:27Z",
+   "added": "2026-12-07T11:30:38Z",
+   "also": []
+  },
   {
    "id": "a4330164b8",
    "headline": "Patchwork targets 123 organizations with BADNEWS backdoor",
@@ -90,7 +106,8 @@
      "pct": 0.61742,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer."
+     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
+     "epss0": 0.00926
     }
    },
    "cve_checked": "2026-12-07T07:01:08Z"
@@ -838,6 +855,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
     }
    ],
    "cve_info": {
