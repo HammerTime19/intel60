@@ -516,6 +516,14 @@
 "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
 "sev": "high"
 },
+"CVE-2026-129817": {
+"cvss": 9.8,
+"date": "2026-12-07",
+"desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
+"epss": 0.00926,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-129975": {
 "cvss": 8.1,
 "date": "2026-11-21",
@@ -665,6 +673,10 @@
 "kev": true,
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
+},
+"CVE-2026-145693": {
+"date": "2026-12-07",
+"kev": false
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -1598,6 +1610,15 @@
 "headline": "New NetamLoader malware targets Asian government Windows systems",
 "sev": "high",
 "summary": "A previously unknown malware called NetamLoader is targeting government Windows systems in Asia. The malware abuses legitimate Microsoft software components to execute malicious code, evade security tools, and download additional payloads. NetamLoader leverages trusted system utilities to establish persistence and deliver secondary malware, making detection difficult for standard security defenses."
+},
+"21cec63788": {
+"cves": [
+"CVE-2026-145693"
+],
+"date": "2026-12-07",
+"headline": "Microsoft Exchange zero-day XSS exploited, patch delayed",
+"sev": "critical",
+"summary": "CVE-2026-145693, a CVSS 9.3 cross-site scripting flaw in Exchange Server Subscription Edition's Outlook Web Access, is under active attack. Malicious emails trigger JavaScript in victims' webmail sessions, enabling mail theft. No patch available; temporary mitigation re-enabled. Exchange 2016/2019 unsupported. Permanent fix timeline unknown."
 },
 "22278c0bc2": {
 "cves": [],
@@ -4104,6 +4125,15 @@
 "headline": "Pacific Blue Cross investigates major cyberattack incident",
 "sev": "high",
 "summary": "Canadian insurance provider Pacific Blue Cross is investigating a significant cyber incident that affected internal systems and took its website offline. The scope and nature of the attack remain under investigation. No details about the threat actors, ransomware involvement, or data exposure have been disclosed yet. The organization is working to restore services."
+},
+"a8d91b3007": {
+"cves": [
+"CVE-2026-129817"
+],
+"date": "2026-12-07",
+"headline": "Apache Submarine critical 9.8 flaw unpatched after retirement",
+"sev": "high",
+"summary": "Apache disclosed CVE-2026-129817, a critical CVSS 9.8 improper authentication flaw in Submarine ML platform that bypasses API authorization rules. All versions affected. Project retired July 2024, no patch planned. Administrators should restrict public access, audit API logs, and migrate to alternatives like Kubeflow or MLflow."
 },
 "a9021fd433": {
 "cves": [],

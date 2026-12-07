@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-07T06:30:35Z",
+ "updated": "2026-12-07T07:01:09Z",
  "cards": [
+  {
+   "id": "21cec63788",
+   "headline": "Microsoft Exchange zero-day XSS exploited, patch delayed",
+   "summary": "CVE-2026-145693, a CVSS 9.3 cross-site scripting flaw in Exchange Server Subscription Edition's Outlook Web Access, is under active attack. Malicious emails trigger JavaScript in victims' webmail sessions, enabling mail theft. No patch available; temporary mitigation re-enabled. Exchange 2016/2019 unsupported. Permanent fix timeline unknown.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+   "published": "2026-12-07T06:16:21Z",
+   "added": "2026-12-07T07:00:58Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145693": {
+     "kev": false,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-07T07:01:00Z"
+  },
+  {
+   "id": "a8d91b3007",
+   "headline": "Apache Submarine critical 9.8 flaw unpatched after retirement",
+   "summary": "Apache disclosed CVE-2026-129817, a critical CVSS 9.8 improper authentication flaw in Submarine ML platform that bypasses API authorization rules. All versions affected. Project retired July 2024, no patch planned. Administrators should restrict public access, audit API logs, and migrate to alternatives like Kubeflow or MLflow.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-129817"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+   "published": "2026-12-07T05:42:14Z",
+   "added": "2026-12-07T07:00:58Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-129817": {
+     "kev": false,
+     "epss": 0.00926,
+     "pct": 0.61742,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer."
+    }
+   },
+   "cve_checked": "2026-12-07T07:01:08Z"
+  },
   {
    "id": "aed2d28d20",
    "headline": "Liberty Mutual breach exposes 165K customer records",
