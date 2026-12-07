@@ -684,7 +684,9 @@
 },
 "CVE-2026-145693": {
 "date": "2026-12-07",
-"kev": false
+"due": "2026-12-10",
+"kev": true,
+"name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -2462,6 +2464,13 @@
 "headline": "Apache Roller RCE flaw exploited in active attacks",
 "sev": "critical",
 "summary": "Apache Roller contains a critical remote code execution vulnerability being actively exploited by threat actors to compromise vulnerable servers. The flaw allows attackers to execute arbitrary code and gain control of affected systems. Apache has released security updates to address the issue. Organizations running Roller should apply patches immediately to mitigate risk."
+},
+"4f7e68e6c7": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "HashiCorp GitHub breach steals software release signing keys",
+"sev": "critical",
+"summary": "Hackers compromised two HashiCorp bot accounts to inject credential-stealing workflows into 12 repositories including Vault and Terraform providers, exfiltrating production signing keys, cloud tokens, and Artifactory credentials. No malicious software was released to users, but future releases cannot be trusted without credential rotation confirmation from HashiCorp."
 },
 "4fcf01c313": {
 "cves": [],
@@ -4803,6 +4812,13 @@
 "headline": "Apache Roller, Axis exploited in active attacks",
 "sev": "critical",
 "summary": "Attackers are actively exploiting critical vulnerabilities in Apache Roller and an Axis flaw in Confluence Data Center. Both flaws enable remote code execution. Apache and Atlassian have issued warnings about ongoing attacks. Organizations running these products should prioritize patching immediately and monitor for indicators of compromise."
+},
+"d045c31613": {
+"cves": [],
+"date": "2026-12-07",
+"headline": "AI-guided attackers compromise Apereo CAS, steal 9000 MFA secrets",
+"sev": "critical",
+"summary": "An LLM-assisted threat actor compromised three organizations via Apereo CAS using an unpatched SpEL injection flaw, stealing approximately 9000 TOTP seeds, Kerberos keytabs, and signing keys. Attackers displayed rapid adaptation and machine-speed execution, reverse-engineering proprietary encryption in six minutes. Activity suggests initial access broker operations preceding ransomware."
 },
 "d0b8b49f25": {
 "cves": [],

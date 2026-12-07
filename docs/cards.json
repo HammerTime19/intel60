@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-07T18:00:37Z",
+ "updated": "2026-12-07T18:30:40Z",
  "cards": [
+  {
+   "id": "4f7e68e6c7",
+   "headline": "HashiCorp GitHub breach steals software release signing keys",
+   "summary": "Hackers compromised two HashiCorp bot accounts to inject credential-stealing workflows into 12 repositories including Vault and Terraform providers, exfiltrating production signing keys, cloud tokens, and Artifactory credentials. No malicious software was released to users, but future releases cannot be trusted without credential rotation confirmation from HashiCorp.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+   "published": "2026-12-07T18:25:28Z",
+   "added": "2026-12-07T18:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1588",
+     "name": "Obtain Capabilities"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
+  {
+   "id": "d045c31613",
+   "headline": "AI-guided attackers compromise Apereo CAS, steal 9000 MFA secrets",
+   "summary": "An LLM-assisted threat actor compromised three organizations via Apereo CAS using an unpatched SpEL injection flaw, stealing approximately 9000 TOTP seeds, Kerberos keytabs, and signing keys. Attackers displayed rapid adaptation and machine-speed execution, reverse-engineering proprietary encryption in six minutes. Activity suggests initial access broker operations preceding ransomware.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "published": "2026-12-07T17:50:04Z",
+   "added": "2026-12-07T18:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1555",
+     "name": "Credentials from Password Stores"
+    }
+   ]
+  },
   {
    "id": "1e1c5e767d",
    "headline": "UN Refugee Agency breached, 660,000 affected across 11 countries",
@@ -178,6 +228,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
+    },
+    {
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
     }
    ],
    "attack": [
@@ -188,7 +242,7 @@
    ],
    "cve_info": {
     "CVE-2026-145693": {
-     "kev": false,
+     "kev": true,
      "cvss": null,
      "sev": null
     }
