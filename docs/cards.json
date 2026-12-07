@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:30:41Z",
+ "updated": "2026-12-07T12:00:37Z",
  "cards": [
   {
    "id": "615ac2f8fe",
@@ -4180,22 +4180,6 @@
     }
    },
    "cve_checked": "2026-11-23T13:00:46Z"
-  },
-  {
-   "id": "bc11c30f89",
-   "headline": "SAP NetWeaver and Cisco Expressway exploited in attacks",
-   "summary": "Threat actors are actively exploiting SAP NetWeaver JNDI injection and Cisco Expressway hard-coded credential flaws to leak or modify server information and execute commands as root. Both vulnerabilities have been added to CISA's Known Exploited Vulnerabilities catalog. Organizations running affected SAP and Cisco systems should apply patches immediately to prevent unauthorized access.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "Cisco"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/",
-   "published": "2026-11-23T11:35:15Z",
-   "added": "2026-11-23T12:00:42Z",
-   "also": []
   }
  ]
 }
