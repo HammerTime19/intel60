@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:00:50Z",
+ "updated": "2026-12-08T12:30:34Z",
  "cards": [
   {
    "id": "85e6e5cbc3",
@@ -4150,34 +4150,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/"
     }
    ]
-  },
-  {
-   "id": "bb2efaa9d0",
-   "headline": ".NET Framework bit flip bypasses Windows code integrity",
-   "summary": "A flaw in how the .NET Framework loads program files allows a local attacker to execute untrusted code despite Windows code integrity protections. Google Project Zero researcher James Forshaw demonstrated the same behavior also bypassed Oracle VirtualBox hardening on Windows. The issue affects .NET loading mechanisms and requires local access to exploit.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-87268"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html",
-   "published": "2026-11-24T12:02:00Z",
-   "added": "2026-11-24T13:00:40Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-87268": {
-     "kev": false,
-     "epss": 0.00161,
-     "pct": 0.05405,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "Vulnerability in the Oracle VM VirtualBox product of Oracle Virtualization (component: Core). The supported version that is affected is 7.2.16. Easily exploitable vulnerability allows low privileged attacker with logon to the infrastructure where Oracle VM VirtualBox executes to compromise Oracle VM VirtualBox. Successful attacks of this vulnerability can result in takeover of Oracle VM VirtualBox. Note: This vulnerability applies to Windows host only. CVSS 3.1 Base Score 7.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H).",
-     "epss0": 0.00161
-    }
-   },
-   "cve_checked": "2026-11-24T13:00:40Z"
   }
  ]
 }
