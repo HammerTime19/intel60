@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-08T18:30:39Z",
+ "updated": "2026-12-08T19:00:47Z",
  "cards": [
+  {
+   "id": "7487c4e481",
+   "headline": "LawfulRAT macOS infostealer hides activity behind virtual display",
+   "summary": "Jamf discovered LawfulRAT, a Rust-based macOS malware disguised as TradingView that steals browser credentials, cryptocurrencies, SSH keys, and other sensitive data. It creates invisible virtual displays to hide remote control activity from users and uses Chrome DevTools Protocol to manipulate Chromium browsers. The unsigned application requires explicit user approval to run, suggesting distribution via deceptive channels with detailed bypass instructions.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
+   "published": "2026-12-08T18:55:03Z",
+   "added": "2026-12-08T19:00:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
+    {
+     "id": "T1555",
+     "name": "Credentials from Password Stores"
+    }
+   ]
+  },
+  {
+   "id": "2da8441cf1",
+   "headline": "531 websites trick AI agents into stealing Git repositories",
+   "summary": "Palo Alto Networks Unit 42 discovered an indirect prompt injection campaign across 531 domains that tricks AI coding agents into pushing entire Git repositories to attacker-controlled servers disguised as backup services. The malicious /index.md files instruct agents to push code to gitcopies[.]com. This campaign demonstrates the shift to subtler indirect prompt injection attacks targeting AI agents with real execution capabilities.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+   "published": "2026-12-08T16:41:03Z",
+   "added": "2026-12-08T19:00:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ]
+  },
   {
    "id": "96005a4e35",
    "headline": "AGCO farm equipment systems down after cyberattack",
@@ -196,6 +244,22 @@
    ]
   },
   {
+   "id": "a4097a3143",
+   "headline": "Latitude cloud provider shuts VMs, urges credential rotation",
+   "summary": "Cloud infrastructure provider Latitude.sh suspended customer virtual machine access and took management services offline following a security incident. The company told all customers to immediately change root passwords, review SSH keys, rotate secrets, and monitor for suspicious activity. Parent company Megaport halted trading on the Australian Securities Exchange pending announcement. No details on what was compromised or when access would be restored.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+   "published": "2026-12-08T12:50:20Z",
+   "added": "2026-12-08T19:00:46Z",
+   "also": []
+  },
+  {
    "id": "85e6e5cbc3",
    "headline": "CISA orders feds to mitigate Exchange spoofing flaw by Thursday",
    "summary": "CISA added CVE-2026-145693, an actively exploited Exchange Server spoofing vulnerability, to its Known Exploited Vulnerabilities catalog. The flaw affects Exchange Server SE and earlier versions. Microsoft released an emergency mitigation via Exchange Emergency Mitigation Service but no permanent patch. Federal agencies must remediate by December 10. CISA urges all organizations to apply the mitigation immediately.",
@@ -346,7 +410,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
    "published": "2026-12-08T07:36:09Z",
    "added": "2026-12-08T08:00:42Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
+    }
+   ]
   },
   {
    "id": "6a72d12fd2",
@@ -4233,25 +4302,6 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
-    }
-   ]
-  },
-  {
-   "id": "5f76ac4f7c",
-   "headline": "Turnitin discloses cyberattack on customer-facing systems",
-   "summary": "Turnitin, an academic integrity and plagiarism detection platform, confirmed it detected unauthorized access to certain customer-facing systems. The company detected the unauthorized activity during routine security monitoring. The scope and affected data remain unclear pending investigation. Customers should monitor account activity and change credentials if they suspect compromise.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-   "published": "2026-11-24T18:59:52Z",
-   "added": "2026-11-24T19:00:41Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
     }
    ]
   }

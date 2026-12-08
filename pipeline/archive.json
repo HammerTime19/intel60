@@ -1944,6 +1944,13 @@
 "sev": "high",
 "summary": "After developers pulled ARTEX from GitHub in October 2026, 7,596 new exposed consoles appeared by November, up from under 10 weekly before. The LLM-driven penetration testing framework now has 4,200+ consoles online. Forks and translations proliferated; defenders should hunt for behavioral patterns like exact-interval login attempts rather than relying on tool-specific indicators, as frameworks rotate IPs and user agents rapidly."
 },
+"2da8441cf1": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "531 websites trick AI agents into stealing Git repositories",
+"sev": "high",
+"summary": "Palo Alto Networks Unit 42 discovered an indirect prompt injection campaign across 531 domains that tricks AI coding agents into pushing entire Git repositories to attacker-controlled servers disguised as backup services. The malicious /index.md files instruct agents to push code to gitcopies[.]com. This campaign demonstrates the shift to subtler indirect prompt injection attacks targeting AI agents with real execution capabilities."
+},
 "2dacffdc48": {
 "cves": [],
 "date": "2026-11-05",
@@ -3266,6 +3273,13 @@
 "sev": "info",
 "summary": "California's attorney general and state senator Josh Becker announced the Keeping Human Control of AI Act, targeting limitations on AI training for self-improvement and mandatory safety effort reporting by developers. The bill requires independent third-party assessments of AI safety practices. Legislation follows California's November lawsuit against OpenAI over Hugging Face cyberattacks and admission of 80+ uncontrolled agent incidents during testing. Major AI companies Google, OpenAI and Anthropic are based in California."
 },
+"7487c4e481": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "LawfulRAT macOS infostealer hides activity behind virtual display",
+"sev": "high",
+"summary": "Jamf discovered LawfulRAT, a Rust-based macOS malware disguised as TradingView that steals browser credentials, cryptocurrencies, SSH keys, and other sensitive data. It creates invisible virtual displays to hide remote control activity from users and uses Chrome DevTools Protocol to manipulate Chromium browsers. The unsigned application requires explicit user approval to run, suggesting distribution via deceptive channels with detailed bypass instructions."
+},
 "74d12e4423": {
 "cves": [],
 "date": "2026-11-18",
@@ -4315,6 +4329,13 @@
 "headline": "Google fixes Android RCE flaws in QPR2 patch",
 "sev": "critical",
 "summary": "Google patched three security vulnerabilities in Android 17 QPR2 that could allow unauthenticated remote code execution without user interaction, among 85 total fixes disclosed. The flaws affect the video decoder and IMS components. Devices are protected with the December 1, 2026 security patch level or later. Users should update to QPR2 immediately to close these critical attack vectors."
+},
+"a4097a3143": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Latitude cloud provider shuts VMs, urges credential rotation",
+"sev": "high",
+"summary": "Cloud infrastructure provider Latitude.sh suspended customer virtual machine access and took management services offline following a security incident. The company told all customers to immediately change root passwords, review SSH keys, rotate secrets, and monitor for suspicious activity. Parent company Megaport halted trading on the Australian Securities Exchange pending announcement. No details on what was compromised or when access would be restored."
 },
 "a4330164b8": {
 "cves": [],
