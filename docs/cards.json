@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T09:30:29Z",
+ "updated": "2026-12-08T10:00:42Z",
  "cards": [
+  {
+   "id": "1163ce3ad3",
+   "headline": "Australia Post breached, 5 million customers affected",
+   "summary": "Australia Post disclosed a cyberattack exposing personal information of 5 million customers and 335,000 employees. Customer data includes names, addresses, and emails; employee data also includes phone numbers, dates of birth, and employment information. No financial data, identity documents, or sensitive IDs were compromised. The breach is contained with no operational impact. Affected individuals are being notified.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+   "published": "2026-12-08T09:57:06Z",
+   "added": "2026-12-08T10:00:41Z",
+   "also": []
+  },
   {
    "id": "b2fc4fa53f",
    "headline": "Fortra revokes all Cobalt Strike licenses after cyberattack",
@@ -101,7 +115,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
    "published": "2026-12-07T18:25:28Z",
    "added": "2026-12-07T18:30:39Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1588",
