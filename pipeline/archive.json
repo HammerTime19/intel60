@@ -2812,6 +2812,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability in Node-RED is being actively exploited by attackers from the same IP address to deploy malicious payloads including Linux botnets and webshells. The flaw allows unauthenticated remote code execution. Organizations running Node-RED should update immediately and review logs for suspicious activity or signs of compromise."
 },
+"5cd22c242d": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "EU sanctions Iran over French refrigeration system hacks",
+"sev": "info",
+"summary": "The European Union is voting Wednesday on economic sanctions against Iran in response to cyberattacks targeting 700 supermarket refrigeration units across France. France's cybersecurity agency attributes the campaign to the Iranian Revolutionary Guard Corps (IRGC) Shahid Kaveh unit. Planned sanctions include travel restrictions and asset freezes for three IRGC members, though analysts doubt their practical effectiveness."
+},
 "5d7c1511e0": {
 "cves": [],
 "date": "2026-11-06",
@@ -3943,6 +3950,13 @@
 "sev": "critical",
 "summary": "An AI-powered credential theft campaign exploited the React2Shell vulnerability (CVE-2025-55182) in Next.js to harvest over 50,000 credentials from 19,000 hosts across 400 organizations globally. The automated scanner monitors Certificate Transparency logs to find newly deployed domains, gains remote code execution, and exfiltrates API keys, cloud credentials, and AI provider tokens. Exploitation began November 9; last activity observed November 19."
 },
+"8eda00cb7d": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Texas Workforce Commission portal down after account hijacks",
+"sev": "high",
+"summary": "Texas Workforce Commission has kept unemployment benefits and tax portals offline since last week for emergency maintenance following reports of account takeovers. Users reported their login details, MFA settings, email, and bank account information were changed without authorization. The agency has not disclosed the cause or scope of the breach and directed claimants to phone-based filing."
+},
 "9068a344a0": {
 "cves": [],
 "date": "2026-11-02",
@@ -4830,6 +4844,13 @@
 "headline": "BTCPay Server hot wallet thefts target outdated versions",
 "sev": "high",
 "summary": "BTCPay Server, an open-source cryptocurrency payment processor, warns that attackers are draining hot wallets on instances running older versions. The maintainer urges users to install the latest version immediately to mitigate theft risks. Defenders should update all BTCPay Server instances and review wallet security controls."
+},
+"bf2f6d03dd": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "US Congress extends Cybersecurity Information Sharing Act",
+"sev": "info",
+"summary": "The House introduced a spending bill to keep the federal government open through March 2027, including an extension of the Cybersecurity Information Sharing Act (CISA 2015), which provides legal safeguards for sharing threat data with government and industry. The law has repeatedly lapsed over the past two years due to Republican opposition but enjoys bipartisan support. Senate control transitions to Democrats next year."
 },
 "bf5b1116b5": {
 "cves": [],

@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-08T19:31:02Z",
+ "updated": "2026-12-08T19:43:45Z",
  "cards": [
+  {
+   "id": "8eda00cb7d",
+   "headline": "Texas Workforce Commission portal down after account hijacks",
+   "summary": "Texas Workforce Commission has kept unemployment benefits and tax portals offline since last week for emergency maintenance following reports of account takeovers. Users reported their login details, MFA settings, email, and bank account information were changed without authorization. The agency has not disclosed the cause or scope of the breach and directed claimants to phone-based filing.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+   "published": "2026-12-08T19:34:56Z",
+   "added": "2026-12-08T19:43:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1098",
+     "name": "Account Manipulation"
+    }
+   ]
+  },
+  {
+   "id": "5cd22c242d",
+   "headline": "EU sanctions Iran over French refrigeration system hacks",
+   "summary": "The European Union is voting Wednesday on economic sanctions against Iran in response to cyberattacks targeting 700 supermarket refrigeration units across France. France's cybersecurity agency attributes the campaign to the Iranian Revolutionary Guard Corps (IRGC) Shahid Kaveh unit. Planned sanctions include travel restrictions and asset freezes for three IRGC members, though analysts doubt their practical effectiveness.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
+   "published": "2026-12-08T19:31:33Z",
+   "added": "2026-12-08T19:43:44Z",
+   "also": []
+  },
+  {
+   "id": "bf2f6d03dd",
+   "headline": "US Congress extends Cybersecurity Information Sharing Act",
+   "summary": "The House introduced a spending bill to keep the federal government open through March 2027, including an extension of the Cybersecurity Information Sharing Act (CISA 2015), which provides legal safeguards for sharing threat data with government and industry. The law has repeatedly lapsed over the past two years due to Republican opposition but enjoys bipartisan support. Senate control transitions to Democrats next year.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
+   "published": "2026-12-08T19:23:00Z",
+   "added": "2026-12-08T19:43:44Z",
+   "also": []
+  },
   {
    "id": "e6916d1668",
    "headline": "Microsoft December 2026 Patch Tuesday fixes 1,300 flaws",
