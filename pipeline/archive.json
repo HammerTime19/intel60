@@ -684,7 +684,7 @@
 },
 "CVE-2026-145693": {
 "cvss": 9.3,
-"date": "2026-12-07",
+"date": "2026-12-08",
 "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
 "due": "2026-12-10",
 "kev": true,
@@ -3646,6 +3646,15 @@
 "headline": "Cleverbridge breach exposes customer payment card data",
 "sev": "high",
 "summary": "E-commerce platform Cleverbridge disclosed a data breach affecting customer payment systems. Attackers stole credit card numbers and CVV security codes from compromised systems. The breach exposed sensitive financial information used by customers for transactions. Organizations using Cleverbridge should monitor payment card activity for fraud and consider reissuing affected cards to customers as a preventive measure."
+},
+"85e6e5cbc3": {
+"cves": [
+"CVE-2026-145693"
+],
+"date": "2026-12-08",
+"headline": "CISA orders feds to mitigate Exchange spoofing flaw by Thursday",
+"sev": "critical",
+"summary": "CISA added CVE-2026-145693, an actively exploited Exchange Server spoofing vulnerability, to its Known Exploited Vulnerabilities catalog. The flaw affects Exchange Server SE and earlier versions. Microsoft released an emergency mitigation via Exchange Emergency Mitigation Service but no permanent patch. Federal agencies must remediate by December 10. CISA urges all organizations to apply the mitigation immediately."
 },
 "8694430c3b": {
 "cves": [],
