@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-08T14:30:44Z",
+ "updated": "2026-12-08T15:00:55Z",
  "cards": [
+  {
+   "id": "fc4eb83ff2",
+   "headline": "South Africa port operator Transnet declares Force Majeure",
+   "summary": "Transnet Port Terminals (TPT), South Africa's state-owned port operator, invoked Force Majeure after cyberattack forced offline critical NAVIS terminal operating system Friday. Five terminals affected across nation. No data theft confirmed as of Monday. Recovery ongoing, refrigerated containers prioritized. Third major port cyberattack in recent weeks globally.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+   "published": "2026-12-08T14:47:00Z",
+   "added": "2026-12-08T15:00:54Z",
+   "also": []
+  },
+  {
+   "id": "d87fe05e77",
+   "headline": "NYCERS pension fund data exposed via ransomware attack",
+   "summary": "New York City Employees' Retirement System (NYCERS) confirmed data theft from a third-party vendor hit by ransomware. INC gang claims to have stolen names, addresses and Social Security numbers from 430,000 active members and retirees. NYCERS is cooperating with vendor and law enforcement. Second major pension organization attacked within a month.",
+   "severity": "critical",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+   "published": "2026-12-08T14:41:00Z",
+   "added": "2026-12-08T15:00:54Z",
+   "also": []
+  },
+  {
+   "id": "bcbbb63778",
+   "headline": "Munich Re takes all systems offline after cyberattacks",
+   "summary": "Munich Re, the world's largest reinsurer and major cyber insurance provider, took all internet-facing systems offline after detecting cyberattacks on several group entities last week. The German company began controlled restarts Monday, prioritizing critical services. Investigation ongoing into whether data was stolen. Recovery expected to take considerable time.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/munich-re-cyber-insurance-offline",
+   "published": "2026-12-08T14:40:00Z",
+   "added": "2026-12-08T15:00:54Z",
+   "also": []
+  },
   {
    "id": "626370842d",
    "headline": "Clinique Bizet ransomware attack cancels 150 operations",
@@ -4092,25 +4134,6 @@
    "published": "2026-11-24T16:00:00Z",
    "added": "2026-11-24T16:30:45Z",
    "also": []
-  },
-  {
-   "id": "d2294fb10f",
-   "headline": "European Commission AI-assisted attack exposes EU Academy users",
-   "summary": "An AI-assisted cyberattack discovered in October by the European Commission has exposed names and email addresses of EU Academy users. The incident was disclosed following an investigation into the breach. The European Commission detected the attack and subsequently uncovered the data exposure. Users should monitor their accounts for suspicious activity and consider credential changes if affected.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/european-commission-uncovers-data-breach-in-cyberattack-investigation/",
-   "published": "2026-11-24T14:49:59Z",
-   "added": "2026-11-24T15:00:42Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/"
-    }
-   ]
   }
  ]
 }
