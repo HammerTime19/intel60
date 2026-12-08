@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T22:30:37Z",
+ "updated": "2026-12-08T23:00:49Z",
  "cards": [
+  {
+   "id": "d889040e26",
+   "headline": "Anthropic blocks AI-assisted cryptanalysis of ECC",
+   "summary": "Anthropic restricted Claude AI models from developing attacks against cryptography after independently discovering mathematical weaknesses in elliptic curve cryptography (ECC). OpenAI made similar discoveries. Safeguards active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2 affect fewer than 0.006% of sessions. NSA urged accelerating migration to post-quantum cryptography; Google plans to stop trusting ECDSA P-256 certificates March 2027.",
+   "severity": "high",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+   "published": "2026-12-08T22:56:57Z",
+   "added": "2026-12-08T23:00:49Z",
+   "also": []
+  },
   {
    "id": "fe5433e1a1",
    "headline": "100+ vulnerabilities found in widely used MCP AI servers",

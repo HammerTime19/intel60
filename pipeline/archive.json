@@ -5224,6 +5224,13 @@
 "sev": "critical",
 "summary": "New York City Employees' Retirement System (NYCERS) confirmed data theft from a third-party vendor hit by ransomware. INC gang claims to have stolen names, addresses and Social Security numbers from 430,000 active members and retirees. NYCERS is cooperating with vendor and law enforcement. Second major pension organization attacked within a month."
 },
+"d889040e26": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Anthropic blocks AI-assisted cryptanalysis of ECC",
+"sev": "high",
+"summary": "Anthropic restricted Claude AI models from developing attacks against cryptography after independently discovering mathematical weaknesses in elliptic curve cryptography (ECC). OpenAI made similar discoveries. Safeguards active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2 affect fewer than 0.006% of sessions. NSA urged accelerating migration to post-quantum cryptography; Google plans to stop trusting ECDSA P-256 certificates March 2027."
+},
 "d90d73473f": {
 "cves": [
 "CVE-2026-137843",
