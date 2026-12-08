@@ -1055,6 +1055,13 @@
 }
 },
 "stories": {
+"00032581ff": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Nestle investigating cyberattack, Emperador demands $80 million ransom",
+"sev": "high",
+"summary": "Two hacking groups claim to have stolen data from Nestle after a cyberattack. Emperador alleges theft of 51GB including 988,000 employee records, 138,000 ID photos, payment logs, and financial information from Nestle's Azure AD, demanding $80 million ransom by December 26. The Cabal made similar claims with overlapping data. Nestle confirmed it is investigating and retained third-party cybersecurity experts; operations continue normally with no identified impact."
+},
 "0042b77339": {
 "cves": [],
 "date": "2026-12-03",
@@ -4450,6 +4457,13 @@
 "sev": "info",
 "summary": "Ukrainian cyber police arrested four men, including the alleged leader of a scam call center targeting German victims in a $5 million cryptocurrency fraud scheme. The operation is part of ongoing efforts to dismantle organized cyber-fraud networks. This represents law enforcement action against active financial crime affecting international victims."
 },
+"b528e656b0": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "State Department cyberattack hits diplomat payment system SHIFTS",
+"sev": "high",
+"summary": "The U.S. State Department's Secure HTTP Internet File Transfer System (SHIFTS), which distributes funds for embassy housing, transportation and payroll, was taken offline after a cyberattack two weeks ago. Officials identified the breach quickly, patched the underlying vulnerability, and implemented a workaround to continue payments. This breach follows recent compromises of multiple federal agencies including FBI, CIA, Treasury, Defense, and others reportedly involving AI-powered hacking tools."
+},
 "b66418eba9": {
 "cves": [],
 "date": "2026-12-01",
@@ -4887,6 +4901,13 @@
 "headline": "PHP critical flaws patched across all supported versions",
 "sev": "critical",
 "summary": "PHP maintainers announced security fixes for critical vulnerabilities affecting all supported PHP versions, with patches released on November 19, 2026. The flaws impact the widely deployed server-side scripting language used in millions of websites. PHP users should update immediately when patches become available. Details on specific vulnerabilities were not disclosed prior to release."
+},
+"d17ec65392": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Google awards $75,000 bug bounty for Formbox server-side template injection",
+"sev": "high",
+"summary": "Researcher Simon Koeck discovered a critical server-side template injection (SSTI) vulnerability in Google's Formbox service on google.com that allowed unauthenticated remote code execution. The flaw enabled reading files, accessing production credentials, and potentially calling internal Google services. The vulnerability chain involved template compilation, exposed objects in context, and eval() execution. Google patched the issue in November after Koeck's August 31 report."
 },
 "d2294fb10f": {
 "cves": [],

@@ -1,6 +1,43 @@
 {
- "updated": "2026-12-08T10:30:29Z",
+ "updated": "2026-12-08T11:00:48Z",
  "cards": [
+  {
+   "id": "d17ec65392",
+   "headline": "Google awards $75,000 bug bounty for Formbox server-side template injection",
+   "summary": "Researcher Simon Koeck discovered a critical server-side template injection (SSTI) vulnerability in Google's Formbox service on google.com that allowed unauthenticated remote code execution. The flaw enabled reading files, accessing production credentials, and potentially calling internal Google services. The vulnerability chain involved template compilation, exposed objects in context, and eval() execution. Google patched the issue in November after Koeck's August 31 report.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+   "published": "2026-12-08T10:40:24Z",
+   "added": "2026-12-08T11:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "00032581ff",
+   "headline": "Nestle investigating cyberattack, Emperador demands $80 million ransom",
+   "summary": "Two hacking groups claim to have stolen data from Nestle after a cyberattack. Emperador alleges theft of 51GB including 988,000 employee records, 138,000 ID photos, payment logs, and financial information from Nestle's Azure AD, demanding $80 million ransom by December 26. The Cabal made similar claims with overlapping data. Nestle confirmed it is investigating and retained third-party cybersecurity experts; operations continue normally with no identified impact.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Entra",
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+   "published": "2026-12-08T10:30:19Z",
+   "added": "2026-12-08T11:00:47Z",
+   "also": []
+  },
   {
    "id": "1163ce3ad3",
    "headline": "Australia Post breached, 5 million customers affected",
@@ -41,6 +78,20 @@
    "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
    "published": "2026-12-08T01:25:53Z",
    "added": "2026-12-08T01:30:37Z",
+   "also": []
+  },
+  {
+   "id": "b528e656b0",
+   "headline": "State Department cyberattack hits diplomat payment system SHIFTS",
+   "summary": "The U.S. State Department's Secure HTTP Internet File Transfer System (SHIFTS), which distributes funds for embassy housing, transportation and payroll, was taken offline after a cyberattack two weeks ago. Officials identified the breach quickly, patched the underlying vulnerability, and implemented a workaround to continue payments. This breach follows recent compromises of multiple federal agencies including FBI, CIA, Treasury, Defense, and others reportedly involving AI-powered hacking tools.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system",
+   "published": "2026-12-08T00:00:00Z",
+   "added": "2026-12-08T11:00:47Z",
    "also": []
   },
   {
@@ -214,6 +265,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
     }
    ]
   },
@@ -4093,55 +4148,6 @@
     }
    },
    "cve_checked": "2026-11-24T13:00:40Z"
-  },
-  {
-   "id": "a36fd360c1",
-   "headline": "Attackers exploit internet-exposed refrigeration controllers across Europe",
-   "summary": "Threat actors compromised refrigeration systems in supermarkets across nine European countries and French blood banks by exploiting publicly exposed admin interfaces, unpatched systems, and default credentials. The attacks forced facilities to discard spoiled inventory. FBI and CISA had recently warned of active targeting of internet-exposed refrigeration and temperature controllers. Organizations should prioritize removing unnecessary internet exposure, patching known vulnerabilities, and changing default credentials on critical infrastructure.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/ot-security-post-quantum-cryptography-op-ed/",
-   "published": "2026-11-24T11:00:00Z",
-   "added": "2026-11-24T11:30:32Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
-    }
-   ]
-  },
-  {
-   "id": "15b8b56834",
-   "headline": "Elecbrakes Bluetooth flaws enable remote trailer forced braking",
-   "summary": "Critical Bluetooth vulnerabilities in Elecbrakes brake controllers allow nearby attackers to remotely force trailer braking, potentially causing accidents. The vulnerabilities affect trailer safety systems and can be exploited without authentication. Affected trailer operators should update firmware immediately and consider network isolation until patches are available.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/elecbrakes-bluetooth-vulnerabilities-expose-trailers-to-forced-braking/",
-   "published": "2026-11-24T10:44:44Z",
-   "added": "2026-11-24T11:00:43Z",
-   "also": []
-  },
-  {
-   "id": "20534b25c7",
-   "headline": "Peninsula Energy halts trading after Wyoming uranium mine cyberattack",
-   "summary": "Peninsula Energy suspended trading on the Australian Securities Exchange following a cybersecurity incident at its Wyoming uranium project. The attack temporarily disrupted operations at the US uranium mine. The company notified regulators but details on the attack's scope, perpetrators, and affected systems remain unclear. Peninsula Energy is investigating the incident.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/peninsula-energy-halts-trading-after-cyber-incident-hits-us-uranium-mine/",
-   "published": "2026-11-24T10:35:04Z",
-   "added": "2026-11-24T11:00:43Z",
-   "also": []
   }
  ]
 }
