@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:30:34Z",
+ "updated": "2026-12-08T13:00:43Z",
  "cards": [
   {
    "id": "85e6e5cbc3",
@@ -30,6 +30,47 @@
     }
    },
    "cve_checked": "2026-12-08T12:00:49Z"
+  },
+  {
+   "id": "053de5e9cb",
+   "headline": "Linux kernel TCP port hijacking flaw CVE-2026-143532 patched",
+   "summary": "A nine-year-old Linux kernel flaw (CVE-2026-143532) allows unprivileged local users to hijack TCP ports listening on IPv4 without IPv6 support, redirecting incoming connections to the attacker. The bug existed since kernel 4.11 (April 2017) due to incomplete cache comparison. Fixes available in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8. No attacks documented. Administrators should restrict unprivileged port binding as interim mitigation.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-143532"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+   "published": "2026-12-08T11:20:18Z",
+   "added": "2026-12-08T13:00:42Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-143532": {
+     "kev": false,
+     "epss": 0.00388,
+     "pct": 0.35108,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…"
+    }
+   },
+   "cve_checked": "2026-12-08T13:00:42Z"
+  },
+  {
+   "id": "ef86579085",
+   "headline": "Android 18 adds NFC relay attack protections, granular permissions",
+   "summary": "Google unveiled Android 18 Beta 1 with enhanced NFC security against relay attacks used to steal contactless payment data. New granular permissions separate financial transaction access into dedicated permission types for HCE payment services and reader-mode applications. Additional changes include WebView default disabling of content provider access and replacing the C++ libpng library with a Rust implementation to reduce memory-corruption vulnerabilities. Android developer verification rolls out globally January 2027.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+   "published": "2026-12-08T10:49:13Z",
+   "added": "2026-12-08T13:00:42Z",
+   "also": []
   },
   {
    "id": "d17ec65392",
@@ -4129,25 +4170,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/"
-    }
-   ]
-  },
-  {
-   "id": "17faeada10",
-   "headline": "McDonald's Japan breach exposes purchase and location data",
-   "summary": "McDonald's Japan disclosed a cybersecurity breach exposing customers' purchase histories and mobile device location data. The breach was discovered and disclosed to customers. No details on the number of affected individuals, attack method, or remediation steps were provided in the initial disclosure.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/japan-mcdonalds-cyberattack-breach",
-   "published": "2026-11-24T13:00:00Z",
-   "added": "2026-11-24T13:00:40Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/"
     }
    ]
   }

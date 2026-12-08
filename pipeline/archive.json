@@ -682,6 +682,14 @@
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-143532": {
+"cvss": 7.8,
+"date": "2026-12-08",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…",
+"epss": 0.00388,
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-145693": {
 "cvss": 9.3,
 "date": "2026-12-08",
@@ -1110,6 +1118,15 @@
 "headline": "Chrome 156 and Firefox 159 patch over 200 flaws",
 "sev": "high",
 "summary": "Google Chrome 156 addresses 52 security vulnerabilities, while Mozilla Firefox 159 patches 167 bugs. The combined updates fix over 200 issues across the two most widely used browsers. Users should apply updates immediately to close attack surface. Regular patching of browsers remains critical for defense against exploitation."
+},
+"053de5e9cb": {
+"cves": [
+"CVE-2026-143532"
+],
+"date": "2026-12-08",
+"headline": "Linux kernel TCP port hijacking flaw CVE-2026-143532 patched",
+"sev": "high",
+"summary": "A nine-year-old Linux kernel flaw (CVE-2026-143532) allows unprivileged local users to hijack TCP ports listening on IPv4 without IPv6 support, redirecting incoming connections to the attacker. The bug existed since kernel 4.11 (April 2017) due to incomplete cache comparison. Fixes available in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8. No attacks documented. Administrators should restrict unprivileged port binding as interim mitigation."
 },
 "054aa61d19": {
 "cves": [],
@@ -5412,6 +5429,13 @@
 "headline": "Tens of thousands consumer devices found on critical networks",
 "sev": "high",
 "summary": "A new study reveals tens of thousands of consumer devices including game consoles and smartwatches are connected to operational technology and healthcare networks. These devices create potential security gaps and unauthorized entry points for attackers to exploit. Organizations should conduct network audits to identify and isolate consumer devices from critical infrastructure."
+},
+"ef86579085": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Android 18 adds NFC relay attack protections, granular permissions",
+"sev": "info",
+"summary": "Google unveiled Android 18 Beta 1 with enhanced NFC security against relay attacks used to steal contactless payment data. New granular permissions separate financial transaction access into dedicated permission types for HCE payment services and reader-mode applications. Additional changes include WebView default disabling of content provider access and replacing the C++ libpng library with a Rust implementation to reduce memory-corruption vulnerabilities. Android developer verification rolls out globally January 2027."
 },
 "efef5bd50b": {
 "cves": [],
