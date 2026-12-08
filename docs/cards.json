@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:00:43Z",
+ "updated": "2026-12-08T13:30:31Z",
  "cards": [
   {
    "id": "85e6e5cbc3",
@@ -4120,58 +4120,6 @@
    "published": "2026-11-24T13:45:00Z",
    "added": "2026-11-24T14:00:43Z",
    "also": []
-  },
-  {
-   "id": "db22ce6bdf",
-   "headline": "VMware vCenter auth bypass flaw exploited in the wild",
-   "summary": "Broadcom patched a critical 9.8-rated authentication bypass vulnerability in VMware vCenter's Directory Service (CVE-2026-123903). The flaw is being actively exploited and allows unauthenticated access. Broadcom released fixes for 23 vulnerabilities across vCenter, ESX, Workstation, Fusion, and Avi Load Balancer. Administrators should prioritize patching this critical flaw immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-   "published": "2026-11-24T13:28:26Z",
-   "added": "2026-11-24T14:00:43Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/vmware-updates-patch-critical-esx-vcenter-vulnerabilities/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-123903": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
-     "epss0": 0.20709,
-     "epss": 0.20709,
-     "pct": 0.97608
-    }
-   },
-   "cve_checked": "2026-11-26T11:30:33Z"
-  },
-  {
-   "id": "0c4445d4cc",
-   "headline": "ShinyHunters rebrands as INCEPTION, continues vishing attacks",
-   "summary": "A threat cluster affiliated with the ShinyHunters extortion group has rebranded under the name INCEPTION, according to Okta's Threat Intelligence team. The group, tracked as O-UNC-053, uses voice phishing attacks to trick targets into entering credentials on phishing pages and approving authentication requests. The campaign continues the same operational tactics under new branding.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
-   "published": "2026-11-24T13:28:21Z",
-   "added": "2026-11-24T14:00:43Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/"
-    }
-   ]
   }
  ]
 }
