@@ -1944,6 +1944,13 @@
 "sev": "high",
 "summary": "Poland's ePUAP nationwide government services platform was taken offline following a cyberattack. The system allows citizens to submit official documents, communicate with agencies, and complete administrative procedures online. No details on attacker identity or data breach scope were disclosed. The impact on government operations and citizen services remains unclear."
 },
+"2bc4ae3d49": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "ExtendThemes supply chain attack creates rogue WordPress admins",
+"sev": "critical",
+"summary": "Eight WordPress plugins from ExtendThemes totaling 225,000 installations were poisoned via malicious notification feeds. Improper output-escaping in the notification API allowed attackers to inject unescaped JavaScript executed in admin browsers. Exploitation confirmed in Kubio; malicious code created rogue admin accounts and installed backdoor plugins. All eight plugins removed from WordPress.org; vendors released fixes on December 6. Administrators should review access logs for 404 requests and audit user accounts."
+},
 "2be32b97a1": {
 "cves": [],
 "date": "2026-11-20",

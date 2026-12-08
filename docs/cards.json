@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T20:30:34Z",
+ "updated": "2026-12-08T21:00:43Z",
  "cards": [
+  {
+   "id": "2bc4ae3d49",
+   "headline": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "summary": "Eight WordPress plugins from ExtendThemes totaling 225,000 installations were poisoned via malicious notification feeds. Improper output-escaping in the notification API allowed attackers to inject unescaped JavaScript executed in admin browsers. Exploitation confirmed in Kubio; malicious code created rogue admin accounts and installed backdoor plugins. All eight plugins removed from WordPress.org; vendors released fixes on December 6. Administrators should review access logs for 404 requests and audit user accounts.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+   "published": "2026-12-08T20:55:48Z",
+   "added": "2026-12-08T21:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1055",
+     "name": "Process Injection"
+    }
+   ]
+  },
   {
    "id": "8eda00cb7d",
    "headline": "Texas Workforce Commission portal down after account hijacks",
@@ -69,7 +93,12 @@
    "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
    "published": "2026-12-08T18:58:50Z",
    "added": "2026-12-08T19:30:37Z",
-   "also": [],
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+    }
+   ],
    "cve_info": {
     "CVE-2026-135312": {
      "kev": false,
@@ -4386,25 +4415,6 @@
    "published": "2026-11-24T21:36:11Z",
    "added": "2026-11-24T22:00:37Z",
    "also": []
-  },
-  {
-   "id": "2f99e3ac26",
-   "headline": "Colorado myColorado app cyberattack exposes 150,000 users",
-   "summary": "Colorado's myColorado digital ID and government services platform suffered a cyberattack affecting approximately 150,000 users. The incident compromised personal data stored through the app, which residents use for digital identification, document storage, and accessing state services. The attack has taken down the application. Colorado authorities have not disclosed technical details or recovery timeline.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/mycolorado-app-down-data-breach",
-   "published": "2026-11-24T20:52:00Z",
-   "added": "2026-11-24T21:00:36Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
-    }
-   ]
   }
  ]
 }
