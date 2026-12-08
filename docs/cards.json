@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-08T15:31:13Z",
+ "updated": "2026-12-08T16:00:47Z",
  "cards": [
+  {
+   "id": "96005a4e35",
+   "headline": "AGCO farm equipment systems down after cyberattack",
+   "summary": "AGCO, a major agricultural equipment manufacturer, reported cyberattack disruption to PTx, its flagship autonomous farming system platform, on November 15. Manufacturing operations are offline and order fulfillment is impacted, with restoration timeline unknown. The company contained the threat to PTx alone and contacted law enforcement.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+   "published": "2026-12-08T15:45:00Z",
+   "added": "2026-12-08T16:00:46Z",
+   "also": []
+  },
+  {
+   "id": "42e11bb13d",
+   "headline": "Mirai botnet still dominates IoT/OT attack landscape",
+   "summary": "Mirai, the decade-old botnet, accounted for 92.9% of unique payloads targeting edge devices over a 12-month period, exposing persistent security gaps in IoT and OT ecosystems. The finding highlights fundamental weaknesses in device security that remain largely unaddressed despite the botnet's age.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+   "published": "2026-12-08T15:35:21Z",
+   "added": "2026-12-08T16:00:46Z",
+   "also": []
+  },
   {
    "id": "747fb8ed27",
    "headline": "California proposes strict AI safety legislation limits",
@@ -403,6 +433,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/"
     }
    ],
    "attack": [
@@ -4212,20 +4246,6 @@
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers"
     }
    ]
-  },
-  {
-   "id": "076062d7e0",
-   "headline": "Carnegie Endowment breach via Soapbox Engage compromise",
-   "summary": "Hackers breached Soapbox Engage, a third-party vendor, and accessed donor information belonging to the Carnegie Endowment for International Peace. The attack resulted in the leak of donation-related data from an unspecified number of donors. The Carnegie Endowment has acknowledged the incident and is working with affected parties.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/carnegie-endowment-data-breach",
-   "published": "2026-11-24T16:00:00Z",
-   "added": "2026-11-24T16:30:45Z",
-   "also": []
   }
  ]
 }

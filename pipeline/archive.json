@@ -2313,6 +2313,13 @@
 "sev": "critical",
 "summary": "Adobe released patches for eight critical vulnerabilities in Campaign Classic, including CVE-2026-104351 (CVSS 9.9) enabling arbitrary code execution, security bypass, and privilege escalation. No exploitation in the wild has been confirmed yet. Organizations running Campaign Classic should apply these patches immediately to prevent remote code execution attacks on email marketing infrastructure."
 },
+"42e11bb13d": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "Mirai botnet still dominates IoT/OT attack landscape",
+"sev": "high",
+"summary": "Mirai, the decade-old botnet, accounted for 92.9% of unique payloads targeting edge devices over a 12-month period, exposing persistent security gaps in IoT and OT ecosystems. The finding highlights fundamental weaknesses in device security that remain largely unaddressed despite the botnet's age."
+},
 "43b2bb31ce": {
 "cves": [],
 "date": "2026-11-12",
@@ -3979,6 +3986,13 @@
 "headline": "International Ice Hockey Federation website defaced",
 "sev": "info",
 "summary": "The International Ice Hockey Federation (IIHF) website was hacked, with the homepage replaced by a message supporting Russia's return to international competitions. The attack appears politically motivated rather than financially driven. This is a web defacement with limited technical impact, though it reflects broader geopolitical tensions in cyberspace."
+},
+"96005a4e35": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "AGCO farm equipment systems down after cyberattack",
+"sev": "high",
+"summary": "AGCO, a major agricultural equipment manufacturer, reported cyberattack disruption to PTx, its flagship autonomous farming system platform, on November 15. Manufacturing operations are offline and order fulfillment is impacted, with restoration timeline unknown. The company contained the threat to PTx alone and contacted law enforcement."
 },
 "9611180895": {
 "cves": [],
