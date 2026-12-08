@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:30:33Z",
+ "updated": "2026-12-08T17:00:46Z",
  "cards": [
   {
    "id": "96005a4e35",
@@ -295,7 +295,12 @@
    "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
    "published": "2026-12-08T10:30:19Z",
    "added": "2026-12-08T11:00:47Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    }
+   ]
   },
   {
    "id": "1163ce3ad3",
@@ -4227,25 +4232,6 @@
    "published": "2026-11-24T17:49:05Z",
    "added": "2026-11-24T18:00:39Z",
    "also": []
-  },
-  {
-   "id": "6b48789d11",
-   "headline": "Iran-aligned Volant Manticore uses IPFS backdoor KuboShell",
-   "summary": "Volant Manticore, an Iran-aligned cyber espionage group, targeted telecommunications companies, airlines, and critical infrastructure in Cyprus using a backdoor called KuboShell. The malware uses the InterPlanetary File System (IPFS) for command-and-control communications and deploys Homa, a post-compromise framework. No patch or immediate mitigation is available; organizations in targeted sectors should monitor for suspicious IPFS-based communications and strengthen access controls.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html",
-   "published": "2026-11-24T16:54:07Z",
-   "added": "2026-11-24T18:00:39Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers"
-    }
-   ]
   }
  ]
 }
