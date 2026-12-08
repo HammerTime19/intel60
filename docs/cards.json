@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-08T21:30:31Z",
+ "updated": "2026-12-08T22:00:57Z",
  "cards": [
+  {
+   "id": "fe5433e1a1",
+   "headline": "100+ vulnerabilities found in widely used MCP AI servers",
+   "summary": "Researchers discovered over 100 vulnerabilities in popular Model Context Protocol (MCP) servers that integrate with AI systems. The flaws enable threat actors to manipulate AI functionality and compromise corporate networks through these AI ecosystem components. Exploitation could allow attackers to influence AI behavior and gain unauthorized network access.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+   "published": "2026-12-08T21:38:32Z",
+   "added": "2026-12-08T22:00:57Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "4fa53557e6",
+   "headline": "UK bans children under 16 from social media starting May 2027",
+   "summary": "The UK government introduced regulations requiring social media platforms to implement age verification systems, banning users under 16 from May 26, 2027. Affected platforms include TikTok, Instagram, Facebook, Snapchat, X, Reddit, Threads, YouTube, Discord, and Pinterest. Ofcom will enforce compliance with fines up to £18 million or 10% of worldwide revenue, with £20 million allocated for enforcement.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
+   "published": "2026-12-08T21:30:00Z",
+   "added": "2026-12-08T22:00:57Z",
+   "also": []
+  },
   {
    "id": "2bc4ae3d49",
    "headline": "ExtendThemes supply chain attack creates rogue WordPress admins",
@@ -97,6 +131,10 @@
     {
      "source": "CyberScoop",
      "url": "https://cyberscoop.com/microsoft-december-2026-patch-tuesday-1329-vulnerabilities/"
+    },
+    {
+     "source": "SANS ISC",
+     "url": "https://isc.sans.edu/diary/rss/33588"
     }
    ],
    "cve_info": {
@@ -193,7 +231,12 @@
    "url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
    "published": "2026-12-08T15:45:00Z",
    "added": "2026-12-08T16:00:46Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+    }
+   ]
   },
   {
    "id": "42e11bb13d",
@@ -587,7 +630,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
    "published": "2026-12-07T22:32:02Z",
    "added": "2026-12-07T23:00:41Z",
-   "also": [],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",
@@ -4387,34 +4435,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
     }
    ]
-  },
-  {
-   "id": "7f8f5938b0",
-   "headline": "China-aligned Webworm APT customizes SoftEther VPN for attacks",
-   "summary": "Webworm, a China-aligned espionage group, has rebuilt open-source SoftEther VPN from source code, removing security artifacts that typically expose malware to detection. The customized VPN serves as an intrusion tool. Organizations should monitor for unusual VPN traffic and implement network segmentation to limit lateral movement.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
-   "published": "2026-11-24T21:48:06Z",
-   "added": "2026-11-24T22:00:37Z",
-   "also": []
-  },
-  {
-   "id": "3b8d0a7e0d",
-   "headline": "Immigration systems in six African countries vulnerable to takeover",
-   "summary": "Visa and immigration systems in Nigeria, Ethiopia, Zambia, Sri Lanka, Fiji, and Ghana contain flaws that could allow attackers to disrupt traveler entry. The vulnerabilities affect online processing systems critical to border control. Patches are likely needed; affected countries should prioritize remediation of these critical entry-point systems.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
-   "published": "2026-11-24T21:36:11Z",
-   "added": "2026-11-24T22:00:37Z",
-   "also": []
   }
  ]
 }

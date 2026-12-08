@@ -2608,6 +2608,13 @@
 "sev": "critical",
 "summary": "Hackers compromised two HashiCorp bot accounts to inject credential-stealing workflows into 12 repositories including Vault and Terraform providers, exfiltrating production signing keys, cloud tokens, and Artifactory credentials. No malicious software was released to users, but future releases cannot be trusted without credential rotation confirmation from HashiCorp."
 },
+"4fa53557e6": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "UK bans children under 16 from social media starting May 2027",
+"sev": "info",
+"summary": "The UK government introduced regulations requiring social media platforms to implement age verification systems, banning users under 16 from May 26, 2027. Affected platforms include TikTok, Instagram, Facebook, Snapchat, X, Reddit, Threads, YouTube, Discord, and Pinterest. Ofcom will enforce compliance with fines up to £18 million or 10% of worldwide revenue, with £20 million allocated for enforcement."
+},
 "4fcf01c313": {
 "cves": [],
 "date": "2026-11-25",
@@ -5912,6 +5919,13 @@
 "headline": "CISA adds Microsoft Outlook spoofing flaw to KEV",
 "sev": "high",
 "summary": "CISA added CVE-2026-124194, a missing user interaction vulnerability in Microsoft Office Outlook, to the KEV catalog. The flaw allows unauthorized attackers to perform spoofing attacks over a network. Federal agencies must patch by November 24, 2026 per BOD 26-04 guidance."
+},
+"fe5433e1a1": {
+"cves": [],
+"date": "2026-12-08",
+"headline": "100+ vulnerabilities found in widely used MCP AI servers",
+"sev": "high",
+"summary": "Researchers discovered over 100 vulnerabilities in popular Model Context Protocol (MCP) servers that integrate with AI systems. The flaws enable threat actors to manipulate AI functionality and compromise corporate networks through these AI ecosystem components. Exploitation could allow attackers to influence AI behavior and gain unauthorized network access."
 },
 "fe63541689": {
 "cves": [],
