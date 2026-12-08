@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:30:32Z",
+ "updated": "2026-12-08T00:00:42Z",
  "cards": [
   {
    "id": "6f738bba59",
@@ -4109,122 +4109,6 @@
    "published": "2026-11-24T08:34:20Z",
    "added": "2026-11-24T10:30:42Z",
    "also": []
-  },
-  {
-   "id": "3e9064fe72",
-   "headline": "GTA VI hacker sentenced to seven years, released same day",
-   "summary": "A British cybercriminal who hacked Rockstar Games and leaked Grand Theft Auto VI footage was sentenced to seven years in prison on Monday but released immediately due to time served. The attacker had previously stolen and distributed unreleased game footage, causing significant damage to the studio. This marks the resolution of a high-profile gaming industry breach case.",
-   "severity": "info",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/gta-vi-hacker-arion-kurtaj-released-on-license",
-   "published": "2026-11-24T00:00:00Z",
-   "added": "2026-11-24T09:00:34Z",
-   "also": []
-  },
-  {
-   "id": "9705b45f38",
-   "headline": "CISA adds Drupal Core RCE flaw to KEV catalog",
-   "summary": "CISA added CVE-2026-132165, an unauthenticated RCE in Drupal Core, to the Known Exploited Vulnerabilities catalog. The flaw in Drupal's installer could allow attackers to reinstall Drupal and execute arbitrary code on affected sites. Federal agencies must patch by November 27, 2026, following BOD 26-04 guidance. Organizations should prioritize patching or discontinue use if mitigations are unavailable.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-132165"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-   "published": "2026-11-24T00:00:00Z",
-   "added": "2026-11-24T18:30:36Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-critical-drupal-rce-flaw-to-hijack-sites/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-132165": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
-     "epss": 0.14952,
-     "pct": 0.96818,
-     "epss0": 0.08381
-    }
-   },
-   "cve_checked": "2026-11-27T17:00:50Z"
-  },
-  {
-   "id": "bcdfeee02e",
-   "headline": "CISA adds Idunno AntiCsrf deserialization RCE to KEV",
-   "summary": "CISA added CVE-2026-131914, an unauthenticated RCE flaw in Idunno AntiCsrf, to the Known Exploited Vulnerabilities catalog. The deserialization vulnerability allows remote attackers to execute arbitrary code via object injection. The product may be end-of-life; users should discontinue use or upgrade. Federal agencies must patch by November 27, 2026, per BOD 26-04 guidance.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-131914"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-   "published": "2026-11-24T00:00:00Z",
-   "added": "2026-11-24T18:30:36Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hackers-exploit-unpatched-flaw-in-defunct-idunno-anticsrf-library/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-131914": {
-     "kev": true,
-     "epss": 0.04238,
-     "pct": 0.91332,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection",
-     "epss0": 0.00614
-    }
-   },
-   "cve_checked": "2026-11-24T18:30:43Z"
-  },
-  {
-   "id": "15ad0cfbac",
-   "headline": "CISA adds Optimizely Web Experimentation account takeover flaw",
-   "summary": "CISA added CVE-2026-132224 to the Known Exploited Vulnerabilities catalog. The flaw in Optimizely Web Experimentation's signup flow allows attackers to impersonate users and inject malicious JavaScript into customer websites. This JavaScript is distributed through Optimizely-hosted assets and executed in visitor browsers. Federal agencies must patch by November 27, 2026, following BOD 26-04 guidance.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-132224"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132224",
-   "published": "2026-11-24T00:00:00Z",
-   "added": "2026-11-24T18:30:36Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-132224": {
-     "kev": true,
-     "epss": 0.01121,
-     "pct": 0.67392,
-     "cvss": 8.7,
-     "sev": "high",
-     "desc": "Optimizely Web Experimentation before 2026-11-17 mishandles the account signup flow, leading to presence of attacker-controlled code in the projectJS (aka Project JavaScript) field of certain cdn.optimizely.com assets.",
-     "epss0": 0.00411
-    }
-   },
-   "cve_checked": "2026-11-24T18:30:50Z"
   }
  ]
 }
