@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:00:57Z",
+ "updated": "2026-12-08T22:30:37Z",
  "cards": [
   {
    "id": "fe5433e1a1",
@@ -732,7 +732,12 @@
    "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
    "published": "2026-12-07T17:50:04Z",
    "added": "2026-12-07T18:30:39Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -4412,29 +4417,6 @@
     }
    },
    "cve_checked": "2026-11-25T20:31:06Z"
-  },
-  {
-   "id": "f52a74730b",
-   "headline": "CIA and ODNI breach exposes unclassified intelligence analysis data",
-   "summary": "The CIA and Office of the Director of National Intelligence discovered a breach of an open-source intelligence analysis system, exposing unclassified information. Classified networks and other systems were not compromised. While labeled unclassified, the exposed data includes sensitive OSINT materials like satellite imagery and commercial data feeds that reveal analytical priorities to adversaries. The breach is the latest in a series affecting U.S. security agencies.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/cia-odni-osint-data-breach/",
-   "published": "2026-11-24T22:01:23Z",
-   "added": "2026-11-24T22:30:43Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/"
-    }
-   ]
   }
  ]
 }
