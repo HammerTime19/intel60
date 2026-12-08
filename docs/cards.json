@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-08T14:00:44Z",
+ "updated": "2026-12-08T14:30:44Z",
  "cards": [
+  {
+   "id": "626370842d",
+   "headline": "Clinique Bizet ransomware attack cancels 150 operations",
+   "summary": "A ransomware attack on Clinique Bizet, a private Paris clinic, forced cancellation of surgeries scheduled for Monday and Tuesday. The attack disrupted software and phone systems, with patients requiring urgent operations transferred to other facilities. The clinic's backup systems status remains unclear; France's cybersecurity agency ANSSI is investigating.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
+   "published": "2026-12-08T14:15:00Z",
+   "added": "2026-12-08T14:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    },
+    {
+     "id": "T1490",
+     "name": "Inhibit System Recovery"
+    }
+   ]
+  },
   {
    "id": "85e6e5cbc3",
    "headline": "CISA orders feds to mitigate Exchange spoofing flaw by Thursday",
@@ -4085,29 +4109,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/european-commission-confirms-data-theft-in-eu-academy-breach/"
-    }
-   ]
-  },
-  {
-   "id": "22bf6552c3",
-   "headline": "Check Point Security Management Servers breached via AI campaign",
-   "summary": "Attackers compromised Check Point Security Management Servers using an AI-assisted campaign originating from 99 IP addresses, targeting organizations globally across multiple sectors. The breach's scope and impact remain under investigation. Organizations using Check Point security infrastructure should review access logs, reset credentials, and patch systems to identify and prevent further compromise.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/check-point-security-management-servers-hacked-in-ai-assisted-campaign/",
-   "published": "2026-11-24T14:21:56Z",
-   "added": "2026-11-24T14:30:36Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-compromise-check-point-servers-in-22-organizations/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
     }
    ]
   }
