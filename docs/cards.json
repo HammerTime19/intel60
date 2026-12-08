@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-08T19:00:47Z",
+ "updated": "2026-12-08T19:31:02Z",
  "cards": [
+  {
+   "id": "e6916d1668",
+   "headline": "Microsoft December 2026 Patch Tuesday fixes 1,300 flaws",
+   "summary": "Microsoft released December 2026 Patch Tuesday updates fixing 1,329 vulnerabilities across products including Windows (811 flaws), Office (220), SQL Server (100+), and others. No new vulnerabilities have confirmed exploitation in the wild. Two previously disclosed flaws also addressed. Exchange zero-day CVE-2026-145693 remains unpatched.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-135312",
+    "CVE-2026-20961",
+    "CVE-2026-145693",
+    "CVE-2026-139934"
+   ],
+   "watch": [
+    "Entra",
+    "Exchange"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
+   "published": "2026-12-08T18:58:50Z",
+   "added": "2026-12-08T19:30:37Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-135312": {
+     "kev": false,
+     "cvss": 6.8,
+     "sev": "medium",
+     "desc": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack."
+    },
+    "CVE-2026-20961": {
+     "kev": false,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network."
+    },
+    "CVE-2026-145693": {
+     "kev": true,
+     "epss": 0.03058,
+     "pct": 0.88066,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network."
+    },
+    "CVE-2026-139934": {
+     "kev": true,
+     "epss": 0.04036,
+     "pct": 0.90948,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+    }
+   },
+   "cve_checked": "2026-12-08T19:31:02Z"
+  },
   {
    "id": "7487c4e481",
    "headline": "LawfulRAT macOS infostealer hides activity behind virtual display",
