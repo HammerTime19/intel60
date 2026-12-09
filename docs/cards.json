@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:30:34Z",
+ "updated": "2026-12-09T01:00:46Z",
  "cards": [
   {
    "id": "d889040e26",
@@ -149,6 +149,10 @@
     {
      "source": "SANS ISC",
      "url": "https://isc.sans.edu/diary/rss/33588"
+    },
+    {
+     "source": "Krebs on Security",
+     "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
     }
    ],
    "cve_info": {
@@ -170,7 +174,8 @@
      "pct": 0.88066,
      "cvss": 9.3,
      "sev": "critical",
-     "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network."
+     "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
+     "epss0": 0.03058
     },
     "CVE-2026-139934": {
      "kev": true,
@@ -178,7 +183,8 @@
      "pct": 0.90948,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network."
+     "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+     "epss0": 0.04036
     }
    },
    "cve_checked": "2026-12-08T19:31:02Z"
