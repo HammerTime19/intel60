@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T12:00:48Z",
+ "updated": "2026-12-09T12:30:37Z",
  "cards": [
+  {
+   "id": "5f31af369b",
+   "headline": "Microsoft fixes SQL Server performance issues post-Windows update",
+   "summary": "Microsoft resolved a known issue affecting SQL Server performance after October 2026 Windows updates. The problem caused linked server connections using OLE DB providers to remain open after queries completed, gradually degrading performance. Fixes are available via December 2026 cumulative updates. Administrators unable to deploy immediately can restart SQL services as a temporary workaround, though this kills active queries and may not fully resolve the issue long-term.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "published": "2026-12-09T11:56:28Z",
+   "added": "2026-12-09T12:30:36Z",
+   "also": []
+  },
   {
    "id": "a2e151f550",
    "headline": "Chrome 159, Firefox 162 patch 387 vulnerabilities",

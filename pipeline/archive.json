@@ -2963,6 +2963,13 @@
 "sev": "critical",
 "summary": "CISA added CVE-2026-76466 to its Known Exploited Vulnerabilities catalog. The flaw in Cisco Expressway Series allows unauthenticated remote attackers with persistent cookies to execute commands as root via the database service. Organizations must apply vendor mitigations and comply with CISA BOD 26-04 patching guidance by November 23, 2026. No ransomware use reported yet."
 },
+"5f31af369b": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Microsoft fixes SQL Server performance issues post-Windows update",
+"sev": "high",
+"summary": "Microsoft resolved a known issue affecting SQL Server performance after October 2026 Windows updates. The problem caused linked server connections using OLE DB providers to remain open after queries completed, gradually degrading performance. Fixes are available via December 2026 cumulative updates. Administrators unable to deploy immediately can restart SQL services as a temporary workaround, though this kills active queries and may not fully resolve the issue long-term."
+},
 "5f54df98e3": {
 "cves": [
 "CVE-2026-125160"
