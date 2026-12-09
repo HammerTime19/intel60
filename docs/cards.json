@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T11:30:50Z",
+ "updated": "2026-12-09T12:00:48Z",
  "cards": [
+  {
+   "id": "a2e151f550",
+   "headline": "Chrome 159, Firefox 162 patch 387 vulnerabilities",
+   "summary": "Google released Chrome 159 with 273 security fixes including six critical issues, mostly use-after-free and authorization flaws. Mozilla released Firefox 162 with 114 patches including 61 high-severity bugs, also primarily use-after-free and boundary issues. No exploitation in the wild reported. Update immediately to receive patches.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/",
+   "published": "2026-12-09T11:30:21Z",
+   "added": "2026-12-09T12:00:47Z",
+   "also": []
+  },
   {
    "id": "44293f6114",
    "headline": "Post-quantum cryptography demands ongoing architectural agility",
@@ -88,6 +102,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
     }
    ],
    "attack": [
@@ -273,7 +291,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
    "published": "2026-12-08T20:55:48Z",
    "added": "2026-12-08T21:00:42Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1195",
