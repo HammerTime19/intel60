@@ -4815,6 +4815,13 @@
 "sev": "critical",
 "summary": "Threat actors are actively exploiting SAP NetWeaver JNDI injection and Cisco Expressway hard-coded credential flaws to leak or modify server information and execute commands as root. Both vulnerabilities have been added to CISA's Known Exploited Vulnerabilities catalog. Organizations running affected SAP and Cisco systems should apply patches immediately to prevent unauthorized access."
 },
+"bc27b9dab8": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Financial breaches hit South Korea, Singapore, Hong Kong",
+"sev": "high",
+"summary": "Threat actors conducted attacks against financial institutions in South Korea, Singapore, and Hong Kong within a short timeframe. The coordinated strikes prompted regulatory authorities to issue urgent guidance to banks and consumers. Details on the specific targets, scope, and attack methods remain limited. Defenders should monitor for suspicious activity and implement enhanced security measures on banking systems and payment platforms."
+},
 "bcbbb63778": {
 "cves": [],
 "date": "2026-12-08",
