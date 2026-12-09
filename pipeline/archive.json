@@ -4416,6 +4416,13 @@
 "sev": "high",
 "summary": "A Chinese-linked threat actor conducted a two-year espionage campaign targeting organizations across 23 countries, using GitHub and SharePoint repositories to hide command-and-control traffic. The group deployed GraphDoor and GitDoor backdoors against victims in Asia, Africa, and the Americas, including US federal contractors, Philippine government entities, and Taiwan's political parties and military suppliers. Over 80,000 commands recovered from public commit histories reveal regional team operations."
 },
+"9bb4bb039a": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Russia-linked Caspian Raven targets 36 entities in espionage",
+"sev": "high",
+"summary": "Check Point disclosed a Russian state-aligned cyber espionage campaign targeting energy, defense, government, and aviation organizations in Central Asia, Caucasus, South Asia, and Ukraine. Caspian Raven uses password spraying, spear-phishing, and legitimate tunneling tools to compromise internet-facing FortiGate firewalls and email servers. Confirmed data exfiltration occurred in Kazakhstan; operators route traffic through VPNs and Starlink IPs to obscure location. Organizations should monitor for unusual SSH tunnels and Cloudflared processes."
+},
 "9c11c754ea": {
 "cves": [],
 "date": "2026-11-16",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:30:34Z",
+ "updated": "2026-12-09T18:48:27Z",
  "cards": [
   {
    "id": "ccc788a835",
@@ -24,6 +24,35 @@
     {
      "id": "T1078",
      "name": "Valid Accounts"
+    }
+   ]
+  },
+  {
+   "id": "9bb4bb039a",
+   "headline": "Russia-linked Caspian Raven targets 36 entities in espionage",
+   "summary": "Check Point disclosed a Russian state-aligned cyber espionage campaign targeting energy, defense, government, and aviation organizations in Central Asia, Caucasus, South Asia, and Ukraine. Caspian Raven uses password spraying, spear-phishing, and legitimate tunneling tools to compromise internet-facing FortiGate firewalls and email servers. Confirmed data exfiltration occurred in Kazakhstan; operators route traffic through VPNs and Starlink IPs to obscure location. Organizations should monitor for unusual SSH tunnels and Cloudflared processes.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Exchange",
+    "Fortinet",
+    "FortiGate"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+   "published": "2026-12-09T17:28:54Z",
+   "added": "2026-12-09T18:48:27Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    },
+    {
+     "id": "T1110",
+     "name": "Brute Force"
     }
    ]
   },
