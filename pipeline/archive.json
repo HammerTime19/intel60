@@ -2898,6 +2898,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability in Node-RED is being actively exploited by attackers from the same IP address to deploy malicious payloads including Linux botnets and webshells. The flaw allows unauthenticated remote code execution. Organizations running Node-RED should update immediately and review logs for suspicious activity or signs of compromise."
 },
+"5c89b66aa0": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Four gVisor flaws enable container escape to host root",
+"sev": "critical",
+"summary": "Google's gVisor sandbox has four chained vulnerabilities (CVE not yet assigned) allowing container breakout and root access on the host in default configuration. Affects releases October 22 to November 11, 2026. Patch available in release-20261130.0 and later; no workaround provided. Researchers report a potential bypass of one fix already under review. No active exploitation confirmed."
+},
 "5cd22c242d": {
 "cves": [],
 "date": "2026-12-08",
