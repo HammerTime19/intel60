@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T09:00:34Z",
+ "updated": "2026-12-09T09:30:40Z",
  "cards": [
+  {
+   "id": "ee4180b5a2",
+   "headline": "December Patch Tuesday: Adobe, Arista, Fortra, Ivanti, Nvidia, WatchGuard",
+   "summary": "Adobe patched 116 vulnerabilities across 10 products including critical XXE in ColdFusion enabling code execution. Ivanti released fixes for critical unauthenticated RCE in IT Service Management and admin-access flaws in Virtual Traffic Manager. WatchGuard patched six critical issues in Fireware OS. Nvidia, Fortra, and Arista also released patches for critical flaws. No active exploitation reported at disclosure.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Ivanti"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+   "published": "2026-12-09T09:11:10Z",
+   "added": "2026-12-09T09:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "6348a63569",
    "headline": "HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE",
@@ -48,7 +70,12 @@
    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
    "published": "2026-12-09T06:42:54Z",
    "added": "2026-12-09T07:30:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -151,6 +178,20 @@
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
    "published": "2026-12-09T02:00:00Z",
    "added": "2026-12-09T03:00:43Z",
+   "also": []
+  },
+  {
+   "id": "daf1d7ce4e",
+   "headline": "UK National Cyber Action Plan: mandates basic security measures",
+   "summary": "The UK government launched its National Cyber Action Plan, calling for organizations to adopt basic cybersecurity measures including board-level cyber risk oversight, Cyber Essentials certification, incident response planning, and cyber insurance. The plan bans ransomware payments by public sector and critical infrastructure; commits £2.5 billion to offensive cyber operations; and warns of government intervention if resilience falls short. AI is exposing chronic vulnerabilities.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-national-cyber-action-plan",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T09:30:39Z",
    "also": []
   },
   {
@@ -4381,39 +4422,6 @@
     }
    },
    "cve_checked": "2026-11-30T23:01:04Z"
-  },
-  {
-   "id": "916629091c",
-   "headline": "Hex.pm package registry servers compromised via RCE flaw",
-   "summary": "Attackers exploited a CVSS 10.0 remote code execution vulnerability in Hex.pm, the package registry for Elixir and Erlang developers, to compromise six production servers. The flaw existed since February 2016. The Hex.pm team patched all affected servers within 15 minutes of detecting the malicious request. Developers should verify package integrity and monitor for supply chain impacts.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-   "published": "2026-11-25T09:06:59Z",
-   "added": "2026-11-25T10:00:33Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
-    }
-   ]
-  },
-  {
-   "id": "00f16364ac",
-   "headline": "Microsoft November updates cause authentication issues",
-   "summary": "Microsoft confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. The issue affects systems that have deployed the patches. Microsoft is investigating the problem. Affected users should monitor their authentication systems and consider delaying updates until a resolution is confirmed.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-authentication-issues-after-november-updates/",
-   "published": "2026-11-25T09:02:57Z",
-   "added": "2026-11-25T09:30:46Z",
-   "also": []
   }
  ]
 }

@@ -5355,6 +5355,13 @@
 "sev": "high",
 "summary": "A flaw in Android allows attackers to force devices into continuous boot loops through a specially crafted app that requires no permissions to install. The attack requires only app installation and no elevated privileges. Affected Android devices remain unusable until manually recovered. Users should avoid installing apps from untrusted sources and keep devices updated."
 },
+"daf1d7ce4e": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "UK National Cyber Action Plan: mandates basic security measures",
+"sev": "info",
+"summary": "The UK government launched its National Cyber Action Plan, calling for organizations to adopt basic cybersecurity measures including board-level cyber risk oversight, Cyber Essentials certification, incident response planning, and cyber insurance. The plan bans ransomware payments by public sector and critical infrastructure; commits £2.5 billion to offensive cyber operations; and warns of government intervention if resilience falls short. AI is exposing chronic vulnerabilities."
+},
 "db22ce6bdf": {
 "cves": [
 "CVE-2026-123903"
@@ -5694,6 +5701,13 @@
 "headline": "Container Store restores systems after cyberattack",
 "sev": "high",
 "summary": "Container Store parent company Neighborhood Intelligence confirmed a cybersecurity incident affecting the retailer over the weekend. Systems and website have been restored to normal operations. No details provided on attack type, data exposure, or extent of disruption. Organizations should monitor for ransom demands or customer data leaks associated with this incident."
+},
+"ee4180b5a2": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "December Patch Tuesday: Adobe, Arista, Fortra, Ivanti, Nvidia, WatchGuard",
+"sev": "high",
+"summary": "Adobe patched 116 vulnerabilities across 10 products including critical XXE in ColdFusion enabling code execution. Ivanti released fixes for critical unauthenticated RCE in IT Service Management and admin-access flaws in Virtual Traffic Manager. WatchGuard patched six critical issues in Fireware OS. Nvidia, Fortra, and Arista also released patches for critical flaws. No active exploitation reported at disclosure."
 },
 "ee9a23761b": {
 "cves": [],
