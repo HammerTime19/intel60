@@ -1331,6 +1331,13 @@
 "sev": "high",
 "summary": "Microsoft confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. The issue affects systems that have deployed the patches. Microsoft is investigating the problem. Affected users should monitor their authentication systems and consider delaying updates until a resolution is confirmed."
 },
+"022dcbb719": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "HashiCorp HCP Terraform cloud breach compromises infrastructure",
+"sev": "critical",
+"summary": "IBM subsidiary HashiCorp discovered attackers accessed its HCP Terraform cloud environment and suspended services. Prior compromise of CI systems stolen production release keys and credentials for Vault, Packer, and AWS/Google Cloud/Azure providers. No evidence of signing key compromise or unauthorized release signing detected. Customers should review logs, pin dependencies, use official distribution channels, and avoid automated upgrades pending investigation."
+},
 "033b7c10af": {
 "cves": [],
 "date": "2026-11-17",

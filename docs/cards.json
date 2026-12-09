@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09T23:00:42Z",
+ "updated": "2026-12-09T23:30:36Z",
  "cards": [
+  {
+   "id": "022dcbb719",
+   "headline": "HashiCorp HCP Terraform cloud breach compromises infrastructure",
+   "summary": "IBM subsidiary HashiCorp discovered attackers accessed its HCP Terraform cloud environment and suspended services. Prior compromise of CI systems stolen production release keys and credentials for Vault, Packer, and AWS/Google Cloud/Azure providers. No evidence of signing key compromise or unauthorized release signing detected. Customers should review logs, pin dependencies, use official distribution channels, and avoid automated upgrades pending investigation.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "published": "2026-12-09T23:05:10Z",
+   "added": "2026-12-09T23:30:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
   {
    "id": "ab24608abd",
    "headline": "Stop CSAM Act pressed for defense bill inclusion",
