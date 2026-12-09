@@ -333,7 +333,7 @@
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
-"epss": 0.00543,
+"epss": 0.01243,
 "epss0": 0.00543,
 "kev": false,
 "sev": "critical"
@@ -342,7 +342,7 @@
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
-"epss": 0.00402,
+"epss": 0.00598,
 "epss0": 0.00402,
 "kev": false,
 "sev": "critical"
@@ -493,7 +493,7 @@
 "cvss": 10.0,
 "date": "2026-12-07",
 "desc": "A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unauthenticated attacker to achieve remote code execution (RCE). Fixed versions are available for all affected products and platforms. Users are strongly advised to update immediately. Further technical details are withheld temporarily to reduce the risk of exploitation.",
-"epss": 0.02527,
+"epss": 0.0742,
 "epss0": 0.02527,
 "kev": false,
 "sev": "critical"
@@ -502,7 +502,7 @@
 "cvss": 9.8,
 "date": "2026-11-30",
 "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
-"epss": 0.21548,
+"epss": 0.50443,
 "epss0": 0.01307,
 "jump": {
 "at": "2026-12-08T18:30:39Z",
@@ -515,6 +515,8 @@
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
+"epss": 0.02989,
+"epss0": 0.02989,
 "kev": false,
 "sev": "critical"
 },
@@ -557,6 +559,7 @@
 "date": "2026-12-09",
 "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
 "epss": 0.02255,
+"epss0": 0.02255,
 "kev": false,
 "sev": "critical"
 },
@@ -565,6 +568,7 @@
 "date": "2026-12-09",
 "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
 "epss": 0.02179,
+"epss0": 0.02179,
 "kev": false,
 "sev": "critical"
 },
@@ -701,6 +705,8 @@
 "cvss": 6.8,
 "date": "2026-12-08",
 "desc": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
+"epss": 0.00741,
+"epss0": 0.00741,
 "kev": false,
 "sev": "medium"
 },
@@ -709,6 +715,7 @@
 "date": "2026-12-09",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
 "epss": 0.00144,
+"epss0": 0.00144,
 "kev": false,
 "sev": "high"
 },
@@ -753,7 +760,7 @@
 "date": "2026-12-08",
 "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
 "due": "2026-12-07",
-"epss": 0.04036,
+"epss": 0.09728,
 "epss0": 0.01499,
 "kev": true,
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -763,6 +770,8 @@
 "cvss": 9.8,
 "date": "2026-12-09",
 "desc": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.",
+"epss": 0.05121,
+"epss0": 0.05121,
 "kev": false,
 "sev": "critical"
 },
@@ -770,6 +779,8 @@
 "cvss": 7.2,
 "date": "2026-12-09",
 "desc": "OS command injection in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote authenticated attacker with admin privileges to achieve remote code execution.",
+"epss": 0.03348,
+"epss0": 0.03348,
 "kev": false,
 "sev": "high"
 },
@@ -777,6 +788,8 @@
 "cvss": 9.9,
 "date": "2026-12-09",
 "desc": "A missing authentication vulnerability in WatchGuard System Manager's Management Server agent interface allows a remote, unauthenticated attacker to retrieve sensitive configuration data and modify server configuration or credential store entries through an exposed management endpoint.",
+"epss": 0.0138,
+"epss0": 0.0138,
 "kev": false,
 "sev": "critical"
 },
@@ -785,6 +798,8 @@
 "date": "2026-12-09",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
+"epss": 0.09176,
+"epss0": 0.09176,
 "kev": true,
 "name": "Microsoft .NET Framework Code Injection Vulnerability",
 "sev": "critical"
@@ -793,7 +808,7 @@
 "cvss": 7.8,
 "date": "2026-12-08",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…",
-"epss": 0.00389,
+"epss": 0.00796,
 "epss0": 0.00388,
 "kev": false,
 "sev": "high"
@@ -809,6 +824,7 @@
 "date": "2026-12-09",
 "desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function.",
 "epss": 0.00388,
+"epss0": 0.00388,
 "kev": false,
 "sev": "low"
 },
@@ -827,6 +843,8 @@
 "cvss": 7.5,
 "date": "2026-12-09",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+"epss": 0.01317,
+"epss0": 0.01317,
 "kev": false,
 "sev": "high"
 },
@@ -841,6 +859,7 @@
 "date": "2026-12-09",
 "desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…",
 "epss": 0.00357,
+"epss0": 0.00357,
 "kev": false,
 "sev": "high"
 },
@@ -849,6 +868,7 @@
 "date": "2026-12-09",
 "desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale.",
 "epss": 0.00198,
+"epss0": 0.00198,
 "kev": false,
 "sev": "high"
 },
@@ -876,16 +896,20 @@
 "cvss": 7.2,
 "date": "2026-12-08",
 "desc": "Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.",
+"epss": 0.01036,
+"epss0": 0.01036,
 "kev": false,
 "sev": "high"
 },
 "CVE-2026-23871": {
 "cvss": 3.5,
-"date": "2026-11-20",
+"date": "2026-12-09",
 "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+"due": "2026-12-23",
 "epss": 0.0048,
 "epss0": 0.0048,
-"kev": false,
+"kev": true,
+"name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
 "sev": "low"
 },
 "CVE-2026-24849": {
@@ -959,7 +983,7 @@
 "cvss": 9.0,
 "date": "2026-12-08",
 "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Prior to 3.1.5.RELEASE, a security bypass vulnerability exists in the expression execution mechanisms of Thymeleaf. Although the library provides mechanisms to avoid the execution of potentially dangerous expressions in some specific sandboxed (restricted) contexts, it fails to properly neutralize specific constructs that allow this kind of expressions to be executed. If an application developer passes to the template engine unsanitized variables that contain such expressions, and these values are used in…",
-"epss": 0.00427,
+"epss": 0.00434,
 "epss0": 0.00427,
 "kev": false,
 "sev": "critical"
@@ -971,6 +995,17 @@
 "epss": 0.10192,
 "kev": true,
 "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
+"sev": "high"
+},
+"CVE-2026-52910": {
+"cvss": 7.8,
+"date": "2026-12-09",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
+"due": "2026-12-12",
+"epss": 0.00157,
+"epss0": 0.00157,
+"kev": true,
+"name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
 "sev": "high"
 },
 "CVE-2026-58072": {
@@ -1137,7 +1172,7 @@
 "date": "2026-12-03",
 "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
 "due": "2026-12-17",
-"epss": 0.01841,
+"epss": 0.04833,
 "epss0": 0.01841,
 "kev": true,
 "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
@@ -1204,7 +1239,7 @@
 "cvss": 9.3,
 "date": "2026-12-04",
 "desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…",
-"epss": 0.00721,
+"epss": 0.00758,
 "epss0": 0.0059,
 "kev": false,
 "sev": "critical"
@@ -4086,6 +4121,15 @@
 "sev": "high",
 "summary": "Attackers deploy phishing-as-a-service platforms to impersonate OpenAI, SpaceX, and Anthropic with fake event invitations targeting employees. The campaign aims to harvest Microsoft and Google account credentials and authentication sessions. Organizations should warn employees about suspicious event invitations and verify communications through official channels before sharing credentials."
 },
+"88edd26217": {
+"cves": [
+"CVE-2026-23871"
+],
+"date": "2026-12-09",
+"headline": "WhatsApp input validation flaw CVE-2026-23871 added to KEV",
+"sev": "high",
+"summary": "CISA added CVE-2026-23871 to the Known Exploited Vulnerabilities catalog. Meta Platforms WhatsApp contains improper input validation allowing attackers to leak a target's IP address via crafted Click to WhatsApp ad-reply messages containing media from attacker-controlled URLs. Apply vendor mitigations per CISA BOD 26-04 guidance; federal due date is December 23, 2026. No active exploitation reported."
+},
 "891448a7e5": {
 "cves": [],
 "date": "2026-10-28",
@@ -5698,6 +5742,15 @@
 "sev": "critical",
 "summary": "N-able discovered 33 flaws in its N-central remote monitoring and management platform, allegedly including zero-day vulnerabilities allowing attacker takeover. The company took the platform offline and released a hotfix as a recommended mitigation. Public exploits are reportedly circulating for these vulnerabilities. Organizations using N-central should apply the hotfix immediately."
 },
+"e332fd43c5": {
+"cves": [
+"CVE-2026-52910"
+],
+"date": "2026-12-09",
+"headline": "Linux Kernel BPF race condition CVE-2026-52910 added to KEV",
+"sev": "critical",
+"summary": "CISA added CVE-2026-52910 to the Known Exploited Vulnerabilities catalog. The Linux Kernel flaw contains a race condition in BPF reuseport that causes use-after-free and memory corruption when a cBPF program detaches while readers access it. Local attackers can exploit it to escalate privileges and gain root access. Patch immediately per CISA BOD 26-04 guidance; federal due date is December 12, 2026."
+},
 "e447c2de7d": {
 "cves": [],
 "date": "2026-11-12",
@@ -5868,6 +5921,13 @@
 "headline": "16-year-old EDK II UEFI flaw enables pre-boot code execution",
 "sev": "critical",
 "summary": "A critical vulnerability in EDK II, the open-source UEFI firmware code used by most hardware manufacturers, allows attackers to execute code before the operating system loads during network boot. The flaw exists for 16 years. Affected organizations should audit UEFI firmware on network-booting servers and review boot security configurations."
+},
+"ec4d3306f1": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "ClickFix malware abuses OpenCode AI agent to steal data",
+"sev": "high",
+"summary": "ClickFix campaigns targeting cryptocurrency users exploit the legitimate OpenCode AI coding agent to deliver malicious instructions on compromised Windows systems. Attackers use fake CAPTCHA challenges to trigger PowerShell commands that install malicious browser extensions and OpenCode, then remotely instruct the AI agent via natural-language prompts to steal cookies, passwords, cryptocurrency wallets, and credentials. A scheduled task restores tools hourly. Delete the task and restrict PowerShell execution."
 },
 "ec95402e44": {
 "cves": [],
