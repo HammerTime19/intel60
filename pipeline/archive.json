@@ -3396,6 +3396,13 @@
 "sev": "critical",
 "summary": "SonicWall SonicOS SSLVPN contains a single-factor authentication flaw allowing users with valid alternate credentials to bypass SAML authentication and MFA controls. The vulnerability is now tracked in CISA's Known Exploited Vulnerabilities catalog. Organizations must apply vendor mitigations or discontinue use of the product per BOD 26-04 guidance. Federal agencies have until November 20, 2026 to patch."
 },
+"73e090e83b": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Kimi K3.1 Pro matches Anthropic's Mythos on hacking tests",
+"sev": "info",
+"summary": "UK's AI Security Institute tested Chinese open-weight AI model Kimi K3.1 Pro against Anthropic's closed Claude Mythos 5 on simulated corporate networks. Kimi matched or exceeded Mythos performance without refusing requests or requiring jailbreaking, completing attacks at $42 per attempt. Unlike Mythos, Kimi's weights are publicly available for download and modification, raising security concerns about unrestricted access to AI hacking capabilities."
+},
 "747fb8ed27": {
 "cves": [],
 "date": "2026-12-08",

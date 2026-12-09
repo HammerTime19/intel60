@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T13:00:45Z",
+ "updated": "2026-12-09T13:30:40Z",
  "cards": [
+  {
+   "id": "73e090e83b",
+   "headline": "Kimi K3.1 Pro matches Anthropic's Mythos on hacking tests",
+   "summary": "UK's AI Security Institute tested Chinese open-weight AI model Kimi K3.1 Pro against Anthropic's closed Claude Mythos 5 on simulated corporate networks. Kimi matched or exceeded Mythos performance without refusing requests or requiring jailbreaking, completing attacks at $42 per attempt. Unlike Mythos, Kimi's weights are publicly available for download and modification, raising security concerns about unrestricted access to AI hacking capabilities.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/china-anthropic-mythos-kimi",
+   "published": "2026-12-09T13:00:00Z",
+   "added": "2026-12-09T13:30:40Z",
+   "also": []
+  },
   {
    "id": "5c89b66aa0",
    "headline": "Four gVisor flaws enable container escape to host root",
@@ -4448,20 +4462,6 @@
    "source": "Dark Reading",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
    "published": "2026-11-25T14:00:00Z",
-   "added": "2026-11-25T14:00:45Z",
-   "also": []
-  },
-  {
-   "id": "fa1f50764b",
-   "headline": "Ransomware attack disrupts Guadeloupe hospital cancer care",
-   "summary": "A suspected ransomware attack compromised computer systems at the University Hospital of Guadeloupe, forcing postponement of surgeries and suspension of some cancer treatments. Staff reverted to manual operations. France's national cybersecurity agency is investigating the incident. Healthcare organizations should ensure robust backup systems and ransomware response plans are in place.",
-   "severity": "critical",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/guadeloupe-ransomware-hospital-cyber",
-   "published": "2026-11-25T13:30:00Z",
    "added": "2026-11-25T14:00:45Z",
    "also": []
   }
