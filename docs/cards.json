@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:00:56Z",
+ "updated": "2026-12-09T16:31:03Z",
  "cards": [
   {
    "id": "39a3bbac22",
@@ -18,6 +18,86 @@
     {
      "id": "T1203",
      "name": "Exploitation for Client Execution"
+    }
+   ]
+  },
+  {
+   "id": "948d6f5b32",
+   "headline": "26-year-old glibc flaw CVE-2026-136270 enables local privilege escalation",
+   "summary": "A vulnerability in glibc since November 2000 allows local attackers to escalate privileges via setuid programs by injecting the OUTPUT_CHARSET environment variable. CVE-2026-136270 (CVSS 7.8) affects glibc 2.2 through 2.44 on Ubuntu and Debian. Fixed packages released for Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS and Debian 13, 12. No public exploitation reported; rebooting recommended after patching.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-136270",
+    "CVE-2026-146837",
+    "CVE-2026-146838",
+    "CVE-2026-145112"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "published": "2026-12-09T14:54:01Z",
+   "added": "2026-12-09T16:30:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1548",
+     "name": "Abuse Elevation Control Mechanism"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-136270": {
+     "kev": false,
+     "epss": 0.00144,
+     "pct": 0.03776,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system."
+    },
+    "CVE-2026-146837": {
+     "kev": false,
+     "epss": 0.00357,
+     "pct": 0.31406,
+     "cvss": 7.0,
+     "sev": "high",
+     "desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…"
+    },
+    "CVE-2026-146838": {
+     "kev": false,
+     "epss": 0.00198,
+     "pct": 0.09973,
+     "cvss": 7.4,
+     "sev": "high",
+     "desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale."
+    },
+    "CVE-2026-145112": {
+     "kev": false,
+     "epss": 0.00388,
+     "pct": 0.35113,
+     "cvss": 3.7,
+     "sev": "low",
+     "desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function."
+    }
+   },
+   "cve_checked": "2026-12-09T16:31:02Z"
+  },
+  {
+   "id": "8723576118",
+   "headline": "TURNTAG malware targets 300+ Rockwell PLCs, alters safety settings",
+   "summary": "Dragos disclosed TURNTAG, an ICS-focused malware attributed to Iranian-linked group Struvite, targeting internet-exposed Rockwell Automation PLCs at water, wastewater, and manufacturing facilities. The Python tool disables alarms, modifies controller values, and locks operators out without exploiting vulnerabilities. July 2026 attacks affected over 300 CompactLogix and 1,800 MicroLogix controllers across US states, with 97% showing write operations that modified critical process values.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "published": "2026-12-09T14:27:04Z",
+   "added": "2026-12-09T16:30:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1059",
+     "name": "Command and Scripting Interpreter"
     }
    ]
   },

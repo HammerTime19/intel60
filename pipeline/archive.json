@@ -698,6 +698,14 @@
 "kev": false,
 "sev": "medium"
 },
+"CVE-2026-136270": {
+"cvss": 7.8,
+"date": "2026-12-09",
+"desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+"epss": 0.00144,
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-136858": {
 "cvss": 9.1,
 "date": "2026-12-03",
@@ -782,6 +790,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-145112": {
+"cvss": 3.7,
+"date": "2026-12-09",
+"desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function.",
+"epss": 0.00388,
+"kev": false,
+"sev": "low"
+},
 "CVE-2026-145693": {
 "cvss": 9.3,
 "date": "2026-12-08",
@@ -797,6 +813,22 @@
 "cvss": 7.5,
 "date": "2026-12-09",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-146837": {
+"cvss": 7.0,
+"date": "2026-12-09",
+"desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…",
+"epss": 0.00357,
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-146838": {
+"cvss": 7.4,
+"date": "2026-12-09",
+"desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale.",
+"epss": 0.00198,
 "kev": false,
 "sev": "high"
 },
@@ -3974,6 +4006,13 @@
 "sev": "high",
 "summary": "Grocery giant Ahold Delhaize quantified financial impact from an October cyberattack, estimating €250 million in fourth-quarter sales reduction and prompting downward revision of 2026 financial outlook. The company's retail operations and supply chain were significantly disrupted. Full investigation details and attribution remain limited."
 },
+"8723576118": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "TURNTAG malware targets 300+ Rockwell PLCs, alters safety settings",
+"sev": "critical",
+"summary": "Dragos disclosed TURNTAG, an ICS-focused malware attributed to Iranian-linked group Struvite, targeting internet-exposed Rockwell Automation PLCs at water, wastewater, and manufacturing facilities. The Python tool disables alarms, modifies controller values, and locks operators out without exploiting vulnerabilities. July 2026 attacks affected over 300 CompactLogix and 1,800 MicroLogix controllers across US states, with 97% showing write operations that modified critical process values."
+},
 "875b913eba": {
 "cves": [],
 "date": "2026-11-27",
@@ -4174,6 +4213,18 @@
 "headline": "Google disrupts 1.3M Android TV botnet, fingers Videostrong",
 "sev": "high",
 "summary": "Google took down a botnet of 1.3 million Android devices, predominantly TV set-top boxes, in late October. Google asserts Videostrong deliberately installed a backdoor in the devices and sold access to criminals, who exploited the botnet for ad fraud and unauthorized bandwidth resale. The operation involved seizing command-and-control servers."
+},
+"948d6f5b32": {
+"cves": [
+"CVE-2026-136270",
+"CVE-2026-146837",
+"CVE-2026-146838",
+"CVE-2026-145112"
+],
+"date": "2026-12-09",
+"headline": "26-year-old glibc flaw CVE-2026-136270 enables local privilege escalation",
+"sev": "high",
+"summary": "A vulnerability in glibc since November 2000 allows local attackers to escalate privileges via setuid programs by injecting the OUTPUT_CHARSET environment variable. CVE-2026-136270 (CVSS 7.8) affects glibc 2.2 through 2.44 on Ubuntu and Debian. Fixed packages released for Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS and Debian 13, 12. No public exploitation reported; rebooting recommended after patching."
 },
 "9540e50fd1": {
 "cves": [],
