@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:30:44Z",
+ "updated": "2026-12-09T20:00:44Z",
  "cards": [
   {
    "id": "ccc788a835",
@@ -421,6 +421,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
     }
    ],
    "attack": [
@@ -755,7 +759,12 @@
    "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr",
    "published": "2026-12-08T19:23:00Z",
    "added": "2026-12-08T19:43:44Z",
-   "also": []
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/"
+    }
+   ]
   },
   {
    "id": "e6916d1668",
@@ -4760,25 +4769,6 @@
    "published": "2026-11-25T20:40:00Z",
    "added": "2026-11-25T21:00:51Z",
    "also": []
-  },
-  {
-   "id": "63da0c2dc0",
-   "headline": "Italy and Switzerland warn of AI-driven cyberattacks",
-   "summary": "Swiss and Italian cybersecurity agencies have warned about automated cyberattacks powered by autonomous AI agents targeting critical infrastructure organizations. The agencies highlight the emerging threat of AI-driven attacks that operate with minimal human intervention. While specific victims or incidents are not detailed, defenders in critical infrastructure sectors should enhance monitoring for sophisticated automated attack patterns and prepare incident response procedures accordingly.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/italy-and-switzerland-warn-of-autonomous-ai-driven-cyberattacks/",
-   "published": "2026-11-25T19:39:31Z",
-   "added": "2026-11-25T20:00:36Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
-    }
-   ]
   }
  ]
 }
