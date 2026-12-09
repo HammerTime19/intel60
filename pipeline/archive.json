@@ -5272,6 +5272,13 @@
 "sev": "high",
 "summary": "Phishing emails impersonating Anthropic are evading detection by leading secure email gateway (SEG) products, despite containing obvious red flags. The campaign exploits gaps in security tool configurations or signatures. Organizations should review email filtering rules, implement additional sender authentication mechanisms, and conduct phishing awareness training to defend against credential harvesting attempts."
 },
+"ccc788a835": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "International Bancshares Corporation breach steals customer data",
+"sev": "high",
+"summary": "International Bank of Commerce parent company International Bancshares Corporation disclosed a data breach discovered November 26. Attackers used social engineering to impersonate bank personnel and accessed an offsite cloud account, stealing names, account numbers, addresses, Social Security numbers, and government IDs. Customer funds were not compromised. The company believes the attacker no longer has access and has notified law enforcement."
+},
 "ccdd6c7f3f": {
 "cves": [],
 "date": "2026-11-11",

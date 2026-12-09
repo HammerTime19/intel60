@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-09T17:31:10Z",
+ "updated": "2026-12-09T18:00:37Z",
  "cards": [
+  {
+   "id": "ccc788a835",
+   "headline": "International Bancshares Corporation breach steals customer data",
+   "summary": "International Bank of Commerce parent company International Bancshares Corporation disclosed a data breach discovered November 26. Attackers used social engineering to impersonate bank personnel and accessed an offsite cloud account, stealing names, account numbers, addresses, Social Security numbers, and government IDs. Customer funds were not compromised. The company believes the attacker no longer has access and has notified law enforcement.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
+   "published": "2026-12-09T17:30:00Z",
+   "added": "2026-12-09T18:00:37Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "c80671ee59",
    "headline": "Dolos AI attack hides malicious instructions inside images",
