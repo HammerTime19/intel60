@@ -597,6 +597,12 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-131530": {
+"date": "2026-12-09",
+"due": "2026-12-12",
+"kev": true,
+"name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+},
 "CVE-2026-131914": {
 "cvss": 9.3,
 "date": "2026-11-24",
@@ -778,7 +784,9 @@
 "cvss": 9.8,
 "date": "2026-12-09",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
-"kev": false,
+"due": "2026-12-12",
+"kev": true,
+"name": "Microsoft .NET Framework Code Injection Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-143532": {
@@ -789,6 +797,12 @@
 "epss0": 0.00388,
 "kev": false,
 "sev": "high"
+},
+"CVE-2026-144435": {
+"date": "2026-12-09",
+"due": "2026-12-23",
+"kev": true,
+"name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
 },
 "CVE-2026-145112": {
 "cvss": 3.7,
@@ -815,6 +829,12 @@
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
 "kev": false,
 "sev": "high"
+},
+"CVE-2026-145717": {
+"date": "2026-12-09",
+"due": "2026-12-12",
+"kev": true,
+"name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
 },
 "CVE-2026-146837": {
 "cvss": 7.0,
@@ -1497,6 +1517,15 @@
 "headline": "Zyxel zero-day compromised 1,000 network switches",
 "sev": "critical",
 "summary": "Zyxel patched a zero-day vulnerability in GS1900 series network switches that attackers exploited to compromise nearly 1,000 devices worldwide. The flaw allowed hackers to steal configuration files and credentials from affected switches. Organizations using Zyxel GS1900 switches should apply the patch immediately to prevent unauthorized access to network infrastructure and data theft."
+},
+"1069bca95b": {
+"cves": [
+"CVE-2026-131530"
+],
+"date": "2026-12-09",
+"headline": "Cisco Secure Email Gateway RCE flaw added to CISA KEV",
+"sev": "critical",
+"summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization vulnerability in email-header parsing that allows unauthenticated remote attackers to execute root-level commands by sending crafted emails with arbitrary code in SMTP headers. CISA added CVE-2026-131530 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 12. Apply vendor mitigations immediately."
 },
 "116311b702": {
 "cves": [],
@@ -4006,6 +4035,15 @@
 "sev": "high",
 "summary": "Grocery giant Ahold Delhaize quantified financial impact from an October cyberattack, estimating €250 million in fourth-quarter sales reduction and prompting downward revision of 2026 financial outlook. The company's retail operations and supply chain were significantly disrupted. Full investigation details and attribution remain limited."
 },
+"871b42cefa": {
+"cves": [
+"CVE-2026-145717"
+],
+"date": "2026-12-09",
+"headline": "F5 BIG-IP APM unauthenticated RCE added to CISA KEV",
+"sev": "critical",
+"summary": "F5 BIG-IP Access Policy Manager contains an improper neutralization vulnerability in its Traffic Management Microkernel when APM is provisioned with a Virtual Desktop Infrastructure profile configured. Unauthenticated remote attackers can send crafted requests to execute arbitrary code. CISA added CVE-2026-145717 to KEV with a December 12 federal patching deadline."
+},
 "8723576118": {
 "cves": [],
 "date": "2026-12-09",
@@ -5174,6 +5212,13 @@
 "sev": "high",
 "summary": "DoorDash disclosed a data breach affecting users and delivery drivers (Dashers) after threat actors used automated AI tools to exploit a vulnerability between October 22 and November 25, 2026. Exposed data includes names, email addresses, phone numbers, delivery addresses, and for Dashers, delivery history and referral bonus amounts. Passwords, payment cards, and driver's license information were not compromised. Users should watch for phishing attacks."
 },
+"c80671ee59": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Dolos AI attack hides malicious instructions inside images",
+"sev": "info",
+"summary": "Researchers identified Dolos, a steganographic attack technique that embeds malicious instructions inside images to compromise AI agents. This represents an evolution of prompt-injection attacks, using obfuscated image content to bypass safety mechanisms and derail AI systems. The technique poses a new vector for AI-targeted attacks."
+},
 "c91957f115": {
 "cves": [
 "CVE-2026-97631"
@@ -5421,6 +5466,15 @@
 "headline": "British government Department for Work and Pensions hit by AI-enabled cyberattack",
 "sev": "critical",
 "summary": "The UK Department for Work and Pensions suffered a cyberattack last week that Prime Minister Andy Burnham told Parliament was enabled by artificial intelligence. No details were provided about the scope, affected data, or response measures. The attack highlights how state-backed threat actors are leveraging AI capabilities in campaigns against government infrastructure. Organizations should review access controls and monitor for indicators of compromise."
+},
+"d79d9076e6": {
+"cves": [
+"CVE-2026-144435"
+],
+"date": "2026-12-09",
+"headline": "F5 AI Guardrails SSRF flaw added to CISA KEV",
+"sev": "high",
+"summary": "F5 AI Guardrails and F5 AI Red Team contain a server-side request forgery vulnerability exploitable by authenticated administrators with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled. The flaw allows attackers to send HTTP requests to local network services. CISA added CVE-2026-144435 to KEV with a December 23 federal patching deadline."
 },
 "d82c2a3f31": {
 "cves": [

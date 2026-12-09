@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T17:00:45Z",
+ "updated": "2026-12-09T17:31:10Z",
  "cards": [
+  {
+   "id": "c80671ee59",
+   "headline": "Dolos AI attack hides malicious instructions inside images",
+   "summary": "Researchers identified Dolos, a steganographic attack technique that embeds malicious instructions inside images to compromise AI agents. This represents an evolution of prompt-injection attacks, using obfuscated image content to bypass safety mechanisms and derail AI systems. The technique poses a new vector for AI-targeted attacks.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+   "published": "2026-12-09T16:58:35Z",
+   "added": "2026-12-09T17:30:40Z",
+   "also": []
+  },
   {
    "id": "39a3bbac22",
    "headline": "Linux vulnerability enables sandbox escape in Claude Coworker",
@@ -348,6 +362,10 @@
     {
      "source": "SANS ISC",
      "url": "https://isc.sans.edu/diary/rss/33592"
+    },
+    {
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
     }
    ],
    "attack": [
@@ -358,7 +376,7 @@
    ],
    "cve_info": {
     "CVE-2026-142748": {
-     "kev": false,
+     "kev": true,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
@@ -472,6 +490,92 @@
    "published": "2026-12-09T00:00:00Z",
    "added": "2026-12-09T09:30:39Z",
    "also": []
+  },
+  {
+   "id": "1069bca95b",
+   "headline": "Cisco Secure Email Gateway RCE flaw added to CISA KEV",
+   "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization vulnerability in email-header parsing that allows unauthenticated remote attackers to execute root-level commands by sending crafted emails with arbitrary code in SMTP headers. CISA added CVE-2026-131530 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 12. Apply vendor mitigations immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "watch": [
+    "Cisco"
+   ],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T17:30:40Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-131530": {
+     "kev": true,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-09T17:30:43Z"
+  },
+  {
+   "id": "d79d9076e6",
+   "headline": "F5 AI Guardrails SSRF flaw added to CISA KEV",
+   "summary": "F5 AI Guardrails and F5 AI Red Team contain a server-side request forgery vulnerability exploitable by authenticated administrators with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled. The flaw allows attackers to send HTTP requests to local network services. CISA added CVE-2026-144435 to KEV with a December 23 federal patching deadline.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T17:30:40Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-144435": {
+     "kev": true,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-09T17:30:55Z"
+  },
+  {
+   "id": "871b42cefa",
+   "headline": "F5 BIG-IP APM unauthenticated RCE added to CISA KEV",
+   "summary": "F5 BIG-IP Access Policy Manager contains an improper neutralization vulnerability in its Traffic Management Microkernel when APM is provisioned with a Virtual Desktop Infrastructure profile configured. Unauthenticated remote attackers can send crafted requests to execute arbitrary code. CISA added CVE-2026-145717 to KEV with a December 12 federal patching deadline.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "published": "2026-12-09T00:00:00Z",
+   "added": "2026-12-09T17:30:40Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145717": {
+     "kev": true,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-09T17:31:09Z"
   },
   {
    "id": "d889040e26",
@@ -4620,20 +4724,6 @@
      "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html"
     }
    ]
-  },
-  {
-   "id": "4fcf01c313",
-   "headline": "Florida ransomware recovery CEO indicted for ransom payments",
-   "summary": "A federal grand jury indicted the CEO of a ransomware recovery firm on allegations he lied about his services and paid ransoms to cybercriminals. The indictment addresses concerns about firms operating in the ransomware recovery space and their compliance with legal obligations regarding criminal payments.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/ransomware-doj-indictment-recovery",
-   "published": "2026-11-25T17:30:00Z",
-   "added": "2026-11-25T18:00:33Z",
-   "also": []
   }
  ]
 }
