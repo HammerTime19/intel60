@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T20:30:48Z",
+ "updated": "2026-12-09T21:00:44Z",
  "cards": [
+  {
+   "id": "c85185f570",
+   "headline": "Latitude.sh breach compromises 20 customer servers",
+   "summary": "Cloud infrastructure provider Latitude.sh suffered a breach exposing a back-office database with customer data. Of 13,000 examined servers, five were compromised and 20 had unauthorized access; analysis of 3,000 more servers is ongoing. Latitude advised customers to reset passwords, review SSH keys for rogue additions, rotate secrets, and monitor for suspicious activity. No threat actor has claimed responsibility.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "published": "2026-12-09T20:57:15Z",
+   "added": "2026-12-09T21:00:43Z",
+   "also": []
+  },
   {
    "id": "ec4d3306f1",
    "headline": "ClickFix malware abuses OpenCode AI agent to steal data",
@@ -4873,20 +4887,6 @@
    "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
    "published": "2026-11-25T21:18:00Z",
    "added": "2026-11-25T21:30:31Z",
-   "also": []
-  },
-  {
-   "id": "dbfa2402c8",
-   "headline": "FIFA breach exposes personal and business information",
-   "summary": "FIFA, soccer's international governing body, confirmed that hackers accessed a limited set of personal and business information. The organization is working with authorities and law enforcement to investigate the incident. No details were provided about the number of affected individuals, data types accessed, or the attackers' identity. FIFA urged stakeholders to monitor for suspicious activity and offered guidance on account security.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/fifa-data-breach-limited",
-   "published": "2026-11-25T20:40:00Z",
-   "added": "2026-11-25T21:00:51Z",
    "also": []
   }
  ]

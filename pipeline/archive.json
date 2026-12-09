@@ -5270,6 +5270,13 @@
 "sev": "info",
 "summary": "Researchers identified Dolos, a steganographic attack technique that embeds malicious instructions inside images to compromise AI agents. This represents an evolution of prompt-injection attacks, using obfuscated image content to bypass safety mechanisms and derail AI systems. The technique poses a new vector for AI-targeted attacks."
 },
+"c85185f570": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Latitude.sh breach compromises 20 customer servers",
+"sev": "high",
+"summary": "Cloud infrastructure provider Latitude.sh suffered a breach exposing a back-office database with customer data. Of 13,000 examined servers, five were compromised and 20 had unauthorized access; analysis of 3,000 more servers is ongoing. Latitude advised customers to reset passwords, review SSH keys for rogue additions, rotate secrets, and monitor for suspicious activity. No threat actor has claimed responsibility."
+},
 "c91957f115": {
 "cves": [
 "CVE-2026-97631"
