@@ -1405,6 +1405,13 @@
 "sev": "high",
 "summary": "A threat cluster affiliated with the ShinyHunters extortion group has rebranded under the name INCEPTION, according to Okta's Threat Intelligence team. The group, tracked as O-UNC-053, uses voice phishing attacks to trick targets into entering credentials on phishing pages and approving authentication requests. The campaign continues the same operational tactics under new branding."
 },
+"0ceda0ab83": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Siemens, Schneider patch critical ICS flaws on year-end Patch Tuesday",
+"sev": "high",
+"summary": "Siemens released 13 advisories covering approximately 30 vulnerabilities across industrial products including Sicam FCM Configurator and Sentron 7KT PAC1261 Data Manager, with critical arbitrary code execution flaws addressed. Schneider Electric issued two advisories covering database credential exposure in PowerLogic Engineering Suite and other high-severity flaws. Additional vendors including ABB, Phoenix Contact, and multiple others patched related vulnerabilities in industrial control systems."
+},
 "0d8d39d2f1": {
 "cves": [],
 "date": "2026-10-28",
@@ -4320,6 +4327,13 @@
 "headline": "mSecure password manager reports suspicious account activity",
 "sev": "high",
 "summary": "mSecure password manager warned users of suspicious activity detected on November 3, urging customers to change passwords, reset two-factor authentication, and remove passkeys. The developer mSeven Software identified unauthorized access but did not disclose full details of the breach scope. Users should immediately secure their mSecure accounts and review stored credentials."
+},
+"9cd4fda425": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Japanese opposition party DPP discloses breach affecting 900 members",
+"sev": "high",
+"summary": "Japan's Democratic Party for the People disclosed a cyberattack lasting three days starting December 3 that exploited a vulnerability in its newly deployed membership management system. Attackers accessed names, dates of birth, addresses, phone numbers, email addresses, and membership details of nearly 900 members and supporters. The party fixed the flaw and disabled the affected form. No password, credit card or national ID data was compromised, but the party warned of potential impersonation attacks."
 },
 "9d8b7182f6": {
 "cves": [],

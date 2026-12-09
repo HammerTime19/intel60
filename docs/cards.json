@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-09T13:30:40Z",
+ "updated": "2026-12-09T14:00:48Z",
  "cards": [
+  {
+   "id": "9cd4fda425",
+   "headline": "Japanese opposition party DPP discloses breach affecting 900 members",
+   "summary": "Japan's Democratic Party for the People disclosed a cyberattack lasting three days starting December 3 that exploited a vulnerability in its newly deployed membership management system. Attackers accessed names, dates of birth, addresses, phone numbers, email addresses, and membership details of nearly 900 members and supporters. The party fixed the flaw and disabled the affected form. No password, credit card or national ID data was compromised, but the party warned of potential impersonation attacks.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/japan-cyberattack-political-party",
+   "published": "2026-12-09T13:45:00Z",
+   "added": "2026-12-09T14:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "0ceda0ab83",
+   "headline": "Siemens, Schneider patch critical ICS flaws on year-end Patch Tuesday",
+   "summary": "Siemens released 13 advisories covering approximately 30 vulnerabilities across industrial products including Sicam FCM Configurator and Sentron 7KT PAC1261 Data Manager, with critical arbitrary code execution flaws addressed. Schneider Electric issued two advisories covering database credential exposure in PowerLogic Engineering Suite and other high-severity flaws. Additional vendors including ABB, Phoenix Contact, and multiple others patched related vulnerabilities in industrial control systems.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
+   "published": "2026-12-09T13:39:14Z",
+   "added": "2026-12-09T14:00:47Z",
+   "also": []
+  },
   {
    "id": "73e090e83b",
    "headline": "Kimi K3.1 Pro matches Anthropic's Mythos on hacking tests",
@@ -4449,20 +4483,6 @@
    "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
    "published": "2026-11-25T15:48:04Z",
    "added": "2026-11-25T16:30:34Z",
-   "also": []
-  },
-  {
-   "id": "7c0a300934",
-   "headline": "Cyberattacks target ports, pipelines in Latin America",
-   "summary": "Critical infrastructure in Latin America, including the Port of Santos in Brazil and a pipeline in Argentina, is facing increasing cyberattack activity targeting industrial systems. The attacks affect multiple industrial sectors across the region. Organizations should strengthen monitoring and incident response capabilities for operational technology systems.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-   "published": "2026-11-25T14:00:00Z",
-   "added": "2026-11-25T14:00:45Z",
    "also": []
   }
  ]
