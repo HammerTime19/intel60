@@ -552,6 +552,22 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-12744": {
+"cvss": 9.8,
+"date": "2026-12-09",
+"desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
+"epss": 0.02255,
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-12745": {
+"cvss": 9.8,
+"date": "2026-12-09",
+"desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
+"epss": 0.02179,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-129243": {
 "cvss": 8.6,
 "date": "2026-11-25",
@@ -2374,6 +2390,17 @@
 "headline": "Cursor confirms security breach led to malicious extension",
 "sev": "high",
 "summary": "Cursor suffered a security breach exposing credentials from AI infrastructure provider Fireworks AI. Attackers leveraged stolen credentials to distribute a malicious Claude Code extension through Cursor's marketplace. The breach affected Cursor's security infrastructure and put users at risk of compromised code extensions. Users should audit installed extensions, revoke any suspicious access tokens, and update to the latest patched version of Cursor."
+},
+"406fce11da": {
+"cves": [
+"CVE-2026-126124",
+"CVE-2026-12744",
+"CVE-2026-12745"
+],
+"date": "2026-12-09",
+"headline": "Hackers exploit Ivanti ITSM flaw CVE-2026-126124 one day after disclosure",
+"sev": "critical",
+"summary": "Previdian detected exploitation attempts against Ivanti IT Service Management (ITSM) one day after Ivanti disclosed CVE-2026-126124, a CVSS 10.0 insecure deserialization flaw enabling unauthenticated remote code execution. Attackers attempted PowerShell command execution and external connections. The attempted exploitation cannot be confirmed as targeting the new flaw or similar September patches. Ivanti released patches in version 2026.3.1.3."
 },
 "40a5a2749a": {
 "cves": [],
