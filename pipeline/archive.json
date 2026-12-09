@@ -2439,6 +2439,13 @@
 "sev": "high",
 "summary": "Extortion group Luna Moth is conducting a second campaign against law firms that previously declined to pay ransoms. The threat actors are using social engineering tactics to steal Microsoft access tokens, potentially gaining unauthorized access to victim networks. Law firms should implement stronger access controls and educate staff on token theft techniques."
 },
+"44293f6114": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Post-quantum cryptography demands ongoing architectural agility",
+"sev": "info",
+"summary": "Security leaders must prepare beyond the next cryptographic migration, treating post-quantum standards as a step, not a finish line. NSA, CISA and the Office of the National Cyber Director warn that frontier AI discoveries don't pose immediate threats but mandate faster modernization. Organizations should reduce technical debt through crypto-agile architectures like Trusted Data Format, inventory cryptographic dependencies, demand vendor timelines for transitions, and build systems that accommodate algorithm changes without full rebuilds."
+},
 "4448a4360e": {
 "cves": [],
 "date": "2026-11-04",

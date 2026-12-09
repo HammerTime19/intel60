@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T11:00:45Z",
+ "updated": "2026-12-09T11:30:50Z",
  "cards": [
+  {
+   "id": "44293f6114",
+   "headline": "Post-quantum cryptography demands ongoing architectural agility",
+   "summary": "Security leaders must prepare beyond the next cryptographic migration, treating post-quantum standards as a step, not a finish line. NSA, CISA and the Office of the National Cyber Director warn that frontier AI discoveries don't pose immediate threats but mandate faster modernization. Organizations should reduce technical debt through crypto-agile architectures like Trusted Data Format, inventory cryptographic dependencies, demand vendor timelines for transitions, and build systems that accommodate algorithm changes without full rebuilds.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/",
+   "published": "2026-12-09T11:00:00Z",
+   "added": "2026-12-09T11:30:50Z",
+   "also": []
+  },
   {
    "id": "ee4180b5a2",
    "headline": "December Patch Tuesday: Adobe, Arista, Fortra, Ivanti, Nvidia, WatchGuard",
@@ -781,6 +795,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/"
     }
    ]
   },
