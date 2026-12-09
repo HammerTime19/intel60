@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-09T21:00:44Z",
+ "updated": "2026-12-09T21:30:40Z",
  "cards": [
+  {
+   "id": "06df7ce7ac",
+   "headline": "Fortra Cobalt Strike cyberattack uses AI assistance",
+   "summary": "Fortra confirmed that its incident involving the revocation of all Cobalt Strike licenses and shutdown of its download server was caused by a cyberattack with an AI-assisted component. The company took immediate action to secure its infrastructure and notification to affected users. Investigation ongoing.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+   "published": "2026-12-09T21:14:07Z",
+   "added": "2026-12-09T21:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1588",
+     "name": "Obtain Capabilities"
+    }
+   ]
+  },
   {
    "id": "c85185f570",
    "headline": "Latitude.sh breach compromises 20 customer servers",
@@ -475,6 +495,10 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
     }
    ],
    "attack": [
@@ -4874,20 +4898,6 @@
      "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
     }
    ]
-  },
-  {
-   "id": "17a805c0d6",
-   "headline": "China's Salt Typhoon integrates Artex AI tool into attacks",
-   "summary": "Microsoft reports that an AI tool named Artex, previously implicated in high-profile breaches, is being rapidly integrated into hacking toolkits by Chinese and North Korean threat groups. The development signals an escalation in AI-assisted cyber operations by state-aligned adversaries. Organizations should monitor for unusual AI-generated phishing, reconnaissance, and exploitation patterns.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/microsoft-china-salt-typhoon-using-artex-ai-tool",
-   "published": "2026-11-25T21:18:00Z",
-   "added": "2026-11-25T21:30:31Z",
-   "also": []
   }
  ]
 }

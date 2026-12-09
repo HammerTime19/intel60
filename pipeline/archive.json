@@ -1385,6 +1385,13 @@
 "sev": "critical",
 "summary": "A SQL injection vulnerability in WHMCS's billing and automation platform allows unauthenticated attackers to retrieve customer records and administrator password hashes from affected databases without authentication. WHMCS disclosed the flaw along with two additional vulnerabilities requiring logged-in access. The platform is widely used by web hosting companies for business operations. Organizations running WHMCS should update immediately to patched versions."
 },
+"06df7ce7ac": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Fortra Cobalt Strike cyberattack uses AI assistance",
+"sev": "high",
+"summary": "Fortra confirmed that its incident involving the revocation of all Cobalt Strike licenses and shutdown of its download server was caused by a cyberattack with an AI-assisted component. The company took immediate action to secure its infrastructure and notification to affected users. Investigation ongoing."
+},
 "0715aeece2": {
 "cves": [],
 "date": "2026-11-30",
