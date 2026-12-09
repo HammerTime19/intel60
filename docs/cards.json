@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T21:30:40Z",
+ "updated": "2026-12-09T22:00:42Z",
  "cards": [
+  {
+   "id": "adc3903af7",
+   "headline": "Supreme Court rules 1988 VPPA applies to online video",
+   "summary": "The U.S. Supreme Court unanimously ruled that the Video Privacy Protection Act, enacted in 1988 to protect video rental privacy, applies to online video consumers. The decision stems from a lawsuit against Paramount for using Meta pixels to track viewing habits without consent. Free newsletter subscribers qualify as protected consumers. The ruling could significantly impact targeted advertising and data broker practices, with major implications for how companies share consumer data online.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+   "published": "2026-12-09T21:32:00Z",
+   "added": "2026-12-09T22:00:42Z",
+   "also": []
+  },
   {
    "id": "06df7ce7ac",
    "headline": "Fortra Cobalt Strike cyberattack uses AI assistance",
@@ -4875,29 +4889,6 @@
    "published": "2026-11-26T11:50:17Z",
    "added": "2026-11-26T12:00:39Z",
    "also": []
-  },
-  {
-   "id": "70f66acc3d",
-   "headline": "1Password customer data stolen via employee GitHub compromise",
-   "summary": "1Password disclosed a breach after attackers compromised an employee's corporate GitHub account and used it to deploy malicious code to backend services, stealing customer data. The company detected the unauthorized access and malicious code deployment. Affected customers should monitor for suspicious activity and consider changing master passwords. Organizations should enforce strong authentication, audit GitHub access logs, and monitor code deployments for unauthorized changes.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
-   "published": "2026-11-25T21:33:33Z",
-   "added": "2026-11-25T22:00:32Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
-    }
-   ]
   }
  ]
 }
