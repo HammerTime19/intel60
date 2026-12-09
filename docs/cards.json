@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-09T15:30:33Z",
+ "updated": "2026-12-09T16:00:56Z",
  "cards": [
+  {
+   "id": "39a3bbac22",
+   "headline": "Linux vulnerability enables sandbox escape in Claude Coworker",
+   "summary": "A Linux bug allows attackers to escape sandbox protections in Claude Coworker, an AI agent tool, enabling arbitrary code execution on affected machines. The vulnerability lets attackers quietly run malicious code while users remain unaware. No patch status or mitigation details are provided. Users should monitor for updates and exercise caution running AI agents in security-sensitive environments.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+   "published": "2026-12-09T15:41:45Z",
+   "added": "2026-12-09T16:00:56Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ]
+  },
   {
    "id": "406fce11da",
    "headline": "Hackers exploit Ivanti ITSM flaw CVE-2026-126124 one day after disclosure",
@@ -198,7 +218,12 @@
    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
    "published": "2026-12-09T07:04:21Z",
    "added": "2026-12-09T07:30:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -239,6 +264,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+    },
+    {
+     "source": "SANS ISC",
+     "url": "https://isc.sans.edu/diary/rss/33592"
     }
    ],
    "attack": [
@@ -4524,20 +4553,6 @@
    "url": "https://therecord.media/ransomware-doj-indictment-recovery",
    "published": "2026-11-25T17:30:00Z",
    "added": "2026-11-25T18:00:33Z",
-   "also": []
-  },
-  {
-   "id": "75d3be5138",
-   "headline": "Attackers poison NuGet packages targeting .NET developers",
-   "summary": "Researchers identified 13 malicious packages on NuGet, Microsoft's package manager, deployed as part of a fake recruitment campaign. The poisoned packages deliver malware to developers' machines, giving attackers system access. .NET developers should audit installed packages, especially those from unknown sources or unusual names, and verify package integrity before deployment.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
-   "published": "2026-11-25T15:48:04Z",
-   "added": "2026-11-25T16:30:34Z",
    "also": []
   }
  ]

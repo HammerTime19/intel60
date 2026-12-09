@@ -2257,6 +2257,13 @@
 "sev": "high",
 "summary": "An Iran state-aligned threat actor called DarkBlinders compromised government cloud environments affecting Israel and the Kurdistan Region of Iraq between August and October 2026. The attack compromised a high-profile Israeli individual and additional government targets. Researchers from Dream Research Labs disclosed the cyber espionage campaign details. The scope and current status of remediation efforts are under investigation."
 },
+"39a3bbac22": {
+"cves": [],
+"date": "2026-12-09",
+"headline": "Linux vulnerability enables sandbox escape in Claude Coworker",
+"sev": "high",
+"summary": "A Linux bug allows attackers to escape sandbox protections in Claude Coworker, an AI agent tool, enabling arbitrary code execution on affected machines. The vulnerability lets attackers quietly run malicious code while users remain unaware. No patch status or mitigation details are provided. Users should monitor for updates and exercise caution running AI agents in security-sensitive environments."
+},
 "3a40f2d15c": {
 "cves": [],
 "date": "2026-12-05",
