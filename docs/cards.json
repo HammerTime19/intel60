@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:00:49Z",
+ "updated": "2026-12-10T17:30:55Z",
  "cards": [
   {
    "id": "a32131493c",
@@ -26,6 +26,48 @@
    ]
   },
   {
+   "id": "7e2d51d3e3",
+   "headline": "Linux TCP/IP flaws enable unprivileged root on unpatched systems",
+   "summary": "Two kernel use-after-free bugs (CVE-2026-143204, CVE-2026-143466) in Linux TCP/IP code allow unprivileged local users to gain root access without needing user namespaces. Researcher Hyunwoo Kim published exploits targeting Ubuntu 26.04 and Samsung Galaxy S26 Ultra. CVSS 7.8 rated. Fixes already deployed in mainline and long-term kernel branches; Debian released security updates. Administrators should update kernel packages immediately on multi-user systems and containers.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-143204",
+    "CVE-2026-143466"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+   "published": "2026-12-10T16:23:21Z",
+   "added": "2026-12-10T17:30:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-143204": {
+     "kev": false,
+     "epss": 0.00164,
+     "pct": 0.05647,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…"
+    },
+    "CVE-2026-143466": {
+     "kev": false,
+     "epss": 0.00164,
+     "pct": 0.05646,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997, but only two years later, it was removed from RFC 2553 in 1999. In 2026, modern applications natively support dual-stack sockets; notably, systemd's socket activation does not use IPV6_ADDRFORM. Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN. Let's remove IPV6_ADDRFORM. Later, we can…"
+    }
+   },
+   "cve_checked": "2026-12-10T17:30:54Z"
+  },
+  {
    "id": "75055199a2",
    "headline": "FBI director accused of cover-up in NCIC breach",
    "summary": "Rep. Jamie Raskin accused FBI Director Kash Patel of covering up cybersecurity failures following breaches of the National Crime Information Center and FBIJobs.gov. The FBIJobs.gov attack exploited an unpatched Oracle vulnerability and compromised at least 100,000 personnel records. Raskin alleged the FBI delayed incident documentation, withheld information from law enforcement, and kept systems vulnerable for over two months. He demanded Patel testify before year-end.",
@@ -37,7 +79,12 @@
    "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
    "published": "2026-12-10T16:04:53Z",
    "added": "2026-12-10T16:30:46Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
+    }
+   ]
   },
   {
    "id": "82e3c5a66d",
@@ -151,6 +198,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
     }
    ],
    "attack": [
@@ -5325,20 +5376,6 @@
    "url": "https://therecord.media/france-afp-hit-by-cyberattack",
    "published": "2026-11-27T00:00:00Z",
    "added": "2026-11-27T12:30:36Z",
-   "also": []
-  },
-  {
-   "id": "42756c94ce",
-   "headline": "GoodGuys phishing campaign targets Google Okta credentials",
-   "summary": "Attackers are running a phishing campaign called \"GoodGuys\" that impersonates major brands including Google, Nvidia, Accenture, and SpaceX. They send fake invitations to paid expert interviews and webinars to trick employees into revealing corporate Google and Okta credentials. Defenders should educate users about these impersonation tactics and enforce additional authentication for credential entry.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
-   "published": "2026-11-26T17:15:27Z",
-   "added": "2026-11-26T17:30:34Z",
    "also": []
   }
  ]

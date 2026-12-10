@@ -844,6 +844,22 @@
 "name": "Microsoft .NET Framework Code Injection Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-143204": {
+"cvss": 7.8,
+"date": "2026-12-10",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…",
+"epss": 0.00164,
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-143466": {
+"cvss": 7.8,
+"date": "2026-12-10",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997, but only two years later, it was removed from RFC 2553 in 1999. In 2026, modern applications natively support dual-stack sockets; notably, systemd's socket activation does not use IPV6_ADDRFORM. Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN. Let's remove IPV6_ADDRFORM. Later, we can…",
+"epss": 0.00164,
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-143532": {
 "cvss": 7.8,
 "date": "2026-12-08",
@@ -3977,6 +3993,16 @@
 "headline": "Google patches eighth Chrome zero-day exploited",
 "sev": "critical",
 "summary": "Google released emergency updates for Chrome to fix a new zero-day vulnerability actively exploited in the wild. This marks the eighth Chrome zero-day patched since the start of 2026. The vulnerability details were not disclosed in the story. Users should update Chrome immediately to the latest version."
+},
+"7e2d51d3e3": {
+"cves": [
+"CVE-2026-143204",
+"CVE-2026-143466"
+],
+"date": "2026-12-10",
+"headline": "Linux TCP/IP flaws enable unprivileged root on unpatched systems",
+"sev": "high",
+"summary": "Two kernel use-after-free bugs (CVE-2026-143204, CVE-2026-143466) in Linux TCP/IP code allow unprivileged local users to gain root access without needing user namespaces. Researcher Hyunwoo Kim published exploits targeting Ubuntu 26.04 and Samsung Galaxy S26 Ultra. CVSS 7.8 rated. Fixes already deployed in mainline and long-term kernel branches; Debian released security updates. Administrators should update kernel packages immediately on multi-user systems and containers."
 },
 "7e413807cc": {
 "cves": [],
