@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:30:36Z",
+ "updated": "2026-12-10T00:01:05Z",
  "cards": [
   {
    "id": "022dcbb719",
@@ -719,11 +719,12 @@
    "cve_info": {
     "CVE-2026-131530": {
      "kev": true,
-     "cvss": null,
-     "sev": null
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…"
     }
    },
-   "cve_checked": "2026-12-09T17:30:43Z"
+   "cve_checked": "2026-12-10T00:00:51Z"
   },
   {
    "id": "d79d9076e6",
@@ -743,11 +744,12 @@
    "cve_info": {
     "CVE-2026-144435": {
      "kev": true,
-     "cvss": null,
-     "sev": null
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
     }
    },
-   "cve_checked": "2026-12-09T17:30:55Z"
+   "cve_checked": "2026-12-10T00:00:58Z"
   },
   {
    "id": "871b42cefa",
@@ -773,11 +775,12 @@
    "cve_info": {
     "CVE-2026-145717": {
      "kev": true,
-     "cvss": null,
-     "sev": null
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
     }
    },
-   "cve_checked": "2026-12-09T17:31:09Z"
+   "cve_checked": "2026-12-10T00:01:05Z"
   },
   {
    "id": "e332fd43c5",

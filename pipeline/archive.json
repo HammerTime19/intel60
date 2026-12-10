@@ -602,10 +602,13 @@
 "sev": "high"
 },
 "CVE-2026-131530": {
+"cvss": 6.5,
 "date": "2026-12-09",
+"desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
 "due": "2026-12-12",
 "kev": true,
-"name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability"
+"name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+"sev": "medium"
 },
 "CVE-2026-131914": {
 "cvss": 9.3,
@@ -814,10 +817,13 @@
 "sev": "high"
 },
 "CVE-2026-144435": {
+"cvss": 6.5,
 "date": "2026-12-09",
+"desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
 "due": "2026-12-23",
 "kev": true,
-"name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability"
+"name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+"sev": "medium"
 },
 "CVE-2026-145112": {
 "cvss": 3.7,
@@ -849,10 +855,13 @@
 "sev": "high"
 },
 "CVE-2026-145717": {
+"cvss": 9.8,
 "date": "2026-12-09",
+"desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
 "due": "2026-12-12",
 "kev": true,
-"name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability"
+"name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+"sev": "critical"
 },
 "CVE-2026-146837": {
 "cvss": 7.0,
