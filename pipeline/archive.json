@@ -786,6 +786,13 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-142383": {
+"cvss": 9.8,
+"date": "2026-12-10",
+"desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-142393": {
 "cvss": 7.2,
 "date": "2026-12-09",
@@ -888,6 +895,27 @@
 "epss0": 0.00198,
 "kev": false,
 "sev": "high"
+},
+"CVE-2026-147577": {
+"cvss": 9.8,
+"date": "2026-12-10",
+"desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-149137": {
+"cvss": 9.8,
+"date": "2026-12-10",
+"desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-149138": {
+"cvss": 9.1,
+"date": "2026-12-10",
+"desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+"kev": false,
+"sev": "critical"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -1696,6 +1724,18 @@
 "headline": "35k Grok-built apps exposed leaking passwords",
 "sev": "high",
 "summary": "Researchers found 35,578 of 37,571 Grok AI-built apps publicly accessible without authentication. About 10% contained sensitive data including passwords, internal business information, and confidential records. The exposed apps included tools built by X and SpaceX staff. Users should audit any Grok apps they've deployed and verify access controls are properly configured."
+},
+"1522cb50ef": {
+"cves": [
+"CVE-2026-147577",
+"CVE-2026-149137",
+"CVE-2026-142383",
+"CVE-2026-149138"
+],
+"date": "2026-12-10",
+"headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
+"sev": "critical",
+"summary": "Fortinet patched 17 vulnerabilities including CVE-2026-147577, a critical improper authentication flaw in FortiManager, FortiAnalyzer, and cloud variants allowing unauthenticated remote code execution via crafted HTTP/HTTPS requests. The vulnerability was confirmed exploited in the wild. Patches available since November 30 (versions 8.0.3, 7.6.9). Fortinet recommends restricting HTTP/HTTPS access to administrator IPs or disabling the interface."
 },
 "156a0344f3": {
 "cves": [],

@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-10T11:30:40Z",
+ "updated": "2026-12-10T12:00:59Z",
  "cards": [
+  {
+   "id": "1522cb50ef",
+   "headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
+   "summary": "Fortinet patched 17 vulnerabilities including CVE-2026-147577, a critical improper authentication flaw in FortiManager, FortiAnalyzer, and cloud variants allowing unauthenticated remote code execution via crafted HTTP/HTTPS requests. The vulnerability was confirmed exploited in the wild. Patches available since November 30 (versions 8.0.3, 7.6.9). Fortinet recommends restricting HTTP/HTTPS access to administrator IPs or disabling the interface.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-147577",
+    "CVE-2026-149137",
+    "CVE-2026-142383",
+    "CVE-2026-149138"
+   ],
+   "watch": [
+    "Fortinet"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+   "published": "2026-12-10T11:32:54Z",
+   "added": "2026-12-10T12:00:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-147577": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests."
+    },
+    "CVE-2026-149137": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…"
+    },
+    "CVE-2026-142383": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+    },
+    "CVE-2026-149138": {
+     "kev": false,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts."
+    }
+   },
+   "cve_checked": "2026-12-10T12:00:58Z"
+  },
   {
    "id": "4d0f115b64",
    "headline": "Chinese diabetes monitor bugs risk fatal insulin overdoses",
@@ -227,7 +281,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
    "published": "2026-12-09T20:11:08Z",
    "added": "2026-12-09T20:30:39Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",
@@ -5062,20 +5121,6 @@
    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
    "published": "2026-11-26T15:13:41Z",
    "added": "2026-11-26T15:30:47Z",
-   "also": []
-  },
-  {
-   "id": "23ec231ca0",
-   "headline": "SYS01 infostealer abuses browser management to steal email",
-   "summary": "A new variant of SYS01 infostealer malware, distributed via Meta ads, enrolls browsers into enterprise management to force installation of a credential-stealing extension. The malware targets Gmail and Outlook credentials. Defenders should monitor for unusual browser management enrollment and block malicious Meta ads.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/sys010-malware-abuses-browser-management-to-spy-on-gmail-outlook/",
-   "published": "2026-11-26T11:50:17Z",
-   "added": "2026-11-26T12:00:39Z",
    "also": []
   }
  ]
