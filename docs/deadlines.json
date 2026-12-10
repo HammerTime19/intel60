@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:01:54Z",
+ "updated": "2026-12-10T19:30:46Z",
  "items": [
   {
    "cve": "CVE-2026-0342",
@@ -74,7 +74,7 @@
    "name": "Microsoft .NET Framework Code Injection Vulnerability",
    "added": "2026-12-09",
    "due": "2026-12-12",
-   "ransomware": false,
+   "ransomware": true,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": "134cf6f58f"
   },
