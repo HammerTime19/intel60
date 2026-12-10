@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T09:30:37Z",
+ "updated": "2026-12-10T10:00:49Z",
  "cards": [
+  {
+   "id": "c7bf1a67ef",
+   "headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
+   "summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "watch": [
+    "Cisco"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+   "published": "2026-12-10T09:44:22Z",
+   "added": "2026-12-10T10:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-131530": {
+     "kev": true,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…"
+    }
+   },
+   "cve_checked": "2026-12-10T10:00:49Z"
+  },
   {
    "id": "921bc8301b",
    "headline": "Apache HTTP/2 heap corruption CVE-2026-137827 enables RCE",
@@ -230,7 +263,12 @@
    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
    "published": "2026-12-09T17:28:54Z",
    "added": "2026-12-09T18:48:27Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
+    }
+   ],
    "attack": [
     {
      "id": "T1598",

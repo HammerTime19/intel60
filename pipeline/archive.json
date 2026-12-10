@@ -607,7 +607,7 @@
 },
 "CVE-2026-131530": {
 "cvss": 6.5,
-"date": "2026-12-09",
+"date": "2026-12-10",
 "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
 "due": "2026-12-12",
 "kev": true,
@@ -5310,6 +5310,15 @@
 "headline": "Rejetto HTTP File Server RCE added to CISA KEV",
 "sev": "critical",
 "summary": "Rejetto HTTP File Server (HFS) contains a cryptographically weak random number generator flaw that allows unauthenticated remote attackers to forge administrator session cookies and execute arbitrary code. CISA added CVE-2026-61500 to its known exploited vulnerabilities catalog with a federal patching deadline of December 3, 2026. Organizations should prioritize patching or discontinuing use per BOD 26-04 guidance."
+},
+"c7bf1a67ef": {
+"cves": [
+"CVE-2026-131530"
+],
+"date": "2026-12-10",
+"headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
+"sev": "critical",
+"summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately."
 },
 "c7c62d4ce6": {
 "cves": [],
