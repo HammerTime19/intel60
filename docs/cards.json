@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:00:45Z",
+ "updated": "2026-12-10T20:30:41Z",
  "cards": [
   {
    "id": "a5106e5cf5",
@@ -554,6 +554,42 @@
     }
    },
    "cve_checked": "2026-12-10T15:30:45Z"
+  },
+  {
+   "id": "8b5bcb8e86",
+   "headline": "Microsoft IIS CVE-2026-105519 added to CISA KEV",
+   "summary": "Microsoft Windows IIS contains an improper path resolution vulnerability allowing unauthenticated remote code execution. Exploitation requires ASP.NET Forms authentication and configuration-based access restrictions. CISA added CVE-2026-105519 to the Known Exploited Vulnerabilities catalog with a December 13 federal deadline for patching.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "published": "2026-12-10T00:00:00Z",
+   "added": "2026-12-10T20:30:40Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-105519": {
+     "kev": true,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-10T20:30:41Z"
   },
   {
    "id": "022dcbb719",

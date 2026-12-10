@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:00:44Z",
+ "updated": "2026-12-10T20:30:41Z",
  "items": [
   {
    "cve": "CVE-2026-0342",
@@ -33,6 +33,17 @@
    "ransomware": false,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": "1522cb50ef"
+  },
+  {
+   "cve": "CVE-2026-105519",
+   "vendor": "Microsoft",
+   "product": "Windows",
+   "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "8b5bcb8e86"
   },
   {
    "cve": "CVE-2026-23871",

@@ -138,6 +138,15 @@
 "name": "Ahsay AhsayCBS Command Injection Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-105519": {
+"cvss": 8.1,
+"date": "2026-12-10",
+"desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+"due": "2026-12-13",
+"kev": true,
+"name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+"sev": "high"
+},
 "CVE-2026-109618": {
 "cvss": 9.8,
 "date": "2026-11-19",
@@ -4356,6 +4365,15 @@
 "headline": "Chainstack blockchain infrastructure hit by cyberattack",
 "sev": "high",
 "summary": "Blockchain infrastructure provider Chainstack disclosed unauthorized access to parts of its production systems, exposing customer data and password hashes. The breach is attributed to a large-scale, AI-powered attack campaign uncovered last week. Chainstack customers should review account security, change passwords, and monitor for suspicious activity related to their blockchain infrastructure deployments."
+},
+"8b5bcb8e86": {
+"cves": [
+"CVE-2026-105519"
+],
+"date": "2026-12-10",
+"headline": "Microsoft IIS CVE-2026-105519 added to CISA KEV",
+"sev": "critical",
+"summary": "Microsoft Windows IIS contains an improper path resolution vulnerability allowing unauthenticated remote code execution. Exploitation requires ASP.NET Forms authentication and configuration-based access restrictions. CISA added CVE-2026-105519 to the Known Exploited Vulnerabilities catalog with a December 13 federal deadline for patching."
 },
 "8b748363b7": {
 "cves": [
