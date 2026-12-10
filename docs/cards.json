@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T16:30:46Z",
+ "updated": "2026-12-10T17:00:49Z",
  "cards": [
+  {
+   "id": "a32131493c",
+   "headline": "Imperialis group uses stolen credentials to target sister company",
+   "summary": "The Imperialis threat group leveraged credentials obtained from one company intrusion to conduct a coordinated attack against a related sister company. The incident demonstrates lateral expansion tactics using compromised credentials across connected organizations. No patch or immediate mitigation is mentioned; defenders should audit credential access logs and strengthen inter-company network segmentation.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+   "published": "2026-12-10T16:33:02Z",
+   "added": "2026-12-10T17:00:49Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1199",
+     "name": "Trusted Relationship"
+    }
+   ]
+  },
   {
    "id": "75055199a2",
    "headline": "FBI director accused of cover-up in NCIC breach",
