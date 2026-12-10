@@ -603,6 +603,7 @@
 },
 "CVE-2026-130807": {
 "date": "2026-12-10",
+"desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
 "kev": false
 },
 "CVE-2026-131530": {
@@ -746,6 +747,7 @@
 },
 "CVE-2026-137827": {
 "date": "2026-12-10",
+"desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…",
 "kev": false
 },
 "CVE-2026-137843": {
@@ -4057,6 +4059,13 @@
 "headline": "Xen Orchestra auth bypass actively exploited for VM hijacking",
 "sev": "critical",
 "summary": "A critical authentication bypass vulnerability in Xen Orchestra is being actively exploited to grant administrator privileges and take over XCP-ng virtualization hosts. Attackers can gain full control of virtual machine infrastructure through the flaw. Active exploitation is confirmed. Organizations running Xen Orchestra should prioritize patching and restrict network access to the management interface."
+},
+"82e3c5a66d": {
+"cves": [],
+"date": "2026-12-10",
+"headline": "Woolworths Australia takes systems offline after cyberattack",
+"sev": "high",
+"summary": "Australian grocery giant Woolworths shut down online platforms including its website, app, and rewards program after discovering a cyberattack on Friday. The company accounts for nearly half of Australia's grocery sales. Gift cards cannot be used in stores, and online orders cannot be fulfilled. This is the second breach in weeks; a previous incident exposed 14 million customers' data. Government agencies are investigating."
 },
 "8368f98056": {
 "cves": [],
