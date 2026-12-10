@@ -37,6 +37,22 @@
 "name": "Apple Multiple Products Improper Authentication Vulnerability",
 "sev": "medium"
 },
+"CVE-2024-55591": {
+"cvss": 9.8,
+"date": "2026-12-10",
+"desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
+"epss": 0.95938,
+"kev": true,
+"sev": "critical"
+},
+"CVE-2025-24472": {
+"cvss": 8.1,
+"date": "2026-12-10",
+"desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests.",
+"epss": 0.07188,
+"kev": true,
+"sev": "high"
+},
 "CVE-2025-31324": {
 "cvss": 9.8,
 "date": "2026-11-09",
@@ -2255,6 +2271,16 @@
 "headline": "PHP obfuscator tool injects backdoors into code",
 "sev": "high",
 "summary": "A web-based PHP code obfuscator at obfuscator.tools has been found to inject hidden backdoors into obfuscated code, potentially allowing undetected malicious access. The tool's \"Legacy STT\" method adds extra malicious code that blends seamlessly with legitimate obfuscated output. Developers should avoid using this service and audit any code obfuscated through it for suspicious hidden functionality."
+},
+"2a67482d8c": {
+"cves": [
+"CVE-2024-55591",
+"CVE-2025-24472"
+],
+"date": "2026-12-10",
+"headline": "238 Fortinet FortiGate firewalls compromised, used for ransomware staging",
+"sev": "critical",
+"summary": "SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen administrator sessions and exported configurations to maintain persistence via backdoor accounts and malicious automation rules, then infiltrated corporate networks via VPN to target backup systems and deploy Contracon ransomware. Initial access likely via known CVE-2024-55591 or CVE-2025-24472 authentication bypass flaws."
 },
 "2aa6fa29c7": {
 "cves": [],
