@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-10T15:00:53Z",
+ "updated": "2026-12-10T15:30:45Z",
  "items": [
+  {
+   "cve": "CVE-2026-0342",
+   "vendor": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-24",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "d24d50b1cd"
+  },
+  {
+   "cve": "CVE-2026-136858",
+   "vendor": "JetBrains",
+   "product": "TeamCity",
+   "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "4d33b7a205"
+  },
+  {
+   "cve": "CVE-2026-147577",
+   "vendor": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "added": "2026-12-10",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "1522cb50ef"
+  },
   {
    "cve": "CVE-2026-23871",
    "vendor": "Meta Platforms",

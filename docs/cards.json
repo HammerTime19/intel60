@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:00:53Z",
+ "updated": "2026-12-10T15:30:46Z",
  "cards": [
   {
    "id": "82e3c5a66d",
@@ -109,7 +109,12 @@
    "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
    "published": "2026-12-10T11:32:54Z",
    "added": "2026-12-10T12:00:38Z",
-   "also": [],
+   "also": [
+    {
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -118,7 +123,7 @@
    ],
    "cve_info": {
     "CVE-2026-147577": {
-     "kev": false,
+     "kev": true,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
@@ -292,6 +297,74 @@
     }
    },
    "cve_checked": "2026-12-10T08:12:08Z"
+  },
+  {
+   "id": "d24d50b1cd",
+   "headline": "Palo Alto Networks PAN-OS SAML auth flaw added to KEV",
+   "summary": "CISA added CVE-2026-0342 to its known exploited vulnerabilities catalog. The flaw is an improper cryptographic signature verification in PAN-OS SAML authentication allowing unauthenticated attackers to cause denial of service or make unauthorized internal requests. Federal agencies must patch by December 24. No ransomware exploitation reported yet.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "published": "2026-12-10T00:00:00Z",
+   "added": "2026-12-10T15:30:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-0342": {
+     "kev": true,
+     "epss": 0.00426,
+     "pct": 0.38758,
+     "cvss": 8.3,
+     "sev": "high",
+     "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to…"
+    }
+   },
+   "cve_checked": "2026-12-10T15:30:38Z"
+  },
+  {
+   "id": "4d33b7a205",
+   "headline": "JetBrains TeamCity build agent takeover flaw added to KEV",
+   "summary": "CISA added CVE-2026-136858 to its known exploited vulnerabilities catalog. The authorization bypass in TeamCity On-Premises build-agent registration allows unauthenticated attackers to impersonate and take over build agents, potentially intercepting builds and accessing secrets. Federal agencies must patch by December 13.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+   "published": "2026-12-10T00:00:00Z",
+   "added": "2026-12-10T15:30:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-136858": {
+     "kev": true,
+     "epss": 0.01662,
+     "pct": 0.77767,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents"
+    }
+   },
+   "cve_checked": "2026-12-10T15:30:45Z"
   },
   {
    "id": "022dcbb719",
@@ -3614,7 +3687,7 @@
    ],
    "cve_info": {
     "CVE-2026-136858": {
-     "kev": false,
+     "kev": true,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
@@ -5228,34 +5301,6 @@
    "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
    "published": "2026-11-26T17:15:27Z",
    "added": "2026-11-26T17:30:34Z",
-   "also": []
-  },
-  {
-   "id": "17ea7e9dd6",
-   "headline": "Remus infostealer harvests Gmail via fake Google Sheets extension",
-   "summary": "Remus, an infostealer, is stealing Gmail messages through a malicious Chrome extension impersonating Google Sheets. Threat actors marketed the capability as a zero-day vulnerability in Gmail. Users should audit Chrome extensions for legitimacy and review Gmail account activity. Organizations should enforce browser extension policies and monitor for suspicious Chrome installations.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/",
-   "published": "2026-11-26T15:23:28Z",
-   "added": "2026-11-26T15:30:47Z",
-   "also": []
-  },
-  {
-   "id": "f5eee8a53f",
-   "headline": "North Korea-linked PolinRider poisons 7600 GitHub repositories",
-   "summary": "PolinRider, a North Korea-linked threat actor, has compromised over 7,600 GitHub repositories by injecting a Python loader into utility packages and conftest.py files. The malware disguises itself in legitimate Python imports, with evidence suggesting activity began as early as February 2025. Developers should audit GitHub projects for suspicious dependencies and loader signatures in package configurations.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-   "published": "2026-11-26T15:13:41Z",
-   "added": "2026-11-26T15:30:47Z",
    "also": []
   }
  ]

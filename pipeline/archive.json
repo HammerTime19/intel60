@@ -65,6 +65,16 @@
 "kev": true,
 "sev": "critical"
 },
+"CVE-2026-0342": {
+"cvss": 8.3,
+"date": "2026-12-10",
+"desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to…",
+"due": "2026-12-24",
+"epss": 0.00426,
+"kev": true,
+"name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+"sev": "high"
+},
 "CVE-2026-101767": {
 "cvss": 9.8,
 "date": "2026-10-28",
@@ -731,11 +741,13 @@
 },
 "CVE-2026-136858": {
 "cvss": 9.1,
-"date": "2026-12-03",
+"date": "2026-12-10",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"due": "2026-12-13",
 "epss": 0.01662,
 "epss0": 0.0154,
-"kev": false,
+"kev": true,
+"name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-137330": {
@@ -914,9 +926,11 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+"due": "2026-12-13",
 "epss": 0.00991,
 "epss0": 0.00991,
-"kev": false,
+"kev": true,
+"name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-149137": {
@@ -2863,6 +2877,15 @@
 "headline": "Chinese diabetes monitor bugs risk fatal insulin overdoses",
 "sev": "high",
 "summary": "Vulnerabilities discovered in diabetes monitors from Chinese IoT vendors could allow attackers to trigger fatal insulin overdoses via connected automatic insulin pumps. Vendors have not rushed to patch the flaws despite identified risks. Users of automatic insulin pumps relying on these monitors face real but not immediate danger. Affected patients should contact vendors for security updates."
+},
+"4d33b7a205": {
+"cves": [
+"CVE-2026-136858"
+],
+"date": "2026-12-10",
+"headline": "JetBrains TeamCity build agent takeover flaw added to KEV",
+"sev": "critical",
+"summary": "CISA added CVE-2026-136858 to its known exploited vulnerabilities catalog. The authorization bypass in TeamCity On-Premises build-agent registration allows unauthenticated attackers to impersonate and take over build agents, potentially intercepting builds and accessing secrets. Federal agencies must patch by December 13."
 },
 "4de0291cd7": {
 "cves": [],
@@ -5611,6 +5634,15 @@
 "headline": "European Commission AI-assisted attack exposes EU Academy users",
 "sev": "high",
 "summary": "An AI-assisted cyberattack discovered in October by the European Commission has exposed names and email addresses of EU Academy users. The incident was disclosed following an investigation into the breach. The European Commission detected the attack and subsequently uncovered the data exposure. Users should monitor their accounts for suspicious activity and consider credential changes if affected."
+},
+"d24d50b1cd": {
+"cves": [
+"CVE-2026-0342"
+],
+"date": "2026-12-10",
+"headline": "Palo Alto Networks PAN-OS SAML auth flaw added to KEV",
+"sev": "critical",
+"summary": "CISA added CVE-2026-0342 to its known exploited vulnerabilities catalog. The flaw is an improper cryptographic signature verification in PAN-OS SAML authentication allowing unauthenticated attackers to cause denial of service or make unauthorized internal requests. Federal agencies must patch by December 24. No ransomware exploitation reported yet."
 },
 "d29e040f40": {
 "cves": [],
