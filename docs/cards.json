@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-10T08:00:44Z",
+ "updated": "2026-12-10T08:12:09Z",
  "cards": [
+  {
+   "id": "921bc8301b",
+   "headline": "Apache HTTP/2 heap corruption CVE-2026-137827 enables RCE",
+   "summary": "Apache disclosed CVE-2026-137827, a critical heap corruption flaw in mod_http2 affecting versions 2.4.17-2.4.71. Only servers with HTTP/2 enabled performing reverse DNS lookups are vulnerable. Remote attackers can corrupt memory, crash child processes, and potentially execute code. Apache 2.4.72 released December 9 fixes the flaw. No public exploits or attacks reported; upgrading is recommended.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-137827",
+    "CVE-2026-130807"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+   "published": "2026-12-10T07:27:01Z",
+   "added": "2026-12-10T08:11:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-137827": {
+     "kev": false,
+     "cvss": null,
+     "sev": null
+    },
+    "CVE-2026-130807": {
+     "kev": false,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-10T08:11:55Z"
+  },
+  {
+   "id": "d9556e3858",
+   "headline": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
+   "summary": "F5 disclosed two actively exploited vulnerabilities: CVE-2026-144435 affecting AI Guardrails and Red Team (CVSS 8.5), and CVE-2026-145717 in BIG-IP APM (CVSS 9.3), allowing unauthenticated remote code execution when VDI profiles are configured. Both flaws were added to CISA's Known Exploited Vulnerabilities catalog December 9. Patches are available; federal agencies must remediate by December 12-23, 2026.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-144435",
+    "CVE-2026-145717"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "published": "2026-12-10T06:25:53Z",
+   "added": "2026-12-10T08:11:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-144435": {
+     "kev": true,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
+    },
+    "CVE-2026-145717": {
+     "kev": true,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+    }
+   },
+   "cve_checked": "2026-12-10T08:12:08Z"
+  },
   {
    "id": "022dcbb719",
    "headline": "HashiCorp HCP Terraform cloud breach compromises infrastructure",
@@ -304,7 +378,12 @@
    "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
    "published": "2026-12-09T14:23:45Z",
    "added": "2026-12-09T14:30:40Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
