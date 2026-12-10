@@ -3700,6 +3700,13 @@
 "sev": "high",
 "summary": "Six Asian airlines—Japan Airlines, Cathay Pacific, Korean Air, Asiana Airlines, Singapore Airlines, and Malaysia Airlines—disclosed data breaches linked to a cyberattack on Amadeus IT Group, which provides flight reservation, ticketing, and check-in systems. The breach exposed passenger and booking data across multiple carriers. Airlines are investigating the scope of compromised information and implementing incident response measures."
 },
+"7206042e03": {
+"cves": [],
+"date": "2026-12-10",
+"headline": "Paragon spyware infects Thai politician, persists across iOS updates",
+"sev": "high",
+"summary": "Researchers discovered novel Paragon spyware infecting a Thai opposition politician's iPhone starting in February 2026. The spyware modifies iOS files to survive updates and enable reinfection, making standard security measures ineffective. It harvested call history and messages from Signal and WhatsApp. Attacks coincided with political events; only government clients access Paragon products. Defenders should assume persistent compromise if Paragon infection is confirmed."
+},
 "72366b3fa0": {
 "cves": [],
 "date": "2026-12-01",

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-10T22:00:42Z",
+ "updated": "2026-12-10T22:30:37Z",
  "cards": [
+  {
+   "id": "7206042e03",
+   "headline": "Paragon spyware infects Thai politician, persists across iOS updates",
+   "summary": "Researchers discovered novel Paragon spyware infecting a Thai opposition politician's iPhone starting in February 2026. The spyware modifies iOS files to survive updates and enable reinfection, making standard security measures ineffective. It harvested call history and messages from Signal and WhatsApp. Attacks coincided with political events; only government clients access Paragon products. Defenders should assume persistent compromise if Paragon infection is confirmed.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
+   "published": "2026-12-10T22:01:00Z",
+   "added": "2026-12-10T22:30:37Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
+    {
+     "id": "T1555",
+     "name": "Credentials from Password Stores"
+    }
+   ]
+  },
   {
    "id": "93a90930f7",
    "headline": "Cyber director nominee doubts $7.1B post-quantum cost estimate",
