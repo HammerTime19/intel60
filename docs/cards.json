@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:31:02Z",
+ "updated": "2026-12-10T15:00:53Z",
  "cards": [
   {
    "id": "82e3c5a66d",
@@ -49,6 +49,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
     }
    ]
   },
@@ -117,25 +121,37 @@
      "kev": false,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests."
+     "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+     "epss0": 0.00991,
+     "epss": 0.00991,
+     "pct": 0.64033
     },
     "CVE-2026-149137": {
      "kev": false,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…"
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
+     "epss0": 0.01031,
+     "epss": 0.01031,
+     "pct": 0.65189
     },
     "CVE-2026-142383": {
      "kev": false,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "epss0": 0.0166,
+     "epss": 0.0166,
+     "pct": 0.77749
     },
     "CVE-2026-149138": {
      "kev": false,
      "cvss": 9.1,
      "sev": "critical",
-     "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts."
+     "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+     "epss0": 0.00683,
+     "epss": 0.00683,
+     "pct": 0.54136
     }
    },
    "cve_checked": "2026-12-10T12:00:58Z"
@@ -182,7 +198,10 @@
      "kev": true,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…"
+     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
+     "epss0": 0.02379,
+     "epss": 0.02379,
+     "pct": 0.84616
     }
    },
    "cve_checked": "2026-12-10T10:00:49Z"
@@ -257,13 +276,19 @@
      "kev": true,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
+     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+     "epss0": 0.0249,
+     "epss": 0.0249,
+     "pct": 0.85346
     },
     "CVE-2026-145717": {
      "kev": true,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "epss0": 0.04357,
+     "epss": 0.04357,
+     "pct": 0.91608
     }
    },
    "cve_checked": "2026-12-10T08:12:08Z"
@@ -506,8 +531,8 @@
    "cve_info": {
     "CVE-2026-136270": {
      "kev": false,
-     "epss": 0.00144,
-     "pct": 0.03776,
+     "epss": 0.00154,
+     "pct": 0.04583,
      "cvss": 7.8,
      "sev": "high",
      "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
@@ -516,7 +541,7 @@
     "CVE-2026-146837": {
      "kev": false,
      "epss": 0.00357,
-     "pct": 0.31406,
+     "pct": 0.31332,
      "cvss": 7.0,
      "sev": "high",
      "desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…",
@@ -525,7 +550,7 @@
     "CVE-2026-146838": {
      "kev": false,
      "epss": 0.00198,
-     "pct": 0.09973,
+     "pct": 0.09928,
      "cvss": 7.4,
      "sev": "high",
      "desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale.",
@@ -534,7 +559,7 @@
     "CVE-2026-145112": {
      "kev": false,
      "epss": 0.00388,
-     "pct": 0.35113,
+     "pct": 0.35028,
      "cvss": 3.7,
      "sev": "low",
      "desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function.",
@@ -605,13 +630,13 @@
      "sev": "critical",
      "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
      "epss0": 0.02989,
-     "epss": 0.02989,
-     "pct": 0.87877
+     "epss": 0.0386,
+     "pct": 0.90611
     },
     "CVE-2026-12744": {
      "kev": false,
      "epss": 0.02255,
-     "pct": 0.83705,
+     "pct": 0.83732,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
@@ -620,7 +645,7 @@
     "CVE-2026-12745": {
      "kev": false,
      "epss": 0.02179,
-     "pct": 0.83134,
+     "pct": 0.83163,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
@@ -794,8 +819,8 @@
      "sev": "high",
      "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
      "epss0": 0.01317,
-     "epss": 0.01317,
-     "pct": 0.72042
+     "epss": 0.10903,
+     "pct": 0.96049
     }
    },
    "cve_checked": "2026-12-09T07:30:39Z"
@@ -855,8 +880,12 @@
      "sev": "critical",
      "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
      "epss0": 0.09176,
-     "epss": 0.09176,
-     "pct": 0.95507
+     "epss": 0.99064,
+     "pct": 0.99933,
+     "jump": {
+      "from": 0.09176,
+      "at": "2026-12-10T15:00:53Z"
+     }
     }
    },
    "cve_checked": "2026-12-09T07:30:45Z"
@@ -901,13 +930,13 @@
      "sev": "critical",
      "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
      "epss0": 0.02989,
-     "epss": 0.02989,
-     "pct": 0.87877
+     "epss": 0.0386,
+     "pct": 0.90611
     },
     "CVE-2026-120171": {
      "kev": false,
      "epss": 0.00598,
-     "pct": 0.50257,
+     "pct": 0.50223,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
@@ -916,7 +945,7 @@
     "CVE-2026-120164": {
      "kev": false,
      "epss": 0.01243,
-     "pct": 0.70525,
+     "pct": 0.7057,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
@@ -929,7 +958,7 @@
      "desc": "A missing authentication vulnerability in WatchGuard System Manager's Management Server agent interface allows a remote, unauthenticated attacker to retrieve sensitive configuration data and modify server configuration or credential store entries through an exposed management endpoint.",
      "epss0": 0.0138,
      "epss": 0.0138,
-     "pct": 0.73322
+     "pct": 0.73361
     },
     "CVE-2026-141275": {
      "kev": false,
@@ -938,7 +967,7 @@
      "desc": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.",
      "epss0": 0.05121,
      "epss": 0.05121,
-     "pct": 0.92689
+     "pct": 0.92703
     },
     "CVE-2026-142393": {
      "kev": false,
@@ -947,7 +976,7 @@
      "desc": "OS command injection in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote authenticated attacker with admin privileges to achieve remote code execution.",
      "epss0": 0.03348,
      "epss": 0.03348,
-     "pct": 0.89176
+     "pct": 0.89196
     }
    },
    "cve_checked": "2026-12-09T07:31:25Z"
@@ -1017,7 +1046,10 @@
      "kev": true,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…"
+     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
+     "epss0": 0.02379,
+     "epss": 0.02379,
+     "pct": 0.84616
     }
    },
    "cve_checked": "2026-12-10T00:00:51Z"
@@ -1042,7 +1074,10 @@
      "kev": true,
      "cvss": 6.5,
      "sev": "medium",
-     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network."
+     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+     "epss0": 0.0249,
+     "epss": 0.0249,
+     "pct": 0.85346
     }
    },
    "cve_checked": "2026-12-10T00:00:58Z"
@@ -1073,7 +1108,10 @@
      "kev": true,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated."
+     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "epss0": 0.04357,
+     "epss": 0.04357,
+     "pct": 0.91608
     }
    },
    "cve_checked": "2026-12-10T00:01:05Z"
@@ -1107,8 +1145,8 @@
    "cve_info": {
     "CVE-2026-52910": {
      "kev": true,
-     "epss": 0.00157,
-     "pct": 0.04979,
+     "epss": 0.00407,
+     "pct": 0.37046,
      "cvss": 7.8,
      "sev": "high",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
@@ -1135,8 +1173,8 @@
    "cve_info": {
     "CVE-2026-23871": {
      "kev": true,
-     "epss": 0.0048,
-     "pct": 0.43144,
+     "epss": 0.01474,
+     "pct": 0.74997,
      "cvss": 3.5,
      "sev": "low",
      "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
@@ -1320,8 +1358,8 @@
      "sev": "medium",
      "desc": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
      "epss0": 0.00741,
-     "epss": 0.00741,
-     "pct": 0.56262
+     "epss": 0.00827,
+     "pct": 0.59034
     },
     "CVE-2026-20961": {
      "kev": false,
@@ -1330,12 +1368,12 @@
      "desc": "Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.",
      "epss0": 0.01036,
      "epss": 0.01036,
-     "pct": 0.65295
+     "pct": 0.65337
     },
     "CVE-2026-145693": {
      "kev": true,
      "epss": 0.03058,
-     "pct": 0.88142,
+     "pct": 0.88163,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
@@ -1344,7 +1382,7 @@
     "CVE-2026-139934": {
      "kev": true,
      "epss": 0.09728,
-     "pct": 0.95693,
+     "pct": 0.95702,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
@@ -1485,7 +1523,7 @@
     "CVE-2026-120171": {
      "kev": false,
      "epss": 0.00598,
-     "pct": 0.50257,
+     "pct": 0.50223,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
@@ -1494,7 +1532,7 @@
     "CVE-2026-120164": {
      "kev": false,
      "epss": 0.01243,
-     "pct": 0.70525,
+     "pct": 0.7057,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
@@ -1503,7 +1541,7 @@
     "CVE-2026-109795": {
      "kev": false,
      "epss": 0.00543,
-     "pct": 0.47216,
+     "pct": 0.47169,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "SAP NetWeaver does not perform necessary authorization checks and lacks sufficient input validation in certain remote-enabled functionality. An attacker with low privileges could send specially crafted input through a remote interface to inject and execute arbitrary code within the affected system. Successful exploitation could extend the attacker's reach beyond the vulnerable component, resulting in a high impact on confidentiality, integrity and availability.",
@@ -1512,7 +1550,7 @@
     "CVE-2026-40477": {
      "kev": false,
      "epss": 0.00885,
-     "pct": 0.60778,
+     "pct": 0.60802,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Versions 3.1.3.RELEASE and prior contain a security bypass vulnerability in the expression execution mechanisms. Although the library provides mechanisms to prevent expression injection, it fails to properly restrict the scope of accessible objects, allowing specific potentially sensitive objects to be reached from within a template. If an application developer passes unvalidated user input directly to the template engine, an unauthenticated remote attacker can bypass the library's protections to achieve…",
@@ -1521,7 +1559,7 @@
     "CVE-2026-40478": {
      "kev": false,
      "epss": 0.01146,
-     "pct": 0.6814,
+     "pct": 0.68181,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Versions 3.1.3.RELEASE and prior contain a security bypass vulnerability in the the expression execution mechanisms. Although the library provides mechanisms to prevent expression injection, it fails to properly neutralize specific syntax patterns that allow for the execution of unauthorized expressions. If an application developer passes unvalidated user input directly to the template engine, an unauthenticated remote attacker can bypass the library's protections to achieve Server-Side Template Injection…",
@@ -1530,7 +1568,7 @@
     "CVE-2026-41901": {
      "kev": false,
      "epss": 0.00434,
-     "pct": 0.39547,
+     "pct": 0.39465,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Prior to 3.1.5.RELEASE, a security bypass vulnerability exists in the expression execution mechanisms of Thymeleaf. Although the library provides mechanisms to avoid the execution of potentially dangerous expressions in some specific sandboxed (restricted) contexts, it fails to properly neutralize specific constructs that allow this kind of expressions to be executed. If an application developer passes to the template engine unsanitized variables that contain such expressions, and these values are used in…",
@@ -1653,7 +1691,7 @@
     "CVE-2026-145693": {
      "kev": true,
      "epss": 0.03058,
-     "pct": 0.88142,
+     "pct": 0.88163,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
@@ -1681,7 +1719,7 @@
     "CVE-2026-143532": {
      "kev": false,
      "epss": 0.00796,
-     "pct": 0.58061,
+     "pct": 0.58071,
      "cvss": 7.8,
      "sev": "high",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…",
@@ -2054,7 +2092,7 @@
      "desc": "A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unauthenticated attacker to achieve remote code execution (RCE). Fixed versions are available for all affected products and platforms. Users are strongly advised to update immediately. Further technical details are withheld temporarily to reduce the risk of exploitation.",
      "epss0": 0.02527,
      "epss": 0.0742,
-     "pct": 0.94654
+     "pct": 0.94662
     }
    },
    "cve_checked": "2026-12-07T12:30:40Z"
@@ -2164,7 +2202,7 @@
      "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
      "epss0": 0.03058,
      "epss": 0.03058,
-     "pct": 0.88142
+     "pct": 0.88163
     }
    },
    "cve_checked": "2026-12-07T19:34:11Z"
@@ -2188,7 +2226,7 @@
     "CVE-2026-129817": {
      "kev": false,
      "epss": 0.0183,
-     "pct": 0.79805,
+     "pct": 0.79838,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
@@ -2371,7 +2409,7 @@
     "CVE-2026-80325": {
      "kev": true,
      "epss": 0.32436,
-     "pct": 0.98391,
+     "pct": 0.98394,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
@@ -2384,7 +2422,7 @@
     "CVE-2026-80326": {
      "kev": true,
      "epss": 0.02527,
-     "pct": 0.85565,
+     "pct": 0.85587,
      "cvss": 8.8,
      "sev": "high",
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
@@ -2393,7 +2431,7 @@
     "CVE-2026-139934": {
      "kev": true,
      "epss": 0.09728,
-     "pct": 0.95693,
+     "pct": 0.95702,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
@@ -2586,7 +2624,7 @@
     "CVE-2026-124469": {
      "kev": false,
      "epss": 0.00473,
-     "pct": 0.42592,
+     "pct": 0.42524,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains an SQL injection vulnerability in the Fee Sheet drug-inventory lookup (DrugSalesService::sellDrug) that interpolates the prod[N][warehouse] POST field into an ORDER BY clause. Low-privileged authenticated users can submit Fee Sheet product lines with constant subqueries to run a time-based blind oracle, extracting patient data and users_secure bcrypt hashes.",
@@ -2595,7 +2633,7 @@
     "CVE-2026-124450": {
      "kev": false,
      "epss": 0.03597,
-     "pct": 0.89912,
+     "pct": 0.89931,
      "cvss": 9.9,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains a broken access control and path traversal vulnerability in the fax/sms module disposeDocument action via an unvalidated file_path parameter. Authenticated low-privilege users can read sqlconf.php to recover database credentials and write arbitrary files as the web user, enabling remote code execution.",
@@ -2604,7 +2642,7 @@
     "CVE-2026-124490": {
      "kev": false,
      "epss": 0.00701,
-     "pct": 0.54828,
+     "pct": 0.54814,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the RingCentral RCFaxClient disposeDocument() method of oe-module-faxsms that allows authenticated attackers to read and write arbitrary files via the file_path parameter. Attackers can use action=download to read credentials and source code, or action=setup with base64 content to write web-executable files for code execution.",
@@ -2613,7 +2651,7 @@
     "CVE-2026-124446": {
      "kev": false,
      "epss": 0.00535,
-     "pct": 0.46801,
+     "pct": 0.46752,
      "cvss": 8.8,
      "sev": "high",
      "desc": "OpenEMR before 8.3.0 contains a path traversal vulnerability in the FaxSMS module's RCFaxClient and SignalWireClient disposeDocument functions that allows authenticated low-privilege users to read and overwrite arbitrary files via the unsanitized file_path parameter. Attackers can request action=download to retrieve cleartext files like sqlconf.php database credentials and keys, or use action=setup to overwrite web-server-writable files with ciphertext.",
@@ -2621,8 +2659,8 @@
     },
     "CVE-2026-24849": {
      "kev": false,
-     "epss": 0.02124,
-     "pct": 0.82708,
+     "epss": 0.02142,
+     "pct": 0.82879,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue.",
@@ -2631,7 +2669,7 @@
     "CVE-2026-126443": {
      "kev": false,
      "epss": 0.00379,
-     "pct": 0.34078,
+     "pct": 0.33993,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "OpenEMR before 8.5.0 contains a missing authorization vulnerability in dynamic_finder_ajax.php that allows authenticated users without patients/demo permission to query patient demographics. Attackers can supply arbitrary patient_data columns via the sColumns parameter to enumerate names, dates of birth, contact details, and Social Security numbers across the practice.",
@@ -2746,7 +2784,7 @@
     "CVE-2026-58072": {
      "kev": false,
      "epss": 0.00474,
-     "pct": 0.42685,
+     "pct": 0.42616,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
@@ -2755,7 +2793,7 @@
     "CVE-2026-58073": {
      "kev": false,
      "epss": 0.00317,
-     "pct": 0.26489,
+     "pct": 0.26407,
      "cvss": 9.5,
      "sev": "critical",
      "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
@@ -2815,7 +2853,7 @@
      "desc": "An authorization vulnerability in the legacy GrantPermissionRequest handler of Zimbra Collaboration Suite (ZCS) allows a caller acting with authority over a mailbox to grant another local account the loginAs right. The grantee can then use its own credentials for persistent read, send, modification and deletion access to that mailbox. ZCS 10.1.20 blocks loginAs in the GrantRightsRequest handler as part of the correction for CVE-2026-50054, but the separately registered GrantPermissionRequest handler still accepts the same right and writes it to the account ACL. An unrelated ordinary account…",
      "epss0": 0.00571,
      "epss": 0.00698,
-     "pct": 0.54714
+     "pct": 0.54697
     },
     "CVE-2026-93648": {
      "kev": false,
@@ -2824,12 +2862,12 @@
      "desc": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to execute JavaScript through a crafted iCalendar organizer address. When a signed-in recipient opens the invitation and selects Propose New Time, the free/busy Scheduler inserts the stored organizer address into HTML without encoding it. The script can read mailbox data and perform authenticated actions as the recipient. Group Calendar must be enabled, but no existing meeting or automatic calendar insertion is required. ZCS 10.1.0 through 10.1.21…",
      "epss0": 0.0059,
      "epss": 0.00758,
-     "pct": 0.56844
+     "pct": 0.5685
     },
     "CVE-2026-93627": {
      "kev": false,
      "epss": 0.00319,
-     "pct": 0.26805,
+     "pct": 0.26724,
      "cvss": 7.5,
      "sev": "high",
      "desc": "An organizer authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to cancel or modify an existing meeting in a recipient's calendar. Zimbra accepts iCalendar CANCEL and REQUEST components without verifying that the email sender is authorized to act as the supplied organizer. An attacker who knows the meeting UID and organizer address can supply a non-outdated sequence number to move the recipient's meeting to Trash or replace its details. Processing occurs automatically during email delivery without recipient…",
@@ -2838,7 +2876,7 @@
     "CVE-2026-93628": {
      "kev": false,
      "epss": 0.00319,
-     "pct": 0.26805,
+     "pct": 0.26724,
      "cvss": 5.3,
      "sev": "medium",
      "desc": "An attendee authentication vulnerability in the email calendar processing of Zimbra Collaboration Suite (ZCS) allows an unauthenticated sender to forge another attendee's response to an existing meeting. Zimbra passes a null sender identity when processing iCalendar REPLY components, causing the attendee authorization filter to be skipped. An attacker who knows the meeting UID, organizer address and attendee address can send a non-outdated reply that changes the attendee's participation status in the organizer's calendar. The change occurs automatically during delivery without organizer or…",
@@ -2847,7 +2885,7 @@
     "CVE-2026-93629": {
      "kev": false,
      "epss": 0.00344,
-     "pct": 0.29935,
+     "pct": 0.2986,
      "cvss": 7.5,
      "sev": "high",
      "desc": "An organizer authentication vulnerability in Zimbra Collaboration Suite (ZCS) allows an unauthenticated email sender to insert calendar invitations attributed to another user. The email delivery path permits external invitations but does not verify that the message sender is authorized to use the iCalendar ORGANIZER identity. When automatic invitation insertion is enabled, a crafted REQUEST component creates an event containing attacker-selected meeting details and reminders under a forged organizer without recipient interaction. No corresponding event is created in the claimed organizer's…",
@@ -2916,7 +2954,7 @@
     "CVE-2026-80326": {
      "kev": true,
      "epss": 0.02527,
-     "pct": 0.85565,
+     "pct": 0.85587,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
@@ -2925,7 +2963,7 @@
     "CVE-2026-80325": {
      "kev": true,
      "epss": 0.32436,
-     "pct": 0.98391,
+     "pct": 0.98394,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
@@ -2970,7 +3008,7 @@
     "CVE-2026-139934": {
      "kev": true,
      "epss": 0.09728,
-     "pct": 0.95693,
+     "pct": 0.95702,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
@@ -3085,7 +3123,7 @@
     "CVE-2026-139281": {
      "kev": false,
      "epss": 0.01762,
-     "pct": 0.79011,
+     "pct": 0.79045,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
@@ -3139,7 +3177,7 @@
     "CVE-2026-25137": {
      "kev": false,
      "epss": 0.1002,
-     "pct": 0.95789,
+     "pct": 0.95797,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "The NixOs Odoo package is an open source ERP and CRM system. From 21.11 to before 25.11 and 26.05, every NixOS based Odoo setup publicly exposes the database manager without any authentication. This allows unauthorized actors to delete and download the entire database, including Odoos file store. Unauthorized access is evident from http requests. If kept, searching access logs and/or Odoos log for requests to /web/database can give indicators, if this has been actively exploited. The database manager is a featured intended for development and not meant to be publicly reachable. On other…",
@@ -3196,7 +3234,7 @@
     "CVE-2026-127148": {
      "kev": false,
      "epss": 0.02503,
-     "pct": 0.85401,
+     "pct": 0.85426,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product.",
@@ -3506,7 +3544,7 @@
      "desc": "vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands.",
      "epss0": 0.01025,
      "epss": 0.02341,
-     "pct": 0.84333
+     "pct": 0.8436
     }
    },
    "cve_checked": "2026-12-03T10:00:48Z"
@@ -3582,7 +3620,7 @@
      "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
      "epss0": 0.0154,
      "epss": 0.01662,
-     "pct": 0.77731
+     "pct": 0.77767
     }
    },
    "cve_checked": "2026-12-03T08:00:50Z"
@@ -3623,7 +3661,7 @@
      "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
      "epss0": 0.01841,
      "epss": 0.04833,
-     "pct": 0.92317
+     "pct": 0.92333
     }
    },
    "cve_checked": "2026-12-03T18:30:46Z"
@@ -3889,7 +3927,7 @@
      "desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
      "epss0": 0.02885,
      "epss": 0.03348,
-     "pct": 0.89174
+     "pct": 0.89194
     }
    },
    "cve_checked": "2026-12-02T15:00:46Z"
@@ -4163,7 +4201,7 @@
     "CVE-2026-97631": {
      "kev": false,
      "epss": 0.01699,
-     "pct": 0.78203,
+     "pct": 0.7824,
      "cvss": 9.5,
      "sev": "critical",
      "desc": "EDK2 contains a vulnerability in BIOS where a user may cause “Out-of-bounds Write”, Classic Buffer Overflow, and “Incorrect Calculation of Buffer Size” by remote access. Successful exploitation of this vulnerability can lead to arbitrary code execution. It could also impact Confidentiality, Integrity, and Availability.",
@@ -4524,8 +4562,8 @@
    "cve_info": {
     "CVE-2026-125812": {
      "kev": false,
-     "epss": 0.50443,
-     "pct": 0.98951,
+     "epss": 0.47223,
+     "pct": 0.98881,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
@@ -4787,7 +4825,7 @@
     "CVE-2026-124286": {
      "kev": false,
      "epss": 0.00862,
-     "pct": 0.60116,
+     "pct": 0.60135,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "Improper Verification of Cryptographic Signature vulnerability in Erlang OTP ssl (ssl_handshake module) allows an on-path attacker to impersonate any server to a TLS 1.2 or DTLS client. When a server sends no Certificate message and a ServerKeyExchange without a signature, ssl_handshake:decode_server_key/3 reports the signature algorithm as anon, and ssl_handshake:verify_signature/5 returns true for anon without a public key. The client does not require a certificate for a certificate-authenticated key exchange, so the handshake completes for the ecdhe_rsa, ecdhe_ecdsa, dhe_rsa and dhe_dss…",
@@ -4824,7 +4862,7 @@
     "CVE-2026-61500": {
      "kev": true,
      "epss": 0.5532,
-     "pct": 0.99062,
+     "pct": 0.99064,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
@@ -4861,7 +4899,7 @@
     "CVE-2026-125160": {
      "kev": true,
      "epss": 0.0092,
-     "pct": 0.61787,
+     "pct": 0.61815,
      "cvss": 6.3,
      "sev": "medium",
      "desc": "Files uploaded through FileUpload or ImageUpload elements are stored in an unguessable sub-folder that remains the same for the whole form session. If storing an uploaded file failed, for example because of a file name exceeding the file system's length limit, the raw error message was shown to the frontend user disclosing the storage path including the unguessable folder name and the server's temporary upload directory. With this information, attackers could determine the public URL of files they upload through the form. If a form allows uploading files that browsers can execute, such as…",
@@ -5095,7 +5133,7 @@
     "CVE-2026-99362": {
      "kev": false,
      "epss": 0.04822,
-     "pct": 0.92301,
+     "pct": 0.92317,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: nfsd: preflight SEQUENCE replies before accepting a slot nfsd4_sequence() narrows the reply buffer to the session's cached reply limit before it accepts the slot seqid. A client may negotiate ca_maxresponsesize_cached down to NFSD_MIN_HDR_SEQ_SZ, and nfsd4_alloc_slot() then gives every slot a zero-length sl_data[]. A COMPOUND tag can fill that narrowed buffer until it holds the SEQUENCE opcode but not the status word that follows. nfsd4_encode_operation() returns without running nfsd4_encode_sequence(), so cstate.data_offset…",

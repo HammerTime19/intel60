@@ -502,7 +502,7 @@
 "cvss": 9.8,
 "date": "2026-11-30",
 "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
-"epss": 0.50443,
+"epss": 0.47223,
 "epss0": 0.01307,
 "jump": {
 "at": "2026-12-08T18:30:39Z",
@@ -515,7 +515,7 @@
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
-"epss": 0.02989,
+"epss": 0.0386,
 "epss0": 0.02989,
 "kev": false,
 "sev": "critical"
@@ -611,6 +611,8 @@
 "date": "2026-12-10",
 "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
 "due": "2026-12-12",
+"epss": 0.02379,
+"epss0": 0.02379,
 "kev": true,
 "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
 "sev": "medium"
@@ -713,7 +715,7 @@
 "cvss": 6.8,
 "date": "2026-12-08",
 "desc": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
-"epss": 0.00741,
+"epss": 0.00827,
 "epss0": 0.00741,
 "kev": false,
 "sev": "medium"
@@ -722,7 +724,7 @@
 "cvss": 7.8,
 "date": "2026-12-09",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
-"epss": 0.00144,
+"epss": 0.00154,
 "epss0": 0.00144,
 "kev": false,
 "sev": "high"
@@ -792,6 +794,8 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+"epss": 0.0166,
+"epss0": 0.0166,
 "kev": false,
 "sev": "critical"
 },
@@ -818,8 +822,12 @@
 "date": "2026-12-09",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
-"epss": 0.09176,
+"epss": 0.99064,
 "epss0": 0.09176,
+"jump": {
+"at": "2026-12-10T15:00:53Z",
+"from": 0.09176
+},
 "kev": true,
 "name": "Microsoft .NET Framework Code Injection Vulnerability",
 "sev": "critical"
@@ -838,6 +846,8 @@
 "date": "2026-12-10",
 "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
 "due": "2026-12-23",
+"epss": 0.0249,
+"epss0": 0.0249,
 "kev": true,
 "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
 "sev": "medium"
@@ -866,7 +876,7 @@
 "cvss": 7.5,
 "date": "2026-12-09",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-"epss": 0.01317,
+"epss": 0.10903,
 "epss0": 0.01317,
 "kev": false,
 "sev": "high"
@@ -876,6 +886,8 @@
 "date": "2026-12-10",
 "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
 "due": "2026-12-12",
+"epss": 0.04357,
+"epss0": 0.04357,
 "kev": true,
 "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
 "sev": "critical"
@@ -902,6 +914,8 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+"epss": 0.00991,
+"epss0": 0.00991,
 "kev": false,
 "sev": "critical"
 },
@@ -909,6 +923,8 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
+"epss": 0.01031,
+"epss0": 0.01031,
 "kev": false,
 "sev": "critical"
 },
@@ -916,6 +932,8 @@
 "cvss": 9.1,
 "date": "2026-12-10",
 "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+"epss": 0.00683,
+"epss0": 0.00683,
 "kev": false,
 "sev": "critical"
 },
@@ -953,7 +971,7 @@
 "date": "2026-12-09",
 "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
 "due": "2026-12-23",
-"epss": 0.0048,
+"epss": 0.01474,
 "epss0": 0.0048,
 "kev": true,
 "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
@@ -963,7 +981,7 @@
 "cvss": 6.5,
 "date": "2026-12-04",
 "desc": "OpenEMR is a free and open source electronic health records and medical practice management application. Prior to version 7.0.4, the `disposeDocument()` method in `EtherFaxActions.php` allows authenticated users to read arbitrary files from the server filesystem. Any authenticated user (regardless of privilege level) can exploit this vulnerability to read sensitive files. Version 7.0.4 patches the issue.",
-"epss": 0.02124,
+"epss": 0.02142,
 "epss0": 0.02124,
 "kev": false,
 "sev": "medium"
@@ -1049,7 +1067,7 @@
 "date": "2026-12-09",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
 "due": "2026-12-12",
-"epss": 0.00157,
+"epss": 0.00407,
 "epss0": 0.00157,
 "kev": true,
 "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
