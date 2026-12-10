@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-10T19:30:46Z",
+ "updated": "2026-12-10T20:00:45Z",
  "cards": [
+  {
+   "id": "a5106e5cf5",
+   "headline": "ShinyHunters FBI breach exposed 100,000+ people's data",
+   "summary": "ShinyHunters breached the FBI's FBIJobs.gov recruitment portal in September, compromising personal information of at least 100,000 people, including FBI employees, job applicants, security clearance materials for White House staff, federal judges, and congressional staff. The breach stemmed from a third-party contractor's failure to patch a vulnerable Oracle PeopleSoft platform despite CISA ordering patching within three days. Congressional leadership is demanding FBI Director Kash Patel testify about the breach and separate NCIC intrusion.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+   "published": "2026-12-10T19:39:59Z",
+   "added": "2026-12-10T20:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1133",
+     "name": "External Remote Services"
+    }
+   ]
+  },
   {
    "id": "5788999d8b",
    "headline": "orjson Python library has unpatched code execution flaws",

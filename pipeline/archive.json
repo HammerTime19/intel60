@@ -4922,6 +4922,13 @@
 "sev": "critical",
 "summary": "GPUStack contains an improper authentication vulnerability allowing unauthenticated administrative access, including persistent API key creation and code execution via POST /v2/inference-backends/from-yaml. CISA added CVE-2026-102895 to its Known Exploited Vulnerabilities catalog with a federal patch deadline of November 12, 2026. Organizations running GPUStack should immediately apply patches or remove the service from internet exposure."
 },
+"a5106e5cf5": {
+"cves": [],
+"date": "2026-12-10",
+"headline": "ShinyHunters FBI breach exposed 100,000+ people's data",
+"sev": "critical",
+"summary": "ShinyHunters breached the FBI's FBIJobs.gov recruitment portal in September, compromising personal information of at least 100,000 people, including FBI employees, job applicants, security clearance materials for White House staff, federal judges, and congressional staff. The breach stemmed from a third-party contractor's failure to patch a vulnerable Oracle PeopleSoft platform despite CISA ordering patching within three days. Congressional leadership is demanding FBI Director Kash Patel testify about the breach and separate NCIC intrusion."
+},
 "a52a5978c3": {
 "cves": [],
 "date": "2026-12-10",
