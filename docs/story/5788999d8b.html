@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>orjson Python library has unpatched code execution flaws | Intel60</title>
+<meta name="description" content="Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse…">
+<link rel="canonical" href="https://intel60.app/story/5788999d8b">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Intel60">
+<meta property="og:title" content="orjson Python library has unpatched code execution flaws | Intel60">
+<meta property="og:description" content="Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse…">
+<meta property="og:url" content="https://intel60.app/story/5788999d8b">
+<meta property="og:image" content="https://intel60.app/og-image.png?v=2">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icons/icon-192.png">
+<script>try { const t = localStorage.getItem("intel60:theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FAFAFA; --card: #FFFFFF; --ink: #0A0A0A; --muted: #6B6B6B; --rule: #E3E3E3;
+  --critical: #D9122E; --high: #FFB800; --info: #2F6FB5; --medium: #FFD43B; --on-sev: #FFFFFF;
+  --on-high: #2A1E00; --high-fg: var(--ink); --high-chip: var(--high); --high-chip-fg: var(--on-high); --score-pad: 0.0625rem 0.375rem;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0A0A0A; --card: #141414; --ink: #FAFAFA; --muted: #8F8F8F; --rule: #262626;
+    --critical: #FF4D4F; --high: #FFB020; --info: #6AA6F0; --medium: #E3C94F; --on-sev: #0A0A0A;
+  --on-high: #0A0A0A; --high-fg: var(--high); --high-chip: transparent; --high-chip-fg: var(--high); --score-pad: 0;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0A0A0A; --card: #141414; --ink: #FAFAFA; --muted: #8F8F8F; --rule: #262626;
+  --critical: #FF4D4F; --high: #FFB020; --info: #6AA6F0; --medium: #E3C94F; --on-sev: #0A0A0A;
+  --on-high: #0A0A0A; --high-fg: var(--high); --high-chip: transparent; --high-chip-fg: var(--high); --score-pad: 0;
+  color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--paper); color: var(--ink); font-family: "Archivo", system-ui, sans-serif; line-height: 1.55; }
+a { color: inherit; }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+header.top { border-bottom: 1px solid var(--rule); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 3.75rem; }
+.logo { font-weight: 800; font-size: 1.375rem; font-variation-settings: "wdth" 62; text-decoration: none; letter-spacing: 0.02em; text-transform: uppercase; }
+.logo span { color: var(--critical); }
+.btn { display: inline-block; padding: 0.5rem 1rem; border-radius: 0; border: 1px solid var(--rule); font-weight: 700; font-size: 0.9375rem; text-decoration: none; white-space: nowrap; }
+.btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+main { padding: 2.5rem 0 3rem; }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.875rem; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.sev { padding: 0.25rem 0.625rem; border-radius: 0; background: var(--sev, var(--info)); color: var(--on-sev); letter-spacing: 0.1em; }
+[data-sev="critical"] { --sev: var(--critical); } [data-sev="high"] { --sev: var(--high); --on-sev: var(--on-high); }
+[data-sev="info"] { --sev: var(--info); } [data-sev="medium"] { --sev: var(--medium); --on-sev: var(--on-high); }
+h1 { font-size: clamp(2.25rem, 7vw, 3.5rem); line-height: 0.98; font-weight: 800; font-variation-settings: "wdth" 64; margin: 1rem 0 1.25rem; letter-spacing: -0.01em; }
+.lede { font-size: 1.1875rem; line-height: 1.65; }
+section { margin-top: 2.25rem; }
+h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.75rem; }
+.list { list-style: none; padding: 0; border-top: 2px solid var(--ink); }
+.list li { border-bottom: 1px solid var(--rule); padding: 0.875rem 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
+.list a { font-weight: 700; }
+.chip { font-size: 0.8125rem; font-weight: 700; padding: 0.125rem 0.5rem; border-radius: 0; border: 1px solid var(--rule); color: var(--muted); }
+.chip.kev { border-color: var(--critical); color: var(--critical); }
+.chip.jump { border-color: var(--high); color: var(--high-chip-fg); background: var(--high-chip); }
+.tile .up { display: inline-block; margin-top: 0.375rem; padding: var(--score-pad); border-radius: 0; color: var(--high-chip-fg); background: var(--high-chip); font-weight: 700; }
+.rank { list-style: none; padding: 0; border-top: 2px solid var(--ink); counter-reset: rank; }
+.rank li { counter-increment: rank; border-bottom: 1px solid var(--rule); padding: 1rem 0 1rem 3rem; position: relative; }
+.rank li::before { content: counter(rank); position: absolute; left: 0; top: 0.875rem; width: 2.125rem; height: 2.125rem; border-radius: 0;
+  display: grid; place-items: center; font-weight: 800; background: var(--card); border: 1px solid var(--rule); }
+.rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
+.rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
+.rank .head a { font-weight: 700; }
+.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
+.muted { color: var(--muted); }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
+.tile { padding: 0.875rem 0 0; }
+.tile[data-sev="critical"] b { color: var(--critical); }
+.tile b { display: block; font-size: 3rem; line-height: 0.95; font-variation-settings: "wdth" 62; letter-spacing: -0.01em; }
+.tile span { font-size: 0.875rem; color: var(--muted); }
+.cta { margin-top: 2.75rem; border-top: 2px solid var(--ink); padding: 1.25rem 0 0; }
+.cta p { margin: 0.375rem 0 1rem; color: var(--muted); }
+.cta .row { display: flex; flex-wrap: wrap; gap: 0.625rem; }
+footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
+footer a { margin-right: 1rem; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "orjson Python library has unpatched code execution flaws", "description": "Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation.", "datePublished": "2026-12-10T17:43:18Z", "dateModified": "2026-12-10T19:00:48Z", "url": "https://intel60.app/story/5788999d8b", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/">Intel<span>60</span></a>
+  <a class="btn primary" href="/">Open Intel60</a>
+</div></header>
+<main><div class="wrap">
+  <article>
+    <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-10T17:43:18Z">Dec 10, 2026</time></div>
+    <h1>orjson Python library has unpatched code execution flaws</h1>
+    <p class="lede">Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation.</p>
+  </article>
+  <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-111182">CVE-2026-111182</a> </li><li><a href="/cve/CVE-2026-111186">CVE-2026-111186</a> </li><li><a href="/cve/CVE-2026-111189">CVE-2026-111189</a> </li><li><a href="/cve/CVE-2026-120505">CVE-2026-120505</a> </li><li><a href="/cve/CVE-2026-120506">CVE-2026-120506</a> <span class="chip">EPSS 0.4%</span></li></ul></section>
+  <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1203/" rel="noopener">T1203 Exploitation for Client Execution</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
+  <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <aside class="cta">
+    <b>Every security story, in 60 words.</b>
+    <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>
+    <div class="row"><a class="btn primary" href="/">Read today's briefs</a><a class="btn" href="/#alerts">Get alerts on this device</a></div>
+  </aside>
+</div></main>
+<footer><div class="wrap">
+  <a href="/">Intel60</a><a href="/#/news">News</a><a href="/patch">Patch first</a><a href="/cve/">All CVEs</a><a href="/#/deadlines">Patch deadlines</a><a href="/#/about">About</a>
+</div></footer>
+</body>
+</html>

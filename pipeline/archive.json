@@ -169,6 +169,21 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-111182": {
+"date": "2026-12-10",
+"desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
+"kev": false
+},
+"CVE-2026-111186": {
+"date": "2026-12-10",
+"desc": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of…",
+"kev": false
+},
+"CVE-2026-111189": {
+"date": "2026-12-10",
+"desc": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+"kev": false
+},
 "CVE-2026-111357": {
 "cvss": 7.0,
 "date": "2026-11-02",
@@ -356,6 +371,16 @@
 "epss0": 0.00402,
 "kev": false,
 "sev": "critical"
+},
+"CVE-2026-120505": {
+"date": "2026-12-10",
+"kev": false
+},
+"CVE-2026-120506": {
+"date": "2026-12-10",
+"desc": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as…",
+"epss": 0.00409,
+"kev": false
 },
 "CVE-2026-120705": {
 "cvss": 8.6,
@@ -3141,6 +3166,19 @@
 "headline": "University of New Mexico hospital systems restored after cyberattack",
 "sev": "high",
 "summary": "University of New Mexico restored healthcare systems disrupted by a cyberattack that forced ambulance diversions and medical school cancellations. Systems have been restored to operation. The university advised staff and patients against contacting attackers and recommended standard incident response practices. Investigation is ongoing."
+},
+"5788999d8b": {
+"cves": [
+"CVE-2026-111182",
+"CVE-2026-111186",
+"CVE-2026-111189",
+"CVE-2026-120505",
+"CVE-2026-120506"
+],
+"date": "2026-12-10",
+"headline": "orjson Python library has unpatched code execution flaws",
+"sev": "critical",
+"summary": "Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation."
 },
 "58112a1964": {
 "cves": [],
