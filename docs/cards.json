@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10T12:30:35Z",
+ "updated": "2026-12-10T13:00:42Z",
  "cards": [
+  {
+   "id": "a52a5978c3",
+   "headline": "AI attacks hit 17 US states' unemployment systems",
+   "summary": "Artificial intelligence-powered cyberattacks hit at least 17 US state unemployment systems over six days, taking seven portals offline. Attackers exploited vulnerabilities to file fraudulent claims for deceased individuals and modify claimant email and banking information. At least nine states' sites were offline by Wednesday evening. The U.S. Labor Department was briefed in a meeting with states; officials are investigating scope and attribution.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+   "published": "2026-12-10T12:29:25Z",
+   "added": "2026-12-10T13:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "1522cb50ef",
    "headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",

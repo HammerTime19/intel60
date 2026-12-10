@@ -4787,6 +4787,13 @@
 "sev": "critical",
 "summary": "GPUStack contains an improper authentication vulnerability allowing unauthenticated administrative access, including persistent API key creation and code execution via POST /v2/inference-backends/from-yaml. CISA added CVE-2026-102895 to its Known Exploited Vulnerabilities catalog with a federal patch deadline of November 12, 2026. Organizations running GPUStack should immediately apply patches or remove the service from internet exposure."
 },
+"a52a5978c3": {
+"cves": [],
+"date": "2026-12-10",
+"headline": "AI attacks hit 17 US states' unemployment systems",
+"sev": "critical",
+"summary": "Artificial intelligence-powered cyberattacks hit at least 17 US state unemployment systems over six days, taking seven portals offline. Attackers exploited vulnerabilities to file fraudulent claims for deceased individuals and modify claimant email and banking information. At least nine states' sites were offline by Wednesday evening. The U.S. Labor Department was briefed in a meeting with states; officials are investigating scope and attribution."
+},
 "a556f2a132": {
 "cves": [],
 "date": "2026-10-29",
