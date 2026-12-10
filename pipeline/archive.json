@@ -646,9 +646,11 @@
 "sev": "high"
 },
 "CVE-2026-130807": {
+"cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
-"kev": false
+"kev": false,
+"sev": "critical"
 },
 "CVE-2026-131530": {
 "cvss": 6.5,
@@ -794,9 +796,11 @@
 "sev": "critical"
 },
 "CVE-2026-137827": {
+"cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…",
-"kev": false
+"kev": false,
+"sev": "critical"
 },
 "CVE-2026-137843": {
 "cvss": 8.1,
@@ -4522,6 +4526,13 @@
 "headline": "Mitel MiCollab OS command injection added to CISA KEV",
 "sev": "critical",
 "summary": "CISA added CVE-2026-133323, an unauthenticated OS command injection flaw in Mitel MiCollab's Audio, Web, and Video Conferencing component, to its Known Exploited Vulnerabilities catalog. The vulnerability allows remote attackers to execute arbitrary system commands. Organizations using MiCollab must apply vendor mitigations by November 28, 2026, per CISA BOD 26-04 guidance."
+},
+"93a90930f7": {
+"cves": [],
+"date": "2026-12-10",
+"headline": "Cyber director nominee doubts $7.1B post-quantum cost estimate",
+"sev": "info",
+"summary": "Kirsten Davies, nominated as national cyber director, testified that the government's $7.1 billion cost estimate for migrating federal systems to post-quantum cryptography is likely too low due to insufficient IT infrastructure modernization investment across public and private sectors. She emphasized the urgency of post-quantum transition to maintain US technological dominance against competitors."
 },
 "948be6f589": {
 "cves": [],

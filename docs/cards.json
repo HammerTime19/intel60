@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T20:30:41Z",
+ "updated": "2026-12-10T21:00:52Z",
  "cards": [
+  {
+   "id": "93a90930f7",
+   "headline": "Cyber director nominee doubts $7.1B post-quantum cost estimate",
+   "summary": "Kirsten Davies, nominated as national cyber director, testified that the government's $7.1 billion cost estimate for migrating federal systems to post-quantum cryptography is likely too low due to insufficient IT infrastructure modernization investment across public and private sectors. She emphasized the urgency of post-quantum transition to maintain US technological dominance against competitors.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/kirsten-davies-confirmation-hearing-stock-trades-cmmc-pause/",
+   "published": "2026-12-10T20:42:47Z",
+   "added": "2026-12-10T21:00:45Z",
+   "also": []
+  },
   {
    "id": "a5106e5cf5",
    "headline": "ShinyHunters FBI breach exposed 100,000+ people's data",
@@ -420,18 +434,18 @@
    "cve_info": {
     "CVE-2026-137827": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…"
     },
     "CVE-2026-130807": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress."
     }
    },
-   "cve_checked": "2026-12-10T14:31:01Z"
+   "cve_checked": "2026-12-10T21:00:52Z"
   },
   {
    "id": "d9556e3858",
