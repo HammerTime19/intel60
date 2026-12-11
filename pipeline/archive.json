@@ -1214,6 +1214,14 @@
 "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
 "sev": "high"
 },
+"CVE-2026-56164": {
+"cvss": 9.8,
+"date": "2026-12-11",
+"desc": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
+"epss": 0.77317,
+"kev": true,
+"sev": "critical"
+},
 "CVE-2026-58072": {
 "cvss": 9.0,
 "date": "2026-12-04",
@@ -1781,6 +1789,15 @@
 "headline": "Cisco Secure Email Gateway RCE flaw added to CISA KEV",
 "sev": "critical",
 "summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization vulnerability in email-header parsing that allows unauthenticated remote attackers to execute root-level commands by sending crafted emails with arbitrary code in SMTP headers. CISA added CVE-2026-131530 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 12. Apply vendor mitigations immediately."
+},
+"1108d4cb65": {
+"cves": [
+"CVE-2026-56164"
+],
+"date": "2026-12-11",
+"headline": "China-linked Plume Castle exploits SharePoint zero-day for espionage",
+"sev": "critical",
+"summary": "Plume Castle, a suspected China-nexus cyber espionage group, exploited a Microsoft SharePoint Server zero-day (CVE-2026-56164) two months before Microsoft patched it. The threat actor deployed a firmware-resistant bootkit (FLASHHILL) on Citrix NetScaler gateways and custom malware (COLDSTART) framework in IIS to evade detection and maintain persistence across reboots and patches. Targeted telecommunications, aerospace, and organizations in North America and Europe for intellectual property theft."
 },
 "116311b702": {
 "cves": [],
