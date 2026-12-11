@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T16:30:38Z",
+ "updated": "2026-12-11T17:00:40Z",
  "cards": [
+  {
+   "id": "d2ceeede05",
+   "headline": "Immigration systems in six countries leak millions of passports",
+   "summary": "Security researcher disclosed critical vulnerabilities in internet-exposed immigration portals for Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Flaws allowed unauthenticated access to millions of passport applications, visa data and border management systems. Nigeria's system exposed 830,000 international and 2.47 million domestic passport applications. Researcher alerted governments; most vulnerabilities are now fixed. Defenders should audit internet-facing admin portals.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+   "published": "2026-12-11T16:28:00Z",
+   "added": "2026-12-11T17:00:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "4a02f97000",
    "headline": "Changi Airport breach exposes 1.7 million passengers' passport data",
@@ -5927,20 +5947,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
    "published": "2026-11-27T18:57:42Z",
    "added": "2026-11-27T19:00:40Z",
-   "also": []
-  },
-  {
-   "id": "f01224df1f",
-   "headline": "Vietnam-linked WeaveLotus targets Southeast Asia South China Sea espionage",
-   "summary": "Vietnam-sponsored hacking group WeaveLotus has conducted intrusions against Southeast Asian military, government, and legislative organizations to gather intelligence on South China Sea defense and military agreements. Five confirmed intrusions in Thailand have been documented by SOCRadar. The campaign targets geopolitical intelligence related to regional security arrangements and military coordination efforts.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-   "published": "2026-11-27T16:36:11Z",
-   "added": "2026-11-27T17:30:32Z",
    "also": []
   }
  ]

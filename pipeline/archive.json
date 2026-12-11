@@ -5998,6 +5998,13 @@
 "sev": "high",
 "summary": "Fandango Media disclosed a data breach that exposed payment card details entered on its checkout pages. The ticket seller is notifying affected customers. The scope of the breach and total number of impacted individuals have not been disclosed. Customers should monitor their payment card accounts for fraudulent activity."
 },
+"d2ceeede05": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "Immigration systems in six countries leak millions of passports",
+"sev": "critical",
+"summary": "Security researcher disclosed critical vulnerabilities in internet-exposed immigration portals for Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Flaws allowed unauthenticated access to millions of passport applications, visa data and border management systems. Nigeria's system exposed 830,000 international and 2.47 million domestic passport applications. Researcher alerted governments; most vulnerabilities are now fixed. Defenders should audit internet-facing admin portals."
+},
 "d327652e7d": {
 "cves": [],
 "date": "2026-11-03",
