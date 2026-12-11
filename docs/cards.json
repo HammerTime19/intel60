@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T11:30:42Z",
+ "updated": "2026-12-11T12:00:53Z",
  "cards": [
+  {
+   "id": "4939b72162",
+   "headline": "Avant data breach exposes personal data of 11 million people",
+   "summary": "Online lender Avant disclosed a breach affecting nearly 11 million individuals after attackers accessed systems via compromised third-party credentials starting April 8. Exposed data included names, Social Security numbers, addresses, government IDs, and bank account details. The N0n extortion group claimed responsibility on December 2 after Avant refused ransom. This ranks among 2026's largest breaches.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+   "published": "2026-12-11T11:54:55Z",
+   "added": "2026-12-11T12:00:52Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "66a252309a",
    "headline": "GitHub attackers breached 4,300 internal repos in May incident",
@@ -248,6 +268,20 @@
      "name": "Ingress Tool Transfer"
     }
    ]
+  },
+  {
+   "id": "f77d132eb6",
+   "headline": "Czech Interior Ministry cyberattack disrupts government services",
+   "summary": "A cyberattack on the Czech Interior Ministry forced officials to disconnect systems from the internet as a precautionary measure. Outages suspended passport, identity card, and driver's license issuance, affecting citizens nationwide. The government brought core registers online by Friday morning and worked to restore additional services by Monday. Authorities have not identified attackers or confirmed ransomware involvement; a November incident may be connected.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
+   "published": "2026-12-11T00:00:00Z",
+   "added": "2026-12-11T12:00:52Z",
+   "also": []
   },
   {
    "id": "2a67482d8c",
@@ -5739,20 +5773,6 @@
    "url": "https://therecord.media/japan-education-ministry-cyberattack",
    "published": "2026-11-27T14:15:00Z",
    "added": "2026-11-27T14:30:35Z",
-   "also": []
-  },
-  {
-   "id": "4895aa5a5b",
-   "headline": "Vinci RAT distributed via Microsoft Store malicious app",
-   "summary": "A threat actor compromised a Microsoft Store application to deliver Vinci RAT, a remote access trojan enabling system control. Users were redirected to a fake sniping tool website (snipp.codes-team[.]com) where they downloaded a Microsoft-signed installer. The malware provides attackers remote access and control capabilities. Users should verify application authenticity before installation and monitor for suspicious system access.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-   "published": "2026-11-27T11:49:34Z",
-   "added": "2026-11-27T13:30:32Z",
    "also": []
   }
  ]
