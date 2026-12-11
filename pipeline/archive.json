@@ -876,8 +876,10 @@
 "cvss": 9.1,
 "date": "2026-12-11",
 "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
+"due": "2026-12-14",
 "epss": 0.0233,
-"kev": false,
+"kev": true,
+"name": "Vite Improper Encoding or Escaping of Output Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-141110": {
@@ -1793,6 +1795,13 @@
 "headline": "Oracle patches 640 vulnerabilities in November CSPU",
 "sev": "high",
 "summary": "Oracle released its November 2026 Critical Patch Update fixing 640 vulnerabilities across its product portfolio. Over 300 patches address unauthenticated, remotely exploitable flaws, with 62 fixes for critical-severity issues. Organizations running Oracle products should prioritize patching critical flaws immediately, particularly those affecting internet-facing systems. Review the advisory to identify patches applicable to your environment."
+},
+"0e08f2f5c4": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "DHS watchdog: CISA skipped testing on federal cyber tools",
+"sev": "info",
+"summary": "The DHS Office of Inspector General found that CISA deployed cybersecurity tools to 96 federal agencies without required testing, bypassing operational evaluation for three of four capability categories. The $3.9 billion Continuous Diagnostics and Mitigation program lacked independent test oversight due to competing contract priorities. CISA plans to complete testing by January 29, 2027."
 },
 "0e899e1e6c": {
 "cves": [],

@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11T20:30:50Z",
+ "updated": "2026-12-11T21:01:39Z",
  "items": [
+  {
+   "cve": "CVE-2026-140097",
+   "vendor": "Vite",
+   "product": "Vite",
+   "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
+   "added": "2026-12-11",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "ebb69547bd"
+  },
   {
    "cve": "CVE-2026-0342",
    "vendor": "Palo Alto Networks",

@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T20:30:51Z",
+ "updated": "2026-12-11T21:01:39Z",
  "cards": [
+  {
+   "id": "0e08f2f5c4",
+   "headline": "DHS watchdog: CISA skipped testing on federal cyber tools",
+   "summary": "The DHS Office of Inspector General found that CISA deployed cybersecurity tools to 96 federal agencies without required testing, bypassing operational evaluation for three of four capability categories. The $3.9 billion Continuous Diagnostics and Mitigation program lacked independent test oversight due to competing contract priorities. CISA plans to complete testing by January 29, 2027.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/",
+   "published": "2026-12-11T20:41:17Z",
+   "added": "2026-12-11T21:00:38Z",
+   "also": []
+  },
   {
    "id": "4de1312a6e",
    "headline": "Ryanair payment provider breach exposes 500,000 passengers",
@@ -85,7 +99,12 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
    "published": "2026-12-11T16:41:37Z",
    "added": "2026-12-11T17:30:43Z",
-   "also": [],
+   "also": [
+    {
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -98,7 +117,7 @@
    ],
    "cve_info": {
     "CVE-2026-140097": {
-     "kev": false,
+     "kev": true,
      "epss": 0.0233,
      "pct": 0.84358,
      "cvss": 9.1,
@@ -784,7 +803,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-11T14:31:15Z"
+   "cve_checked": "2026-12-11T21:01:39Z"
   },
   {
    "id": "a32131493c",
