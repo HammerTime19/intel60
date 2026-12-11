@@ -42,6 +42,7 @@
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
 "epss": 0.95938,
+"epss0": 0.95938,
 "kev": true,
 "sev": "critical"
 },
@@ -50,6 +51,7 @@
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests.",
 "epss": 0.07188,
+"epss0": 0.07188,
 "kev": true,
 "sev": "high"
 },

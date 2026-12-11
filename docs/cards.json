@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:30:34Z",
+ "updated": "2026-12-11T04:00:35Z",
  "cards": [
   {
    "id": "509bdddb69",
@@ -61,7 +61,8 @@
      "pct": 0.99873,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module."
+     "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
+     "epss0": 0.95938
     },
     "CVE-2025-24472": {
      "kev": true,
@@ -69,7 +70,8 @@
      "pct": 0.94528,
      "cvss": 8.1,
      "sev": "high",
-     "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests."
+     "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests.",
+     "epss0": 0.07188
     }
    },
    "cve_checked": "2026-12-10T23:30:53Z"
