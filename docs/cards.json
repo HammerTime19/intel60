@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-11T17:00:40Z",
+ "updated": "2026-12-11T17:30:43Z",
  "cards": [
+  {
+   "id": "ebb69547bd",
+   "headline": "Vite dev servers exploited to deploy Havoc C2 framework",
+   "summary": "Threat actors exploit CVE-2026-140097, a critical flaw in Vite frontend build tool, to deliver Havoc command-and-control malware via exposed dev servers. Attacks use Rust-based loaders hiding shellcode in fake battery chemistry datasets, then establish C2 communications masquerading as Kubernetes API traffic. Patch available; administrators should update Vite immediately.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "published": "2026-12-11T16:41:37Z",
+   "added": "2026-12-11T17:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1105",
+     "name": "Ingress Tool Transfer"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-140097": {
+     "kev": false,
+     "epss": 0.0233,
+     "pct": 0.84358,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…"
+    }
+   },
+   "cve_checked": "2026-12-11T17:30:43Z"
+  },
   {
    "id": "d2ceeede05",
    "headline": "Immigration systems in six countries leak millions of passports",
@@ -783,6 +822,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/"
     }
    ]
   },

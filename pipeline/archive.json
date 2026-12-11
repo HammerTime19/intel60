@@ -872,6 +872,14 @@
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-140097": {
+"cvss": 9.1,
+"date": "2026-12-11",
+"desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
+"epss": 0.0233,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-141110": {
 "cvss": 9.4,
 "date": "2026-12-11",
@@ -6490,6 +6498,15 @@
 "headline": "16-year-old EDK II UEFI flaw enables pre-boot code execution",
 "sev": "critical",
 "summary": "A critical vulnerability in EDK II, the open-source UEFI firmware code used by most hardware manufacturers, allows attackers to execute code before the operating system loads during network boot. The flaw exists for 16 years. Affected organizations should audit UEFI firmware on network-booting servers and review boot security configurations."
+},
+"ebb69547bd": {
+"cves": [
+"CVE-2026-140097"
+],
+"date": "2026-12-11",
+"headline": "Vite dev servers exploited to deploy Havoc C2 framework",
+"sev": "critical",
+"summary": "Threat actors exploit CVE-2026-140097, a critical flaw in Vite frontend build tool, to deliver Havoc command-and-control malware via exposed dev servers. Attacks use Rust-based loaders hiding shellcode in fake battery chemistry datasets, then establish C2 communications masquerading as Kubernetes API traffic. Patch available; administrators should update Vite immediately."
 },
 "ec4d3306f1": {
 "cves": [],
