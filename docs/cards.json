@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-11T14:00:57Z",
+ "updated": "2026-12-11T14:31:16Z",
  "cards": [
+  {
+   "id": "e2ed7054b5",
+   "headline": "Runa gift card breach enables unauthorized spending on Christmas purchases",
+   "summary": "Gift card balances vanished from UK consumers after a Runa cybersecurity incident exposed encrypted voucher data. Attackers used AI-assisted probes to automate attacks across gift card platforms across Europe. Consumers reported hundreds of pounds disappeared from cards issued by John Lewis, Sainsbury's and Marks & Spencer through employee benefit schemes, with unclear responsibility for reimbursement among retailers, schemes and Runa.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
+   "published": "2026-12-11T14:11:00Z",
+   "added": "2026-12-11T14:30:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1621",
+     "name": "Multi-Factor Authentication Request Generation"
+    }
+   ]
+  },
+  {
+   "id": "2b7c6bbbd6",
+   "headline": "IBM targets $30 billion quantum business with post-quantum cryptography push",
+   "summary": "IBM projects its quantum operations could generate $30 billion annually within a decade, with $5 billion booked by 2030. The company has embedded quantum-resistant protections across its enterprise portfolio and offers consulting services for crypto migration. Recent AI-assisted cryptanalysis discoveries and NSA urgency to accelerate post-quantum transitions are driving market demand for quantum-safe security solutions.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
+   "published": "2026-12-11T14:00:00Z",
+   "added": "2026-12-11T14:30:47Z",
+   "also": []
+  },
   {
    "id": "84420e3b9d",
    "headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
@@ -547,7 +581,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-11T08:01:49Z"
+   "cve_checked": "2026-12-11T14:31:15Z"
   },
   {
    "id": "a32131493c",
@@ -5845,20 +5879,6 @@
      "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
     }
    ]
-  },
-  {
-   "id": "4a82d37230",
-   "headline": "Japan education ministry government procurement system breached",
-   "summary": "Japan's education ministry disclosed a breach of its government procurement system that potentially exposed business information and email addresses. The scope of affected records and the identity of the attackers remain unclear. Organizations should monitor their procurement interactions with Japanese education entities and prepare for potential phishing or social engineering attempts using exposed contact information.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/japan-education-ministry-cyberattack",
-   "published": "2026-11-27T14:15:00Z",
-   "added": "2026-11-27T14:30:35Z",
-   "also": []
   }
  ]
 }
