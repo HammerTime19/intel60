@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T20:00:42Z",
+ "updated": "2026-12-11T20:30:51Z",
  "cards": [
+  {
+   "id": "4de1312a6e",
+   "headline": "Ryanair payment provider breach exposes 500,000 passengers",
+   "summary": "Payment processor APEXX suffered a data breach on December 3 that exposed personal details of approximately 500,000 Ryanair passengers, including names, contact information, and flight booking references. No payment card data was compromised. Ryanair suspended APEXX transactions, restricted online booking modifications for affected passengers, and disabled name and flight change options to prevent unauthorized alterations. Ryanair warns of potential targeted phishing attacks impersonating the airline.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "published": "2026-12-11T20:16:48Z",
+   "added": "2026-12-11T20:30:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ]
+  },
   {
    "id": "9def35a31b",
    "headline": "Think tank rejects separate US military cyber service",

@@ -3113,6 +3113,13 @@
 "sev": "critical",
 "summary": "JERA, Japan's largest power generation company, confirmed unauthorized access to its systems. The company detected the breach but has not yet disclosed the extent of the compromise, affected data, or the attack method. JERA is investigating the incident. Power generation infrastructure is critical; defenders should monitor for related threat intelligence and indicators of compromise."
 },
+"4de1312a6e": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "Ryanair payment provider breach exposes 500,000 passengers",
+"sev": "high",
+"summary": "Payment processor APEXX suffered a data breach on December 3 that exposed personal details of approximately 500,000 Ryanair passengers, including names, contact information, and flight booking references. No payment card data was compromised. Ryanair suspended APEXX transactions, restricted online booking modifications for affected passengers, and disabled name and flight change options to prevent unauthorized alterations. Ryanair warns of potential targeted phishing attacks impersonating the airline."
+},
 "4df7c60d90": {
 "cves": [],
 "date": "2026-12-07",
