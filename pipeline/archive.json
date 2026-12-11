@@ -3257,6 +3257,13 @@
 "sev": "critical",
 "summary": "Fraudsters exploited API security weaknesses in an application process to claim nearly half of all accounts for young adults in a Social Security program in South Africa. The attack compromised the welfare system through insecure API endpoints. Authorities should audit API authentication and access controls, implement rate limiting, and monitor for unusual account creation patterns to prevent further fraud."
 },
+"5480246983": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "Sanctioned Cryptomus rebrands as Enigmoss with botnet resilience",
+"sev": "high",
+"summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange sanctioned by the U.K. for processing billions benefiting Russian banks, has rebranded as Enigmoss. The platform adopted a botnet-like infrastructure enabling rapid domain swaps and fallback mechanisms to evade seizures. It previously rebranded after Canadian fines for anti-money laundering violations. The new SDKs automatically redirect merchant servers to backup domains when primary ones are blocked."
+},
 "54d68ac6d4": {
 "cves": [],
 "date": "2026-11-30",
