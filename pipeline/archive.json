@@ -3043,6 +3043,13 @@
 "sev": "high",
 "summary": "Thousands of bomb threats targeting schools across Europe this week were sent from a compromised email account at a Taiwanese university. The hoax threats continue a pattern of attacks on airports and newsrooms using hijacked legitimate institutional email accounts. Investigations remain ongoing as attackers exploit trusted email sources to spread false threats at scale."
 },
+"509bdddb69": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "NemesiIIS malware targets Microsoft IIS via URL path traversal",
+"sev": "high",
+"summary": "Attackers exploited a URL path traversal vulnerability in Microsoft IIS to upload NemesiIIS malware designed to download and execute a secondary payload. The attack chain involved reconnaissance with 'whoami' commands, malware upload, and execution verification. The malware includes VMware detection and communicates with 64.204.80.111 to fetch additional executables. Patch IIS and monitor for suspicious path traversal attempts."
+},
 "50afcaf81d": {
 "cves": [],
 "date": "2026-12-05",
