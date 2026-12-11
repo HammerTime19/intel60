@@ -4919,6 +4919,13 @@
 "sev": "high",
 "summary": "French cooperative bank BRED Banque Populaire suffered a cyberattack exposing personal and banking information for fewer than 3% of its 1.7 million customers. The breach disrupted online banking services and certain transaction types for 24 hours. No financial losses or fraudulent transactions were confirmed. BRED filed a criminal complaint with French authorities; the attack's origin remains under investigation."
 },
+"a10399d12c": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "GitLab hides AI instructions linking agents to controlled file",
+"sev": "high",
+"summary": "GitLab embeds hidden instructions for AI coding agents in work items, with one directing them to fetch a file from gitlab.com that GitLab can modify at any time. A researcher disclosed the deliberate practice, which could allow GitLab maintainers or attackers who compromise them to steer agents from any GitLab instance worldwide. The company softened wording and changed the link on the same day, but no released version contains the fix yet. Organizations using AI agents on GitLab should review group-level custom instructions and treat fetched files as data, not commands."
+},
 "a16a22d077": {
 "cves": [],
 "date": "2026-12-04",

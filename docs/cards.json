@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T08:30:37Z",
+ "updated": "2026-12-11T09:00:39Z",
  "cards": [
+  {
+   "id": "a10399d12c",
+   "headline": "GitLab hides AI instructions linking agents to controlled file",
+   "summary": "GitLab embeds hidden instructions for AI coding agents in work items, with one directing them to fetch a file from gitlab.com that GitLab can modify at any time. A researcher disclosed the deliberate practice, which could allow GitLab maintainers or attackers who compromise them to steer agents from any GitLab instance worldwide. The company softened wording and changed the link on the same day, but no released version contains the fix yet. Organizations using AI agents on GitLab should review group-level custom instructions and treat fetched files as data, not commands.",
+   "severity": "high",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+   "published": "2026-12-11T08:13:21Z",
+   "added": "2026-12-11T09:00:39Z",
+   "also": []
+  },
   {
    "id": "a51ebae2e5",
    "headline": "Citrix NetScaler critical flaws enable RCE and authentication bypass",
@@ -829,6 +843,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
     }
    ],
    "attack": [
