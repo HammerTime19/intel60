@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T17:30:43Z",
+ "updated": "2026-12-11T17:58:04Z",
  "cards": [
+  {
+   "id": "8102d41cb9",
+   "headline": "FL Studio project files enable arbitrary code execution",
+   "summary": "FL Studio versions 2.7 through 2026.1 contain a critical code execution flaw in the shared bitmap parser used to load images. Opening a malicious project file or archive triggers remote code execution. Image-Line released version 2026.2 as a free update. The company stated it had never observed exploitation until late 2026, though vendors rarely email users about local code execution flaws without evidence of active attacks. Update immediately.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "published": "2026-12-11T17:30:58Z",
+   "added": "2026-12-11T17:58:04Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ]
+  },
   {
    "id": "ebb69547bd",
    "headline": "Vite dev servers exploited to deploy Havoc C2 framework",
@@ -651,7 +671,12 @@
    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
    "published": "2026-12-10T17:43:18Z",
    "added": "2026-12-10T19:00:48Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    }
+   ],
    "attack": [
     {
      "id": "T1203",
