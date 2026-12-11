@@ -3568,6 +3568,13 @@
 "sev": "critical",
 "summary": "A critical TCP implementation flaw in the Linux kernel (CVE-2026-98432, CVSS 9.8) affects Ubuntu, Red Hat Enterprise Linux, and other distributions. The vulnerability allows unauthenticated remote attackers to execute arbitrary commands with root privileges. Anthropic's AI model demonstrated working exploits. Patch immediately and prioritize kernel updates across all affected Linux systems."
 },
+"66a252309a": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "GitHub attackers breached 4,300 internal repos in May incident",
+"sev": "high",
+"summary": "GitHub disclosed that attackers who compromised an employee's GitHub CLI token in May 2026 accessed approximately 4,300 internal repositories. The token was stolen via a malicious Nx Console VS Code extension compromised in a TanStack npm supply-chain attack. Attackers also ran unauthorized workflows in 11 repos to extract secrets. No customer data was affected. TeamPCP gang claimed responsibility."
+},
 "671b07a9ce": {
 "cves": [],
 "date": "2026-11-05",

@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T10:30:44Z",
+ "updated": "2026-12-11T11:00:51Z",
  "cards": [
+  {
+   "id": "66a252309a",
+   "headline": "GitHub attackers breached 4,300 internal repos in May incident",
+   "summary": "GitHub disclosed that attackers who compromised an employee's GitHub CLI token in May 2026 accessed approximately 4,300 internal repositories. The token was stolen via a malicious Nx Console VS Code extension compromised in a TanStack npm supply-chain attack. Attackers also ran unauthorized workflows in 11 repos to extract secrets. No customer data was affected. TeamPCP gang claimed responsibility.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+   "published": "2026-12-11T10:58:58Z",
+   "added": "2026-12-11T11:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ]
+  },
   {
    "id": "b002b83678",
    "headline": "Intel Etherscape VM escape via network card driver flaws",
@@ -840,6 +860,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
     }
    ],
    "attack": [
