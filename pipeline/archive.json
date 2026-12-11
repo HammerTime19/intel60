@@ -878,6 +878,7 @@
 "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
 "due": "2026-12-14",
 "epss": 0.0233,
+"epss0": 0.0233,
 "kev": true,
 "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
 "sev": "critical"
