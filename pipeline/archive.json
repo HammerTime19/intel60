@@ -28,6 +28,15 @@
 "name": "Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability",
 "sev": "critical"
 },
+"CVE-2024-23497": {
+"cvss": 8.8,
+"date": "2026-12-11",
+"desc": "Out-of-bounds write in Linux kernel mode driver for some Intel(R) Ethernet Network Controllers and Adapters before version 28.3 may allow an authenticated user to potentially enable escalation of privilege via local access.",
+"epss": 0.00183,
+"epss0": 0.00183,
+"kev": false,
+"sev": "high"
+},
 "CVE-2024-27834": {
 "cvss": 5.5,
 "date": "2026-11-04",
@@ -5282,6 +5291,15 @@
 "headline": "UK AI Security Institute warns AI cyberattacks growing more capable",
 "sev": "high",
 "summary": "Britain's AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra models in a cyber range simulation and reported they successfully completed cyberattack challenges in every test run. The findings underscore the increasing sophistication of AI-driven attack capabilities. Organizations should consider AI-assisted threats in security planning."
+},
+"b002b83678": {
+"cves": [
+"CVE-2024-23497"
+],
+"date": "2026-12-11",
+"headline": "Intel Etherscape VM escape via network card driver flaws",
+"sev": "high",
+"summary": "Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through vulnerabilities in network card drivers used for hardware acceleration. Attackers exploit SR-IOV technology by sending crafted commands to gain host kernel privileges and access other customers' data. Intel identified 25+ additional similar flaws across vendor hardware and released open source fuzzing tools for detection."
 },
 "b05bf7cff1": {
 "cves": [],

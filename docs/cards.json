@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-11T09:30:33Z",
+ "updated": "2026-12-11T10:00:50Z",
  "cards": [
+  {
+   "id": "b002b83678",
+   "headline": "Intel Etherscape VM escape via network card driver flaws",
+   "summary": "Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through vulnerabilities in network card drivers used for hardware acceleration. Attackers exploit SR-IOV technology by sending crafted commands to gain host kernel privileges and access other customers' data. Intel identified 25+ additional similar flaws across vendor hardware and released open source fuzzing tools for detection.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2024-23497"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
+   "published": "2026-12-11T09:33:14Z",
+   "added": "2026-12-11T10:00:49Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    }
+   ],
+   "cve_info": {
+    "CVE-2024-23497": {
+     "kev": false,
+     "epss": 0.00183,
+     "pct": 0.08074,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "Out-of-bounds write in Linux kernel mode driver for some Intel(R) Ethernet Network Controllers and Adapters before version 28.3 may allow an authenticated user to potentially enable escalation of privilege via local access.",
+     "epss0": 0.00183
+    }
+   },
+   "cve_checked": "2026-12-11T10:00:49Z"
+  },
   {
    "id": "a10399d12c",
    "headline": "GitLab hides AI instructions linking agents to controlled file",
@@ -708,6 +742,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/"
     }
    ],
    "attack": [
