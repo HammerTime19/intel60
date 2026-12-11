@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-11T07:30:36Z",
+ "updated": "2026-12-11T08:01:49Z",
  "cards": [
+  {
+   "id": "a51ebae2e5",
+   "headline": "Citrix NetScaler critical flaws enable RCE and authentication bypass",
+   "summary": "Citrix released patches for six critical vulnerabilities in NetScaler ADC, Gateway, and Console products with CVSS scores up to 9.4. CVE-2026-141110 allows unauthenticated authentication bypass; CVE-2026-141111 and CVE-2026-141112 enable remote code execution via memory-overflow flaws. CVE-2026-141123 permits privilege escalation. Citrix is unaware of active exploitation but strongly recommends immediate patching given NetScaler's history as an attacker target. Patches are available for affected versions.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-141110",
+    "CVE-2026-141111",
+    "CVE-2026-141112",
+    "CVE-2026-141113",
+    "CVE-2026-141122",
+    "CVE-2026-141123"
+   ],
+   "watch": [
+    "Citrix"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+   "published": "2026-12-11T07:06:30Z",
+   "added": "2026-12-11T08:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1548",
+     "name": "Abuse Elevation Control Mechanism"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-141110": {
+     "kev": false,
+     "cvss": 9.4,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
+    },
+    "CVE-2026-141111": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43."
+    },
+    "CVE-2026-141112": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43."
+    },
+    "CVE-2026-141113": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43."
+    },
+    "CVE-2026-141122": {
+     "kev": false,
+     "cvss": 9.4,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36."
+    },
+    "CVE-2026-141123": {
+     "kev": false,
+     "cvss": 9.4,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36."
+    }
+   },
+   "cve_checked": "2026-12-11T08:01:15Z"
+  },
   {
    "id": "f905860283",
    "headline": "Unknown attackers breach US Cyber Command, Pentagon networks",
@@ -18,6 +90,30 @@
     {
      "id": "T1133",
      "name": "External Remote Services"
+    }
+   ]
+  },
+  {
+   "id": "7a2c7fe020",
+   "headline": "WalletLink malware hijacks bank transfers via Chrome extension",
+   "summary": "A malicious Chrome extension called WalletLink targets customers of 14 banking apps in Italy and Germany, intercepting legitimate transfers and rerouting funds to attacker-controlled accounts. The man-in-the-browser attack bypasses multi-factor authentication by overlaying fake authentication screens or relaying one-time codes. Windows malware installs the extension via enterprise policy settings, disguising it as legitimate. Banks should require strong authentication for new payees; users should enable file extensions and wipe infected devices.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+   "published": "2026-12-11T06:35:13Z",
+   "added": "2026-12-11T08:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
     }
    ]
   },
@@ -108,7 +204,12 @@
    "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
    "published": "2026-12-10T22:01:00Z",
    "added": "2026-12-10T22:30:37Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1203",
@@ -219,7 +320,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-11T01:31:01Z"
+   "cve_checked": "2026-12-11T08:01:49Z"
   },
   {
    "id": "a32131493c",
@@ -5589,29 +5690,6 @@
     }
    },
    "cve_checked": "2026-11-27T08:30:36Z"
-  },
-  {
-   "id": "62ce00fb3a",
-   "headline": "SAP source code altered via stolen GitHub employee tokens",
-   "summary": "SAP detected suspicious activity on GitHub where attackers used compromised employee credentials to access and modify source code repositories. The incident involved unauthorized copying and alteration of SAP's proprietary code. This represents a significant supply chain risk given SAP's enterprise software prominence. Organizations running SAP systems should monitor for supply chain implications and await official remediation guidance from SAP.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-   "published": "2026-11-27T07:36:14Z",
-   "added": "2026-11-27T08:00:37Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/sap-germany-cyberattack-github"
-    }
-   ]
   }
  ]
 }

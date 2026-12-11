@@ -851,6 +851,48 @@
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-141110": {
+"cvss": 9.4,
+"date": "2026-12-11",
+"desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-141111": {
+"cvss": 9.3,
+"date": "2026-12-11",
+"desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-141112": {
+"cvss": 9.3,
+"date": "2026-12-11",
+"desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-141113": {
+"cvss": 9.3,
+"date": "2026-12-11",
+"desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-141122": {
+"cvss": 9.4,
+"date": "2026-12-11",
+"desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-141123": {
+"cvss": 9.4,
+"date": "2026-12-11",
+"desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-141275": {
 "cvss": 9.8,
 "date": "2026-12-09",
@@ -3959,6 +4001,13 @@
 "sev": "critical",
 "summary": "Check Point Firewall, Security Management Server, and related products contain an incorrect permissions assignment vulnerability in the DynamicCLI daemon. An authenticated local attacker can execute commands as root via a world-writable socket without authentication. CISA added CVE-2026-123039 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of November 16. Organizations should prioritize patches per BOD 26-04 guidance."
 },
+"7a2c7fe020": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "WalletLink malware hijacks bank transfers via Chrome extension",
+"sev": "high",
+"summary": "A malicious Chrome extension called WalletLink targets customers of 14 banking apps in Italy and Germany, intercepting legitimate transfers and rerouting funds to attacker-controlled accounts. The man-in-the-browser attack bypasses multi-factor authentication by overlaying fake authentication screens or relaying one-time codes. Windows malware installs the extension via enterprise policy settings, disguising it as legitimate. Banks should require strong authentication for new payees; users should enable file extensions and wipe infected devices."
+},
 "7a50b6f639": {
 "cves": [],
 "date": "2026-11-16",
@@ -5003,6 +5052,20 @@
 "headline": "ShinyHunters FBI breach exposed 100,000+ people's data",
 "sev": "critical",
 "summary": "ShinyHunters breached the FBI's FBIJobs.gov recruitment portal in September, compromising personal information of at least 100,000 people, including FBI employees, job applicants, security clearance materials for White House staff, federal judges, and congressional staff. The breach stemmed from a third-party contractor's failure to patch a vulnerable Oracle PeopleSoft platform despite CISA ordering patching within three days. Congressional leadership is demanding FBI Director Kash Patel testify about the breach and separate NCIC intrusion."
+},
+"a51ebae2e5": {
+"cves": [
+"CVE-2026-141110",
+"CVE-2026-141111",
+"CVE-2026-141112",
+"CVE-2026-141113",
+"CVE-2026-141122",
+"CVE-2026-141123"
+],
+"date": "2026-12-11",
+"headline": "Citrix NetScaler critical flaws enable RCE and authentication bypass",
+"sev": "critical",
+"summary": "Citrix released patches for six critical vulnerabilities in NetScaler ADC, Gateway, and Console products with CVSS scores up to 9.4. CVE-2026-141110 allows unauthenticated authentication bypass; CVE-2026-141111 and CVE-2026-141112 enable remote code execution via memory-overflow flaws. CVE-2026-141123 permits privilege escalation. Citrix is unaware of active exploitation but strongly recommends immediate patching given NetScaler's history as an attacker target. Patches are available for affected versions."
 },
 "a52a5978c3": {
 "cves": [],
