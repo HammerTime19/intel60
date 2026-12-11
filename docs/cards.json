@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T19:00:38Z",
+ "updated": "2026-12-11T19:30:57Z",
  "cards": [
+  {
+   "id": "30ed5b6cb3",
+   "headline": "Logitech Harmony cloud outage disrupts universal remote service",
+   "summary": "Logitech's Harmony cloud service experienced a prolonged outage since December 9, disabling remote functionality and cloud-connected features for users. Logitech cited urgent system maintenance but provided no updates for two days. BleepingComputer learned Harmony uses Microsoft IIS and .NET; speculation arose about exploitation of the recently patched NemesIIS vulnerability, though no confirmation exists.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "published": "2026-12-11T19:28:28Z",
+   "added": "2026-12-11T19:30:56Z",
+   "also": []
+  },
   {
    "id": "8102d41cb9",
    "headline": "FL Studio project files enable arbitrary code execution",
@@ -919,6 +933,10 @@
     {
      "source": "CyberScoop",
      "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
     }
    ],
    "attack": [
@@ -5991,25 +6009,6 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/cyberattack-college-board-ai"
-    }
-   ]
-  },
-  {
-   "id": "c33ac200ed",
-   "headline": "pCloud Pass password manager confirms cyberattack",
-   "summary": "pCloud Pass users reported unauthorized device access to accounts despite two-factor authentication being enabled, confirming a cyberattack on the password manager. The breach suggests attackers bypassed or compromised 2FA protections, raising concerns about credential security. Users should change their pCloud Pass master password immediately and review account activity. Those who reused passwords across services should update them on other platforms.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-   "published": "2026-11-27T19:26:04Z",
-   "added": "2026-11-27T19:30:42Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
     }
    ]
   }

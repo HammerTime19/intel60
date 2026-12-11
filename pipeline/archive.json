@@ -2494,6 +2494,13 @@
 "sev": "critical",
 "summary": "Drupal announced a critical vulnerability being actively exploited to breach and takeover unpatched websites. The flaw allows attackers to compromise Drupal installations without authentication. Website administrators should apply security updates immediately. This is the second critical Drupal vulnerability recently exploited in the wild."
 },
+"30ed5b6cb3": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "Logitech Harmony cloud outage disrupts universal remote service",
+"sev": "high",
+"summary": "Logitech's Harmony cloud service experienced a prolonged outage since December 9, disabling remote functionality and cloud-connected features for users. Logitech cited urgent system maintenance but provided no updates for two days. BleepingComputer learned Harmony uses Microsoft IIS and .NET; speculation arose about exploitation of the recently patched NemesIIS vulnerability, though no confirmation exists."
+},
 "310fe7a6e4": {
 "cves": [],
 "date": "2026-11-03",
