@@ -50,7 +50,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
-"epss": 0.95938,
+"epss": 0.95056,
 "epss0": 0.95938,
 "kev": true,
 "sev": "critical"
@@ -87,7 +87,7 @@
 "cvss": 10.0,
 "date": "2026-12-03",
 "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
-"epss": 0.99731,
+"epss": 0.99548,
 "epss0": 0.99731,
 "kev": true,
 "sev": "critical"
@@ -97,7 +97,7 @@
 "date": "2026-12-10",
 "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to…",
 "due": "2026-12-24",
-"epss": 0.00426,
+"epss": 0.01611,
 "epss0": 0.00426,
 "kev": true,
 "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
@@ -171,6 +171,8 @@
 "date": "2026-12-11",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-13",
+"epss": 0.09476,
+"epss0": 0.09476,
 "kev": true,
 "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
 "sev": "high"
@@ -209,16 +211,22 @@
 "CVE-2026-111182": {
 "date": "2026-12-10",
 "desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
+"epss": 0.00655,
+"epss0": 0.00655,
 "kev": false
 },
 "CVE-2026-111186": {
 "date": "2026-12-10",
 "desc": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of…",
+"epss": 0.00533,
+"epss0": 0.00533,
 "kev": false
 },
 "CVE-2026-111189": {
 "date": "2026-12-10",
 "desc": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+"epss": 0.00401,
+"epss0": 0.00401,
 "kev": false
 },
 "CVE-2026-111357": {
@@ -678,6 +686,8 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
+"epss": 0.01339,
+"epss0": 0.01339,
 "kev": false,
 "sev": "critical"
 },
@@ -686,7 +696,7 @@
 "date": "2026-12-10",
 "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
 "due": "2026-12-12",
-"epss": 0.02379,
+"epss": 0.09974,
 "epss0": 0.02379,
 "kev": true,
 "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
@@ -799,7 +809,7 @@
 "cvss": 7.8,
 "date": "2026-12-09",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
-"epss": 0.00154,
+"epss": 0.00158,
 "epss0": 0.00144,
 "kev": false,
 "sev": "high"
@@ -809,7 +819,7 @@
 "date": "2026-12-10",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
 "due": "2026-12-13",
-"epss": 0.01662,
+"epss": 0.10789,
 "epss0": 0.0154,
 "kev": true,
 "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
@@ -828,6 +838,8 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…",
+"epss": 0.02884,
+"epss0": 0.02884,
 "kev": false,
 "sev": "critical"
 },
@@ -844,7 +856,7 @@
 "cvss": 9.1,
 "date": "2026-12-03",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
-"epss": 0.01762,
+"epss": 0.01625,
 "epss0": 0.01045,
 "kev": false,
 "sev": "critical"
@@ -864,6 +876,8 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+"epss": 0.00427,
+"epss0": 0.00427,
 "kev": false,
 "sev": "critical"
 },
@@ -871,6 +885,8 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"epss": 0.00605,
+"epss0": 0.00605,
 "kev": false,
 "sev": "critical"
 },
@@ -878,6 +894,8 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"epss": 0.00648,
+"epss0": 0.00648,
 "kev": false,
 "sev": "critical"
 },
@@ -885,6 +903,8 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"epss": 0.00648,
+"epss0": 0.00648,
 "kev": false,
 "sev": "critical"
 },
@@ -892,6 +912,8 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"epss": 0.0046,
+"epss0": 0.0046,
 "kev": false,
 "sev": "critical"
 },
@@ -899,6 +921,8 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"epss": 0.00795,
+"epss0": 0.00795,
 "kev": false,
 "sev": "critical"
 },
@@ -915,7 +939,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
-"epss": 0.0166,
+"epss": 0.02273,
 "epss0": 0.0166,
 "kev": false,
 "sev": "critical"
@@ -943,7 +967,7 @@
 "date": "2026-12-11",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
-"epss": 0.99064,
+"epss": 0.9999,
 "epss0": 0.09176,
 "jump": {
 "at": "2026-12-10T15:00:53Z",
@@ -957,7 +981,7 @@
 "cvss": 7.8,
 "date": "2026-12-10",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…",
-"epss": 0.00164,
+"epss": 0.00358,
 "epss0": 0.00164,
 "kev": false,
 "sev": "high"
@@ -966,7 +990,7 @@
 "cvss": 7.8,
 "date": "2026-12-10",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997, but only two years later, it was removed from RFC 2553 in 1999. In 2026, modern applications natively support dual-stack sockets; notably, systemd's socket activation does not use IPV6_ADDRFORM. Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN. Let's remove IPV6_ADDRFORM. Later, we can…",
-"epss": 0.00164,
+"epss": 0.00358,
 "epss0": 0.00164,
 "kev": false,
 "sev": "high"
@@ -975,7 +999,7 @@
 "cvss": 7.8,
 "date": "2026-12-08",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…",
-"epss": 0.00796,
+"epss": 0.00819,
 "epss0": 0.00388,
 "kev": false,
 "sev": "high"
@@ -1005,8 +1029,12 @@
 "date": "2026-12-08",
 "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
 "due": "2026-12-10",
-"epss": 0.03058,
+"epss": 0.23785,
 "epss0": 0.03058,
+"jump": {
+"at": "2026-12-11T16:30:38Z",
+"from": 0.03058
+},
 "kev": true,
 "name": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
 "sev": "critical"
@@ -1015,7 +1043,7 @@
 "cvss": 7.5,
 "date": "2026-12-11",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-"epss": 0.10903,
+"epss": 0.12928,
 "epss0": 0.01317,
 "kev": false,
 "sev": "high"
@@ -1025,7 +1053,7 @@
 "date": "2026-12-10",
 "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
 "due": "2026-12-12",
-"epss": 0.04357,
+"epss": 0.1246,
 "epss0": 0.04357,
 "kev": true,
 "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
@@ -1054,7 +1082,7 @@
 "date": "2026-12-10",
 "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
 "due": "2026-12-13",
-"epss": 0.00991,
+"epss": 0.04002,
 "epss0": 0.00991,
 "kev": true,
 "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
@@ -1064,7 +1092,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
-"epss": 0.01031,
+"epss": 0.01808,
 "epss0": 0.01031,
 "kev": false,
 "sev": "critical"
@@ -1073,7 +1101,7 @@
 "cvss": 9.1,
 "date": "2026-12-10",
 "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
-"epss": 0.00683,
+"epss": 0.00895,
 "epss0": 0.00683,
 "kev": false,
 "sev": "critical"
@@ -1112,7 +1140,7 @@
 "date": "2026-12-09",
 "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
 "due": "2026-12-23",
-"epss": 0.01474,
+"epss": 0.01586,
 "epss0": 0.0048,
 "kev": true,
 "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
@@ -1171,7 +1199,7 @@
 "cvss": 9.0,
 "date": "2026-12-08",
 "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Versions 3.1.3.RELEASE and prior contain a security bypass vulnerability in the the expression execution mechanisms. Although the library provides mechanisms to prevent expression injection, it fails to properly neutralize specific syntax patterns that allow for the execution of unauthorized expressions. If an application developer passes unvalidated user input directly to the template engine, an unauthenticated remote attacker can bypass the library's protections to achieve Server-Side Template Injection…",
-"epss": 0.01146,
+"epss": 0.00898,
 "epss0": 0.01146,
 "kev": false,
 "sev": "critical"
@@ -1208,7 +1236,7 @@
 "date": "2026-12-09",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
 "due": "2026-12-12",
-"epss": 0.00407,
+"epss": 0.0036,
 "epss0": 0.00157,
 "kev": true,
 "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
@@ -1219,6 +1247,7 @@
 "date": "2026-12-11",
 "desc": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
 "epss": 0.77317,
+"epss0": 0.77317,
 "kev": true,
 "sev": "critical"
 },
@@ -1266,7 +1295,7 @@
 "cvss": 5.9,
 "date": "2026-12-03",
 "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
-"epss": 0.89128,
+"epss": 0.87826,
 "epss0": 0.89128,
 "kev": true,
 "sev": "medium"
@@ -1290,7 +1319,7 @@
 "cvss": 9.8,
 "date": "2026-12-03",
 "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
-"epss": 0.96261,
+"epss": 0.93994,
 "epss0": 0.96261,
 "kev": true,
 "sev": "critical"
