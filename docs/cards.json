@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-11T15:00:42Z",
+ "updated": "2026-12-11T15:30:40Z",
  "cards": [
+  {
+   "id": "4a02f97000",
+   "headline": "Changi Airport breach exposes 1.7 million passengers' passport data",
+   "summary": "Singapore's Changi Airport disclosed a cloud environment intrusion discovered December 6 that exposed flight booking data and passport information for approximately 1.7 million passengers. No credit card or banking information was compromised. Critical airport systems and flight operations remained unaffected. The breach affected support systems rather than operational infrastructure.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "published": "2026-12-11T15:25:18Z",
+   "added": "2026-12-11T15:30:39Z",
+   "also": []
+  },
+  {
+   "id": "66df549485",
+   "headline": "CISA and National Cyber Director nominees advance despite election doubts",
+   "summary": "Senate Homeland Security Committee voted along party lines to advance Michael LoSapio and Kirsten Davies for confirmation as CISA director and National Cyber Director respectively. Both nominees faced bipartisan scrutiny over their refusal to acknowledge the 2020 election results and January 6 Capitol attack. LoSapio holds additional holds from senators. Confirmation timeline remains uncertain with limited legislative days remaining.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/",
+   "published": "2026-12-11T15:18:56Z",
+   "added": "2026-12-11T15:30:39Z",
+   "also": []
+  },
   {
    "id": "e2ed7054b5",
    "headline": "Runa gift card breach enables unauthorized spending on Christmas purchases",
@@ -5860,25 +5888,6 @@
    "published": "2026-11-27T16:36:11Z",
    "added": "2026-11-27T17:30:32Z",
    "also": []
-  },
-  {
-   "id": "2778b393e6",
-   "headline": "US Air Force Cloud One platform reportedly breached",
-   "summary": "Hackers have compromised the US Air Force's Cloud One computing platform in what appears to be part of a broader campaign targeting US government agencies. The breach follows recent attacks on the FBI, CIA, and Treasury Department systems. Details on the scope of the compromise and affected data remain limited. Organizations should monitor official government advisories for incident details and recommended mitigations.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-   "published": "2026-11-27T15:09:40Z",
-   "added": "2026-11-27T15:30:37Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-    }
-   ]
   }
  ]
 }

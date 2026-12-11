@@ -2981,6 +2981,13 @@
 "sev": "high",
 "summary": "Security researchers detected residential proxy nodes beaconing from White House networks (AS2650) between October and November. Multiple Windows 11 installations of Infatica, a proxy service often bundled with free applications, were found running. The malware rents out the infected devices' IP addresses to third parties. Infatica's Russian founder previously operated hosting infrastructure used in 2016 election system cyberattacks. Organizations should audit employee devices for unauthorized proxy services and enforce application security policies."
 },
+"4a02f97000": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "Changi Airport breach exposes 1.7 million passengers' passport data",
+"sev": "high",
+"summary": "Singapore's Changi Airport disclosed a cloud environment intrusion discovered December 6 that exposed flight booking data and passport information for approximately 1.7 million passengers. No credit card or banking information was compromised. Critical airport systems and flight operations remained unaffected. The breach affected support systems rather than operational infrastructure."
+},
 "4a82d37230": {
 "cves": [],
 "date": "2026-11-27",
@@ -3595,6 +3602,13 @@
 "headline": "GitHub attackers breached 4,300 internal repos in May incident",
 "sev": "high",
 "summary": "GitHub disclosed that attackers who compromised an employee's GitHub CLI token in May 2026 accessed approximately 4,300 internal repositories. The token was stolen via a malicious Nx Console VS Code extension compromised in a TanStack npm supply-chain attack. Attackers also ran unauthorized workflows in 11 repos to extract secrets. No customer data was affected. TeamPCP gang claimed responsibility."
+},
+"66df549485": {
+"cves": [],
+"date": "2026-12-11",
+"headline": "CISA and National Cyber Director nominees advance despite election doubts",
+"sev": "info",
+"summary": "Senate Homeland Security Committee voted along party lines to advance Michael LoSapio and Kirsten Davies for confirmation as CISA director and National Cyber Director respectively. Both nominees faced bipartisan scrutiny over their refusal to acknowledge the 2020 election results and January 6 Capitol attack. LoSapio holds additional holds from senators. Confirmation timeline remains uncertain with limited legislative days remaining."
 },
 "671b07a9ce": {
 "cves": [],
