@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T07:00:37Z",
+ "updated": "2026-12-11T07:30:36Z",
  "cards": [
+  {
+   "id": "f905860283",
+   "headline": "Unknown attackers breach US Cyber Command, Pentagon networks",
+   "summary": "Threat actors compromised two internal US Cyber Command networks that coordinate military cyberspace operations and defend Department of Defense systems. The breach is part of a broader wave targeting US federal agencies including the CIA, FinCEN, FBI, and Air Force. The Pentagon has stopped some software development work in response to a separate supply-chain attack, though the DoD states critical mission capabilities remain operational and unaffected.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+   "published": "2026-12-11T07:04:46Z",
+   "added": "2026-12-11T07:30:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1133",
+     "name": "External Remote Services"
+    }
+   ]
+  },
   {
    "id": "509bdddb69",
    "headline": "NemesiIIS malware targets Microsoft IIS via URL path traversal",
