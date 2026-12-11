@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-11T13:30:42Z",
+ "updated": "2026-12-11T14:00:57Z",
  "cards": [
+  {
+   "id": "84420e3b9d",
+   "headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
+   "summary": "Attackers are probing CVE-2026-145705 (IIS2Bleed), a high-severity out-of-bounds read in Windows HTTP.sys that leaks web.config secrets including cryptographic keys enabling RCE on IIS servers. Simultaneously, NemesIIS (CVE-2026-142748, CVSS 9.8) is actively exploiting 3,247 servers across nearly 2,945 organizations. Organizations must urgently patch Microsoft's December 2026 security updates on internet-facing IIS servers.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145705",
+    "CVE-2026-142748",
+    "CVE-2026-105519"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+   "published": "2026-12-11T13:37:18Z",
+   "added": "2026-12-11T14:00:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145705": {
+     "kev": false,
+     "epss": 0.10903,
+     "pct": 0.96049,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+    },
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.99064,
+     "pct": 0.99933,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    },
+    "CVE-2026-105519": {
+     "kev": true,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-11T14:00:56Z"
+  },
   {
    "id": "5480246983",
    "headline": "Sanctioned Cryptomus rebrands as Enigmoss with botnet resilience",
@@ -59,6 +108,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
     }
    ],
    "attack": [

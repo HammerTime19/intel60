@@ -168,7 +168,7 @@
 },
 "CVE-2026-105519": {
 "cvss": 8.1,
-"date": "2026-12-10",
+"date": "2026-12-11",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-13",
 "kev": true,
@@ -940,7 +940,7 @@
 },
 "CVE-2026-142748": {
 "cvss": 9.8,
-"date": "2026-12-09",
+"date": "2026-12-11",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
 "epss": 0.99064,
@@ -1013,7 +1013,7 @@
 },
 "CVE-2026-145705": {
 "cvss": 7.5,
-"date": "2026-12-09",
+"date": "2026-12-11",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
 "epss": 0.10903,
 "epss0": 0.01317,
@@ -4354,6 +4354,17 @@
 "headline": "Iris Ohyama data breach exposes 7.7 million customers",
 "sev": "high",
 "summary": "Japanese manufacturer Iris Ohyama disclosed unauthorized access to a third-party cloud service used by its Iris Plaza shopping platform, exposing personal information of approximately 7.7 million customers. The breach was discovered after the company detected unauthorized access to the cloud infrastructure. Iris Ohyama is investigating the incident and notifying affected customers. Organizations should review third-party cloud service security controls and implement additional monitoring."
+},
+"84420e3b9d": {
+"cves": [
+"CVE-2026-145705",
+"CVE-2026-142748",
+"CVE-2026-105519"
+],
+"date": "2026-12-11",
+"headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
+"sev": "critical",
+"summary": "Attackers are probing CVE-2026-145705 (IIS2Bleed), a high-severity out-of-bounds read in Windows HTTP.sys that leaks web.config secrets including cryptographic keys enabling RCE on IIS servers. Simultaneously, NemesIIS (CVE-2026-142748, CVSS 9.8) is actively exploiting 3,247 servers across nearly 2,945 organizations. Organizations must urgently patch Microsoft's December 2026 security updates on internet-facing IIS servers."
 },
 "8447ac0105": {
 "cves": [],
