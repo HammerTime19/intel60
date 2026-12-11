@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:30:41Z",
+ "updated": "2026-12-11T19:00:38Z",
  "cards": [
   {
    "id": "8102d41cb9",
@@ -158,7 +158,12 @@
    "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
    "published": "2026-12-11T13:37:18Z",
    "added": "2026-12-11T14:00:43Z",
-   "also": [],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -6007,20 +6012,6 @@
      "url": "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
     }
    ]
-  },
-  {
-   "id": "72cf1a5347",
-   "headline": "Boston Scientific breach exposes personal medical information",
-   "summary": "Medical technology company Boston Scientific notified individuals of a cyberattack affecting their systems. The breach compromised personal and medical information. Boston Scientific is sending data breach notices to affected individuals. Patients and customers should monitor their personal information for misuse and consider credit monitoring services as a precautionary measure.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
-   "published": "2026-11-27T18:57:42Z",
-   "added": "2026-11-27T19:00:40Z",
-   "also": []
   }
  ]
 }
