@@ -975,7 +975,7 @@
 },
 "CVE-2026-142748": {
 "cvss": 9.8,
-"date": "2026-12-11",
+"date": "2026-12-12",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
 "epss": 0.9999,
@@ -5293,6 +5293,15 @@
 "sev": "high",
 "summary": "Malicious GitHub projects disguised as legitimate security tools are targeting cybersecurity professionals with backdoor and information stealer malware. Developers downloading these compromised repositories risk system compromise and credential theft. Security teams should audit GitHub project dependencies, verify tool authenticity before use, and scan systems for indicators of backdoor or infostealer infections."
 },
+"a998381d83": {
+"cves": [
+"CVE-2026-142748"
+],
+"date": "2026-12-12",
+"headline": "NemesIIS attackers use ARTEX AI to steal ASP.NET machine keys",
+"sev": "critical",
+"summary": "Attackers exploiting NemesIIS (CVE-2026-142748) deployed the ARTEX AI framework to hunt for machine keys, database credentials, and cloud tokens on compromised servers within seconds of initial access. ARTEX agents ran privilege-escalation and credential-stealing tools across four observed servers. Huntress tracked 3,374 servers compromised across 3,051 organizations. Administrators must patch, replace machine keys, and rebuild potentially compromised servers."
+},
 "a9d6daf829": {
 "cves": [],
 "date": "2026-12-01",
@@ -6057,6 +6066,13 @@
 "headline": "Immigration systems in six countries leak millions of passports",
 "sev": "critical",
 "summary": "Security researcher disclosed critical vulnerabilities in internet-exposed immigration portals for Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Flaws allowed unauthenticated access to millions of passport applications, visa data and border management systems. Nigeria's system exposed 830,000 international and 2.47 million domestic passport applications. Researcher alerted governments; most vulnerabilities are now fixed. Defenders should audit internet-facing admin portals."
+},
+"d304b035c8": {
+"cves": [],
+"date": "2026-12-12",
+"headline": "Microsoft details ShadowWraith Windows backdoor by Turla",
+"sev": "high",
+"summary": "Microsoft revealed ShadowWraith, a Windows backdoor attributed to Russia's Turla group, which compiles and executes C# code in memory sent by operators. The backdoor supports both single-use code execution and persistent modules, communicates via encrypted channels with RSA-wrapped AES keys, and mainly targets foreign ministries, embassies, defense departments, and companies in Asia, Middle East, and Ukraine. No patching required; detection via Microsoft Defender is available."
 },
 "d327652e7d": {
 "cves": [],
