@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-12T11:00:41Z",
+ "updated": "2026-12-12T11:30:40Z",
  "cards": [
+  {
+   "id": "9fa4544099",
+   "headline": "HashiCorp HCP Terraform breach confirms customer impact",
+   "summary": "HashiCorp disclosed that its HCP Terraform service breach affected customers, though declined to specify how many or what data was accessed. The service remains offline since unauthorized access occurred last week. HCP Terraform stores sensitive data including state files, credentials, and tokens. Customers should check for direct notification, review activity logs, rotate credentials, and pause automated upgrades until the service is fully restored.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+   "published": "2026-12-12T10:53:27Z",
+   "added": "2026-12-12T11:30:37Z",
+   "also": []
+  },
   {
    "id": "a998381d83",
    "headline": "NemesIIS attackers use ARTEX AI to steal ASP.NET machine keys",
@@ -35,7 +49,8 @@
      "pct": 0.99987,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+     "epss0": 0.9999
     }
    },
    "cve_checked": "2026-12-12T10:30:43Z"

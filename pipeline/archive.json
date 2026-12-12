@@ -5052,6 +5052,13 @@
 "sev": "high",
 "summary": "A cyberattack on Wellington IT, an IT provider, exposed sensitive information of members across approximately 50 credit unions, with the majority located in Ireland. The breach affected multiple financial institutions that relied on the provider's services. Credit union members should monitor accounts for fraudulent activity. Organizations should assess their own vendor relationships and consider incident response protocols."
 },
+"9fa4544099": {
+"cves": [],
+"date": "2026-12-12",
+"headline": "HashiCorp HCP Terraform breach confirms customer impact",
+"sev": "high",
+"summary": "HashiCorp disclosed that its HCP Terraform service breach affected customers, though declined to specify how many or what data was accessed. The service remains offline since unauthorized access occurred last week. HCP Terraform stores sensitive data including state files, credentials, and tokens. Customers should check for direct notification, review activity logs, rotate credentials, and pause automated upgrades until the service is fully restored."
+},
 "9fe769e3c9": {
 "cves": [],
 "date": "2026-11-06",
