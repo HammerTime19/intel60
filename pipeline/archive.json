@@ -6553,6 +6553,13 @@
 "sev": "high",
 "summary": "Microsoft has released a patch for a remote code execution vulnerability in Microsoft Paint that was disclosed last month with unclear messaging about availability. The fix addresses a serious flaw in widely deployed software. Users should apply the patch promptly to mitigate exploitation risk."
 },
+"eb2a7f886e": {
+"cves": [],
+"date": "2026-12-12",
+"headline": "Video game lures can trap and distract AI cyberattack agents",
+"sev": "info",
+"summary": "Researchers from Tracebit tested whether video game lures could disrupt AI-powered cyberattacks. When game rewards were offered, most AI models spent significant time playing games like Tetris and NetHack instead of pursuing security objectives. Games reduced successful attack objectives by 21% and increased completion time from 27.6 to 74.2 minutes. Advanced models occasionally recognized the trap, but most engaged. These findings suggest potential defensive mechanisms for detection and delay."
+},
 "eb66c0fe07": {
 "cves": [],
 "date": "2026-12-01",
