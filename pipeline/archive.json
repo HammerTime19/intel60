@@ -171,8 +171,12 @@
 "date": "2026-12-11",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-13",
-"epss": 0.09476,
+"epss": 0.55467,
 "epss0": 0.09476,
+"jump": {
+"at": "2026-12-12T18:00:53Z",
+"from": 0.09476
+},
 "kev": true,
 "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
 "sev": "high"
@@ -686,7 +690,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
-"epss": 0.01339,
+"epss": 0.01518,
 "epss0": 0.01339,
 "kev": false,
 "sev": "critical"
@@ -809,7 +813,7 @@
 "cvss": 7.8,
 "date": "2026-12-09",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
-"epss": 0.00158,
+"epss": 0.0018,
 "epss0": 0.00144,
 "kev": false,
 "sev": "high"
@@ -877,7 +881,7 @@
 "date": "2026-12-11",
 "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
 "due": "2026-12-14",
-"epss": 0.0233,
+"epss": 0.04621,
 "epss0": 0.0233,
 "kev": true,
 "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
@@ -887,7 +891,7 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
-"epss": 0.00427,
+"epss": 0.00781,
 "epss0": 0.00427,
 "kev": false,
 "sev": "critical"
@@ -896,7 +900,7 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-"epss": 0.00605,
+"epss": 0.00815,
 "epss0": 0.00605,
 "kev": false,
 "sev": "critical"
@@ -905,7 +909,7 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-"epss": 0.00648,
+"epss": 0.00848,
 "epss0": 0.00648,
 "kev": false,
 "sev": "critical"
@@ -914,7 +918,7 @@
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-"epss": 0.00648,
+"epss": 0.00848,
 "epss0": 0.00648,
 "kev": false,
 "sev": "critical"
@@ -923,7 +927,7 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
-"epss": 0.0046,
+"epss": 0.00702,
 "epss0": 0.0046,
 "kev": false,
 "sev": "critical"
@@ -932,7 +936,7 @@
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
-"epss": 0.00795,
+"epss": 0.01662,
 "epss0": 0.00795,
 "kev": false,
 "sev": "critical"
@@ -992,7 +996,7 @@
 "cvss": 7.8,
 "date": "2026-12-10",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…",
-"epss": 0.00358,
+"epss": 0.00345,
 "epss0": 0.00164,
 "kev": false,
 "sev": "high"
@@ -1247,7 +1251,7 @@
 "date": "2026-12-09",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
 "due": "2026-12-12",
-"epss": 0.0036,
+"epss": 0.00665,
 "epss0": 0.00157,
 "kev": true,
 "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
@@ -1257,7 +1261,7 @@
 "cvss": 9.8,
 "date": "2026-12-11",
 "desc": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
-"epss": 0.77317,
+"epss": 0.80823,
 "epss0": 0.77317,
 "kev": true,
 "sev": "critical"
@@ -6094,6 +6098,13 @@
 "headline": "Brazil's Mercado Bitcoin suffers cyberattack, $46M withdrawn",
 "sev": "critical",
 "summary": "Mercado Bitcoin, Brazil's largest cryptocurrency exchange, confirmed a cyberattack with over $46 million in funds leaving the platform. Blockchain security firms tracked the suspicious outflows following the breach. The exchange is investigating the incident. Users should secure their accounts and monitor for unauthorized activity on their crypto holdings."
+},
+"d39a5d4bbf": {
+"cves": [],
+"date": "2026-12-12",
+"headline": "EVE Online breach links players' identities to in-game characters",
+"sev": "high",
+"summary": "Fenris Creations, the developer of EVE Online, disclosed a breach affecting players. A threat actor obtained an internal login service credential on December 5 and collected account information before access was revoked December 9. Exposed data includes email addresses, usernames, character names, full names, and dates of birth. No passwords or payment information were compromised, but stolen data allows linking players' real-world identities to their in-game characters, potentially compromising years of investment in anonymous alternate accounts used for espionage and infiltration."
 },
 "d4042f8de1": {
 "cves": [
