@@ -6567,6 +6567,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability in EDK II, the open-source UEFI firmware code used by most hardware manufacturers, allows attackers to execute code before the operating system loads during network boot. The flaw exists for 16 years. Affected organizations should audit UEFI firmware on network-booting servers and review boot security configurations."
 },
+"eb9f99f2e2": {
+"cves": [],
+"date": "2026-12-12",
+"headline": "Ledger wallet flaw exposes private keys after transactions",
+"sev": "critical",
+"summary": "A randomness flaw in Ledger's SDK allows attackers to derive private keys from devices after sufficient transactions signed with Taproot accounts. Affects Bitcoin app versions below 2.6.0 and seven other crypto apps. About 1 BTC confirmed stolen; hundreds of addresses potentially emptied. Users should update to version 2.6.0 immediately and move funds to new accounts or different address types not vulnerable to the flaw."
+},
 "ebb69547bd": {
 "cves": [
 "CVE-2026-140097"

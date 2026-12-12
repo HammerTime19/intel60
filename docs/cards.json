@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-12T13:00:34Z",
+ "updated": "2026-12-12T13:30:38Z",
  "cards": [
+  {
+   "id": "eb9f99f2e2",
+   "headline": "Ledger wallet flaw exposes private keys after transactions",
+   "summary": "A randomness flaw in Ledger's SDK allows attackers to derive private keys from devices after sufficient transactions signed with Taproot accounts. Affects Bitcoin app versions below 2.6.0 and seven other crypto apps. About 1 BTC confirmed stolen; hundreds of addresses potentially emptied. Users should update to version 2.6.0 immediately and move funds to new accounts or different address types not vulnerable to the flaw.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+   "published": "2026-12-12T11:48:35Z",
+   "added": "2026-12-12T13:30:37Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
   {
    "id": "9fa4544099",
    "headline": "HashiCorp HCP Terraform breach confirms customer impact",
