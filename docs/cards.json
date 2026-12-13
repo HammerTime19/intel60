@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T06:30:30Z",
+ "updated": "2026-12-13T07:00:40Z",
  "cards": [
+  {
+   "id": "56a924eb7a",
+   "headline": "StormBamboo uses Nepal floods to deliver Sliver implant",
+   "summary": "China-linked threat actor StormBamboo targeted over 200 Tibetan and Nepalese organizations with phishing emails weaponizing the August 2026 Nepal-Tibet floods. Emails contained malicious archives hosted on compromised Indian government websites, delivering the HEADACHE dropper and Sliver backdoor. Five confirmed campaigns ran from March to September 2026, using email spoofing, malicious documents, and strategic web compromises.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "published": "2026-12-13T06:14:43Z",
+   "added": "2026-12-13T07:00:40Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    }
+   ]
+  },
   {
    "id": "d39a5d4bbf",
    "headline": "EVE Online breach links players' identities to in-game characters",

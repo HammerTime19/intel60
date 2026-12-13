@@ -3373,6 +3373,13 @@
 "sev": "high",
 "summary": "Malicious applications disguised as two-factor authentication tools and an AI image upscaler were distributed through the Microsoft Store from September to November. The fake apps contained backdoors. Microsoft has removed them. Users should verify the legitimacy of security applications before installation and check for suspicious account activity."
 },
+"56a924eb7a": {
+"cves": [],
+"date": "2026-12-13",
+"headline": "StormBamboo uses Nepal floods to deliver Sliver implant",
+"sev": "high",
+"summary": "China-linked threat actor StormBamboo targeted over 200 Tibetan and Nepalese organizations with phishing emails weaponizing the August 2026 Nepal-Tibet floods. Emails contained malicious archives hosted on compromised Indian government websites, delivering the HEADACHE dropper and Sliver backdoor. Five confirmed campaigns ran from March to September 2026, using email spoofing, malicious documents, and strategic web compromises."
+},
 "56ef05760e": {
 "cves": [],
 "date": "2026-10-29",
