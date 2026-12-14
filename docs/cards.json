@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:30:36Z",
+ "updated": "2026-12-14T17:00:43Z",
  "cards": [
   {
    "id": "ced29966cd",
@@ -13,7 +13,12 @@
    "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
    "published": "2026-12-14T15:35:45Z",
    "added": "2026-12-14T16:00:41Z",
-   "also": []
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    }
+   ]
   },
   {
    "id": "dfc31c9108",
@@ -6264,20 +6269,6 @@
    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
    "published": "2026-11-30T17:53:41Z",
    "added": "2026-11-30T18:30:38Z",
-   "also": []
-  },
-  {
-   "id": "b1fc74a662",
-   "headline": "GreedyRat botnet monetizes hijacked Android TV boxes",
-   "summary": "GreedyRat malware has been hijacking Android TV boxes for years to monetize stolen internet bandwidth through legitimate traffic-sharing services like Pawns.app, Honeygain, and Repocket. Each infected device runs 6 to 8 bandwidth-sharing programs simultaneously without owner knowledge. QiAnXin's XLab research team identified the campaign. Users should monitor TV box performance and review unexpected traffic usage to detect compromise.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
-   "published": "2026-11-30T16:38:52Z",
-   "added": "2026-11-30T18:00:41Z",
    "also": []
   }
  ]
