@@ -1647,6 +1647,13 @@
 "sev": "critical",
 "summary": "A supply chain attack on Optimizely injected malicious JavaScript into major websites including Zoom, CNN, Fox News, BBC, Salesforce, and GitLab. The malware targets visitors to steal cryptocurrency and payment card information and exploit iOS device vulnerabilities. Defenders should clear browser cache and monitor accounts for suspicious activity."
 },
+"06a85b7f21": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Phishing emails hide credential harvesting in HTML files",
+"sev": "high",
+"summary": "A phishing campaign using \"December Salary Bonus\" lures distributes HTML files containing credential-stealing kits. The HTML clones legitimate websites to evade security scanners, with malicious content hidden in invisible div elements. A two-stage JavaScript loader uses Base64 encoding to obscure URLs. Organizations should warn employees about HTML attachments and train them to verify sender authenticity before submitting credentials."
+},
 "06ddd1a688": {
 "cves": [],
 "date": "2026-11-24",

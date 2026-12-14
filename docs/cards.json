@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T06:30:43Z",
+ "updated": "2026-12-14T07:00:41Z",
  "cards": [
+  {
+   "id": "06a85b7f21",
+   "headline": "Phishing emails hide credential harvesting in HTML files",
+   "summary": "A phishing campaign using \"December Salary Bonus\" lures distributes HTML files containing credential-stealing kits. The HTML clones legitimate websites to evade security scanners, with malicious content hidden in invisible div elements. A two-stage JavaScript loader uses Base64 encoding to obscure URLs. Organizations should warn employees about HTML attachments and train them to verify sender authenticity before submitting credentials.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33622",
+   "published": "2026-12-14T06:30:32Z",
+   "added": "2026-12-14T07:00:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ]
+  },
   {
    "id": "56a924eb7a",
    "headline": "StormBamboo uses Nepal floods to deliver Sliver implant",
