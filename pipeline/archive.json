@@ -2791,6 +2791,13 @@
 "sev": "high",
 "summary": "Vendors are increasingly using enterprise security records and incident archives to train their AI models, potentially exposing sensitive information. This practice creates risks for organizations that store detailed breach logs, forensic data, and security incidents in vendor systems. Enterprises should review data retention policies and vendor agreements to limit what historical security records are used for model training."
 },
+"3c502d57a0": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "SSA cuts state unemployment system connections amid cyberattacks",
+"sev": "critical",
+"summary": "The Social Security Administration severed connections from state unemployment systems to prevent cyberattacks from penetrating its database. Multiple states' systems have been compromised this month, with new claims verification most affected. The scale suggests attackers used AI tools to accelerate movement across systems. At least four states remain offline; the federal government launched a criminal investigation."
+},
 "3ca0085eba": {
 "cves": [],
 "date": "2026-11-12",

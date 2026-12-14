@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T12:30:42Z",
+ "updated": "2026-12-14T13:00:46Z",
  "cards": [
+  {
+   "id": "3c502d57a0",
+   "headline": "SSA cuts state unemployment system connections amid cyberattacks",
+   "summary": "The Social Security Administration severed connections from state unemployment systems to prevent cyberattacks from penetrating its database. Multiple states' systems have been compromised this month, with new claims verification most affected. The scale suggests attackers used AI tools to accelerate movement across systems. At least four states remain offline; the federal government launched a criminal investigation.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "published": "2026-12-14T12:53:15Z",
+   "added": "2026-12-14T13:00:45Z",
+   "also": []
+  },
   {
    "id": "1ac1c1c88c",
    "headline": "MedCom Solutions data breach affects 500,000 people",
@@ -6197,29 +6211,6 @@
    "published": "2026-11-30T13:08:08Z",
    "added": "2026-11-30T13:30:39Z",
    "also": []
-  },
-  {
-   "id": "e8786a8927",
-   "headline": "React2Keys AI-powered campaign steals 50000 credentials",
-   "summary": "An automated AI-powered credential theft campaign called React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations globally. The campaign appears to be actively targeting enterprise environments. Organizations should immediately audit credential usage, reset exposed passwords, and implement enhanced credential monitoring. Review access logs for suspicious activity from compromised credentials and strengthen multi-factor authentication deployment.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
-   "published": "2026-11-30T12:39:54Z",
-   "added": "2026-11-30T13:00:49Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
-    }
-   ]
   }
  ]
 }
