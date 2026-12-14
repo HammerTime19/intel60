@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-14T14:01:18Z",
+ "updated": "2026-12-14T14:30:45Z",
  "cards": [
+  {
+   "id": "f205f8addb",
+   "headline": "EU sanctions Iranian IRGC cyber unit for French supermarket attacks",
+   "summary": "EU imposed sanctions on Iran's IRGC cyber unit Shahid Kaveh and three officers for disrupting refrigeration systems at approximately 700 French supermarkets in November, causing stock losses, financial damage, and 15 fires. Unit also targeted hydroelectric installations and previously attacked US water utilities. Sanctions include asset freezes and travel bans. Farsi artifacts and infrastructure linked attackers.",
+   "severity": "critical",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu",
+   "published": "2026-12-14T14:30:00Z",
+   "added": "2026-12-14T14:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1505",
+     "name": "Server Software Component"
+    },
+    {
+     "id": "T1489",
+     "name": "Service Stop"
+    }
+   ]
+  },
+  {
+   "id": "b39a79c950",
+   "headline": "Moroccan national arrested as suspected Kazu ransomware operator",
+   "summary": "Moroccan authorities arrested a suspect linked to the Kazu ransomware group, active since mid-2025 and responsible for at least 42 attacks globally. Kazu exploited credentials and vulnerable applications, deployed SmokeLoader, and used double extortion tactics. Notable victim: New Zealand's Manage My Health, affecting 100,000 patients. Joint investigation by New Zealand, US, and Moroccan agencies seized infrastructure and disrupted operations.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "published": "2026-12-14T14:27:10Z",
+   "added": "2026-12-14T14:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1133",
+     "name": "External Remote Services"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "c66761e38d",
+   "headline": "RadNet medical imaging reports three separate cyber incidents",
+   "summary": "US medical imaging company RadNet disclosed three cybersecurity incidents spanning October through December affecting its eRAD workflow software and cloud infrastructure. October attacks exploited a vulnerability in older eRAD releases, November incident involved a third-party transfer server, and December incident disrupted DeepHealth cloud services. Patient data exposure is under investigation. No attackers identified or material operational impact reported to date.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "published": "2026-12-14T14:20:20Z",
+   "added": "2026-12-14T14:30:44Z",
+   "also": []
+  },
+  {
+   "id": "866887b8bf",
+   "headline": "Microsoft 365 SoftSeal flaw enabled spoofing 100+ brands",
+   "summary": "A flaw in Microsoft 365 called SoftSeal allowed attackers to send phishing emails impersonating over 100 brands that passed SPF, DMARC, and ARC authentication checks. The campaign ran from October through early December, with an estimated 10 million malicious emails sent. Microsoft deployed an out-of-band fix on December 6 and confirmed the malicious tenants were taken down. Apply DKIM signing and configure DMARC quarantine policies.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Exchange",
+    "Cisco"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "published": "2026-12-14T14:04:56Z",
+   "added": "2026-12-14T14:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
   {
    "id": "2e4e0e7733",
    "headline": "Kryptos Logic supplied zero-days to Intellexa Predator spyware",

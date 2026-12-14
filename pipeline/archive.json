@@ -4638,6 +4638,13 @@
 "sev": "critical",
 "summary": "CISA added CVE-2026-145693, an actively exploited Exchange Server spoofing vulnerability, to its Known Exploited Vulnerabilities catalog. The flaw affects Exchange Server SE and earlier versions. Microsoft released an emergency mitigation via Exchange Emergency Mitigation Service but no permanent patch. Federal agencies must remediate by December 10. CISA urges all organizations to apply the mitigation immediately."
 },
+"866887b8bf": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Microsoft 365 SoftSeal flaw enabled spoofing 100+ brands",
+"sev": "high",
+"summary": "A flaw in Microsoft 365 called SoftSeal allowed attackers to send phishing emails impersonating over 100 brands that passed SPF, DMARC, and ARC authentication checks. The campaign ran from October through early December, with an estimated 10 million malicious emails sent. Microsoft deployed an out-of-band fix on December 6 and confirmed the malicious tenants were taken down. Apply DKIM signing and configure DMARC quarantine policies."
+},
 "8694430c3b": {
 "cves": [],
 "date": "2026-11-06",
@@ -5641,6 +5648,13 @@
 "sev": "high",
 "summary": "Hackers compromised iRhythm third-party-hosted business applications, stealing personal information and account and device data. An HHS filing disclosed the breach affects 8.2 million individuals. iRhythm is a medical device company providing remote cardiac monitoring solutions. Affected individuals should monitor for identity theft and consider credit monitoring services."
 },
+"b39a79c950": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Moroccan national arrested as suspected Kazu ransomware operator",
+"sev": "high",
+"summary": "Moroccan authorities arrested a suspect linked to the Kazu ransomware group, active since mid-2025 and responsible for at least 42 attacks globally. Kazu exploited credentials and vulnerable applications, deployed SmokeLoader, and used double extortion tactics. Notable victim: New Zealand's Manage My Health, affecting 100,000 patients. Joint investigation by New Zealand, US, and Moroccan agencies seized infrastructure and disrupted operations."
+},
 "b498d00070": {
 "cves": [],
 "date": "2026-12-14",
@@ -5963,6 +5977,13 @@
 "headline": "DNS typos expose US government email systems to abuse",
 "sev": "high",
 "summary": "Erroneous or outdated DNS records in US government email infrastructure create security gaps that attackers can exploit to gain unauthorized access and control. The misconfiguration affects email systems across government organizations. Administrators should audit DNS records for accuracy and implement monitoring to detect unauthorized changes."
+},
+"c66761e38d": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "RadNet medical imaging reports three separate cyber incidents",
+"sev": "high",
+"summary": "US medical imaging company RadNet disclosed three cybersecurity incidents spanning October through December affecting its eRAD workflow software and cloud infrastructure. October attacks exploited a vulnerability in older eRAD releases, November incident involved a third-party transfer server, and December incident disrupted DeepHealth cloud services. Patient data exposure is under investigation. No attackers identified or material operational impact reported to date."
 },
 "c6956696e2": {
 "cves": [
@@ -6904,6 +6925,13 @@
 "headline": "Linux kernel MPTCP flaw enables remote root attacks",
 "sev": "critical",
 "summary": "Security researchers at Anthropic discovered a critical Linux kernel vulnerability in Multipath TCP (MPTCP) listeners that allows unauthenticated remote attackers to execute commands as root. The flaw affects servers running MPTCP. An exploit has been developed. Administrators should prioritize patching affected kernel versions and restrict access to MPTCP listeners until patches are deployed."
+},
+"f205f8addb": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "EU sanctions Iranian IRGC cyber unit for French supermarket attacks",
+"sev": "critical",
+"summary": "EU imposed sanctions on Iran's IRGC cyber unit Shahid Kaveh and three officers for disrupting refrigeration systems at approximately 700 French supermarkets in November, causing stock losses, financial damage, and 15 fires. Unit also targeted hydroelectric installations and previously attacked US water utilities. Sanctions include asset freezes and travel bans. Farsi artifacts and infrastructure linked attackers."
 },
 "f316d41a09": {
 "cves": [],
