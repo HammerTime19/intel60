@@ -2152,6 +2152,13 @@
 "sev": "critical",
 "summary": "RubyGems.org patched a critical vulnerability allowing any account with a push-capable API key to upload malicious regular expressions in gem metadata. Researchers chained this with a memory corruption bug in Ruby's regexp compiler to achieve remote code execution on the registry. The flaw has been fixed. Gem developers should ensure API keys are properly secured and monitor for suspicious gem uploads."
 },
+"1ac1c1c88c": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "MedCom Solutions data breach affects 500,000 people",
+"sev": "high",
+"summary": "Healthcare software provider MedCom Solutions disclosed a data breach affecting 503,779 people. Threat actors accessed servers hosted by managed services provider Expedient Data Center between September 18-22, 2025, exfiltrating files containing protected health information. Stolen data includes names, Social Security numbers, insurance details, medical records, and provider information. No cybercrime group claimed responsibility. Notifications began in September 2026."
+},
 "1b4f07400f": {
 "cves": [],
 "date": "2026-10-29",
