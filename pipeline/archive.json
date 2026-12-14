@@ -739,9 +739,39 @@
 "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
 "sev": "high"
 },
+"CVE-2026-133275": {
+"cvss": 5.3,
+"date": "2026-12-14",
+"desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
+"due": "2026-11-28",
+"epss": 0.00903,
+"kev": true,
+"name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
+"sev": "medium"
+},
+"CVE-2026-133303": {
+"cvss": 9.8,
+"date": "2026-12-14",
+"desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
+"due": "2026-11-28",
+"epss": 0.01551,
+"kev": true,
+"name": "Mitel MiCollab XML Injection Vulnerability",
+"sev": "critical"
+},
+"CVE-2026-133311": {
+"cvss": 5.9,
+"date": "2026-12-14",
+"desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
+"due": "2026-12-09",
+"epss": 0.01128,
+"kev": true,
+"name": "Mitel MiCollab Weak Authentication Vulnerability",
+"sev": "medium"
+},
 "CVE-2026-133323": {
 "cvss": 9.8,
-"date": "2026-11-25",
+"date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
 "due": "2026-11-28",
 "epss": 0.12422,
@@ -749,6 +779,16 @@
 "kev": true,
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
 "sev": "critical"
+},
+"CVE-2026-133324": {
+"cvss": 5.3,
+"date": "2026-12-14",
+"desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
+"due": "2026-11-28",
+"epss": 0.00973,
+"kev": true,
+"name": "Mitel MiCollab Not Failing Securely Vulnerability",
+"sev": "medium"
 },
 "CVE-2026-133469": {
 "cvss": 9.8,
@@ -2896,6 +2936,19 @@
 "headline": "Adobe Campaign Classic eight critical code execution flaws patched",
 "sev": "critical",
 "summary": "Adobe released patches for eight critical vulnerabilities in Campaign Classic, including CVE-2026-104351 (CVSS 9.9) enabling arbitrary code execution, security bypass, and privilege escalation. No exploitation in the wild has been confirmed yet. Organizations running Campaign Classic should apply these patches immediately to prevent remote code execution attacks on email marketing infrastructure."
+},
+"42c9ac6e16": {
+"cves": [
+"CVE-2026-133275",
+"CVE-2026-133303",
+"CVE-2026-133311",
+"CVE-2026-133323",
+"CVE-2026-133324"
+],
+"date": "2026-12-14",
+"headline": "Mitel MiCollab critical flaws exploited in AI-assisted attacks",
+"sev": "critical",
+"summary": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance following disclosure of critical flaws being actively exploited. Five vulnerabilities (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324) enable arbitrary file upload, command execution, information disclosure, and authentication bypass. CISA added them to its Known Exploited Vulnerabilities catalog. Mitel urges customers to apply mitigations immediately while security updates are developed."
 },
 "42e11bb13d": {
 "cves": [],

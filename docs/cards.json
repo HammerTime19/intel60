@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-14T08:30:33Z",
+ "updated": "2026-12-14T09:01:12Z",
  "cards": [
+  {
+   "id": "42c9ac6e16",
+   "headline": "Mitel MiCollab critical flaws exploited in AI-assisted attacks",
+   "summary": "Mitel released an updated hardening script for MiCollab and MiVoice Business Solution Virtual Instance following disclosure of critical flaws being actively exploited. Five vulnerabilities (CVE-2026-133275, CVE-2026-133303, CVE-2026-133311, CVE-2026-133323, CVE-2026-133324) enable arbitrary file upload, command execution, information disclosure, and authentication bypass. CISA added them to its Known Exploited Vulnerabilities catalog. Mitel urges customers to apply mitigations immediately while security updates are developed.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-133275",
+    "CVE-2026-133303",
+    "CVE-2026-133311",
+    "CVE-2026-133323",
+    "CVE-2026-133324"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+   "published": "2026-12-14T07:48:35Z",
+   "added": "2026-12-14T09:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-133275": {
+     "kev": true,
+     "epss": 0.00903,
+     "pct": 0.61437,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861."
+    },
+    "CVE-2026-133303": {
+     "kev": true,
+     "epss": 0.01551,
+     "pct": 0.76372,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862."
+    },
+    "CVE-2026-133311": {
+     "kev": true,
+     "epss": 0.01128,
+     "pct": 0.67902,
+     "cvss": 5.9,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863."
+    },
+    "CVE-2026-133323": {
+     "kev": true,
+     "epss": 0.12422,
+     "pct": 0.96444,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864."
+    },
+    "CVE-2026-133324": {
+     "kev": true,
+     "epss": 0.00973,
+     "pct": 0.6369,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877."
+    }
+   },
+   "cve_checked": "2026-12-14T09:01:12Z"
+  },
   {
    "id": "06a85b7f21",
    "headline": "Phishing emails hide credential harvesting in HTML files",
@@ -6065,45 +6134,6 @@
    "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
    "published": "2026-11-30T10:10:14Z",
    "added": "2026-11-30T10:30:34Z",
-   "also": []
-  },
-  {
-   "id": "5d885b0f56",
-   "headline": "easyDNS breach exposes customer data and AWS keys",
-   "summary": "Canadian domain registrar easyDNS disclosed a data breach affecting customer personal information and AWS access keys after attackers compromised its AWS account last week. The scope includes stolen credentials that could enable unauthorized cloud infrastructure access. Affected customers should immediately rotate their AWS keys and review account activity for unauthorized changes.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-   "published": "2026-11-30T08:53:56Z",
-   "added": "2026-11-30T09:00:41Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
-    }
-   ]
-  },
-  {
-   "id": "53c93a9854",
-   "headline": "Godfather Tech malware targets 182 banks across 56 countries",
-   "summary": "Godfather Tech, an Android banking and cryptocurrency malware, is designed to impersonate 182 banks across 56 countries and 38 crypto and payment platforms. Researchers at CloudSEK discovered the commercial malware offering through an exposed folder containing development files. The malware uses AI to identify victims with the most money. Financial institutions and users in affected regions should monitor for suspicious mobile applications and implement mobile security controls.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-   "published": "2026-11-30T08:51:11Z",
-   "added": "2026-11-30T09:30:34Z",
    "also": []
   }
  ]
