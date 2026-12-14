@@ -5609,6 +5609,13 @@
 "sev": "high",
 "summary": "Hackers compromised iRhythm third-party-hosted business applications, stealing personal information and account and device data. An HHS filing disclosed the breach affects 8.2 million individuals. iRhythm is a medical device company providing remote cardiac monitoring solutions. Affected individuals should monitor for identity theft and consider credit monitoring services."
 },
+"b498d00070": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Microsoft December security updates fail on Windows 11 systems",
+"sev": "high",
+"summary": "Microsoft is investigating installation failures for December 2026 security updates on Windows 11 24H2 systems. Users report error code 0x800f081f, with updates failing even after downloading successfully, sometimes at 99%. The issue affects systems updated since October 28, 2026. Microsoft has not provided a resolution timeline but acknowledges the widespread deployment problem."
+},
 "b4ac4b6412": {
 "cves": [],
 "date": "2026-11-30",
@@ -6579,6 +6586,13 @@
 "headline": "Etherscan breached via ASP.NET and IIS flaws; ransomware deployed",
 "sev": "critical",
 "summary": "Etherscan disclosed that attackers exploited CVE-2026-142748 (ASP.NET RCE, CVSS 9.8) and CVE-2026-145705 (IIS2Bleed, CVSS 7.5) to compromise some servers. Over 263,000 exploitation attempts detected targeting 3,504 IPs across 75 countries. Attackers deployed ransomware (Mallox, Sorry) and backdoors (TdAgent). Etherscan has patched systems, rotated credentials, and hardened infrastructure. Scope of data exposure under investigation."
+},
+"e79eb756a4": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Mailbird email client Windows installers contained malware",
+"sev": "critical",
+"summary": "Mailbird Next version 4.38.2 for Windows included malware in official installers and updates. The broad-access malware gave attackers potential entry to affected computers. The company released version 4.39.1 to detect and remove the identified malware. Users should update immediately, run full antivirus scans, change passwords from another device, and consider reinstalling Windows if the malware was detected."
 },
 "e7c273fee4": {
 "cves": [],

@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-14T11:30:38Z",
+ "updated": "2026-12-14T12:00:46Z",
  "cards": [
+  {
+   "id": "b498d00070",
+   "headline": "Microsoft December security updates fail on Windows 11 systems",
+   "summary": "Microsoft is investigating installation failures for December 2026 security updates on Windows 11 24H2 systems. Users report error code 0x800f081f, with updates failing even after downloading successfully, sometimes at 99%. The issue affects systems updated since October 28, 2026. Microsoft has not provided a resolution timeline but acknowledges the widespread deployment problem.",
+   "severity": "high",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "published": "2026-12-14T11:46:23Z",
+   "added": "2026-12-14T12:00:45Z",
+   "also": []
+  },
+  {
+   "id": "e79eb756a4",
+   "headline": "Mailbird email client Windows installers contained malware",
+   "summary": "Mailbird Next version 4.38.2 for Windows included malware in official installers and updates. The broad-access malware gave attackers potential entry to affected computers. The company released version 4.39.1 to detect and remove the identified malware. Users should update immediately, run full antivirus scans, change passwords from another device, and consider reinstalling Windows if the malware was detected.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "published": "2026-12-14T10:59:08Z",
+   "added": "2026-12-14T12:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ]
+  },
   {
    "id": "35d88e5af9",
    "headline": "Deloitte breach exposes US employee payroll and personal data",
