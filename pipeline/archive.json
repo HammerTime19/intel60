@@ -5255,6 +5255,13 @@
 "sev": "high",
 "summary": "French cooperative bank BRED Banque Populaire suffered a cyberattack exposing personal and banking information for fewer than 3% of its 1.7 million customers. The breach disrupted online banking services and certain transaction types for 24 hours. No financial losses or fraudulent transactions were confirmed. BRED filed a criminal complaint with French authorities; the attack's origin remains under investigation."
 },
+"a0ba47e25f": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Popup Maker plugin poisoned feed backdoors 300,000 WordPress sites",
+"sev": "critical",
+"summary": "Attackers compromised the notification feed for the Popup Maker WordPress plugin (600,000 installs) to inject malicious JavaScript targeting administrators. Versions 1.17.1-1.24.0 were affected; the malicious payload installed a backdoor plugin disguised as 'WP Uploads Manager' to steal credentials, create hidden admin accounts, and enable file management. Update to 1.25.0 immediately and audit sites for unauthorized accounts and plugins."
+},
 "a10399d12c": {
 "cves": [],
 "date": "2026-12-11",
