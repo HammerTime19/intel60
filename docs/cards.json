@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-14T13:30:44Z",
+ "updated": "2026-12-14T14:01:18Z",
  "cards": [
+  {
+   "id": "2e4e0e7733",
+   "headline": "Kryptos Logic supplied zero-days to Intellexa Predator spyware",
+   "summary": "Investigation confirms Kryptos Logic, a U.S. security company, supplied iOS and Android zero-day exploits to Intellexa's Predator spyware from at least 2021 to 2024. Company says it stopped after Treasury sanctions in March 2024. Exploits targeted real victims including journalists and opposition politicians. Supply continued after July 2023 Commerce Department Entity List designation. Coruna kit also traced to same exploit sources.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "published": "2026-12-14T13:16:33Z",
+   "added": "2026-12-14T14:00:51Z",
+   "also": []
+  },
+  {
+   "id": "44d4ce5377",
+   "headline": "Zotero MCP server supply chain hit with malware dropper",
+   "summary": "Attackers compromised zotero-mcp-server Python package via stolen credentials, injecting malware downloader in version 0.18.1. The package has 10,000+ weekly downloads. Malware triggers on legitimate CLI commands, targeting Windows and macOS with custom payloads including credential theft and screenshot capture. Docker images also compromised. Users should revert to version 0.18.0 and rotate secrets.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "published": "2026-12-14T13:16:08Z",
+   "added": "2026-12-14T14:00:51Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1105",
+     "name": "Ingress Tool Transfer"
+    }
+   ]
+  },
   {
    "id": "3c502d57a0",
    "headline": "SSA cuts state unemployment system connections amid cyberattacks",
@@ -111,7 +149,8 @@
      "pct": 0.99987,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+     "epss0": 0.9999
     },
     "CVE-2026-145705": {
      "kev": false,
@@ -119,7 +158,8 @@
      "pct": 0.99516,
      "cvss": 7.5,
      "sev": "high",
-     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+     "epss0": 0.73983
     }
    },
    "cve_checked": "2026-12-14T10:30:48Z"
@@ -170,7 +210,8 @@
      "pct": 0.61437,
      "cvss": 5.3,
      "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861."
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
+     "epss0": 0.00903
     },
     "CVE-2026-133303": {
      "kev": true,
@@ -178,7 +219,8 @@
      "pct": 0.76372,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862."
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
+     "epss0": 0.01551
     },
     "CVE-2026-133311": {
      "kev": true,
@@ -186,7 +228,8 @@
      "pct": 0.67902,
      "cvss": 5.9,
      "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863."
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
+     "epss0": 0.01128
     },
     "CVE-2026-133323": {
      "kev": true,
@@ -194,7 +237,8 @@
      "pct": 0.96444,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864."
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
+     "epss0": 0.12422
     },
     "CVE-2026-133324": {
      "kev": true,
@@ -202,7 +246,8 @@
      "pct": 0.6369,
      "cvss": 5.3,
      "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877."
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
+     "epss0": 0.00973
     }
    },
    "cve_checked": "2026-12-14T09:01:12Z"
@@ -555,6 +600,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
     }
    ],
    "attack": [
@@ -1264,7 +1313,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-14T07:30:58Z"
+   "cve_checked": "2026-12-14T14:01:18Z"
   },
   {
    "id": "a32131493c",
