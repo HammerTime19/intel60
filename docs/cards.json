@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:01:12Z",
+ "updated": "2026-12-14T09:30:39Z",
  "cards": [
   {
    "id": "42c9ac6e16",
@@ -91,6 +91,28 @@
     {
      "id": "T1598",
      "name": "Phishing for Information"
+    }
+   ]
+  },
+  {
+   "id": "a02c7138c4",
+   "headline": "UK attributes FSB Center 16 attack on energy sector, imposes sanctions",
+   "summary": "Britain blamed Russia's FSB Center 16 for a June cyberattack on its energy sector, the highest confidence level in UK intelligence assessment. Impact was limited and energy supply was not threatened. The UK imposed sanctions on the unit alongside Poland, whose energy grid suffered a similar attack in December 2025 that could have left 500,000 people without electricity. Center 16 has long targeted energy infrastructure globally.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Cisco"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+   "published": "2026-12-14T00:00:00Z",
+   "added": "2026-12-14T09:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
     }
    ]
   },
@@ -301,7 +323,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
    "published": "2026-12-11T20:16:48Z",
    "added": "2026-12-11T20:30:50Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+    }
+   ],
    "attack": [
     {
      "id": "T1598",

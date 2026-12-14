@@ -5141,6 +5141,13 @@
 "sev": "high",
 "summary": "A researcher discovered that installing WordPress patches for an actively exploited vulnerability leaves a temporary attack window. The update unpacks files using the old unpatched code before applying the fix, allowing attackers to execute code on servers during the installation process. Site administrators should take web access offline or block external traffic before patching to prevent exploitation during this critical window."
 },
+"a02c7138c4": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "UK attributes FSB Center 16 attack on energy sector, imposes sanctions",
+"sev": "high",
+"summary": "Britain blamed Russia's FSB Center 16 for a June cyberattack on its energy sector, the highest confidence level in UK intelligence assessment. Impact was limited and energy supply was not threatened. The UK imposed sanctions on the unit alongside Poland, whose energy grid suffered a similar attack in December 2025 that could have left 500,000 people without electricity. Center 16 has long targeted energy infrastructure globally."
+},
 "a02fb0af29": {
 "cves": [],
 "date": "2026-11-09",
