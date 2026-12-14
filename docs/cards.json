@@ -1,6 +1,57 @@
 {
- "updated": "2026-12-14T17:00:43Z",
+ "updated": "2026-12-14T17:31:05Z",
  "cards": [
+  {
+   "id": "3992292084",
+   "headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
+   "summary": "Three Microsoft flaws—CVE-2026-105519, CVE-2026-145705 (IIS2Bleed), and CVE-2026-142748 (NemesIIS)—are under active exploitation, with the first confirmed as a zero-day. Over 266,480 exploitation attempts recorded in one week. Attacks deliver miners, trojans, and ransomware. Apply patches immediately and monitor for suspicious IIS activity.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-145705",
+    "CVE-2026-142748"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "published": "2026-12-14T15:37:39Z",
+   "added": "2026-12-14T17:30:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-105519": {
+     "kev": true,
+     "epss": 0.55467,
+     "pct": 0.99101,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network."
+    },
+    "CVE-2026-145705": {
+     "kev": false,
+     "epss": 0.73983,
+     "pct": 0.99516,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+    },
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.9999,
+     "pct": 0.99987,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-14T17:31:04Z"
+  },
   {
    "id": "ced29966cd",
    "headline": "Akira ransomware gang dismantled in 12-country operation",
@@ -142,7 +193,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
    "published": "2026-12-14T14:04:56Z",
    "added": "2026-12-14T14:30:44Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",

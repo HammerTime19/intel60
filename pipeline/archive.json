@@ -168,7 +168,7 @@
 },
 "CVE-2026-105519": {
 "cvss": 8.1,
-"date": "2026-12-11",
+"date": "2026-12-14",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-13",
 "epss": 0.55467,
@@ -2752,6 +2752,17 @@
 "headline": "DarkBlinders targets Israeli and Iraqi Kurdish government cloud systems",
 "sev": "high",
 "summary": "An Iran state-aligned threat actor called DarkBlinders compromised government cloud environments affecting Israel and the Kurdistan Region of Iraq between August and October 2026. The attack compromised a high-profile Israeli individual and additional government targets. Researchers from Dream Research Labs disclosed the cyber espionage campaign details. The scope and current status of remediation efforts are under investigation."
+},
+"3992292084": {
+"cves": [
+"CVE-2026-105519",
+"CVE-2026-145705",
+"CVE-2026-142748"
+],
+"date": "2026-12-14",
+"headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
+"sev": "critical",
+"summary": "Three Microsoft flaws—CVE-2026-105519, CVE-2026-145705 (IIS2Bleed), and CVE-2026-142748 (NemesIIS)—are under active exploitation, with the first confirmed as a zero-day. Over 266,480 exploitation attempts recorded in one week. Attacks deliver miners, trojans, and ransomware. Apply patches immediately and monitor for suspicious IIS activity."
 },
 "39a3bbac22": {
 "cves": [],
