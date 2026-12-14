@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T14:30:45Z",
+ "updated": "2026-12-14T15:00:57Z",
  "cards": [
+  {
+   "id": "56c1b8662f",
+   "headline": "Moscow film school hacked over sexual harassment allegations",
+   "summary": "Hackers defaced Moscow Institute of Film and Television's website alleging an instructor sexually harassed female students. The attackers claimed access to personal data, academic systems and payment records, demanding a public apology and policy reversal within 24 hours. The university suspended the instructor pending investigation. Hackers stated they would not leak data despite initial threats.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
+   "published": "2026-12-14T14:45:00Z",
+   "added": "2026-12-14T15:00:57Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1491",
+     "name": "Defacement"
+    }
+   ]
+  },
   {
    "id": "f205f8addb",
    "headline": "EU sanctions Iranian IRGC cyber unit for French supermarket attacks",
@@ -137,7 +157,12 @@
    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
    "published": "2026-12-14T12:53:15Z",
    "added": "2026-12-14T13:00:45Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment"
+    }
+   ]
   },
   {
    "id": "1ac1c1c88c",
@@ -6284,20 +6309,6 @@
    "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
    "published": "2026-11-30T15:48:50Z",
    "added": "2026-11-30T16:30:40Z",
-   "also": []
-  },
-  {
-   "id": "9540e50fd1",
-   "headline": "Programmer behind Russian Post 2021 hack receives psychiatric treatment order",
-   "summary": "A Moscow court has ordered mandatory psychiatric treatment for a programmer involved in a 2021 cyberattack against Russia's state-owned postal service. The court's decision marks a legal consequence for the individual's role in the breach. No new technical details or impacts were disclosed in this sentencing development.",
-   "severity": "info",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/russia-post-cyberattack-sentencing",
-   "published": "2026-11-30T15:00:00Z",
-   "added": "2026-11-30T15:00:38Z",
    "also": []
   }
  ]
