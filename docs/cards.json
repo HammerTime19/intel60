@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T10:30:49Z",
+ "updated": "2026-12-14T11:00:49Z",
  "cards": [
+  {
+   "id": "35d88e5af9",
+   "headline": "Deloitte breach exposes US employee payroll and personal data",
+   "summary": "Deloitte disclosed a data breach affecting US employee payroll records discovered on September 21, 2026. Attackers accessed names, Social Security numbers, dates of birth, bank account details, and compensation information. The company found no evidence of data leakage or misuse and stated no clients were affected. Deloitte blocked access, launched an investigation with external experts, and notified law enforcement and regulators.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "published": "2026-12-14T10:40:07Z",
+   "added": "2026-12-14T11:00:45Z",
+   "also": []
+  },
   {
    "id": "e783a32bf3",
    "headline": "Etherscan breached via ASP.NET and IIS flaws; ransomware deployed",
@@ -6195,20 +6209,6 @@
      "url": "https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/"
     }
    ]
-  },
-  {
-   "id": "1a7aa26c3e",
-   "headline": "RubyGems critical flaw enables registry remote code execution",
-   "summary": "RubyGems.org patched a critical vulnerability allowing any account with a push-capable API key to upload malicious regular expressions in gem metadata. Researchers chained this with a memory corruption bug in Ruby's regexp compiler to achieve remote code execution on the registry. The flaw has been fixed. Gem developers should ensure API keys are properly secured and monitor for suspicious gem uploads.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
-   "published": "2026-11-30T10:43:14Z",
-   "added": "2026-11-30T11:00:37Z",
-   "also": []
   }
  ]
 }

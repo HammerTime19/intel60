@@ -2656,6 +2656,13 @@
 "sev": "critical",
 "summary": "A high-severity unauthenticated race condition vulnerability in WordPress is under active exploitation by threat actors. The flaw enables remote code execution without authentication. WordPress installations are widely deployed across the internet, making this a significant risk. Users should prioritize updating to the patched version immediately when available and monitor for suspicious activity on compromised sites."
 },
+"35d88e5af9": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Deloitte breach exposes US employee payroll and personal data",
+"sev": "high",
+"summary": "Deloitte disclosed a data breach affecting US employee payroll records discovered on September 21, 2026. Attackers accessed names, Social Security numbers, dates of birth, bank account details, and compensation information. The company found no evidence of data leakage or misuse and stated no clients were affected. Deloitte blocked access, launched an investigation with external experts, and notified law enforcement and regulators."
+},
 "3632eace05": {
 "cves": [],
 "date": "2026-11-04",
