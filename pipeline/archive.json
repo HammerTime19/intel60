@@ -1395,6 +1395,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-65320": {
+"cvss": 8.1,
+"date": "2026-12-14",
+"desc": "fastcore through 2.2.44 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that…",
+"epss": 0.01455,
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-76418": {
 "cvss": 8.6,
 "date": "2026-10-29",
@@ -1841,6 +1849,15 @@
 "headline": "Siemens, Schneider patch critical ICS flaws on year-end Patch Tuesday",
 "sev": "high",
 "summary": "Siemens released 13 advisories covering approximately 30 vulnerabilities across industrial products including Sicam FCM Configurator and Sentron 7KT PAC1261 Data Manager, with critical arbitrary code execution flaws addressed. Schneider Electric issued two advisories covering database credential exposure in PowerLogic Engineering Suite and other high-severity flaws. Additional vendors including ABB, Phoenix Contact, and multiple others patched related vulnerabilities in industrial control systems."
+},
+"0d092bdeb2": {
+"cves": [
+"CVE-2026-65320"
+],
+"date": "2026-12-14",
+"headline": "Python fastcore path traversal unfixed for five months",
+"sev": "critical",
+"summary": "CVE-2026-65320, a critical path traversal vulnerability in widely-deployed Python library fastcore, remains unpatched despite disclosure in July and exploit code released in September. The flaw affects 19 million monthly downloads and projects including Google Colab and Kaggle. It enables arbitrary file writes and code execution through crafted TAR archives. No exploitation in the wild yet confirmed, but researchers warn detection is difficult. Upgrade to Python 3.14+ or avoid extracting untrusted archives."
 },
 "0d8d39d2f1": {
 "cves": [],

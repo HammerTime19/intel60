@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-14T19:30:51Z",
+ "updated": "2026-12-14T20:00:43Z",
  "cards": [
+  {
+   "id": "0d092bdeb2",
+   "headline": "Python fastcore path traversal unfixed for five months",
+   "summary": "CVE-2026-65320, a critical path traversal vulnerability in widely-deployed Python library fastcore, remains unpatched despite disclosure in July and exploit code released in September. The flaw affects 19 million monthly downloads and projects including Google Colab and Kaggle. It enables arbitrary file writes and code execution through crafted TAR archives. No exploitation in the wild yet confirmed, but researchers warn detection is difficult. Upgrade to Python 3.14+ or avoid extracting untrusted archives.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-65320"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "published": "2026-12-14T19:32:22Z",
+   "added": "2026-12-14T20:00:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-65320": {
+     "kev": false,
+     "epss": 0.01455,
+     "pct": 0.74797,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "fastcore through 2.2.44 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that…"
+    }
+   },
+   "cve_checked": "2026-12-14T20:00:43Z"
+  },
   {
    "id": "3992292084",
    "headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
