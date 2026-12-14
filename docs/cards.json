@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:00:49Z",
+ "updated": "2026-12-14T11:30:38Z",
  "cards": [
   {
    "id": "35d88e5af9",
@@ -291,7 +291,12 @@
    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
    "published": "2026-12-12T10:10:06Z",
    "added": "2026-12-12T10:30:43Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1552",
@@ -6190,25 +6195,6 @@
    "published": "2026-11-30T12:04:14Z",
    "added": "2026-11-30T12:11:02Z",
    "also": []
-  },
-  {
-   "id": "8447ac0105",
-   "headline": "Com group leader sentenced 14.5 years for blackmailing children",
-   "summary": "A leader of The Com, a cybercrime collective targeting minors, received a 14.5-year prison sentence for blackmailing undisclosed numbers of young girls. The organization operated as an online criminal enterprise focused on extortion and exploitation of children and teenagers. Law enforcement successfully prosecuted and convicted the defendant, disrupting part of the collective's operations. Organizations and parents should reinforce digital safety education for minors.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
-   "published": "2026-11-30T11:24:10Z",
-   "added": "2026-11-30T11:30:33Z",
-   "also": [
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/"
-    }
-   ]
   }
  ]
 }
