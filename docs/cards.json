@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-14T15:30:37Z",
+ "updated": "2026-12-14T16:00:41Z",
  "cards": [
+  {
+   "id": "ced29966cd",
+   "headline": "Akira ransomware gang dismantled in 12-country operation",
+   "summary": "Law enforcement from 12 countries arrested one suspect in Romania and seized over 300 servers and domains from the Akira ransomware gang. The financially motivated group claimed $244 million in proceeds as of September 2025, primarily targeting small and medium businesses in manufacturing, education, IT, healthcare, finance and agriculture. Investigators linked Akira to Conti, Karakurt and other Russian-speaking networks, recovering 3 million euros in cryptocurrency.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
+   "published": "2026-12-14T15:35:45Z",
+   "added": "2026-12-14T16:00:41Z",
+   "also": []
+  },
+  {
+   "id": "dfc31c9108",
+   "headline": "Shai-Hulud supply chain worm targets AI agent configs",
+   "summary": "A variant of the Shai-Hulud supply chain worm has emerged targeting AI coding agent configuration files on GitHub. Over 400 repositories across 50 GitHub accounts have been affected so far. The worm spreads through compromised dependencies in development environments used by AI agents, potentially enabling attackers to inject malicious code into AI-assisted development workflows.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "published": "2026-12-14T15:33:19Z",
+   "added": "2026-12-14T16:00:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1583",
+     "name": "Acquire Infrastructure"
+    }
+   ]
+  },
   {
    "id": "56c1b8662f",
    "headline": "Moscow film school hacked over sexual harassment allegations",
@@ -6282,34 +6320,6 @@
     }
    },
    "cve_checked": "2026-11-30T16:30:41Z"
-  },
-  {
-   "id": "8ba2d9ec8f",
-   "headline": "BilimClass education platform suffers second cyberattack in Kazakhstan",
-   "summary": "BilimClass, a widely used Kazakh education software platform, was breached over the weekend in a second attack, prompting a temporary shutdown. The incident affected students. No details on exposed data or attacker identity have been disclosed. Schools should ensure they have backup access methods and monitor for credential compromise.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/kazakhstan-bilimclass-second-breach",
-   "published": "2026-11-30T15:55:00Z",
-   "added": "2026-11-30T16:30:40Z",
-   "also": []
-  },
-  {
-   "id": "97af748c92",
-   "headline": "TrojanPony malware targets AI coding tools, poisons 400+ repos",
-   "summary": "TrojanPony malware is compromising AI coding tools and plugins to poison software repositories and spread malware across the supply chain. The campaign affects over 400 repositories. MopsStealer infections continue spreading concurrently. Organizations should audit coding-agent skills and plugins for unauthorized modifications and monitor for supply chain contamination.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-   "published": "2026-11-30T15:48:50Z",
-   "added": "2026-11-30T16:30:40Z",
-   "also": []
   }
  ]
 }

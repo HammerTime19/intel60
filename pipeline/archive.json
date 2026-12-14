@@ -6142,6 +6142,13 @@
 "sev": "high",
 "summary": "Researchers at Forever Security discovered that malicious browser extensions running scripts on claude.ai can exploit Claude Dispatch to execute code on users' Claude Desktop instances. Claude Dispatch enables task delegation from mobile devices to the desktop application. The vulnerability remains exploitable. Users should review browser extension permissions and disable unused extensions."
 },
+"ced29966cd": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Akira ransomware gang dismantled in 12-country operation",
+"sev": "high",
+"summary": "Law enforcement from 12 countries arrested one suspect in Romania and seized over 300 servers and domains from the Akira ransomware gang. The financially motivated group claimed $244 million in proceeds as of September 2025, primarily targeting small and medium businesses in manufacturing, education, IT, healthcare, finance and agriculture. Investigators linked Akira to Conti, Karakurt and other Russian-speaking networks, recovering 3 million euros in cryptocurrency."
+},
 "cf2ee3bf2e": {
 "cves": [],
 "date": "2026-12-07",
@@ -6489,6 +6496,13 @@
 "headline": "Telegram and WhatsApp urge iPhone users to update",
 "sev": "high",
 "summary": "WhatsApp and Telegram are urging users running vulnerable iOS versions to immediately update their applications due to a surge in malware infections affecting older iPhones. Users on legacy iOS versions face increased risk of infection through malicious websites. Updating to the latest iOS and app versions is recommended to protect against active malware threats."
+},
+"dfc31c9108": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "Shai-Hulud supply chain worm targets AI agent configs",
+"sev": "high",
+"summary": "A variant of the Shai-Hulud supply chain worm has emerged targeting AI coding agent configuration files on GitHub. Over 400 repositories across 50 GitHub accounts have been affected so far. The worm spreads through compromised dependencies in development environments used by AI agents, potentially enabling attackers to inject malicious code into AI-assisted development workflows."
 },
 "dfcd48a830": {
 "cves": [],
