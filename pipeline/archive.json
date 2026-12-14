@@ -1019,7 +1019,7 @@
 },
 "CVE-2026-142748": {
 "cvss": 9.8,
-"date": "2026-12-12",
+"date": "2026-12-14",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
 "epss": 0.9999,
@@ -1096,7 +1096,7 @@
 },
 "CVE-2026-145705": {
 "cvss": 7.5,
-"date": "2026-12-11",
+"date": "2026-12-14",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
 "epss": 0.73983,
 "epss0": 0.01317,
@@ -6563,6 +6563,16 @@
 "sev": "high",
 "summary": "ActiveCloud, a Belarusian cloud infrastructure provider, suffered a ransomware attack that disrupted customer services for several days. Hackers breached the company's systems and encrypted parts of its cloud infrastructure, preventing customers from accessing key services. The incident appears to have been resolved. Customers should review access logs and consider reviewing backup and disaster recovery procedures."
 },
+"e783a32bf3": {
+"cves": [
+"CVE-2026-142748",
+"CVE-2026-145705"
+],
+"date": "2026-12-14",
+"headline": "Etherscan breached via ASP.NET and IIS flaws; ransomware deployed",
+"sev": "critical",
+"summary": "Etherscan disclosed that attackers exploited CVE-2026-142748 (ASP.NET RCE, CVSS 9.8) and CVE-2026-145705 (IIS2Bleed, CVSS 7.5) to compromise some servers. Over 263,000 exploitation attempts detected targeting 3,504 IPs across 75 countries. Attackers deployed ransomware (Mallox, Sorry) and backdoors (TdAgent). Etherscan has patched systems, rotated credentials, and hardened infrastructure. Scope of data exposure under investigation."
+},
 "e7c273fee4": {
 "cves": [],
 "date": "2026-11-17",
@@ -7045,6 +7055,13 @@
 "headline": "US, tech giants urge faster post-quantum cryptography shift",
 "sev": "info",
 "summary": "NSA, CISA, and major tech companies called for accelerated post-quantum cryptography adoption after AI advances disclosed privately raised security concerns. While agencies assess no immediate threat to current encryption, adversaries are stockpiling encrypted data for future decryption. Organizations should prioritize NIST-approved PQC algorithms and identify vulnerable systems."
+},
+"fc1e3e0a31": {
+"cves": [],
+"date": "2026-12-14",
+"headline": "India mandates SIM binding for messaging apps from January 2027",
+"sev": "info",
+"summary": "India's government requires WhatsApp, Telegram, and Signal to bind new accounts to active SIM cards starting January 1, 2027. Existing accounts must undergo automated SIM binding by the same date. The measure aims to prevent account abuse via stolen SIMs and reduce phishing, scams, and online fraud. App providers must use a graded, non-intrusive approach with in-app notifications and phased restrictions before enforcement."
 },
 "fc4eb83ff2": {
 "cves": [],

@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-14T10:00:42Z",
+ "updated": "2026-12-14T10:30:49Z",
  "cards": [
+  {
+   "id": "e783a32bf3",
+   "headline": "Etherscan breached via ASP.NET and IIS flaws; ransomware deployed",
+   "summary": "Etherscan disclosed that attackers exploited CVE-2026-142748 (ASP.NET RCE, CVSS 9.8) and CVE-2026-145705 (IIS2Bleed, CVSS 7.5) to compromise some servers. Over 263,000 exploitation attempts detected targeting 3,504 IPs across 75 countries. Attackers deployed ransomware (Mallox, Sorry) and backdoors (TdAgent). Etherscan has patched systems, rotated credentials, and hardened infrastructure. Scope of data exposure under investigation.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-142748",
+    "CVE-2026-145705"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+   "published": "2026-12-14T10:03:00Z",
+   "added": "2026-12-14T10:30:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.9999,
+     "pct": 0.99987,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    },
+    "CVE-2026-145705": {
+     "kev": false,
+     "epss": 0.73983,
+     "pct": 0.99516,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+    }
+   },
+   "cve_checked": "2026-12-14T10:30:48Z"
+  },
+  {
+   "id": "fc1e3e0a31",
+   "headline": "India mandates SIM binding for messaging apps from January 2027",
+   "summary": "India's government requires WhatsApp, Telegram, and Signal to bind new accounts to active SIM cards starting January 1, 2027. Existing accounts must undergo automated SIM binding by the same date. The measure aims to prevent account abuse via stolen SIMs and reduce phishing, scams, and online fraud. App providers must use a graded, non-intrusive approach with in-app notifications and phased restrictions before enforcement.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+   "published": "2026-12-14T09:28:23Z",
+   "added": "2026-12-14T10:30:41Z",
+   "also": []
+  },
   {
    "id": "42c9ac6e16",
    "headline": "Mitel MiCollab critical flaws exploited in AI-assisted attacks",
@@ -6152,20 +6208,6 @@
    "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
    "published": "2026-11-30T10:43:14Z",
    "added": "2026-11-30T11:00:37Z",
-   "also": []
-  },
-  {
-   "id": "a16c980f95",
-   "headline": "Jagex RuneScape breach compromises player account data",
-   "summary": "Jagex, developer of RuneScape and Old School RuneScape, disclosed a breach in which attackers stole player data. The company advised all players to change their passwords immediately. No details on the number of affected accounts or types of data compromised have been disclosed. Players should update credentials and enable two-factor authentication if available.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-   "published": "2026-11-30T10:10:14Z",
-   "added": "2026-11-30T10:30:34Z",
    "also": []
   }
  ]
