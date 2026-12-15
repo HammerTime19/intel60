@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-15T12:30:39Z",
+ "updated": "2026-12-15T13:00:46Z",
  "cards": [
+  {
+   "id": "3b9e5235c2",
+   "headline": "Deutz AG supply chain attack targets engine-diagnostic software customers",
+   "summary": "Hackers compromised Deutz AG's SerDia engine-diagnostic software update service, infecting over 1,000 devices across hundreds of enterprises with credential-stealing malware. The attackers breached deutz-diagnose[.]de on December 2-3 and deployed malicious scripts harvesting browser sessions, Windows credentials, SSH keys, and cloud provider tokens. The campaign used AOF agentic framework. Organizations should isolate affected devices, rotate credentials, and block the updater pending vendor recovery guidance.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+   "published": "2026-12-15T12:54:33Z",
+   "added": "2026-12-15T13:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
+  {
+   "id": "fa5dc94dd9",
+   "headline": "Apple patches 347 vulnerabilities including exploited libxslt flaw",
+   "summary": "Apple released 10 security advisories fixing 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, Safari and other products. CVE-2026-125350 in libxslt was previously exploited against Chrome users by Google in November. Apple patched the flaw but found no evidence of exploitation against Apple users. Two critical macOS flaws in OpenSSH and CUPS could enable remote code execution. Users should update immediately.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-125350"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+   "published": "2026-12-15T12:28:46Z",
+   "added": "2026-12-15T13:00:45Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-125350": {
+     "kev": true,
+     "epss": 0.068,
+     "pct": 0.94331,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)"
+    }
+   },
+   "cve_checked": "2026-12-15T13:00:46Z"
+  },
   {
    "id": "c6540ec126",
    "headline": "Woolworths suffers $180M sales loss after cyberattacks",
@@ -6243,25 +6296,6 @@
    "published": "2026-12-01T15:40:23Z",
    "added": "2026-12-01T16:30:36Z",
    "also": []
-  },
-  {
-   "id": "31d74a7dcc",
-   "headline": "Fake game cheats flood GitHub, Hugging Face with malware",
-   "summary": "Attackers deployed over 5,000 malicious fake game-cheat pages on Hugging Face Spaces and GitHub, luring users to download password-stealing malware. The recovered Windows payload targets browser passwords, cookies, and gaming session data. JFrog identified 3,501 compromised Hugging Face Spaces linked to 1,559 repositories. Users should avoid downloading cheats from untrusted sources and monitor for credential compromise.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-   "published": "2026-12-01T12:36:27Z",
-   "added": "2026-12-01T13:30:36Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
-    }
-   ]
   }
  ]
 }
