@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T09:30:38Z",
+ "updated": "2026-12-15T10:00:52Z",
  "cards": [
+  {
+   "id": "8a136bc71d",
+   "headline": "Microsoft: November updates cause freezes on systems without TPM",
+   "summary": "Microsoft warned that Windows 11 devices lacking Trusted Platform Module 2.0 experience high CPU usage, startup delays, and app freezes after November 2026 security updates. Affected systems show svchost.exe consuming resources and KeyPreGenTask failures. Microsoft recommends enabling TPM 2.0 or using Known Issue Rollback as temporary mitigation. December update failures are also under investigation.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "published": "2026-12-15T09:54:27Z",
+   "added": "2026-12-15T10:00:51Z",
+   "also": []
+  },
   {
    "id": "b45df9eb98",
    "headline": "Microsoft emergency hotpatch fixes Windows startup failures",
@@ -14,6 +28,30 @@
    "published": "2026-12-15T08:47:51Z",
    "added": "2026-12-15T09:00:49Z",
    "also": []
+  },
+  {
+   "id": "c3ab90fb3a",
+   "headline": "19 malicious Firefox extensions steal Banco do Brasil credentials",
+   "summary": "Researchers discovered 19 malicious Firefox add-ons targeting Banco do Brasil corporate customers, available on Mozilla's official store since February. The extensions evolved over nine months from credential stealers to man-in-the-browser trojans, harvesting banking passwords, session cookies, and one-time codes via fake diagnostic tools. Attackers use email, SMS, and phone calls impersonating support staff. Users should uninstall suspicious extensions and enable additional authentication measures.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+   "published": "2026-12-15T08:46:42Z",
+   "added": "2026-12-15T10:00:51Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ]
   },
   {
    "id": "4941ee6ec4",

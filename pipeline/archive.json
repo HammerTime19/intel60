@@ -4773,6 +4773,13 @@
 "sev": "high",
 "summary": "The GhostAction hacking campaign, initially widespread, is scaling back public activity but attackers remain embedded in GitHub and other development environments. The shift toward targeting developer endpoints and cloud access suggests the group is transitioning tactics to maintain persistence. Defenders should monitor developer tools, GitHub repositories, and authentication logs for suspicious activity from compromised developer accounts."
 },
+"8a136bc71d": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "Microsoft: November updates cause freezes on systems without TPM",
+"sev": "high",
+"summary": "Microsoft warned that Windows 11 devices lacking Trusted Platform Module 2.0 experience high CPU usage, startup delays, and app freezes after November 2026 security updates. Affected systems show svchost.exe consuming resources and KeyPreGenTask failures. Microsoft recommends enabling TPM 2.0 or using Known Issue Rollback as temporary mitigation. December update failures are also under investigation."
+},
 "8afc2fab59": {
 "cves": [],
 "date": "2026-11-03",
@@ -6010,6 +6017,13 @@
 "headline": "pCloud Pass password manager confirms cyberattack",
 "sev": "critical",
 "summary": "pCloud Pass users reported unauthorized device access to accounts despite two-factor authentication being enabled, confirming a cyberattack on the password manager. The breach suggests attackers bypassed or compromised 2FA protections, raising concerns about credential security. Users should change their pCloud Pass master password immediately and review account activity. Those who reused passwords across services should update them on other platforms."
+},
+"c3ab90fb3a": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "19 malicious Firefox extensions steal Banco do Brasil credentials",
+"sev": "high",
+"summary": "Researchers discovered 19 malicious Firefox add-ons targeting Banco do Brasil corporate customers, available on Mozilla's official store since February. The extensions evolved over nine months from credential stealers to man-in-the-browser trojans, harvesting banking passwords, session cookies, and one-time codes via fake diagnostic tools. Attackers use email, SMS, and phone calls impersonating support staff. Users should uninstall suspicious extensions and enable additional authentication measures."
 },
 "c4daeac5c9": {
 "cves": [],
