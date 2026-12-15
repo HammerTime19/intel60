@@ -3625,6 +3625,13 @@
 "sev": "high",
 "summary": "Google Cloud identified three CPU side-channel flaws in AMD Turin processors that allow attackers with code on the same processor core to infer data from other processes or the kernel within a VM. Google has mitigated inter-VM and VM-to-host attacks. Customers must apply guest OS patches and perform stop-start operations to protect individual VMs from intra-process attacks."
 },
+"5ba57fb401": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "Hostile Harbor phishing kit hijacks 2,800 Microsoft 365 accounts",
+"sev": "high",
+"summary": "Phishing kit Hostile Harbor has compromised 2,800 Microsoft 365 accounts across 265 organizations since February. Attackers send phishing emails from compromised contacts, redirecting victims through legitimate services to fake Microsoft sign-in pages. After victims approve MFA, attackers register persistent TOTP authenticators in 18 seconds average. Recommend FIDO2 security keys, Conditional Access policies, and monitoring for suspicious authenticator registrations."
+},
 "5c6c31b6a9": {
 "cves": [],
 "date": "2026-11-03",
