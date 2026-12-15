@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-15T14:30:39Z",
+ "updated": "2026-12-15T15:00:44Z",
  "cards": [
+  {
+   "id": "16cdedc1bf",
+   "headline": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
+   "summary": "Apple's iOS 27.3 reintroduces a bug that leaks users' real IP addresses through WebTransport despite iCloud Private Relay being enabled. The vulnerability, CVE-2026-65352, was previously fixed in iOS 26.6.1 in August. Security researchers identified that changes to WebTransport in WebKit may have reversed earlier fixes. Users can enable Lockdown Mode to disable WebTransport and mitigate the issue until Apple releases a patch.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-65352"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+   "published": "2026-12-15T14:27:17Z",
+   "added": "2026-12-15T15:00:43Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-65352": {
+     "kev": false,
+     "epss": 0.00247,
+     "pct": 0.16887,
+     "cvss": 4.3,
+     "sev": "medium",
+     "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in iOS 26.6.1 and iPadOS 26.6.1, macOS Tahoe 26.6.2, visionOS 26.6.1. A website may be able to determine a user's IP address with Private Relay turned on."
+    }
+   },
+   "cve_checked": "2026-12-15T15:00:43Z"
+  },
   {
    "id": "170308b97a",
    "headline": "Ukraine dismantles fraudulent call centers using deepfakes",

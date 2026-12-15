@@ -1416,6 +1416,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-65352": {
+"cvss": 4.3,
+"date": "2026-12-15",
+"desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in iOS 26.6.1 and iPadOS 26.6.1, macOS Tahoe 26.6.2, visionOS 26.6.1. A website may be able to determine a user's IP address with Private Relay turned on.",
+"epss": 0.00247,
+"kev": false,
+"sev": "medium"
+},
 "CVE-2026-76418": {
 "cvss": 8.6,
 "date": "2026-10-29",
@@ -2103,6 +2111,15 @@
 "headline": "Skyw4lker device code phishing targets U.S. organizations",
 "sev": "high",
 "summary": "A phishing campaign dubbed Skyw4lker targets American businesses by abusing legitimate cloud services and authentication mechanisms rather than traditional credential theft. Attackers exploit trusted business workflows to compromise corporate accounts while minimizing detection. ANY.RUN's analysis exposed the technique. Organizations should implement device code phishing protections and review cloud service integrations for anomalous activity."
+},
+"16cdedc1bf": {
+"cves": [
+"CVE-2026-65352"
+],
+"date": "2026-12-15",
+"headline": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
+"sev": "high",
+"summary": "Apple's iOS 27.3 reintroduces a bug that leaks users' real IP addresses through WebTransport despite iCloud Private Relay being enabled. The vulnerability, CVE-2026-65352, was previously fixed in iOS 26.6.1 in August. Security researchers identified that changes to WebTransport in WebKit may have reversed earlier fixes. Users can enable Lockdown Mode to disable WebTransport and mitigate the issue until Apple releases a patch."
 },
 "170308b97a": {
 "cves": [],
