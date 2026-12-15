@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T14:00:47Z",
+ "updated": "2026-12-15T14:30:39Z",
  "cards": [
+  {
+   "id": "170308b97a",
+   "headline": "Ukraine dismantles fraudulent call centers using deepfakes",
+   "summary": "Ukrainian authorities arrested 42 people across two operations targeting fraudulent call centers using dating websites, fake investment schemes, and AI-generated deepfakes to steal money. One network targeted dating-site users offering explicit photos, then impersonated bank employees to harvest personal data. Another used deepfakes to impersonate government officials, convincing foreign victims their accounts had illegal activity and urgently needed fund transfers. Authorities seized cash, devices, and cryptocurrency wallets. Suspects face 5-12 years in prison.",
+   "severity": "info",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+   "published": "2026-12-15T14:05:00Z",
+   "added": "2026-12-15T14:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
   {
    "id": "3b9e5235c2",
    "headline": "Deutz AG supply chain attack targets engine-diagnostic software customers",

@@ -2104,6 +2104,13 @@
 "sev": "high",
 "summary": "A phishing campaign dubbed Skyw4lker targets American businesses by abusing legitimate cloud services and authentication mechanisms rather than traditional credential theft. Attackers exploit trusted business workflows to compromise corporate accounts while minimizing detection. ANY.RUN's analysis exposed the technique. Organizations should implement device code phishing protections and review cloud service integrations for anomalous activity."
 },
+"170308b97a": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "Ukraine dismantles fraudulent call centers using deepfakes",
+"sev": "info",
+"summary": "Ukrainian authorities arrested 42 people across two operations targeting fraudulent call centers using dating websites, fake investment schemes, and AI-generated deepfakes to steal money. One network targeted dating-site users offering explicit photos, then impersonated bank employees to harvest personal data. Another used deepfakes to impersonate government officials, convincing foreign victims their accounts had illegal activity and urgently needed fund transfers. Authorities seized cash, devices, and cryptocurrency wallets. Suspects face 5-12 years in prison."
+},
 "175ea91a08": {
 "cves": [
 "CVE-2024-10441"
