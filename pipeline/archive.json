@@ -945,7 +945,7 @@
 },
 "CVE-2026-141110": {
 "cvss": 9.4,
-"date": "2026-12-11",
+"date": "2026-12-15",
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
 "epss": 0.00781,
 "epss0": 0.00427,
@@ -3754,6 +3754,15 @@
 "headline": "SAP source code altered via stolen GitHub employee tokens",
 "sev": "critical",
 "summary": "SAP detected suspicious activity on GitHub where attackers used compromised employee credentials to access and modify source code repositories. The incident involved unauthorized copying and alteration of SAP's proprietary code. This represents a significant supply chain risk given SAP's enterprise software prominence. Organizations running SAP systems should monitor for supply chain implications and await official remediation guidance from SAP."
+},
+"62d3a9ee52": {
+"cves": [
+"CVE-2026-141110"
+],
+"date": "2026-12-15",
+"headline": "AI agent exploits Citrix NetScaler critical flaw for configs",
+"sev": "critical",
+"summary": "An AI-powered attacker exploited CVE-2026-141110 (CVSS 9.4) in Citrix NetScaler SVM to bypass authentication and steal configurations in a six-hour attack. The vulnerability affects NetScaler ADC, Gateway, and SVM versions 13.1 and 14.1. Citrix released patches last week. Organizations should apply updates immediately, restrict SVM management interface access, and isolate it from untrusted networks."
 },
 "62ff99ae77": {
 "cves": [],

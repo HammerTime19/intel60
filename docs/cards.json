@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:00:46Z",
+ "updated": "2026-12-15T13:30:47Z",
  "cards": [
   {
    "id": "3b9e5235c2",
@@ -26,6 +26,41 @@
      "name": "Unsecured Credentials"
     }
    ]
+  },
+  {
+   "id": "62d3a9ee52",
+   "headline": "AI agent exploits Citrix NetScaler critical flaw for configs",
+   "summary": "An AI-powered attacker exploited CVE-2026-141110 (CVSS 9.4) in Citrix NetScaler SVM to bypass authentication and steal configurations in a six-hour attack. The vulnerability affects NetScaler ADC, Gateway, and SVM versions 13.1 and 14.1. Citrix released patches last week. Organizations should apply updates immediately, restrict SVM management interface access, and isolate it from untrusted networks.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-141110"
+   ],
+   "watch": [
+    "Citrix"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+   "published": "2026-12-15T12:35:00Z",
+   "added": "2026-12-15T13:30:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-141110": {
+     "kev": false,
+     "epss": 0.00781,
+     "pct": 0.57675,
+     "cvss": 9.4,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43."
+    }
+   },
+   "cve_checked": "2026-12-15T13:30:46Z"
   },
   {
    "id": "fa5dc94dd9",
@@ -68,7 +103,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
    "published": "2026-12-15T11:14:19Z",
    "added": "2026-12-15T11:30:45Z",
-   "also": []
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+    }
+   ]
   },
   {
    "id": "8a136bc71d",
@@ -323,7 +363,12 @@
    "url": "https://therecord.media/iran-cyberattacks-france-eu",
    "published": "2026-12-14T14:30:00Z",
    "added": "2026-12-14T14:30:44Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1505",
