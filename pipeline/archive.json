@@ -5709,6 +5709,13 @@
 "sev": "high",
 "summary": "Moroccan authorities arrested a suspect linked to the Kazu ransomware group, active since mid-2025 and responsible for at least 42 attacks globally. Kazu exploited credentials and vulnerable applications, deployed SmokeLoader, and used double extortion tactics. Notable victim: New Zealand's Manage My Health, affecting 100,000 patients. Joint investigation by New Zealand, US, and Moroccan agencies seized infrastructure and disrupted operations."
 },
+"b45df9eb98": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "Microsoft emergency hotpatch fixes Windows startup failures",
+"sev": "high",
+"summary": "Microsoft is releasing emergency hotpatches for Windows devices affected by startup failures caused by recent December 2026 security updates (KB5135659, KB5143587, KB5143900). The hotpatch addresses compatibility issues preventing normal system boot. Administrators should install the update as soon as possible to restore affected systems to working order."
+},
 "b498d00070": {
 "cves": [],
 "date": "2026-12-14",

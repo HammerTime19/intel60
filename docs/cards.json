@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T08:30:33Z",
+ "updated": "2026-12-15T09:01:04Z",
  "cards": [
+  {
+   "id": "b45df9eb98",
+   "headline": "Microsoft emergency hotpatch fixes Windows startup failures",
+   "summary": "Microsoft is releasing emergency hotpatches for Windows devices affected by startup failures caused by recent December 2026 security updates (KB5135659, KB5143587, KB5143900). The hotpatch addresses compatibility issues preventing normal system boot. Administrators should install the update as soon as possible to restore affected systems to working order.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "published": "2026-12-15T08:47:51Z",
+   "added": "2026-12-15T09:00:49Z",
+   "also": []
+  },
   {
    "id": "4941ee6ec4",
    "headline": "Barnes & Noble breached via Yotpo service provider",
@@ -716,6 +730,10 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/"
     }
    ],
    "attack": [
@@ -1622,7 +1640,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-15T03:00:47Z"
+   "cve_checked": "2026-12-15T09:01:03Z"
   },
   {
    "id": "a32131493c",
@@ -6255,25 +6273,6 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool"
-    }
-   ]
-  },
-  {
-   "id": "1ed1fff284",
-   "headline": "Azerbaijan government-linked hackers target political prisoners' spouses",
-   "summary": "Hackers believed to work for the Azerbaijani government used custom malware to spy on spouses of political prisoners and regional civil society figures. The perpetrators posed as human rights organizations advocating for imprisoned husbands to deliver eavesdropping malware. Access Now, Citizen Lab, and Qurium documented the campaign, noting the malware exploited victims' love and advocacy structures meant to support prisoners of conscience.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
-   "published": "2026-12-01T09:00:00Z",
-   "added": "2026-12-01T09:30:34Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
     }
    ]
   }
