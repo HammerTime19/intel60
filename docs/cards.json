@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T17:00:47Z",
+ "updated": "2026-12-15T17:30:51Z",
  "cards": [
+  {
+   "id": "9381a719dc",
+   "headline": "Bex supply chain attack dumps secrets into public GitHub Actions logs",
+   "summary": "Attackers compromised the bex-co/bex GitHub repository and exfiltrated production credentials through public GitHub Actions build logs by modifying CI scripts and disabling the log redactor. Three attack waves over 2.5 hours harvested Kubernetes secrets and API tokens using encoded output to bypass GitHub's secret masking. Organizations should audit CI logs for encoded credentials and treat build logs as a critical egress channel.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+   "published": "2026-12-15T16:22:43Z",
+   "added": "2026-12-15T17:30:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    },
+    {
+     "id": "T1041",
+     "name": "Exfiltration Over C2 Channel"
+    }
+   ]
+  },
   {
    "id": "5ba57fb401",
    "headline": "Hostile Harbor phishing kit hijacks 2,800 Microsoft 365 accounts",

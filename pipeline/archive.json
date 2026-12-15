@@ -5012,6 +5012,13 @@
 "sev": "critical",
 "summary": "CISA added CVE-2026-133323, an unauthenticated OS command injection flaw in Mitel MiCollab's Audio, Web, and Video Conferencing component, to its Known Exploited Vulnerabilities catalog. The vulnerability allows remote attackers to execute arbitrary system commands. Organizations using MiCollab must apply vendor mitigations by November 28, 2026, per CISA BOD 26-04 guidance."
 },
+"9381a719dc": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "Bex supply chain attack dumps secrets into public GitHub Actions logs",
+"sev": "critical",
+"summary": "Attackers compromised the bex-co/bex GitHub repository and exfiltrated production credentials through public GitHub Actions build logs by modifying CI scripts and disabling the log redactor. Three attack waves over 2.5 hours harvested Kubernetes secrets and API tokens using encoded output to bypass GitHub's secret masking. Organizations should audit CI logs for encoded credentials and treat build logs as a critical egress channel."
+},
 "93a90930f7": {
 "cves": [],
 "date": "2026-12-10",
