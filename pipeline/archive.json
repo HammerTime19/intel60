@@ -50,7 +50,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
-"epss": 0.95056,
+"epss": 0.95938,
 "epss0": 0.95938,
 "kev": true,
 "sev": "critical"
@@ -87,7 +87,7 @@
 "cvss": 10.0,
 "date": "2026-12-03",
 "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
-"epss": 0.99548,
+"epss": 0.99731,
 "epss0": 0.99731,
 "kev": true,
 "sev": "critical"
@@ -171,7 +171,7 @@
 "date": "2026-12-14",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-13",
-"epss": 0.55467,
+"epss": 0.87938,
 "epss0": 0.09476,
 "jump": {
 "at": "2026-12-12T18:00:53Z",
@@ -223,7 +223,7 @@
 "cvss": 8.4,
 "date": "2026-12-10",
 "desc": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of…",
-"epss": 0.00533,
+"epss": 0.00493,
 "epss0": 0.00533,
 "kev": false,
 "sev": "high"
@@ -232,7 +232,7 @@
 "cvss": 6.8,
 "date": "2026-12-10",
 "desc": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
-"epss": 0.00467,
+"epss": 0.00439,
 "epss0": 0.00401,
 "kev": false,
 "sev": "medium"
@@ -583,6 +583,7 @@
 "date": "2026-12-15",
 "desc": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
 "epss": 0.068,
+"epss0": 0.068,
 "kev": true,
 "sev": "high"
 },
@@ -879,8 +880,12 @@
 "date": "2026-12-10",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
 "due": "2026-12-13",
-"epss": 0.10789,
+"epss": 0.685,
 "epss0": 0.0154,
+"jump": {
+"at": "2026-12-15T15:30:55Z",
+"from": 0.0154
+},
 "kev": true,
 "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
 "sev": "critical"
@@ -926,7 +931,7 @@
 "date": "2026-12-08",
 "desc": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
 "due": "2026-12-07",
-"epss": 0.09728,
+"epss": 0.11676,
 "epss0": 0.01499,
 "kev": true,
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
@@ -937,7 +942,7 @@
 "date": "2026-12-11",
 "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
 "due": "2026-12-14",
-"epss": 0.04264,
+"epss": 0.04779,
 "epss0": 0.0233,
 "kev": true,
 "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
@@ -1010,7 +1015,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
-"epss": 0.02273,
+"epss": 0.02469,
 "epss0": 0.0166,
 "kev": false,
 "sev": "critical"
@@ -1038,7 +1043,7 @@
 "date": "2026-12-14",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
-"epss": 0.9999,
+"epss": 0.99992,
 "epss0": 0.09176,
 "jump": {
 "at": "2026-12-10T15:00:53Z",
@@ -1080,7 +1085,7 @@
 "date": "2026-12-10",
 "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
 "due": "2026-12-23",
-"epss": 0.0249,
+"epss": 0.05105,
 "epss0": 0.0249,
 "kev": true,
 "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
@@ -1114,7 +1119,7 @@
 "cvss": 7.5,
 "date": "2026-12-14",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-"epss": 0.73983,
+"epss": 0.72903,
 "epss0": 0.01317,
 "jump": {
 "at": "2026-12-13T18:31:17Z",
@@ -1215,7 +1220,7 @@
 "date": "2026-12-09",
 "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
 "due": "2026-12-23",
-"epss": 0.01586,
+"epss": 0.02656,
 "epss0": 0.0048,
 "kev": true,
 "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
@@ -1274,7 +1279,7 @@
 "cvss": 9.0,
 "date": "2026-12-08",
 "desc": "Thymeleaf is a server-side Java template engine for web and standalone environments. Versions 3.1.3.RELEASE and prior contain a security bypass vulnerability in the the expression execution mechanisms. Although the library provides mechanisms to prevent expression injection, it fails to properly neutralize specific syntax patterns that allow for the execution of unauthorized expressions. If an application developer passes unvalidated user input directly to the template engine, an unauthenticated remote attacker can bypass the library's protections to achieve Server-Side Template Injection…",
-"epss": 0.00961,
+"epss": 0.01226,
 "epss0": 0.01146,
 "kev": false,
 "sev": "critical"
@@ -1370,7 +1375,7 @@
 "cvss": 5.9,
 "date": "2026-12-03",
 "desc": "WordPress 6.8.x before 6.8.6, 6.9.x before 6.9.5, and 7.0.x before 7.0.2 does not properly sanitise the author__not_in parameter of WP_Query, which could allow SQL Injection when a plugin or theme passes untrusted input to the parameter.",
-"epss": 0.87826,
+"epss": 0.89128,
 "epss0": 0.89128,
 "kev": true,
 "sev": "medium"
@@ -1394,7 +1399,7 @@
 "cvss": 9.8,
 "date": "2026-12-03",
 "desc": "WordPress 6.9.x before 6.9.5 and 7.0.x before 7.0.2 is affected by a REST API batch endpoint route confusion issue which, combined with the author__not_in WP_Query SQL Injection (CVE-2026-60137), could allow an attacker to perform SQL Injection and achieve Remote Code Execution.",
-"epss": 0.93994,
+"epss": 0.96261,
 "epss0": 0.96261,
 "kev": true,
 "sev": "critical"
@@ -1421,6 +1426,7 @@
 "date": "2026-12-15",
 "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in iOS 26.6.1 and iPadOS 26.6.1, macOS Tahoe 26.6.2, visionOS 26.6.1. A website may be able to determine a user's IP address with Private Relay turned on.",
 "epss": 0.00247,
+"epss0": 0.00247,
 "kev": false,
 "sev": "medium"
 },
