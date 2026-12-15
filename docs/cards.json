@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T17:30:51Z",
+ "updated": "2026-12-15T18:00:52Z",
  "cards": [
+  {
+   "id": "647656fb94",
+   "headline": "DOJ and Treasury target Southeast Asia scam compound enablers",
+   "summary": "US Department of Justice and Treasury announced joint enforcement actions against individuals and companies accused of enabling Asian scam compounds that defraud Americans. DOJ unsealed charges against Wu Huagang for managing Laos Mobile, which allegedly provided connectivity and proxy services to Myanmar scammers. Treasury sanctioned five Cambodian security companies and two individuals. The action targets infrastructure supporting fraud operations.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+   "published": "2026-12-15T17:51:08Z",
+   "added": "2026-12-15T18:00:44Z",
+   "also": []
+  },
   {
    "id": "9381a719dc",
    "headline": "Bex supply chain attack dumps secrets into public GitHub Actions logs",
@@ -319,6 +333,72 @@
    "published": "2026-12-15T07:29:12Z",
    "added": "2026-12-15T07:30:34Z",
    "also": []
+  },
+  {
+   "id": "135baa98ec",
+   "headline": "CISA adds VMware vCenter improper authentication flaw to KEV",
+   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in Directory Service (vmdir) that allows unauthenticated remote attackers to bypass authentication and perform privileged operations, including administrator account creation. No exploitation in the wild reported yet. CISA added CVE-2026-123903 to the KEV catalog with a federal patching deadline of December 18, 2026.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-123903"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
+   "published": "2026-12-15T00:00:00Z",
+   "added": "2026-12-15T18:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-123903": {
+     "kev": true,
+     "epss": 0.20709,
+     "pct": 0.97637,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…"
+    }
+   },
+   "cve_checked": "2026-12-15T18:00:44Z"
+  },
+  {
+   "id": "f515819608",
+   "headline": "CISA adds ONLYOFFICE Workspace RCE flaw to KEV catalog",
+   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments that allows unauthenticated remote attackers to execute arbitrary commands with service account privileges. The affected authentication page does not validate ViewState data integrity. CISA added CVE-2026-142119 to KEV with a federal patching deadline of December 18, 2026.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
+   "published": "2026-12-15T00:00:00Z",
+   "added": "2026-12-15T18:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142119": {
+     "kev": true,
+     "epss": 0.05861,
+     "pct": 0.93503,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account."
+    }
+   },
+   "cve_checked": "2026-12-15T18:00:51Z"
   },
   {
    "id": "a0ba47e25f",
@@ -6365,20 +6445,6 @@
    "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
    "published": "2026-12-01T18:39:00Z",
    "added": "2026-12-01T19:00:41Z",
-   "also": []
-  },
-  {
-   "id": "45b0dd984a",
-   "headline": "Anthropic faces backlash over cryptography research disclosure",
-   "summary": "Anthropic disclosed AI-assisted cryptography research that sparked widespread speculation about breaking RSA-2048 encryption. The company faced criticism over handling the announcement, which generated public concern before clarifications emerged. The disclosure methods and communication strategy drew community backlash. No actual encryption compromise is established; this involves theoretical research and communication transparency issues.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-   "published": "2026-12-01T17:50:15Z",
-   "added": "2026-12-01T18:00:46Z",
    "also": []
   }
  ]

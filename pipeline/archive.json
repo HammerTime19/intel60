@@ -488,11 +488,13 @@
 },
 "CVE-2026-123903": {
 "cvss": 9.8,
-"date": "2026-11-24",
+"date": "2026-12-15",
 "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
+"due": "2026-12-18",
 "epss": 0.20709,
 "epss0": 0.20709,
-"kev": false,
+"kev": true,
+"name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-124194": {
@@ -1009,6 +1011,16 @@
 "epss": 0.04348,
 "epss0": 0.05121,
 "kev": false,
+"sev": "critical"
+},
+"CVE-2026-142119": {
+"cvss": 9.8,
+"date": "2026-12-15",
+"desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+"due": "2026-12-18",
+"epss": 0.05861,
+"kev": true,
+"name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-142383": {
@@ -2006,6 +2018,15 @@
 "headline": "Microsoft ASP.NET NemesIIS flaw CVE-2026-142748 enables unauthenticated RCE",
 "sev": "critical",
 "summary": "Microsoft patched CVE-2026-142748, a critical CVSS 9.8 unauthenticated remote code execution vulnerability in classic ASP.NET on .NET Framework. Attackers can exploit the flaw via a single HTTP request by injecting code into URL paths during dynamic compilation. Affects Windows Server 2016–2025 and Windows 10/11. No exploitation reported. Patch .NET Framework immediately."
+},
+"135baa98ec": {
+"cves": [
+"CVE-2026-123903"
+],
+"date": "2026-12-15",
+"headline": "CISA adds VMware vCenter improper authentication flaw to KEV",
+"sev": "critical",
+"summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in Directory Service (vmdir) that allows unauthenticated remote attackers to bypass authentication and perform privileged operations, including administrator account creation. No exploitation in the wild reported yet. CISA added CVE-2026-123903 to the KEV catalog with a federal patching deadline of December 18, 2026."
 },
 "1390fd428f": {
 "cves": [
@@ -3851,6 +3872,13 @@
 "headline": "Italy and Switzerland warn of AI-driven cyberattacks",
 "sev": "high",
 "summary": "Swiss and Italian cybersecurity agencies have warned about automated cyberattacks powered by autonomous AI agents targeting critical infrastructure organizations. The agencies highlight the emerging threat of AI-driven attacks that operate with minimal human intervention. While specific victims or incidents are not detailed, defenders in critical infrastructure sectors should enhance monitoring for sophisticated automated attack patterns and prepare incident response procedures accordingly."
+},
+"647656fb94": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "DOJ and Treasury target Southeast Asia scam compound enablers",
+"sev": "info",
+"summary": "US Department of Justice and Treasury announced joint enforcement actions against individuals and companies accused of enabling Asian scam compounds that defraud Americans. DOJ unsealed charges against Wu Huagang for managing Laos Mobile, which allegedly provided connectivity and proxy services to Myanmar scammers. Treasury sanctioned five Cambodian security companies and two individuals. The action targets infrastructure supporting fraud operations."
 },
 "648f474625": {
 "cves": [
@@ -7126,6 +7154,15 @@
 "headline": "ThreatBook shuts CyberStrikeAI open-source penetration tool",
 "sev": "info",
 "summary": "ThreatBook, a China-based cybersecurity company, has permanently removed CyberStrikeAI, an open-source AI penetration testing platform it acquired in September 2026, from GitHub and other open-source communities. The shutdown follows threat actors' abuse of the tool to automate cyberattacks. The company did not disclose specific attacks or attribution."
+},
+"f515819608": {
+"cves": [
+"CVE-2026-142119"
+],
+"date": "2026-12-15",
+"headline": "CISA adds ONLYOFFICE Workspace RCE flaw to KEV catalog",
+"sev": "critical",
+"summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments that allows unauthenticated remote attackers to execute arbitrary commands with service account privileges. The affected authentication page does not validate ViewState data integrity. CISA added CVE-2026-142119 to KEV with a federal patching deadline of December 18, 2026."
 },
 "f52a74730b": {
 "cves": [],
