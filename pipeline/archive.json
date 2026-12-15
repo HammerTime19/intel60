@@ -213,11 +213,13 @@
 "sev": "critical"
 },
 "CVE-2026-111182": {
+"cvss": 8.2,
 "date": "2026-12-10",
 "desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
 "epss": 0.00934,
 "epss0": 0.00655,
-"kev": false
+"kev": false,
+"sev": "high"
 },
 "CVE-2026-111186": {
 "cvss": 8.4,
@@ -1019,6 +1021,7 @@
 "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
 "due": "2026-12-18",
 "epss": 0.05861,
+"epss0": 0.05861,
 "kev": true,
 "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
 "sev": "critical"

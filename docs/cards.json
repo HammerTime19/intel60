@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:30:42Z",
+ "updated": "2026-12-15T22:01:03Z",
  "cards": [
   {
    "id": "6ffc6b38cf",
@@ -130,7 +130,8 @@
      "pct": 0.99985,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+     "epss0": 0.99992
     }
    },
    "cve_checked": "2026-12-15T16:00:44Z"
@@ -402,7 +403,8 @@
      "pct": 0.97637,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…"
+     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
+     "epss0": 0.20709
     }
    },
    "cve_checked": "2026-12-15T18:00:44Z"
@@ -435,7 +437,8 @@
      "pct": 0.93503,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account."
+     "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+     "epss0": 0.05861
     }
    },
    "cve_checked": "2026-12-15T18:00:51Z"
@@ -2039,8 +2042,8 @@
    "cve_info": {
     "CVE-2026-111182": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 8.2,
+     "sev": "high",
      "desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
      "epss0": 0.00655,
      "epss": 0.00934,
@@ -2079,7 +2082,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-15T15:30:55Z"
+   "cve_checked": "2026-12-15T22:01:03Z"
   },
   {
    "id": "a32131493c",
