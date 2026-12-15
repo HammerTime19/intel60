@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-15T11:00:36Z",
+ "updated": "2026-12-15T11:30:46Z",
  "cards": [
+  {
+   "id": "c6540ec126",
+   "headline": "Woolworths suffers $180M sales loss after cyberattacks",
+   "summary": "Australian retail giant Woolworths reported $180 million in sales losses after cyberattacks forced temporary service shutdowns. Attackers accessed a database with up to 14 million customer names, emails, phone numbers, and addresses. A cybercriminal claiming responsibility asked for $100,000-$200,000. Woolworths is working with government agencies and external experts to restore systems and assess full impact.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "published": "2026-12-15T11:14:19Z",
+   "added": "2026-12-15T11:30:45Z",
+   "also": []
+  },
   {
    "id": "8a136bc71d",
    "headline": "Microsoft: November updates cause freezes on systems without TPM",
@@ -6256,20 +6272,6 @@
    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
    "published": "2026-12-01T11:56:28Z",
    "added": "2026-12-01T12:00:47Z",
-   "also": []
-  },
-  {
-   "id": "6c6175be1a",
-   "headline": "Canadian government services offline after AI-assisted attack",
-   "summary": "Canada's Office of the Chief Information Officer detected suspected AI-assisted cyberattack activity over several weeks, with potential service outages expected. The attack targeted government infrastructure. Officials warn some services may go offline as the incident is investigated and mitigated. Defenders should monitor government announcements and prepare contingency plans for critical service disruptions.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/",
-   "published": "2026-12-01T11:11:46Z",
-   "added": "2026-12-01T11:30:38Z",
    "also": []
   }
  ]
