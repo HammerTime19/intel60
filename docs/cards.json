@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:30:46Z",
+ "updated": "2026-12-15T12:00:44Z",
  "cards": [
   {
    "id": "c6540ec126",
@@ -366,7 +366,12 @@
    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
    "published": "2026-12-14T13:16:33Z",
    "added": "2026-12-14T14:00:51Z",
-   "also": []
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/"
+    }
+   ]
   },
   {
    "id": "44d4ce5377",
@@ -6257,22 +6262,6 @@
      "url": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats"
     }
    ]
-  },
-  {
-   "id": "bb161343e7",
-   "headline": "Microsoft Entra ID blocks automated MFA fraud attacks",
-   "summary": "Microsoft is rolling out new defenses in Entra ID to block automated fraud targeting accounts using telephony-based multifactor authentication. The update aims to prevent attackers from bypassing MFA protections through automated attack methods. Organizations using Entra ID should enable the new protections to defend against fraud campaigns exploiting phone-based MFA channels.",
-   "severity": "high",
-   "category": "Policy",
-   "cves": [],
-   "watch": [
-    "Entra"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-   "published": "2026-12-01T11:56:28Z",
-   "added": "2026-12-01T12:00:47Z",
-   "also": []
   }
  ]
 }
