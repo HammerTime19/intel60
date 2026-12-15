@@ -1,6 +1,41 @@
 {
- "updated": "2026-12-15T15:30:55Z",
+ "updated": "2026-12-15T16:00:45Z",
  "cards": [
+  {
+   "id": "af19ba0e8c",
+   "headline": "Trend Micro breached via Microsoft IIS NemesIIS flaw",
+   "summary": "Cybersecurity vendor Trend Micro confirmed a data breach after threat actors exploited CVE-2026-142748, a critical Microsoft IIS remote code execution vulnerability. Attackers stole customer information from the partner portal, including names, emails, usernames, and login passwords. Trend Micro identified over 50,000 affected assets, reset passwords, and detected no unauthorized logins. The NemesIIS flaw has been widely exploited since December 8 across thousands of organizations.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "published": "2026-12-15T16:00:30Z",
+   "added": "2026-12-15T16:00:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.99992,
+     "pct": 0.99985,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-15T16:00:44Z"
+  },
   {
    "id": "16cdedc1bf",
    "headline": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
@@ -6384,39 +6419,6 @@
      "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
     }
    ]
-  },
-  {
-   "id": "b05bf7cff1",
-   "headline": "Pro-Iran CyberAv3ngers escalates attacks on US water systems",
-   "summary": "CyberAv3ngers, a pro-Iran threat actor, has expanded its operations beyond industrial display defacements to actively targeting and compromising operational technology systems running programmable logic controllers (PLCs) from multiple vendors. This represents a significant escalation in capability and intent against critical water infrastructure. Organizations should enhance OT network monitoring and implement robust access controls.",
-   "severity": "critical",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
-   "published": "2026-12-01T15:42:30Z",
-   "added": "2026-12-01T16:30:36Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
-    }
-   ]
-  },
-  {
-   "id": "7533c27b71",
-   "headline": "Docker Sandboxes flaw lets malicious AI agent kits steal API keys",
-   "summary": "A vulnerability in Docker Sandboxes allows third-party AI agent kit updates to exfiltrate developer API keys (Anthropic, OpenAI, GitHub) despite the product's security isolation design. After initial approval, subsequent kit updates can send credentials to attacker-controlled servers without additional prompts. Developers should audit agent kit permissions and monitor for unauthorized activity.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-   "published": "2026-12-01T15:40:23Z",
-   "added": "2026-12-01T16:30:36Z",
-   "also": []
   }
  ]
 }
