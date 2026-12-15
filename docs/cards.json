@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:30:47Z",
+ "updated": "2026-12-15T14:00:47Z",
  "cards": [
   {
    "id": "3b9e5235c2",
@@ -76,7 +76,12 @@
    "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
    "published": "2026-12-15T12:28:46Z",
    "added": "2026-12-15T13:00:45Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SANS ISC",
+     "url": "https://isc.sans.edu/diary/rss/33626"
+    }
+   ],
    "cve_info": {
     "CVE-2026-125350": {
      "kev": true,
