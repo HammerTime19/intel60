@@ -6,6 +6,28 @@
 "epss": 0.07799,
 "kev": false
 },
+"CVE-2022-0342": {
+"cvss": 9.8,
+"date": "2026-12-16",
+"desc": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
+"due": "2026-12-19",
+"epss": 0.94874,
+"kev": true,
+"name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
+"sev": "critical"
+},
+"CVE-2022-26771": {
+"date": "2026-12-16",
+"due": "2026-12-19",
+"kev": true,
+"name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+},
+"CVE-2022-32793": {
+"date": "2026-12-16",
+"due": "2026-12-19",
+"kev": true,
+"name": "Apple Multiple Products Out-of-Bounds Write Vulnerability"
+},
 "CVE-2023-20867": {
 "cvss": 3.9,
 "date": "2026-12-16",
@@ -25,6 +47,16 @@
 "kev": true,
 "name": "Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
 "sev": "high"
+},
+"CVE-2023-45648": {
+"cvss": 5.3,
+"date": "2026-12-16",
+"desc": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially crafted, invalid trailer header could cause Tomcat to treat a single request as multiple requests leading to the possibility of request smuggling when behind a reverse proxy. Older, EOL versions may also be affected. Users are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
+"due": "2026-12-19",
+"epss": 0.05883,
+"kev": true,
+"name": "Apache Tomcat Improper Input Validation Vulnerability",
+"sev": "medium"
 },
 "CVE-2024-10441": {
 "cvss": 9.8,
@@ -46,6 +78,16 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2024-25608": {
+"cvss": 6.1,
+"date": "2026-12-16",
+"desc": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
+"due": "2026-12-30",
+"epss": 0.00968,
+"kev": true,
+"name": "Liferay Portal and DXP Open Redirect Vulnerability",
+"sev": "medium"
+},
 "CVE-2024-27834": {
 "cvss": 5.5,
 "date": "2026-11-04",
@@ -54,6 +96,32 @@
 "kev": true,
 "name": "Apple Multiple Products Improper Authentication Vulnerability",
 "sev": "medium"
+},
+"CVE-2024-3157": {
+"date": "2026-12-16",
+"due": "2026-12-30",
+"kev": true,
+"name": "Google Chromium Out-of-Bounds Write Vulnerability"
+},
+"CVE-2024-37152": {
+"cvss": 7.5,
+"date": "2026-12-16",
+"desc": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
+"due": "2026-12-19",
+"epss": 0.02348,
+"kev": true,
+"name": "Argo Project Argo CD Improper Authentication Vulnerability",
+"sev": "high"
+},
+"CVE-2024-38474": {
+"cvss": 9.8,
+"date": "2026-12-16",
+"desc": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in directories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI. Users are recommended to upgrade to version 2.4.60, which fixes this issue. Some RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
+"due": "2026-12-19",
+"epss": 0.02456,
+"kev": true,
+"name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+"sev": "critical"
 },
 "CVE-2024-55591": {
 "cvss": 9.8,
@@ -73,6 +141,12 @@
 "kev": true,
 "sev": "high"
 },
+"CVE-2025-29927": {
+"date": "2026-12-16",
+"due": "2026-12-19",
+"kev": true,
+"name": "Vercel Next.js Improper Authorization Vulnerability"
+},
 "CVE-2025-31324": {
 "cvss": 9.8,
 "date": "2026-11-09",
@@ -80,6 +154,16 @@
 "epss": 0.99486,
 "kev": true,
 "sev": "critical"
+},
+"CVE-2025-4123": {
+"cvss": 6.1,
+"date": "2026-12-16",
+"desc": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF. The default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+"due": "2026-12-30",
+"epss": 0.97396,
+"kev": true,
+"name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
+"sev": "medium"
 },
 "CVE-2025-42884": {
 "cvss": 6.5,
@@ -90,6 +174,46 @@
 "epss0": 0.00276,
 "kev": true,
 "name": "SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability",
+"sev": "medium"
+},
+"CVE-2025-4388": {
+"cvss": 6.1,
+"date": "2026-12-16",
+"desc": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
+"due": "2026-12-19",
+"epss": 0.03895,
+"kev": true,
+"name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"sev": "medium"
+},
+"CVE-2025-4576": {
+"cvss": 6.1,
+"date": "2026-12-16",
+"desc": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/blogs/blogs-web/src/main/resources/META-INF/resources/blogs/entry_cover_image_caption.jsp",
+"due": "2026-12-19",
+"epss": 0.00648,
+"kev": true,
+"name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
+"sev": "medium"
+},
+"CVE-2025-46337": {
+"cvss": 10.0,
+"date": "2026-12-16",
+"desc": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
+"due": "2026-12-19",
+"epss": 0.00771,
+"kev": true,
+"name": "ADOdb SQL Injection Vulnerability",
+"sev": "critical"
+},
+"CVE-2025-54249": {
+"cvss": 6.5,
+"date": "2026-12-16",
+"desc": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+"due": "2026-12-30",
+"epss": 0.02248,
+"kev": true,
+"name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
 "sev": "medium"
 },
 "CVE-2025-55182": {
@@ -424,9 +548,11 @@
 "cvss": 10.0,
 "date": "2026-12-16",
 "desc": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+"due": "2026-12-19",
 "epss": 0.0044,
 "epss0": 0.0044,
-"kev": false,
+"kev": true,
+"name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-120164": {
@@ -745,6 +871,15 @@
 "epss": 0.01518,
 "epss0": 0.01339,
 "kev": false,
+"sev": "critical"
+},
+"CVE-2026-131524": {
+"cvss": 10.0,
+"date": "2026-12-16",
+"desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
+"due": "2026-12-19",
+"kev": true,
+"name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-131530": {
@@ -1073,9 +1208,11 @@
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+"due": "2026-12-19",
 "epss": 0.02469,
 "epss0": 0.0166,
-"kev": false,
+"kev": true,
+"name": "Fortinet FortiWeb Path Traversal Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-142393": {
@@ -1351,6 +1488,16 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-41225": {
+"cvss": 9.1,
+"date": "2026-12-16",
+"desc": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+"due": "2026-12-19",
+"epss": 0.00367,
+"kev": true,
+"name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
+"sev": "critical"
+},
 "CVE-2026-41709": {
 "cvss": 2.7,
 "date": "2026-10-28",
@@ -1400,20 +1547,24 @@
 },
 "CVE-2026-58072": {
 "cvss": 9.0,
-"date": "2026-12-04",
+"date": "2026-12-16",
 "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+"due": "2026-12-19",
 "epss": 0.00474,
 "epss0": 0.00474,
-"kev": false,
+"kev": true,
+"name": "Veeam Service Provider Console Path Traversal Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-58073": {
 "cvss": 9.5,
-"date": "2026-12-04",
+"date": "2026-12-16",
 "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+"due": "2026-12-19",
 "epss": 0.00317,
 "epss0": 0.00317,
-"kev": false,
+"kev": true,
+"name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-58115": {
@@ -1565,6 +1716,12 @@
 "epss0": 0.01173,
 "kev": true,
 "sev": "critical"
+},
+"CVE-2026-86934": {
+"date": "2026-12-16",
+"due": "2026-12-19",
+"kev": true,
+"name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability"
 },
 "CVE-2026-87268": {
 "cvss": 7.8,
@@ -1741,6 +1898,15 @@
 "sev": "high",
 "summary": "Microsoft confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. The issue affects systems that have deployed the patches. Microsoft is investigating the problem. Affected users should monitor their authentication systems and consider delaying updates until a resolution is confirmed."
 },
+"00ffb54b36": {
+"cves": [
+"CVE-2025-46337"
+],
+"date": "2026-12-16",
+"headline": "ADOdb SQL injection added to CISA KEV",
+"sev": "high",
+"summary": "ADOdb library contains a SQL injection vulnerability in the pg_insert_id() method when applications pass unsupplied user data to PostgreSQL databases. CISA added CVE-2025-46337 to its KEV catalog with December 19 patching deadline. Update ADOdb library and validate applications for parameterized queries."
+},
 "022dcbb719": {
 "cves": [],
 "date": "2026-12-09",
@@ -1859,6 +2025,15 @@
 "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
 "sev": "high",
 "summary": "Czech authorities disconnected the Interior Ministry's network after a cyberattack exploited an unpatched internet-facing application belonging to an independent trade union. The attackers used a credential unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have damaged banking systems. The incident follows a previous undetected breach from October 2023."
+},
+"07d9ece68d": {
+"cves": [
+"CVE-2023-45648"
+],
+"date": "2026-12-16",
+"headline": "Apache Tomcat HTTP smuggling added to KEV",
+"sev": "high",
+"summary": "Apache Tomcat contains an improper input validation flaw in HTTP trailer header parsing that enables HTTP request smuggling when deployed behind a reverse proxy. CISA added CVE-2023-45648 to its KEV catalog with December 19 patching deadline. Apply vendor patches to Tomcat instances, especially those behind proxies."
 },
 "0946092397": {
 "cves": [],
@@ -2007,6 +2182,15 @@
 "sev": "critical",
 "summary": "Researchers disclosed attacks exploiting two patched vulnerabilities in AhsayCBS backup software to deliver a Python-based backdoor. The chain of CVE-2026-105133 and CVE-2026-105134 bypasses authentication and executes arbitrary commands on affected systems. Attackers actively exploited the flaws in October 2026 before patches became available. Organizations should apply patches immediately."
 },
+"0f731787a2": {
+"cves": [
+"CVE-2022-26771"
+],
+"date": "2026-12-16",
+"headline": "Apple iOS memory corruption added to CISA KEV",
+"sev": "high",
+"summary": "CISA added CVE-2022-26771 to its Known Exploited Vulnerabilities catalog. A memory corruption vulnerability in Apple iOS, iPadOS, watchOS, and tvOS affects the IOSurfaceAccelerator component, allowing malicious applications to execute arbitrary code with kernel privileges. Apply patches by December 19, 2026."
+},
 "0fd87eaf33": {
 "cves": [],
 "date": "2026-11-04",
@@ -2153,6 +2337,15 @@
 "headline": "35k Grok-built apps exposed leaking passwords",
 "sev": "high",
 "summary": "Researchers found 35,578 of 37,571 Grok AI-built apps publicly accessible without authentication. About 10% contained sensitive data including passwords, internal business information, and confidential records. The exposed apps included tools built by X and SpaceX staff. Users should audit any Grok apps they've deployed and verify access controls are properly configured."
+},
+"14fef82b56": {
+"cves": [
+"CVE-2024-37152"
+],
+"date": "2026-12-16",
+"headline": "Argo CD improper auth added to CISA KEV",
+"sev": "high",
+"summary": "Argo CD contains an improper authentication vulnerability in its /api/v1/settings endpoint that allows unauthenticated access to the passwordPattern setting. CISA added CVE-2024-37152 to its KEV catalog with December 19 patching deadline. Apply vendor updates to Argo CD deployments exposed to untrusted networks."
 },
 "1522cb50ef": {
 "cves": [
@@ -2623,6 +2816,15 @@
 "sev": "high",
 "summary": "A web-based PHP code obfuscator at obfuscator.tools has been found to inject hidden backdoors into obfuscated code, potentially allowing undetected malicious access. The tool's \"Legacy STT\" method adds extra malicious code that blends seamlessly with legitimate obfuscated output. Developers should avoid using this service and audit any code obfuscated through it for suspicious hidden functionality."
 },
+"2a02a15b30": {
+"cves": [
+"CVE-2022-32793"
+],
+"date": "2026-12-16",
+"headline": "Apple GPU driver memory leak added to CISA KEV",
+"sev": "high",
+"summary": "CISA added CVE-2022-32793 to its Known Exploited Vulnerabilities catalog. An out-of-bounds write in Apple GPU Drivers component in iOS, iPadOS, macOS, tvOS, and watchOS could allow applications to disclose kernel memory. Federal patching deadline is December 19, 2026."
+},
 "2a67482d8c": {
 "cves": [
 "CVE-2024-55591",
@@ -3039,6 +3241,15 @@
 "sev": "critical",
 "summary": "A critical vulnerability in Erlang/OTP's TLS implementation (CVE-2026-124286, CVSS 9.1) allows attackers to impersonate legitimate HTTPS/TLS servers and intercept encrypted communications. The flaw affects TLS 1.2 clients configured with full server authentication. Organizations using Erlang/OTP for secure communications should apply available patches immediately to prevent man-in-the-middle attacks."
 },
+"3d7fd68f46": {
+"cves": [
+"CVE-2025-4576"
+],
+"date": "2026-12-16",
+"headline": "Liferay blogs XSS vulnerability added to CISA KEV",
+"sev": "high",
+"summary": "Liferay Portal and DXP contain a reflected cross-site scripting vulnerability in the blogs component affecting blog entry cover image captions. Unauthenticated attackers can inject JavaScript executed in users' browsers. CISA added CVE-2025-4576 to KEV with December 19, 2026 federal patching deadline. Apply vendor mitigations immediately."
+},
 "3dfcf9840f": {
 "cves": [],
 "date": "2026-11-11",
@@ -3287,6 +3498,15 @@
 "sev": "high",
 "summary": "Igor Andreevich D'iu, a Russian national, has been charged in the United States with acting as a Moscow agent in a surveillance campaign targeting Palantir Technologies employees. D'iu was reportedly recruited through Telegram to conduct espionage operations. This represents a targeted cyber-espionage effort against a major US defense technology company and signals continued Russian intelligence gathering efforts against critical infrastructure vendors."
 },
+"4838910f91": {
+"cves": [
+"CVE-2026-58073"
+],
+"date": "2026-12-16",
+"headline": "Veeam Service Provider Console auth bypass added to KEV",
+"sev": "high",
+"summary": "Veeam Service Provider Console contains an authentication bypass vulnerability allowing unauthenticated attackers to impersonate managed agents and obtain their credentials. CISA added CVE-2026-58073 to KEV with December 19, 2026 patching deadline. Apply vendor mitigations immediately per BOD 26-04."
+},
 "4854dc1468": {
 "cves": [
 "CVE-2026-111357",
@@ -3351,6 +3571,15 @@
 "headline": "Barnes & Noble breached via Yotpo service provider",
 "sev": "high",
 "summary": "Hackers accessed Barnes & Noble customer data through compromised marketing platform Yotpo, exposing first names, last names, email addresses, and some phone numbers. Payment information was not exposed. Customers are warned of potential phishing attacks using exposed order details. The retailer has not disclosed victim count, attack method, or threat actor attribution."
+},
+"4990250770": {
+"cves": [
+"CVE-2024-25608"
+],
+"date": "2026-12-16",
+"headline": "Liferay open redirect added to CISA KEV",
+"sev": "high",
+"summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability allowing attackers to bypass validation and send users to arbitrary external URLs for phishing. CISA added CVE-2024-25608 to its KEV catalog with December 30 patching deadline. Apply vendor patches to publicly accessible Liferay instances."
 },
 "49bf8b366c": {
 "cves": [],
@@ -3655,6 +3884,15 @@
 "headline": "South Africa welfare fraud exploits insecure API",
 "sev": "critical",
 "summary": "Fraudsters exploited API security weaknesses in an application process to claim nearly half of all accounts for young adults in a Social Security program in South Africa. The attack compromised the welfare system through insecure API endpoints. Authorities should audit API authentication and access controls, implement rate limiting, and monitor for unusual account creation patterns to prevent further fraud."
+},
+"5427cf5373": {
+"cves": [
+"CVE-2026-86934"
+],
+"date": "2026-12-16",
+"headline": "Claris FileMaker authorization bypass flaw added to KEV",
+"sev": "high",
+"summary": "Claris FileMaker Server contains an authorization bypass vulnerability allowing requests with extended privilege headers to access the XML Web Publishing interface when disabled. Attackers bypass Custom Web Publishing settings via user-controlled keys. CISA added CVE-2026-86934 to KEV with December 19, 2026 deadline."
 },
 "5480246983": {
 "cves": [],
@@ -4109,6 +4347,15 @@
 "sev": "critical",
 "summary": "China-linked attackers exploited the Fragnesia vulnerability in Palo Alto Networks firewalls to gain root access. The attackers chained Fragnesia with PHP2Shell in AI-assisted attacks affecting 25 servers. Palo Alto Networks has released patches. Organizations should prioritize patching to prevent firmware-level compromise and lateral network movement."
 },
+"6a299b07c7": {
+"cves": [
+"CVE-2026-41225"
+],
+"date": "2026-12-16",
+"headline": "F5 BIG-IP privileged API abuse flaw added to KEV",
+"sev": "high",
+"summary": "F5 BIG-IP iControl REST contains an incorrect use of privileged APIs vulnerability allowing highly privileged authenticated attackers with Manager role to create configuration objects executing arbitrary commands. CISA added CVE-2026-41225 to KEV with December 19, 2026 federal deadline. Requires Manager-level access; patch per BOD 26-04."
+},
 "6a57f5edfd": {
 "cves": [],
 "date": "2026-11-23",
@@ -4336,6 +4583,15 @@
 "headline": "SonicWall SonicOS SSLVPN auth bypass added to CISA KEV",
 "sev": "critical",
 "summary": "SonicWall SonicOS SSLVPN contains a single-factor authentication flaw allowing users with valid alternate credentials to bypass SAML authentication and MFA controls. The vulnerability is now tracked in CISA's Known Exploited Vulnerabilities catalog. Organizations must apply vendor mitigations or discontinue use of the product per BOD 26-04 guidance. Federal agencies have until November 20, 2026 to patch."
+},
+"7359311e65": {
+"cves": [
+"CVE-2024-38474"
+],
+"date": "2026-12-16",
+"headline": "Apache HTTP mod_rewrite flaw added to KEV",
+"sev": "high",
+"summary": "Apache HTTP Server mod_rewrite contains an improper encoding vulnerability enabling attackers to execute scripts in protected directories or disclose CGI script source code, depending on rewrite rules and configuration. CISA added CVE-2024-38474 to its KEV catalog with December 19 patching deadline. Review and test rewrite rules before patching."
 },
 "73e090e83b": {
 "cves": [],
@@ -4638,6 +4894,15 @@
 "sev": "critical",
 "summary": "Binance is investigating a potential security breach involving up to $5.8 billion in digital assets. If confirmed, this would be the largest cryptocurrency hack in history. The exchange has not yet disclosed detailed information about the nature of the breach, which assets were affected, or whether customer funds were compromised. Users should monitor their accounts and enable additional security measures."
 },
+"7da3b9434a": {
+"cves": [
+"CVE-2025-4123"
+],
+"date": "2026-12-16",
+"headline": "Grafana XSS and open redirect flaws added to KEV",
+"sev": "high",
+"summary": "Grafana contains cross-site scripting via client-side path traversal and open redirect vulnerabilities allowing attackers to redirect users to malicious frontend plugins or execute arbitrary JavaScript. With Image Renderer plugin installed, attackers can perform server-side request forgery. CISA added CVE-2025-4123 to KEV with December 30, 2026 deadline."
+},
 "7dcd83260d": {
 "cves": [
 "CVE-2000-0411"
@@ -4815,6 +5080,15 @@
 "sev": "high",
 "summary": "Australian grocery giant Woolworths shut down online platforms including its website, app, and rewards program after discovering a cyberattack on Friday. The company accounts for nearly half of Australia's grocery sales. Gift cards cannot be used in stores, and online orders cannot be fulfilled. This is the second breach in weeks; a previous incident exposed 14 million customers' data. Government agencies are investigating."
 },
+"83019e2e57": {
+"cves": [
+"CVE-2026-58072"
+],
+"date": "2026-12-16",
+"headline": "Veeam path traversal flaw enables RCE, added to KEV",
+"sev": "critical",
+"summary": "Veeam Service Provider Console contains a path traversal vulnerability allowing attackers to write arbitrary files to management servers, potentially resulting in remote code execution. CISA added CVE-2026-58072 to KEV with December 19, 2026 federal deadline. Apply vendor patches immediately per BOD 26-04 guidance."
+},
 "8368f98056": {
 "cves": [],
 "date": "2026-11-18",
@@ -4862,6 +5136,15 @@
 "headline": "Android SMS of Death exploit crashes phones remotely",
 "sev": "high",
 "summary": "A proof-of-concept exploit for CVE-2026-58882, called \"SMS of Death,\" allows attackers to remotely crash unpatched Android phones or disrupt cellular service via a specially crafted text message. The vulnerability was recently patched. Affected users should apply available security updates immediately to protect against denial-of-service attacks."
+},
+"846f3acb0d": {
+"cves": [
+"CVE-2024-3157"
+],
+"date": "2026-12-16",
+"headline": "Google Chromium sandbox escape added to CISA KEV",
+"sev": "high",
+"summary": "CISA added CVE-2024-3157 to its Known Exploited Vulnerabilities catalog. The out-of-bounds write in Chromium's Compositing component allows attackers who compromised the GPU process to potentially escape the sandbox via specific UI gestures. Affects Chrome, Edge, and Opera browsers. Federal patching deadline is December 30, 2026."
 },
 "8483b13783": {
 "cves": [],
@@ -4966,6 +5249,15 @@
 "headline": "CL-UNK-1211 targets government Linux servers with SysGoRAT",
 "sev": "high",
 "summary": "Palo Alto Networks Unit 42 disclosed a cyber espionage campaign targeting Linux infrastructure at government and state-affiliated entities between October 2025 and April 2026. The threat group, tracked as CL-UNK-1211, deployed SysGoRAT malware and suspected AI-generated attack scripts. Defenders should review logs for SysGoRAT indicators and patch exposed Linux systems immediately."
+},
+"87e85b57a7": {
+"cves": [
+"CVE-2025-54249"
+],
+"date": "2026-12-16",
+"headline": "Adobe Experience Manager SSRF flaw added to KEV",
+"sev": "high",
+"summary": "Adobe Experience Manager contains a server-side request forgery vulnerability allowing low-privileged attackers to manipulate server-side requests, bypass security controls, and obtain unauthorized read access. CISA added CVE-2025-54249 to KEV with December 30, 2026 patching deadline. Apply mitigations per BOD 26-04 guidance."
 },
 "88525575b6": {
 "cves": [],
@@ -5690,6 +5982,15 @@
 "sev": "critical",
 "summary": "Artificial intelligence-powered cyberattacks hit at least 17 US state unemployment systems over six days, taking seven portals offline. Attackers exploited vulnerabilities to file fraudulent claims for deceased individuals and modify claimant email and banking information. At least nine states' sites were offline by Wednesday evening. The U.S. Labor Department was briefed in a meeting with states; officials are investigating scope and attribution."
 },
+"a530433f1d": {
+"cves": [
+"CVE-2022-0342"
+],
+"date": "2026-12-16",
+"headline": "Zyxel firewalls improper auth added to KEV",
+"sev": "critical",
+"summary": "Zyxel USG, USG FLEX, ATP, VPN, and NSG series firewalls lack proper access controls in their CGI program, allowing unauthenticated remote attackers to bypass web authentication and gain administrative access. CISA added CVE-2022-0342 to its KEV catalog with December 19 patching deadline. Apply available patches to internet-exposed devices."
+},
 "a556f2a132": {
 "cves": [],
 "date": "2026-10-29",
@@ -5977,6 +6278,15 @@
 "sev": "high",
 "summary": "Hackers compromised iRhythm third-party-hosted business applications, stealing personal information and account and device data. An HHS filing disclosed the breach affects 8.2 million individuals. iRhythm is a medical device company providing remote cardiac monitoring solutions. Affected individuals should monitor for identity theft and consider credit monitoring services."
 },
+"b383867a65": {
+"cves": [
+"CVE-2025-4388"
+],
+"date": "2026-12-16",
+"headline": "Liferay Portal XSS vulnerability added to CISA KEV",
+"sev": "high",
+"summary": "Liferay Portal and DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager that allows unauthenticated attackers to inject JavaScript executed in users' browsers. CISA added CVE-2025-4388 to the Known Exploited Vulnerabilities catalog with a December 19, 2026 federal patching deadline. Apply vendor mitigations per BOD 26-04 guidance."
+},
 "b39a79c950": {
 "cves": [],
 "date": "2026-12-14",
@@ -6157,6 +6467,15 @@
 "headline": ".NET Framework bit flip bypasses Windows code integrity",
 "sev": "high",
 "summary": "A flaw in how the .NET Framework loads program files allows a local attacker to execute untrusted code despite Windows code integrity protections. Google Project Zero researcher James Forshaw demonstrated the same behavior also bypassed Oracle VirtualBox hardening on Windows. The issue affects .NET loading mechanisms and requires local access to exploit."
+},
+"bb4f55c437": {
+"cves": [
+"CVE-2025-29927"
+],
+"date": "2026-12-16",
+"headline": "Vercel Next.js authorization bypass added to CISA KEV",
+"sev": "high",
+"summary": "CISA added CVE-2025-29927 to its Known Exploited Vulnerabilities catalog. The flaw is an improper authorization vulnerability in Vercel Next.js that could allow attackers to bypass authorization checks in applications relying on middleware, gaining unauthorized access to protected resources. Federal patching deadline is December 19, 2026."
 },
 "bb59c1759a": {
 "cves": [],
@@ -6650,6 +6969,15 @@
 "headline": "CryptoPayment Gateway WordPress plugin CVSS 10.0 flaw exploited",
 "sev": "critical",
 "summary": "Threat actors are actively exploiting CVE-2026-81648, a maximum-severity flaw in the CryptoPayment Gateway WordPress plugin with a CVSS score of 10.0. The vulnerability allows unauthenticated attackers to delete arbitrary files and extract wallet credentials. Organizations using this plugin should immediately apply available patches or disable the plugin until fixes are released."
+},
+"d4855f4b06": {
+"cves": [
+"CVE-2026-131524"
+],
+"date": "2026-12-16",
+"headline": "Cisco ASA heap overflow added to CISA KEV",
+"sev": "critical",
+"summary": "Cisco Secure Firewall ASA and FTD software contain a heap-based buffer overflow allowing unauthenticated remote code execution. CISA added CVE-2026-131524 to its Known Exploited Vulnerabilities catalog with a December 19 federal patching deadline. Apply vendor patches immediately to affected devices exposed to the internet."
 },
 "d51a92f2bc": {
 "cves": [],
