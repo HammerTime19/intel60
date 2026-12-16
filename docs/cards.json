@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-16T08:00:39Z",
+ "updated": "2026-12-16T08:31:02Z",
  "cards": [
+  {
+   "id": "cebddd228a",
+   "headline": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
+   "summary": "CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2023-20867"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "published": "2026-12-16T08:29:14Z",
+   "added": "2026-12-16T08:31:01Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2023-20867": {
+     "kev": true,
+     "epss": 0.13638,
+     "pct": 0.96638,
+     "cvss": 3.9,
+     "sev": "low",
+     "desc": "A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine."
+    }
+   },
+   "cve_checked": "2026-12-16T08:31:02Z"
+  },
+  {
+   "id": "c8ae270527",
+   "headline": "RandReaper UEFI wiper targets Israeli defense-linked firm",
+   "summary": "Iran-aligned threat group Rusty Boots deployed RandReaper, a Rust-based UEFI wiper, against an Israeli construction and defense company in March 2026. The malware overwrites disk data with random values generated via CPU instructions. Delivery method unknown; the malware bypasses unsigned code restrictions through unclear means. Attackers left Hebrew messages suggesting ideological motivation. Despite implementation flaws, the wiper could achieve destructive results under proper conditions.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+   "published": "2026-12-16T07:14:09Z",
+   "added": "2026-12-16T08:31:01Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1485",
+     "name": "Data Destruction"
+    }
+   ]
+  },
   {
    "id": "14465fb702",
    "headline": "Oracle24Shell allows remote OS commands without login",
@@ -47,7 +100,12 @@
    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
    "published": "2026-12-16T05:46:48Z",
    "added": "2026-12-16T07:30:46Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -6528,25 +6586,6 @@
     {
      "id": "T1598",
      "name": "Phishing for Information"
-    }
-   ]
-  },
-  {
-   "id": "09d7315346",
-   "headline": "Osaic Wealth breach affects 3.3 million individuals",
-   "summary": "Osaic Wealth, a wealth management company, disclosed a data breach affecting 3.3 million individuals. Hackers accessed names, Social Security numbers, account numbers, and other personal information. The incident status and investigation details remain unclear from available information. Affected individuals should monitor accounts for fraudulent activity and consider credit monitoring services.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
-   "published": "2026-12-02T08:15:56Z",
-   "added": "2026-12-02T08:30:39Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
     }
    ]
   }

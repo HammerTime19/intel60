@@ -6,6 +6,14 @@
 "epss": 0.07799,
 "kev": false
 },
+"CVE-2023-20867": {
+"cvss": 3.9,
+"date": "2026-12-16",
+"desc": "A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine.",
+"epss": 0.13638,
+"kev": true,
+"sev": "low"
+},
 "CVE-2023-25915": {
 "cvss": 8.8,
 "date": "2026-11-25",
@@ -6270,6 +6278,13 @@
 "sev": "high",
 "summary": "Cloud infrastructure provider Latitude.sh suffered a breach exposing a back-office database with customer data. Of 13,000 examined servers, five were compromised and 20 had unauthorized access; analysis of 3,000 more servers is ongoing. Latitude advised customers to reset passwords, review SSH keys for rogue additions, rotate secrets, and monitor for suspicious activity. No threat actor has claimed responsibility."
 },
+"c8ae270527": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "RandReaper UEFI wiper targets Israeli defense-linked firm",
+"sev": "high",
+"summary": "Iran-aligned threat group Rusty Boots deployed RandReaper, a Rust-based UEFI wiper, against an Israeli construction and defense company in March 2026. The malware overwrites disk data with random values generated via CPU instructions. Delivery method unknown; the malware bypasses unsigned code restrictions through unclear means. Attackers left Hebrew messages suggesting ideological motivation. Despite implementation flaws, the wiper could achieve destructive results under proper conditions."
+},
 "c91957f115": {
 "cves": [
 "CVE-2026-97631"
@@ -6380,6 +6395,15 @@
 "headline": "Malicious browser extensions run code via Claude Dispatch",
 "sev": "high",
 "summary": "Researchers at Forever Security discovered that malicious browser extensions running scripts on claude.ai can exploit Claude Dispatch to execute code on users' Claude Desktop instances. Claude Dispatch enables task delegation from mobile devices to the desktop application. The vulnerability remains exploitable. Users should review browser extension permissions and disable unused extensions."
+},
+"cebddd228a": {
+"cves": [
+"CVE-2023-20867"
+],
+"date": "2026-12-16",
+"headline": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
+"sev": "high",
+"summary": "CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance."
 },
 "ced29966cd": {
 "cves": [],
