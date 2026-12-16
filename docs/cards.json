@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:53:01Z",
+ "updated": "2026-12-16T19:01:35Z",
  "cards": [
   {
    "id": "d98356197d",
@@ -67,7 +67,12 @@
    "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
    "published": "2026-12-16T16:47:08Z",
    "added": "2026-12-16T17:00:45Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+    }
+   ]
   },
   {
    "id": "e4df2e47d5",
@@ -950,9 +955,15 @@
    "also": [],
    "cve_info": {
     "CVE-2026-58073": {
-     "kev": true
+     "kev": true,
+     "epss": 0.00317,
+     "pct": 0.26279,
+     "cvss": 9.5,
+     "sev": "critical",
+     "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:00:38Z"
   },
   {
    "id": "83019e2e57",
@@ -971,9 +982,15 @@
    "also": [],
    "cve_info": {
     "CVE-2026-58072": {
-     "kev": true
+     "kev": true,
+     "epss": 0.00474,
+     "pct": 0.42537,
+     "cvss": 9.0,
+     "sev": "critical",
+     "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:01Z"
   },
   {
    "id": "5427cf5373",
@@ -992,9 +1009,15 @@
    "also": [],
    "cve_info": {
     "CVE-2026-86934": {
-     "kev": true
+     "kev": true,
+     "epss": 0.00315,
+     "pct": 0.261,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:08Z"
   },
   {
    "id": "bb4f55c437",
@@ -1013,9 +1036,15 @@
    "also": [],
    "cve_info": {
     "CVE-2025-29927": {
-     "kev": true
+     "kev": true,
+     "epss": 0.99225,
+     "pct": 0.99937,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:15Z"
   },
   {
    "id": "846f3acb0d",
@@ -1034,9 +1063,15 @@
    "also": [],
    "cve_info": {
     "CVE-2024-3157": {
-     "kev": true
+     "kev": true,
+     "epss": 0.00857,
+     "pct": 0.60125,
+     "cvss": 9.6,
+     "sev": "critical",
+     "desc": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)"
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:22Z"
   },
   {
    "id": "0f731787a2",
@@ -1055,9 +1090,15 @@
    "also": [],
    "cve_info": {
     "CVE-2022-26771": {
-     "kev": true
+     "kev": true,
+     "epss": 0.01104,
+     "pct": 0.6736,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:29Z"
   },
   {
    "id": "2a02a15b30",
@@ -1076,9 +1117,15 @@
    "also": [],
    "cve_info": {
     "CVE-2022-32793": {
-     "kev": true
+     "kev": true,
+     "epss": 0.0119,
+     "pct": 0.69458,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory."
     }
-   }
+   },
+   "cve_checked": "2026-12-16T19:01:35Z"
   },
   {
    "id": "fd16184607",
