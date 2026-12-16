@@ -1,6 +1,115 @@
 {
- "updated": "2026-12-16T20:30:35Z",
+ "updated": "2026-12-16T21:01:41Z",
  "cards": [
+  {
+   "id": "ab60c85c03",
+   "headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
+   "summary": "CVE-2026-142748 in Microsoft IIS is being mass exploited by ransomware gangs including Weaxor and Sorry, with intrusions to encryption in 57 seconds. CISA added it to KEV with ransomware tag. At least 3,700 servers across 3,300 organizations compromised, mostly small-to-mid businesses in US. No authentication needed; patches don't remove already-deployed threats.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+   "published": "2026-12-16T20:52:00Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.99986,
+     "pct": 0.99983,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-16T21:01:18Z"
+  },
+  {
+   "id": "15568c30b1",
+   "headline": "Resy restaurant reservation platform offline after security incident",
+   "summary": "Resy, the American Express-owned restaurant booking service with 25,000 venues, went offline for over seven hours on December 16 after detecting suspicious activity. The Resy app, website, ResyOS restaurant management software, and third-party integrations including Google Reserve were affected. Status: investigating; Tock services unaffected. Customer impact ongoing.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "published": "2026-12-16T20:46:03Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": []
+  },
+  {
+   "id": "341b9d0a6d",
+   "headline": "Australia hit by 30 cyberattacks in two weeks amid AI surge",
+   "summary": "At least 30 Australian corporations and government agencies suffered breaches since early December, including Woolworths, Origin Energy, NSW Police, Legal Aid and corrections systems. Attackers used voice phishing, exposed millions of records, and caused $180 million in lost sales. PM cited AI-enabled attacks. Services including police portal and vocational school networks remain offline.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "published": "2026-12-16T20:43:00Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ]
+  },
+  {
+   "id": "05223b703a",
+   "headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
+   "summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "watch": [
+    "Fortinet",
+    "FortiGate"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "published": "2026-12-16T20:42:34Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142383": {
+     "kev": true,
+     "epss": 0.02469,
+     "pct": 0.85287,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+    }
+   },
+   "cve_checked": "2026-12-16T21:01:29Z"
+  },
   {
    "id": "69f115acb1",
    "headline": "Linux Dirty Wrap privilege escalation impacts major distributions",
@@ -471,6 +580,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
     }
    ],
    "attack": [
@@ -1170,6 +1283,39 @@
    "cve_checked": "2026-12-16T19:01:35Z"
   },
   {
+   "id": "54f4c34892",
+   "headline": "Microsoft Windows HTTP.sys memory disclosure added to KEV",
+   "summary": "CISA added CVE-2026-145705 to its catalog of exploited vulnerabilities. Microsoft Windows contains an out-of-bounds read in HTTP.sys allowing unauthenticated remote attackers to disclose sensitive memory via crafted HTTP requests. Federal agencies must patch by December 19 per BOD 26-04 guidance. No ransomware use reported yet.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145705"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "published": "2026-12-16T00:00:00Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145705": {
+     "kev": true,
+     "epss": 0.76908,
+     "pct": 0.99562,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network."
+    }
+   },
+   "cve_checked": "2026-12-16T21:01:39Z"
+  },
+  {
    "id": "fd16184607",
    "headline": "IBM accelerates post-quantum cryptography timeline",
    "summary": "IBM revised its post-quantum cryptography migration roadmap to accelerate work on identity, digital signatures, and public/private keys following recent warnings about AI-discovered cryptographic weaknesses. The move prioritizes foundational cryptographic elements ahead of a broader quantum-resistant transition.",
@@ -1766,7 +1912,7 @@
      }
     },
     "CVE-2026-145705": {
-     "kev": false,
+     "kev": true,
      "epss": 0.76908,
      "pct": 0.99562,
      "cvss": 7.5,
@@ -2130,7 +2276,7 @@
      "epss0": 0.9999
     },
     "CVE-2026-145705": {
-     "kev": false,
+     "kev": true,
      "epss": 0.76908,
      "pct": 0.99562,
      "cvss": 7.5,
@@ -2745,7 +2891,7 @@
    ],
    "cve_info": {
     "CVE-2026-145705": {
-     "kev": false,
+     "kev": true,
      "epss": 0.76908,
      "pct": 0.99562,
      "cvss": 7.5,
@@ -4402,7 +4548,7 @@
    ],
    "cve_info": {
     "CVE-2026-145705": {
-     "kev": false,
+     "kev": true,
      "cvss": 7.5,
      "sev": "high",
      "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
@@ -7296,26 +7442,6 @@
     {
      "id": "T1528",
      "name": "Steal Application Access Token"
-    }
-   ]
-  },
-  {
-   "id": "6ac03b7930",
-   "headline": "TZRat Android malware livestreams victims screens silently",
-   "summary": "Security researchers discovered TZRat, a new Android remote access trojan that livestreams device screens without triggering sharing prompts or status bar indicators. The malware operates covertly, allowing attackers to monitor victims' activities in real time. No patch information is currently available. Users should avoid sideloading apps from untrusted sources and keep their Android devices updated.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
-   "published": "2026-12-02T20:57:23Z",
-   "added": "2026-12-02T21:00:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1219",
-     "name": "Remote Access Tools"
     }
    ]
   }

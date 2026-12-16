@@ -1251,7 +1251,7 @@
 },
 "CVE-2026-142748": {
 "cvss": 9.8,
-"date": "2026-12-15",
+"date": "2026-12-16",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
 "epss": 0.99986,
@@ -1328,15 +1328,17 @@
 },
 "CVE-2026-145705": {
 "cvss": 7.5,
-"date": "2026-12-14",
+"date": "2026-12-16",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+"due": "2026-12-19",
 "epss": 0.76908,
 "epss0": 0.01317,
 "jump": {
 "at": "2026-12-13T18:31:17Z",
 "from": 0.01317
 },
-"kev": false,
+"kev": true,
+"name": "Microsoft Windows Out-of-bounds Read Vulnerability",
 "sev": "high"
 },
 "CVE-2026-145717": {
@@ -1960,6 +1962,15 @@
 "sev": "high",
 "summary": "Google Chrome 156 addresses 52 security vulnerabilities, while Mozilla Firefox 159 patches 167 bugs. The combined updates fix over 200 issues across the two most widely used browsers. Users should apply updates immediately to close attack surface. Regular patching of browsers remains critical for defense against exploitation."
 },
+"05223b703a": {
+"cves": [
+"CVE-2026-142383"
+],
+"date": "2026-12-16",
+"headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
+"sev": "critical",
+"summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials."
+},
 "053de5e9cb": {
 "cves": [
 "CVE-2026-143532"
@@ -2383,6 +2394,13 @@
 "headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
 "sev": "critical",
 "summary": "Fortinet patched 17 vulnerabilities including CVE-2026-147577, a critical improper authentication flaw in FortiManager, FortiAnalyzer, and cloud variants allowing unauthenticated remote code execution via crafted HTTP/HTTPS requests. The vulnerability was confirmed exploited in the wild. Patches available since November 30 (versions 8.0.3, 7.6.9). Fortinet recommends restricting HTTP/HTTPS access to administrator IPs or disabling the interface."
+},
+"15568c30b1": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Resy restaurant reservation platform offline after security incident",
+"sev": "high",
+"summary": "Resy, the American Express-owned restaurant booking service with 25,000 venues, went offline for over seven hours on December 16 after detecting suspicious activity. The Resy app, website, ResyOS restaurant management software, and third-party integrations including Google Reserve were affected. Status: investigating; Tock services unaffected. Customer impact ongoing."
 },
 "156a0344f3": {
 "cves": [],
@@ -3047,6 +3065,13 @@
 "headline": "ConnectWise ScreenConnect flaw exploited to hijack MSP PCs",
 "sev": "critical",
 "summary": "Threat actors are exploiting CVE-2026-84869, a critical vulnerability in ConnectWise ScreenConnect with CVSS 9.9. The flaw allows an unauthenticated guest to transfer and execute malicious payloads on connecting technician's machines. Exploitation began in November 2026 targeting managed service provider servers. Patches are available; MSPs should prioritize deployment to prevent technician workstations from compromise."
+},
+"341b9d0a6d": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Australia hit by 30 cyberattacks in two weeks amid AI surge",
+"sev": "critical",
+"summary": "At least 30 Australian corporations and government agencies suffered breaches since early December, including Woolworths, Origin Energy, NSW Police, Legal Aid and corrections systems. Attackers used voice phishing, exposed millions of records, and caused $180 million in lost sales. PM cited AI-enabled attacks. Services including police portal and vocational school networks remain offline."
 },
 "342c74932b": {
 "cves": [],
@@ -3932,6 +3957,15 @@
 "headline": "Turnitin education platform confirms student data breach",
 "sev": "high",
 "summary": "Education technology company Turnitin confirmed that threat actors gained unauthorized access to its systems between October 1 and November 23. Student data was exposed during the breach. The company has updated affected users on the incident. Turnitin users should review their account security and monitor for credential misuse or phishing attempts."
+},
+"54f4c34892": {
+"cves": [
+"CVE-2026-145705"
+],
+"date": "2026-12-16",
+"headline": "Microsoft Windows HTTP.sys memory disclosure added to KEV",
+"sev": "high",
+"summary": "CISA added CVE-2026-145705 to its catalog of exploited vulnerabilities. Microsoft Windows contains an out-of-bounds read in HTTP.sys allowing unauthenticated remote attackers to disclose sensitive memory via crafted HTTP requests. Federal agencies must patch by December 19 per BOD 26-04 guidance. No ransomware use reported yet."
 },
 "55016e2da8": {
 "cves": [],
@@ -6133,6 +6167,15 @@
 "headline": "Stop CSAM Act pressed for defense bill inclusion",
 "sev": "info",
 "summary": "Senators Hawley and Durbin are pushing to include the Stop CSAM Act in the final National Defense Authorization Act. The bill would allow victims of child sexual abuse material to sue social media companies for reckless CSAM policies, piercing Section 230 liability protections. Meta and social media companies oppose it, while digital rights groups worry it could force encryption weakening to comply with moderator and law enforcement access requirements."
+},
+"ab60c85c03": {
+"cves": [
+"CVE-2026-142748"
+],
+"date": "2026-12-16",
+"headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
+"sev": "critical",
+"summary": "CVE-2026-142748 in Microsoft IIS is being mass exploited by ransomware gangs including Weaxor and Sorry, with intrusions to encryption in 57 seconds. CISA added it to KEV with ransomware tag. At least 3,700 servers across 3,300 organizations compromised, mostly small-to-mid businesses in US. No authentication needed; patches don't remove already-deployed threats."
 },
 "ab9bbe7f3a": {
 "cves": [
