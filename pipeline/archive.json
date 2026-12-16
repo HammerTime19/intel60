@@ -418,6 +418,14 @@
 "name": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
 "sev": "high"
 },
+"CVE-2026-120017": {
+"cvss": 10.0,
+"date": "2026-12-16",
+"desc": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+"epss": 0.0044,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-120164": {
 "cvss": 10.0,
 "date": "2026-12-09",
@@ -6781,6 +6789,15 @@
 "headline": "Star Blizzard uses stolen identities to breach US org",
 "sev": "high",
 "summary": "Russian APT Star Blizzard weaponized credentials and data stolen from a previous breach in late 2025 to phish and compromise another US organization. The campaign demonstrates supply-chain exploitation tactics leveraging compromised identities. Organizations should implement strong email authentication controls, multi-factor authentication, and monitor for unusual account activities from trusted partner accounts."
+},
+"dfdd22e584": {
+"cves": [
+"CVE-2026-120017"
+],
+"date": "2026-12-16",
+"headline": "SAP NetWeaver SAML authentication bypass exploited in wild",
+"sev": "critical",
+"summary": "Threat actors are exploiting CVE-2026-120017, a maximum-severity missing authentication flaw in SAP NetWeaver SAML 2.0 implementation, allowing unauthenticated attackers to forge SAML responses and impersonate arbitrary users including privileged accounts. Onapsis observed automated exploitation within a month of patches arriving, targeting internet-exposed systems. Organizations should immediately patch, secure standard accounts, and monitor logs for suspicious SAML activity and metadata downloads."
 },
 "e05f7a78ce": {
 "cves": [
