@@ -2201,6 +2201,13 @@
 "sev": "info",
 "summary": "The DHS Office of Inspector General found that CISA deployed cybersecurity tools to 96 federal agencies without required testing, bypassing operational evaluation for three of four capability categories. The $3.9 billion Continuous Diagnostics and Mitigation program lacked independent test oversight due to competing contract priorities. CISA plans to complete testing by January 29, 2027."
 },
+"0e570f4b2e": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Hostelworld data breach exposes guest booking details",
+"sev": "high",
+"summary": "Online booking platform Hostelworld suffered a data breach on December 10 when attackers exploited a vulnerability to access guest information including names, emails, phone numbers, booking dates, and properties. No passwords or payment details were exposed. The company patched the vulnerability within hours. Attackers used the data for phishing via WhatsApp, tricking guests into revealing payment information. Affected users should monitor accounts and contact banks if they entered financial data."
+},
 "0e899e1e6c": {
 "cves": [],
 "date": "2026-11-10",

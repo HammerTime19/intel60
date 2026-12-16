@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T21:30:48Z",
+ "updated": "2026-12-16T22:00:42Z",
  "cards": [
+  {
+   "id": "0e570f4b2e",
+   "headline": "Hostelworld data breach exposes guest booking details",
+   "summary": "Online booking platform Hostelworld suffered a data breach on December 10 when attackers exploited a vulnerability to access guest information including names, emails, phone numbers, booking dates, and properties. No passwords or payment details were exposed. The company patched the vulnerability within hours. Attackers used the data for phishing via WhatsApp, tricking guests into revealing payment information. Affected users should monitor accounts and contact banks if they entered financial data.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "published": "2026-12-16T21:37:40Z",
+   "added": "2026-12-16T22:00:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
   {
    "id": "ab60c85c03",
    "headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
