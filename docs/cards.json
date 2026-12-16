@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:00:44Z",
+ "updated": "2026-12-16T04:30:54Z",
  "cards": [
   {
    "id": "8d286c5d2a",
@@ -2122,13 +2122,13 @@
      "kev": false,
      "epss": 0.00531,
      "pct": 0.46467,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as…",
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-15T22:01:03Z"
+   "cve_checked": "2026-12-16T04:30:54Z"
   },
   {
    "id": "a32131493c",
