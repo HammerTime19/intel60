@@ -492,7 +492,7 @@
 },
 "CVE-2026-123903": {
 "cvss": 9.8,
-"date": "2026-12-15",
+"date": "2026-12-16",
 "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
 "due": "2026-12-18",
 "epss": 0.20709,
@@ -673,6 +673,13 @@
 "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
 "epss": 0.02179,
 "epss0": 0.02179,
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-127507": {
+"cvss": 9.8,
+"date": "2026-12-16",
+"desc": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
 "kev": false,
 "sev": "critical"
 },
@@ -1019,7 +1026,7 @@
 },
 "CVE-2026-142119": {
 "cvss": 9.8,
-"date": "2026-12-15",
+"date": "2026-12-16",
 "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
 "due": "2026-12-18",
 "epss": 0.05861,
@@ -2064,6 +2071,15 @@
 "headline": "Android November 2026 updates patch 200+ vulnerabilities",
 "sev": "critical",
 "summary": "Google released security patches for Android addressing over 200 vulnerabilities in the November 2026 update. The most critical flaw affects the Framework component and enables remote code execution without user interaction. All Android devices should install the latest security patches immediately to mitigate exploitation risk."
+},
+"14465fb702": {
+"cves": [
+"CVE-2026-127507"
+],
+"date": "2026-12-16",
+"headline": "Oracle24Shell allows remote OS commands without login",
+"sev": "critical",
+"summary": "CVE-2026-127507 in Oracle Database (CVSS 9.8) exists for 24 years, enabling unauthenticated attackers with network access to execute arbitrary OS commands as the Oracle system user via XML DB. Affects versions 19.3-19.32, 21.3-21.24, and 23.4.0-23.26.3. Fixed in patched builds released yesterday. No known exploitation yet. Restrict database listener access and block XML DB HTTP paths until patched."
 },
 "148f7e8fc3": {
 "cves": [],
@@ -4195,6 +4211,16 @@
 "headline": "iOS malware spread via malicious websites urges iPhone update",
 "sev": "high",
 "summary": "Meta-owned WhatsApp is urging Apple iOS users to update their devices after discovery of malware exploiting vulnerabilities in older iOS versions. The malware can compromise iPhones by simply visiting a malicious website, potentially affecting all installed apps including WhatsApp. Users are advised to update to the latest iOS version to protect against this attack vector."
+},
+"7241a00f6f": {
+"cves": [
+"CVE-2026-123903",
+"CVE-2026-142119"
+],
+"date": "2026-12-16",
+"headline": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
+"sev": "critical",
+"summary": "CISA added two critical flaws to its KEV catalog. VMware vCenter CVE-2026-123903 (CVSS 9.8) allows unauthenticated remote attackers to bypass authentication and create admin accounts; exploited within days of disclosure. ONLYOFFICE Workspace CVE-2026-142119 (CVSS 9.8) enables unauthenticated RCE on Linux via unsafe ViewState deserialization. Both patched in November 2026. Apply patches immediately for internet-facing systems."
 },
 "72cf1a5347": {
 "cves": [],
