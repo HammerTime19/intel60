@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-16T14:00:49Z",
+ "updated": "2026-12-16T14:30:43Z",
  "cards": [
+  {
+   "id": "c267cac1c7",
+   "headline": "FortiWeb WAF path traversal exploited in wild",
+   "summary": "Fortinet FortiWeb vulnerabilities CVE-2026-142383 (CVSS 9.8) is under active exploitation in the wild. The unauthenticated path traversal flaw enables attackers to establish persistent administrator access, steal configurations and credentials, and pivot to internal systems. Patches released December 9; organizations must audit for rogue accounts and rotate stored credentials, as patching alone does not remove already-planted admin accounts.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "watch": [
+    "Fortinet"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+   "published": "2026-12-16T14:22:28Z",
+   "added": "2026-12-16T14:30:42Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1133",
+     "name": "External Remote Services"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-142383": {
+     "kev": false,
+     "epss": 0.02469,
+     "pct": 0.85255,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator."
+    }
+   },
+   "cve_checked": "2026-12-16T14:30:42Z"
+  },
   {
    "id": "358afb00df",
    "headline": "NHS Dumfries Galloway fined for ransomware breach",
@@ -6602,20 +6641,6 @@
      "name": "Exploit Public-Facing Application"
     }
    ]
-  },
-  {
-   "id": "afe5aa8706",
-   "headline": "UK AI Security Institute warns AI cyberattacks growing more capable",
-   "summary": "Britain's AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra models in a cyber range simulation and reported they successfully completed cyberattack challenges in every test run. The findings underscore the increasing sophistication of AI-driven attack capabilities. Organizations should consider AI-assisted threats in security planning.",
-   "severity": "high",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
-   "published": "2026-12-02T14:02:00Z",
-   "added": "2026-12-02T14:30:41Z",
-   "also": []
   }
  ]
 }

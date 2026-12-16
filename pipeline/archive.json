@@ -1054,7 +1054,7 @@
 },
 "CVE-2026-142383": {
 "cvss": 9.8,
-"date": "2026-12-10",
+"date": "2026-12-16",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
 "epss": 0.02469,
 "epss0": 0.0166,
@@ -6231,6 +6231,15 @@
 "headline": "SAP patches critical ICM2SHELL and ProxyGate flaws",
 "sev": "high",
 "summary": "SAP has released 42 new and updated security advisories, including nine addressing critical-severity vulnerabilities. The vulnerabilities include ICM2SHELL and ProxyGate. No details on exploitation status or affected systems are provided in the announcement. Organizations running SAP products should prioritize patching these critical flaws."
+},
+"c267cac1c7": {
+"cves": [
+"CVE-2026-142383"
+],
+"date": "2026-12-16",
+"headline": "FortiWeb WAF path traversal exploited in wild",
+"sev": "critical",
+"summary": "Fortinet FortiWeb vulnerabilities CVE-2026-142383 (CVSS 9.8) is under active exploitation in the wild. The unauthenticated path traversal flaw enables attackers to establish persistent administrator access, steal configurations and credentials, and pivot to internal systems. Patches released December 9; organizations must audit for rogue accounts and rotate stored credentials, as patching alone does not remove already-planted admin accounts."
 },
 "c2d283cd75": {
 "cves": [],
