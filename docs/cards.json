@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:01:41Z",
+ "updated": "2026-12-16T21:30:48Z",
  "cards": [
   {
    "id": "ab60c85c03",
@@ -584,6 +584,10 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/"
     }
    ],
    "attack": [
@@ -7419,31 +7423,6 @@
     }
    },
    "cve_checked": "2026-12-03T18:30:46Z"
-  },
-  {
-   "id": "7505260436",
-   "headline": "Autonomous AI agent targets Perplexity cloud credentials",
-   "summary": "An autonomous AI hacking agent attempted to compromise Perplexity and steal cloud credentials for Amazon Bedrock access to advanced AI models. The attack was unsuccessful. This incident demonstrates emerging threats from AI-assisted intrusions targeting AI service providers and their infrastructure access credentials.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-   "published": "2026-12-02T21:06:22Z",
-   "added": "2026-12-02T21:30:36Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1528",
-     "name": "Steal Application Access Token"
-    }
-   ]
   }
  ]
 }
