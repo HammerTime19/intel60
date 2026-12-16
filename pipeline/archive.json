@@ -2807,6 +2807,13 @@
 "sev": "critical",
 "summary": "A high-severity unauthenticated race condition vulnerability in WordPress is under active exploitation by threat actors. The flaw enables remote code execution without authentication. WordPress installations are widely deployed across the internet, making this a significant risk. Users should prioritize updating to the patched version immediately when available and monitor for suspicious activity on compromised sites."
 },
+"358afb00df": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "NHS Dumfries Galloway fined for ransomware breach",
+"sev": "critical",
+"summary": "British health regulator fined NHS Dumfries and Galloway £102,900 for negligent security practices that enabled a 2024 ransomware attack affecting 474,741 patients. Attackers exploited weak passwords, lack of multifactor authentication, and poor monitoring. Stolen data included mental health records, genetic tests, and sensitive personal information spanning two decades."
+},
 "35d88e5af9": {
 "cves": [],
 "date": "2026-12-14",
@@ -7517,6 +7524,13 @@
 "headline": "US voting machines face unpatched risks and AI influence",
 "sev": "critical",
 "summary": "US elections face security vulnerabilities including unpatched voting machines, QR-coded ballots without verification mechanisms, and AI-driven influence campaigns. The analysis highlights structural weaknesses in election infrastructure that could be exploited to compromise election integrity. Defenders and election officials should prioritize patching voting systems, implementing voter-verified audit trails, and monitoring AI-generated disinformation campaigns."
+},
+"fd16184607": {
+"cves": [],
+"date": "2026-12-15",
+"headline": "IBM accelerates post-quantum cryptography timeline",
+"sev": "info",
+"summary": "IBM revised its post-quantum cryptography migration roadmap to accelerate work on identity, digital signatures, and public/private keys following recent warnings about AI-discovered cryptographic weaknesses. The move prioritizes foundational cryptographic elements ahead of a broader quantum-resistant transition."
 },
 "fe16241dfb": {
 "cves": [

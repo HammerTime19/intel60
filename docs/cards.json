@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T13:30:48Z",
+ "updated": "2026-12-16T14:00:49Z",
  "cards": [
+  {
+   "id": "358afb00df",
+   "headline": "NHS Dumfries Galloway fined for ransomware breach",
+   "summary": "British health regulator fined NHS Dumfries and Galloway £102,900 for negligent security practices that enabled a 2024 ransomware attack affecting 474,741 patients. Attackers exploited weak passwords, lack of multifactor authentication, and poor monitoring. Stolen data included mental health records, genetic tests, and sensitive personal information spanning two decades.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+   "published": "2026-12-16T13:30:00Z",
+   "added": "2026-12-16T14:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "49379f800c",
    "headline": "Oracle patches 797 vulnerabilities in December CSPU",
@@ -299,6 +319,20 @@
      "name": "Unsecured Credentials"
     }
    ]
+  },
+  {
+   "id": "fd16184607",
+   "headline": "IBM accelerates post-quantum cryptography timeline",
+   "summary": "IBM revised its post-quantum cryptography migration roadmap to accelerate work on identity, digital signatures, and public/private keys following recent warnings about AI-discovered cryptographic weaknesses. The move prioritizes foundational cryptographic elements ahead of a broader quantum-resistant transition.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+   "published": "2026-12-15T22:23:42Z",
+   "added": "2026-12-16T14:00:48Z",
+   "also": []
   },
   {
    "id": "6ffc6b38cf",
@@ -6581,34 +6615,6 @@
    "url": "https://therecord.media/uk-aisi-security-tests-openai-gpt6-astra-gpt6-2-astra",
    "published": "2026-12-02T14:02:00Z",
    "added": "2026-12-02T14:30:41Z",
-   "also": []
-  },
-  {
-   "id": "a04bb0b61f",
-   "headline": "Chrome 158 patches 229 vulnerabilities including 14 critical",
-   "summary": "Google released Chrome 158 with fixes for 229 security vulnerabilities, 101 of which were use-after-free bugs. Fourteen vulnerabilities received critical severity ratings. Users should update immediately to patch these flaws. Use-after-free bugs are memory corruption issues that attackers can exploit to execute arbitrary code on affected systems.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/chrome-158-update-patches-229-vulnerabilities/",
-   "published": "2026-12-02T13:59:24Z",
-   "added": "2026-12-02T14:30:41Z",
-   "also": []
-  },
-  {
-   "id": "f44e1daaaf",
-   "headline": "INIT Cloud Solutions cyberattack disrupts German transit apps",
-   "summary": "INIT Cloud Solutions, which powers German public transportation ticketing systems, suffered a cyberattack that disrupted services for a week. The incident affected major transportation apps across Germany. The company confirmed the security breach but details on the attacker, stolen data, or recovery status remain limited. Organizations relying on INIT services should verify system integrity and monitor for related incidents.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
-   "published": "2026-12-02T13:39:00Z",
-   "added": "2026-12-02T14:00:41Z",
    "also": []
   }
  ]
