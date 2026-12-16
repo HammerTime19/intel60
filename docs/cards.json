@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-16T13:00:37Z",
+ "updated": "2026-12-16T13:30:48Z",
  "cards": [
+  {
+   "id": "49379f800c",
+   "headline": "Oracle patches 797 vulnerabilities in December CSPU",
+   "summary": "Oracle released 305 security patches addressing 797 unique CVEs in its December 2026 Critical Security Patch Update. Over 160 patches fix remote unauthenticated vulnerabilities. CVE-2026-127507 (CVSS 9.8) in Oracle Database XDB HTTP Authorization parser enables unauthenticated remote code execution; the 24-year-old flaw was discovered by Xint and Trend Micro ZDI. An unverified exploit has appeared on GitHub. Apply patches immediately for affected Oracle products.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-98432",
+    "CVE-2026-127507"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
+   "published": "2026-12-16T13:05:45Z",
+   "added": "2026-12-16T13:30:40Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-98432": {
+     "kev": false,
+     "epss": 0.86655,
+     "pct": 0.99744,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…"
+    },
+    "CVE-2026-127507": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H)."
+    }
+   },
+   "cve_checked": "2026-12-16T13:30:48Z"
+  },
   {
    "id": "022f09b65b",
    "headline": "MetLife, Athene, Allstate disclose cyberattacks amid insurance wave",
@@ -6569,54 +6609,6 @@
    "url": "https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted",
    "published": "2026-12-02T13:39:00Z",
    "added": "2026-12-02T14:00:41Z",
-   "also": []
-  },
-  {
-   "id": "4eefd27f19",
-   "headline": "Django4Shell critical RCE flaw patched",
-   "summary": "Django maintainers released versions 6.1.4, 6.0.11, and 5.2.20 to fix seven security vulnerabilities, including a critical flaw tracked as CVE-2026-124827 with a CVSS score of 9.0. The vulnerability, dubbed Django4Shell, enables remote code execution via GeoDjango form validation. This is an incomplete fix for a prior vulnerability. Administrators should update Django immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-124827"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
-   "published": "2026-12-02T13:30:23Z",
-   "added": "2026-12-02T15:00:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-124827": {
-     "kev": false,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "An issue was discovered in Django 6.1 before 6.1.4, 6.0 before 6.0.11, and 5.2 before 5.2.20. `django.contrib.gis.db.models.RasterField` allows the creation of files at attacker-controlled locations via the `name` parameter of a data definition. Depending on the raster driver, this could enable remote code execution. Earlier, unsupported Django series (such as 5.1.x, 5.0.x, and 4.2.x) were not evaluated and may also be affected. Django would like to thank Mohammed Fathy for reporting this issue.",
-     "epss0": 0.02885,
-     "epss": 0.03348,
-     "pct": 0.89232
-    }
-   },
-   "cve_checked": "2026-12-02T15:00:46Z"
-  },
-  {
-   "id": "c0a83b3421",
-   "headline": "Proliance Surgeons and Omni Insurance breached",
-   "summary": "Proliance Surgeons suffered a breach affecting 1.69 million individuals, claimed by threat actor Payouts King. Separately, Omni Insurance reported a breach impacting 1.49 million people. Both incidents represent significant healthcare and insurance sector data exposures. Affected parties should monitor for identity theft and fraudulent activity. Organizations should review security controls and notify impacted individuals with credit monitoring services.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
-   "published": "2026-12-02T13:11:38Z",
-   "added": "2026-12-02T13:30:39Z",
    "also": []
   }
  ]

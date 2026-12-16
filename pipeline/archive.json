@@ -1652,8 +1652,9 @@
 },
 "CVE-2026-98432": {
 "cvss": 9.8,
-"date": "2026-11-03",
-"epss": 0.00457,
+"date": "2026-12-16",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
+"epss": 0.86655,
 "kev": false,
 "sev": "critical"
 },
@@ -3277,6 +3278,16 @@
 "headline": "SAP NetWeaver webshell campaign exploits CVE-2025-31324",
 "sev": "critical",
 "summary": "Attackers are actively scanning for and exploiting SAP NetWeaver vulnerability CVE-2025-31324 to upload webshells. The flaw allows unauthenticated file uploads with a CVSS score of 10. Webshells typically end up in /irj/servlet_jsp/irj/root/ directories. Organizations running SAP NetWeaver should patch immediately and audit for webshells."
+},
+"49379f800c": {
+"cves": [
+"CVE-2026-98432",
+"CVE-2026-127507"
+],
+"date": "2026-12-16",
+"headline": "Oracle patches 797 vulnerabilities in December CSPU",
+"sev": "critical",
+"summary": "Oracle released 305 security patches addressing 797 unique CVEs in its December 2026 Critical Security Patch Update. Over 160 patches fix remote unauthenticated vulnerabilities. CVE-2026-127507 (CVSS 9.8) in Oracle Database XDB HTTP Authorization parser enables unauthenticated remote code execution; the 24-year-old flaw was discovered by Xint and Trend Micro ZDI. An unverified exploit has appeared on GitHub. Apply patches immediately for affected Oracle products."
 },
 "493913be8a": {
 "cves": [],
