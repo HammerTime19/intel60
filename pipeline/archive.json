@@ -4193,6 +4193,13 @@
 "sev": "info",
 "summary": "Google Project Zero is reducing its vulnerability disclosure deadline from 90+30 days to a shorter fixed period, citing AI-accelerated threat discovery and exploitation. The policy change reflects concerns that artificial intelligence is enabling faster vulnerability research and attack development. Defenders should prepare for compressed patching timelines as shorter disclosure windows become industry standard."
 },
+"6d181fbae6": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Julia CI systems breached, AWS and PyPI tokens stolen",
+"sev": "high",
+"summary": "Attackers stole AWS keys and PyPI publishing tokens from Julia programming language CI infrastructure. The breach exposed a reused sealing key from an earlier May compromise. No malicious packages were released and AWS API calls mostly failed due to narrow permissions. The project has revoked all credentials and recommends users update to latest versions 1.13.5 or 1.10.14."
+},
 "6d2a0802c4": {
 "cves": [
 "CVE-2026-118539"
@@ -5350,6 +5357,13 @@
 "headline": "Alpine Linux GitLab attacked with CVSS 10.0 flaw",
 "sev": "high",
 "summary": "An attacker attempted to exploit CVE-2026-97229, a critical GitLab vulnerability with a perfect CVSS score of 10.0, on Alpine Linux's GitLab server one week after GitLab released patches. The flaw allows unauthenticated code execution through a crafted CI configuration regular expression. Alpine Linux found no evidence the attack succeeded but has since secured the vulnerability."
+},
+"9aeecdebea": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Germany disables Keenadu backdoor using sinkhole technique",
+"sev": "high",
+"summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Over 220,000 devices were infected. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware."
 },
 "9b952a7f4c": {
 "cves": [],
@@ -6739,6 +6753,13 @@
 "headline": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
 "sev": "critical",
 "summary": "F5 disclosed two actively exploited vulnerabilities: CVE-2026-144435 affecting AI Guardrails and Red Team (CVSS 8.5), and CVE-2026-145717 in BIG-IP APM (CVSS 9.3), allowing unauthenticated remote code execution when VDI profiles are configured. Both flaws were added to CISA's Known Exploited Vulnerabilities catalog December 9. Patches are available; federal agencies must remediate by December 12-23, 2026."
+},
+"d98356197d": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "Cyberattack closes Omaha city and county government offices",
+"sev": "high",
+"summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with manual processes; court operations suspended. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are investigating."
 },
 "d9a0f8bfa3": {
 "cves": [],

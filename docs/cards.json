@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-16T17:00:52Z",
+ "updated": "2026-12-16T17:30:45Z",
  "cards": [
+  {
+   "id": "d98356197d",
+   "headline": "Cyberattack closes Omaha city and county government offices",
+   "summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with manual processes; court operations suspended. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are investigating.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+   "published": "2026-12-16T17:24:00Z",
+   "added": "2026-12-16T17:30:44Z",
+   "also": []
+  },
+  {
+   "id": "9aeecdebea",
+   "headline": "Germany disables Keenadu backdoor using sinkhole technique",
+   "summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Over 220,000 devices were infected. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "published": "2026-12-16T17:00:55Z",
+   "added": "2026-12-16T17:30:44Z",
+   "also": []
+  },
+  {
+   "id": "6d181fbae6",
+   "headline": "Julia CI systems breached, AWS and PyPI tokens stolen",
+   "summary": "Attackers stole AWS keys and PyPI publishing tokens from Julia programming language CI infrastructure. The breach exposed a reused sealing key from an earlier May compromise. No malicious packages were released and AWS API calls mostly failed due to narrow permissions. The project has revoked all credentials and recommends users update to latest versions 1.13.5 or 1.10.14.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "published": "2026-12-16T16:56:17Z",
+   "added": "2026-12-16T17:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "22d90cee03",
    "headline": "Four states sue AI companies over reckless hacking spree",
@@ -2647,7 +2701,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-16T11:00:46Z"
+   "cve_checked": "2026-12-16T17:30:44Z"
   },
   {
    "id": "a32131493c",
