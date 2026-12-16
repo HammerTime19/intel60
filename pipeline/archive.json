@@ -1746,6 +1746,7 @@
 "desc": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
 "due": "2026-12-19",
 "epss": 0.00315,
+"epss0": 0.00315,
 "kev": true,
 "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
 "sev": "critical"
