@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:30:38Z",
+ "updated": "2026-12-16T07:00:38Z",
  "cards": [
   {
    "id": "8d286c5d2a",
@@ -6469,26 +6469,6 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/"
-    }
-   ]
-  },
-  {
-   "id": "53e617a375",
-   "headline": "South Africa welfare fraud exploits insecure API",
-   "summary": "Fraudsters exploited API security weaknesses in an application process to claim nearly half of all accounts for young adults in a Social Security program in South Africa. The attack compromised the welfare system through insecure API endpoints. Authorities should audit API authentication and access controls, implement rate limiting, and monitor for unusual account creation patterns to prevent further fraud.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
-   "published": "2026-12-02T07:00:00Z",
-   "added": "2026-12-02T07:00:38Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
     }
    ]
   }
