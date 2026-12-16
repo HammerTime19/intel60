@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T16:00:48Z",
+ "updated": "2026-12-16T16:30:38Z",
  "cards": [
+  {
+   "id": "e4df2e47d5",
+   "headline": "Operation Fake Badge targets Israelis for remote takeover",
+   "summary": "A phishing campaign dubbed Operation Fake Badge targets Israeli users with fake police alerts to deliver a remote management tool, enabling remote system access. Attackers use legitimate RMM software as payload to blend into typical enterprise operations. No specific victims disclosed yet. Organizations should deploy email security controls, disable unnecessary RMM tools, and implement multi-factor authentication to defend against this campaign.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "published": "2026-12-16T15:48:55Z",
+   "added": "2026-12-16T16:30:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1219",
+     "name": "Remote Access Tools"
+    }
+   ]
+  },
   {
    "id": "077d449a00",
    "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
@@ -6606,20 +6630,6 @@
      "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
     }
    ]
-  },
-  {
-   "id": "eec77e5451",
-   "headline": "pCloud Pass confirms encrypted vault data exposed",
-   "summary": "pCloud Pass notified users that encrypted copies of their password vault data were accessed during a recent cyberattack. The exposure affects users of the pCloud password manager service. The company has confirmed the breach and users should consider changing passwords for critical accounts. Those using pCloud Pass should review account activity and enable additional security measures.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-   "published": "2026-12-02T16:06:23Z",
-   "added": "2026-12-02T16:30:41Z",
-   "also": []
   }
  ]
 }
