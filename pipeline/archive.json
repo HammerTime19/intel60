@@ -1227,6 +1227,12 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-151084": {
+"date": "2026-12-16",
+"desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
+"epss": 0.0042,
+"kev": false
+},
 "CVE-2026-19868": {
 "cvss": 7.5,
 "date": "2026-11-06",
@@ -1719,6 +1725,13 @@
 "headline": "HashiCorp HCP Terraform cloud breach compromises infrastructure",
 "sev": "critical",
 "summary": "IBM subsidiary HashiCorp discovered attackers accessed its HCP Terraform cloud environment and suspended services. Prior compromise of CI systems stolen production release keys and credentials for Vault, Packer, and AWS/Google Cloud/Azure providers. No evidence of signing key compromise or unauthorized release signing detected. Customers should review logs, pin dependencies, use official distribution channels, and avoid automated upgrades pending investigation."
+},
+"022f09b65b": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "MetLife, Athene, Allstate disclose cyberattacks amid insurance wave",
+"sev": "high",
+"summary": "Three major US insurers disclosed security incidents this week. MetLife's November 18 breach exposed group benefits portal data; Athene's December 9 intrusion accessed personal information of substantial individuals; Allstate's November 18 incident, allegedly AI-driven, caused major operational outages through early December. No confirmed financial losses reported. Principal Financial Group and Liberty Mutual also recently disclosed incidents, suggesting coordinated targeting of insurance industry."
 },
 "033b7c10af": {
 "cves": [],
@@ -6119,6 +6132,15 @@
 "headline": "Microsoft Azure flaw exploited against Norwegian energy firms",
 "sev": "high",
 "summary": "Hackers exploited a Microsoft cloud security vulnerability to target sensitive credentials at Norwegian energy companies Equinor and Skagerak Energi. Norwegian cybersecurity authorities confirmed the attacks affected energy sector infrastructure. Microsoft has closed the flaw. Other sectors were also impacted. Organizations should review access logs and rotate compromised credentials."
+},
+"bcce8936e7": {
+"cves": [
+"CVE-2026-151084"
+],
+"date": "2026-12-16",
+"headline": "GitLab patches critical ExifTool code execution flaw",
+"sev": "critical",
+"summary": "GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code execution via crafted image metadata. Affected GitLab CE/EE versions 18.7.0-19.6.3 can execute code when processing specially crafted JSON in image tags. Users must update to versions 19.4.13, 19.5.11, or 19.6.4 immediately. Self-compiled installations require ExifTool 13.68 or later."
 },
 "bcdfeee02e": {
 "cves": [

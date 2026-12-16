@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-16T11:30:42Z",
+ "updated": "2026-12-16T12:00:52Z",
  "cards": [
+  {
+   "id": "022f09b65b",
+   "headline": "MetLife, Athene, Allstate disclose cyberattacks amid insurance wave",
+   "summary": "Three major US insurers disclosed security incidents this week. MetLife's November 18 breach exposed group benefits portal data; Athene's December 9 intrusion accessed personal information of substantial individuals; Allstate's November 18 incident, allegedly AI-driven, caused major operational outages through early December. No confirmed financial losses reported. Principal Financial Group and Liberty Mutual also recently disclosed incidents, suggesting coordinated targeting of insurance industry.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
+   "published": "2026-12-16T11:31:30Z",
+   "added": "2026-12-16T12:00:48Z",
+   "also": []
+  },
+  {
+   "id": "bcce8936e7",
+   "headline": "GitLab patches critical ExifTool code execution flaw",
+   "summary": "GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code execution via crafted image metadata. Affected GitLab CE/EE versions 18.7.0-19.6.3 can execute code when processing specially crafted JSON in image tags. Users must update to versions 19.4.13, 19.5.11, or 19.6.4 immediately. Self-compiled installations require ExifTool 13.68 or later.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-151084"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "published": "2026-12-16T11:24:34Z",
+   "added": "2026-12-16T12:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-151084": {
+     "kev": false,
+     "epss": 0.0042,
+     "pct": 0.3823,
+     "cvss": null,
+     "sev": null,
+     "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…"
+    }
+   },
+   "cve_checked": "2026-12-16T12:00:51Z"
+  },
   {
    "id": "dfdd22e584",
    "headline": "SAP NetWeaver SAML authentication bypass exploited in wild",
@@ -15,7 +62,12 @@
    "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
    "published": "2026-12-16T11:18:31Z",
    "added": "2026-12-16T11:30:41Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -6562,74 +6614,6 @@
    "published": "2026-12-02T13:11:38Z",
    "added": "2026-12-02T13:30:39Z",
    "also": []
-  },
-  {
-   "id": "df77ac038d",
-   "headline": "Telegram and WhatsApp urge iPhone users to update",
-   "summary": "WhatsApp and Telegram are urging users running vulnerable iOS versions to immediately update their applications due to a surge in malware infections affecting older iPhones. Users on legacy iOS versions face increased risk of infection through malicious websites. Updating to the latest iOS and app versions is recommended to protect against active malware threats.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/",
-   "published": "2026-12-02T11:50:57Z",
-   "added": "2026-12-02T12:00:44Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1189",
-     "name": "Drive-by Compromise"
-    }
-   ]
-  },
-  {
-   "id": "7aac286178",
-   "headline": "Canada confirms 125,000 documents stolen in cyberattack",
-   "summary": "Canada's Foreign Affairs Ministry confirmed that approximately 125,000 documents were stolen in a cyberattack. The breach involved government data, with details of the incident still under investigation. Officials are warning of increasing AI-enabled threats against critical government infrastructure as part of broader cybersecurity concerns.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-   "published": "2026-12-02T11:33:56Z",
-   "added": "2026-12-02T12:00:44Z",
-   "also": []
-  },
-  {
-   "id": "f7c4262e95",
-   "headline": "HPE patches 21 flaws in Networking COP platform",
-   "summary": "HPE released security updates for 21 vulnerabilities in its Networking Central On-Premises management platform, including two maximum-severity hardcoded credentials flaws. The hardcoded credentials could allow unauthenticated attackers to gain access to affected systems. Organizations using HPE Networking COP should apply the patches immediately to prevent exploitation.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
-   "published": "2026-12-02T11:31:04Z",
-   "added": "2026-12-02T12:00:44Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ]
   }
  ]
 }
