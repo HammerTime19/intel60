@@ -4960,6 +4960,13 @@
 "sev": "critical",
 "summary": "N-able took its hosted N-central environments offline after a security researcher publicly disclosed over 30 zero-day vulnerabilities in the platform, including remote code execution exploits. The company urged on-premises customers to shut down servers immediately. Organizations running N-central should assess exposure and implement mitigation steps."
 },
+"8d286c5d2a": {
+"cves": [],
+"date": "2026-12-16",
+"headline": "AI attack tool ARTEX exploits outdated systems at scale",
+"sev": "high",
+"summary": "ARTEX and copycat AI-based penetration testing tools automate intrusions by chaining low-level misconfigurations and exposed credentials, eliminating the need for sophisticated attackers. The FBI warns these platforms help threat actors rapidly compromise peripheral systems like partner portals and legacy services that receive less security attention. Organizations face increasing breaches from even small threat groups now capable of running concurrent campaigns at previously unavailable scale."
+},
 "8d874a183f": {
 "cves": [],
 "date": "2026-12-03",

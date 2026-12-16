@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T03:00:38Z",
+ "updated": "2026-12-16T03:30:36Z",
  "cards": [
+  {
+   "id": "8d286c5d2a",
+   "headline": "AI attack tool ARTEX exploits outdated systems at scale",
+   "summary": "ARTEX and copycat AI-based penetration testing tools automate intrusions by chaining low-level misconfigurations and exposed credentials, eliminating the need for sophisticated attackers. The FBI warns these platforms help threat actors rapidly compromise peripheral systems like partner portals and legacy services that receive less security attention. Organizations face increasing breaches from even small threat groups now capable of running concurrent campaigns at previously unavailable scale.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "published": "2026-12-16T03:00:29Z",
+   "added": "2026-12-16T03:30:36Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
   {
    "id": "6ffc6b38cf",
    "headline": "Redsys payment gateway breach exposes 500,000 credit cards",
