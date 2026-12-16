@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:01:13Z",
+ "updated": "2026-12-16T18:30:33Z",
  "cards": [
   {
    "id": "d98356197d",
@@ -447,7 +447,12 @@
    "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
    "published": "2026-12-16T06:26:32Z",
    "added": "2026-12-16T07:30:46Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -6763,29 +6768,6 @@
     {
      "source": "CyberScoop",
      "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/"
-    }
-   ]
-  },
-  {
-   "id": "1264dbf91a",
-   "headline": "Accenture and Foxconn confirm ransomware breaches",
-   "summary": "Ransomware gangs claimed attacks against technology consulting firm Accenture and electronics manufacturer Foxconn, with both companies confirming data theft. The incident represents a significant compromise of two major global corporations. Details on the scope of stolen data and ransom demands remain unclear. Organizations should monitor for exposed credentials or sensitive information from these breaches and strengthen incident response plans.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-   "published": "2026-12-02T18:30:00Z",
-   "added": "2026-12-02T19:00:43Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
     }
    ]
   }
