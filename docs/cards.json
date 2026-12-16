@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T14:30:43Z",
+ "updated": "2026-12-16T15:00:46Z",
  "cards": [
+  {
+   "id": "077d449a00",
+   "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
+   "summary": "Czech authorities disconnected the Interior Ministry's network after a cyberattack exploited an unpatched internet-facing application belonging to an independent trade union. The attackers used a credential unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have damaged banking systems. The incident follows a previous undetected breach from October 2023.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis",
+   "published": "2026-12-16T14:45:00Z",
+   "added": "2026-12-16T15:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "c267cac1c7",
    "headline": "FortiWeb WAF path traversal exploited in wild",
