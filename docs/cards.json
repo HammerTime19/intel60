@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-16T22:30:32Z",
+ "updated": "2026-12-16T23:00:36Z",
  "cards": [
+  {
+   "id": "fe64bcefc2",
+   "headline": "OMEGA luxury watchmaker data breach exposes customers",
+   "summary": "Swiss watchmaker OMEGA disclosed a data breach affecting customers who placed online orders between 2017 and 2021. Attackers exploited a third-party component vulnerability in the online store. Compromised data includes names, emails, phone numbers, and purchase amounts; payment cards and passwords were not affected. OMEGA shut down the store, patched the vulnerability, and advises customers to watch for phishing attempts and change passwords.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "published": "2026-12-16T22:32:21Z",
+   "added": "2026-12-16T23:00:36Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ]
+  },
   {
    "id": "0e570f4b2e",
    "headline": "Hostelworld data breach exposes guest booking details",
