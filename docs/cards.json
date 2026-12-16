@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:01:35Z",
+ "updated": "2026-12-16T19:30:42Z",
  "cards": [
   {
    "id": "d98356197d",
@@ -588,7 +588,12 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
    "published": "2026-12-16T00:00:00Z",
    "added": "2026-12-16T18:51:13Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -7298,45 +7303,6 @@
     {
      "id": "T1505",
      "name": "Server Software Component"
-    }
-   ]
-  },
-  {
-   "id": "cb83bb2e80",
-   "headline": "SSH bots target claude, openclaw AI agent accounts",
-   "summary": "SSH brute-force bots have significantly increased password guessing attempts against AI agent account names claude and openclaw on Linux servers. The claude username saw 1.4 million login attempts in 2026, ranking 20th on ISC's top attacked usernames, while openclaw reached 445,000 attempts after the project's February 2026 rename. Administrators hosting AI agents should enforce strong passwords, disable password authentication, and use SSH keys.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "SANS ISC",
-   "url": "https://isc.sans.edu/diary/rss/33570",
-   "published": "2026-12-02T19:16:07Z",
-   "added": "2026-12-02T19:27:34Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1110",
-     "name": "Brute Force"
-    }
-   ]
-  },
-  {
-   "id": "fe698d9f7d",
-   "headline": "NSO Group had full access to Polish officials spyware data",
-   "summary": "Polish PM Donald Tusk disclosed that NSO Group's Pegasus spyware gave the Israeli company full access to data collected on political opponents, including data on Tusk's wife, daughter and lawyer. The revelation indicates that NSO maintained direct access to information intercepted through its zero-click spyware deployments against Polish government targets. This underscores ongoing concerns about NSO's access to surveillance data and accountability for spyware misuse.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/spyware-pegasus-poland-israel",
-   "published": "2026-12-02T19:15:00Z",
-   "added": "2026-12-02T19:30:36Z",
-   "also": [
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/"
     }
    ]
   }
