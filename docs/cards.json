@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-16T19:30:42Z",
+ "updated": "2026-12-16T20:00:47Z",
  "cards": [
+  {
+   "id": "69f115acb1",
+   "headline": "Linux Dirty Wrap privilege escalation impacts major distributions",
+   "summary": "CVE-2026-145930, a kernel flaw in kTLS since December 2018, allows unprivileged local users to gain root on affected systems. The flaw also enables container escape under certain conditions. Public exploits are available. Ubuntu, Debian, RHEL, and Fedora are affected. No attacks reported. Workaround involves disabling kTLS; patching via stable kernel updates is recommended.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145930"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "published": "2026-12-16T19:26:51Z",
+   "added": "2026-12-16T20:00:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145930": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…"
+    }
+   },
+   "cve_checked": "2026-12-16T20:00:46Z"
+  },
   {
    "id": "d98356197d",
    "headline": "Cyberattack closes Omaha city and county government offices",
@@ -592,6 +625,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
     }
    ],
    "attack": [
@@ -7279,30 +7316,6 @@
     {
      "id": "T1219",
      "name": "Remote Access Tools"
-    }
-   ]
-  },
-  {
-   "id": "a496ac4bfb",
-   "headline": "CyberStrikeAI pentest tool used to breach ISP Linux servers",
-   "summary": "Hackers exploited the CyberStrikeAI penetration-testing framework to breach an internet service provider's Linux systems, accessing subscriber records and installing PHP web shells. The attack demonstrates how legitimate security tools can be weaponized for unauthorized access. Organizations using CyberStrikeAI and other pentest frameworks should audit system access logs and patch vulnerable Linux servers to prevent similar breaches.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
-   "published": "2026-12-02T19:30:57Z",
-   "added": "2026-12-02T19:32:00Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1505",
-     "name": "Server Software Component"
     }
    ]
   }

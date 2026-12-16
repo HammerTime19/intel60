@@ -1350,6 +1350,11 @@
 "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-145930": {
+"date": "2026-12-16",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…",
+"kev": false
+},
 "CVE-2026-146837": {
 "cvss": 7.0,
 "date": "2026-12-09",
@@ -4359,6 +4364,15 @@
 "headline": "NIST finalizes post-quantum cryptography guidance, GAO warns agencies lag",
 "sev": "high",
 "summary": "NIST has finalized guidance on post-quantum cryptography to prepare for threats that will break current encryption standards. A GAO report shows US agencies are behind schedule in implementing these new defenses. Organizations should begin transitioning to post-quantum algorithms to protect sensitive data against future quantum-enabled attacks."
+},
+"69f115acb1": {
+"cves": [
+"CVE-2026-145930"
+],
+"date": "2026-12-16",
+"headline": "Linux Dirty Wrap privilege escalation impacts major distributions",
+"sev": "high",
+"summary": "CVE-2026-145930, a kernel flaw in kTLS since December 2018, allows unprivileged local users to gain root on affected systems. The flaw also enables container escape under certain conditions. Public exploits are available. Ubuntu, Debian, RHEL, and Fedora are affected. No attacks reported. Workaround involves disabling kTLS; patching via stable kernel updates is recommended."
 },
 "6a20b92f56": {
 "cves": [],
