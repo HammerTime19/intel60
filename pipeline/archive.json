@@ -1387,6 +1387,7 @@
 "CVE-2026-145930": {
 "date": "2026-12-16",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…",
+"epss": 0.00887,
 "kev": false
 },
 "CVE-2026-146837": {
@@ -2738,6 +2739,13 @@
 "headline": "Spyware attacks increasingly target ordinary citizens, not just high-value targets",
 "sev": "high",
 "summary": "Spyware campaigns are becoming more indiscriminate, affecting everyday people rather than traditionally high-value targets. The AdFection spyware demonstrated this by infecting anyone visiting websites with advertising. Apple Threat Notifications analyzed by iVerify reveal cases like a bus driver's children and a stay-at-home mom in Ottawa, and a limousine driver in Australia—people with no obvious reason to be targeted. This trend suggests enterprise employees now face elevated spyware risk regardless of job sensitivity or public profile."
+},
+"20121af2d2": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Silver Fox targets Belarus with Telegram phishing, ValleyRAT",
+"sev": "high",
+"summary": "Suspected Chinese threat actor Silver Fox expanded operations into Belarus, using Telegram phishing to distribute ValleyRAT malware, according to Kaspersky. The campaign began with a malicious archive disguised as a purchase order. ValleyRAT enables remote control, system information collection, and command execution. The expansion from Asia to Eastern Europe suggests the group is broadening its geographic targeting."
 },
 "20534b25c7": {
 "cves": [],
@@ -5505,6 +5513,13 @@
 "headline": "Chainstack blockchain infrastructure hit by cyberattack",
 "sev": "high",
 "summary": "Blockchain infrastructure provider Chainstack disclosed unauthorized access to parts of its production systems, exposing customer data and password hashes. The breach is attributed to a large-scale, AI-powered attack campaign uncovered last week. Chainstack customers should review account security, change passwords, and monitor for suspicious activity related to their blockchain infrastructure deployments."
+},
+"8b06de2473": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Redis development systems breached, CI/CD secrets and customer data stolen",
+"sev": "high",
+"summary": "Redis suffered a cyberattack starting December 13 when attackers accessed test systems and stole credentials, then compromised engineer GitHub accounts to push malicious CI/CD workflows. Attackers exfiltrated 8.4 MB from 26 customer Redis Cloud databases and exposed secrets from nine public repositories. Redis rotated credentials, disabled GitHub Actions, and replaced code signing keys."
 },
 "8b5bcb8e86": {
 "cves": [

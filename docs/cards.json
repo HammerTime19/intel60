@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T14:30:39Z",
+ "updated": "2026-12-17T15:00:49Z",
  "cards": [
+  {
+   "id": "8b06de2473",
+   "headline": "Redis development systems breached, CI/CD secrets and customer data stolen",
+   "summary": "Redis suffered a cyberattack starting December 13 when attackers accessed test systems and stole credentials, then compromised engineer GitHub accounts to push malicious CI/CD workflows. Attackers exfiltrated 8.4 MB from 26 customer Redis Cloud databases and exposed secrets from nine public repositories. Redis rotated credentials, disabled GitHub Actions, and replaced code signing keys.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
+   "published": "2026-12-17T14:41:17Z",
+   "added": "2026-12-17T15:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
+  {
+   "id": "20121af2d2",
+   "headline": "Silver Fox targets Belarus with Telegram phishing, ValleyRAT",
+   "summary": "Suspected Chinese threat actor Silver Fox expanded operations into Belarus, using Telegram phishing to distribute ValleyRAT malware, according to Kaspersky. The campaign began with a malicious archive disguised as a purchase order. ValleyRAT enables remote control, system information collection, and command execution. The expansion from Asia to Eastern Europe suggests the group is broadening its geographic targeting.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/belarus-silver-fox-china-malware",
+   "published": "2026-12-17T14:28:00Z",
+   "added": "2026-12-17T15:00:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1219",
+     "name": "Remote Access Tools"
+    }
+   ]
+  },
   {
    "id": "83d6fe601a",
    "headline": "Emperador ransomware targets Italian luxury fashion houses",
@@ -145,7 +195,12 @@
    "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
    "published": "2026-12-17T11:30:39Z",
    "added": "2026-12-17T14:00:51Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/google-ai-overview-ftc"
+    }
+   ]
   },
   {
    "id": "8d05e35d6b",
@@ -595,10 +650,12 @@
      "kev": false,
      "cvss": null,
      "sev": null,
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…"
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…",
+     "epss": 0.00887,
+     "pct": 0.61052
     }
    },
-   "cve_checked": "2026-12-17T09:00:42Z"
+   "cve_checked": "2026-12-17T15:00:48Z"
   },
   {
    "id": "d98356197d",
@@ -959,6 +1016,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
     }
    ],
    "attack": [
