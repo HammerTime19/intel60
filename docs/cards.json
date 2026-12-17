@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:32:01Z",
+ "updated": "2026-12-17T00:00:56Z",
  "cards": [
   {
    "id": "fe64bcefc2",
@@ -3510,7 +3510,7 @@
      "epss0": 0.00409
     }
    },
-   "cve_checked": "2026-12-16T17:30:44Z"
+   "cve_checked": "2026-12-17T00:00:56Z"
   },
   {
    "id": "a32131493c",
@@ -7425,47 +7425,6 @@
     }
    },
    "cve_checked": "2026-12-03T08:00:50Z"
-  },
-  {
-   "id": "07619ea688",
-   "headline": "Acronis Backup authorization flaw allows information disclosure",
-   "summary": "Acronis Backup plugins for cPanel, WHM, and Plesk contain an incorrect authorization vulnerability enabling sensitive information disclosure. CISA added the flaw to its Known Exploited Vulnerabilities catalog. Organizations using affected versions must apply vendor mitigations immediately; federal systems have a due date of December 17, 2026. No known ransomware exploitation reported yet.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-87887"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
-   "published": "2026-12-03T00:00:00Z",
-   "added": "2026-12-03T18:30:46Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-87887": {
-     "kev": true,
-     "cvss": 7.5,
-     "sev": "high",
-     "desc": "Sensitive information disclosure due to improper authorization. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1031, Acronis Backup plugin for cPanel & WHM (Linux) version 1.9.4 (affected users can downgrade to 1.9.3), Acronis Backup extension for Plesk (Linux) before build 1.8.12.659.",
-     "epss0": 0.01841,
-     "epss": 0.04833,
-     "pct": 0.92383
-    }
-   },
-   "cve_checked": "2026-12-03T18:30:46Z"
   }
  ]
 }
