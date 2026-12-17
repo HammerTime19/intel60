@@ -921,7 +921,7 @@
 },
 "CVE-2026-131524": {
 "cvss": 10.0,
-"date": "2026-12-16",
+"date": "2026-12-17",
 "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
 "due": "2026-12-19",
 "kev": true,
@@ -3195,6 +3195,13 @@
 "sev": "critical",
 "summary": "Barracuda Networks discovered two critical vulnerabilities enabling remote command execution with root privileges on affected devices. The flaws impact Barracuda security appliances widely used by enterprises. The company has advised customers to apply patches immediately. Organizations running Barracuda devices should prioritize updates to prevent unauthorized access and system compromise."
 },
+"36f091734c": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Switzerland reports surge in AI-driven critical infrastructure attacks",
+"sev": "high",
+"summary": "Switzerland's cybersecurity agency reported 101 cyberattacks on critical infrastructure in the first two weeks of December, up from 82 in November. The NCSC attributed the surge partly to AI agents using free tools like Artex and CyberStrikeAI to exploit known vulnerabilities at scale. Organizations are urged to take systems offline as a precaution. The agency identified over 1,000 AI-enabled incidents globally."
+},
 "375390acfc": {
 "cves": [
 "CVE-2026-103406"
@@ -3256,6 +3263,15 @@
 "headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
 "sev": "critical",
 "summary": "Three Microsoft flaws—CVE-2026-105519, CVE-2026-145705 (IIS2Bleed), and CVE-2026-142748 (NemesIIS)—are under active exploitation, with the first confirmed as a zero-day. Over 266,480 exploitation attempts recorded in one week. Attacks deliver miners, trojans, and ransomware. Apply patches immediately and monitor for suspicious IIS activity."
+},
+"399e2435fe": {
+"cves": [
+"CVE-2026-131524"
+],
+"date": "2026-12-17",
+"headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
+"sev": "critical",
+"summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19."
 },
 "39a3bbac22": {
 "cves": [],
@@ -5515,6 +5531,13 @@
 "headline": "Qilin ransomware group operator identified in St. Petersburg",
 "sev": "high",
 "summary": "NCC Group research has identified the administrator of Qilin, the world's most active ransomware affiliate program, as a 36-year-old based in St. Petersburg. Operating since September 2022, Qilin has claimed at least 365 victim organizations in the past three months. The group attracts affiliates with 80 percent profit sharing and employs double-extortion tactics. The operator made operational security errors over the past decade that led to their identification."
+},
+"8d05e35d6b": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Abbott Cancer Diagnostics breach impacts 14.5 million people",
+"sev": "critical",
+"summary": "Abbott disclosed that a July cyberattack on its Cancer Diagnostics business affected approximately 14.5 million individuals. Hackers gained access on June 19 using voice phishing and stole names, Social Security numbers, dates of birth, financial information, and medical records. The ShinyHunters extortion group claimed responsibility and leaked data. Abbott's other businesses were unaffected."
 },
 "8d206c962e": {
 "cves": [],

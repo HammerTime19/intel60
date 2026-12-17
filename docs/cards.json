@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-17T10:30:35Z",
+ "updated": "2026-12-17T11:00:49Z",
  "cards": [
+  {
+   "id": "8d05e35d6b",
+   "headline": "Abbott Cancer Diagnostics breach impacts 14.5 million people",
+   "summary": "Abbott disclosed that a July cyberattack on its Cancer Diagnostics business affected approximately 14.5 million individuals. Hackers gained access on June 19 using voice phishing and stole names, Social Security numbers, dates of birth, financial information, and medical records. The ShinyHunters extortion group claimed responsibility and leaked data. Abbott's other businesses were unaffected.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+   "published": "2026-12-17T10:54:33Z",
+   "added": "2026-12-17T11:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
+  {
+   "id": "399e2435fe",
+   "headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
+   "summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "watch": [
+    "Cisco"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+   "published": "2026-12-17T10:37:49Z",
+   "added": "2026-12-17T11:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-131524": {
+     "kev": true,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…"
+    }
+   },
+   "cve_checked": "2026-12-17T11:00:47Z"
+  },
   {
    "id": "94b0f5e33b",
    "headline": "GhostBroker Android malware roots devices with 133 exploits",
@@ -177,6 +230,26 @@
     {
      "id": "T1598",
      "name": "Phishing for Information"
+    }
+   ]
+  },
+  {
+   "id": "36f091734c",
+   "headline": "Switzerland reports surge in AI-driven critical infrastructure attacks",
+   "summary": "Switzerland's cybersecurity agency reported 101 cyberattacks on critical infrastructure in the first two weeks of December, up from 82 in November. The NCSC attributed the surge partly to AI agents using free tools like Artex and CyberStrikeAI to exploit known vulnerabilities at scale. Organizations are urged to take systems offline as a precaution. The agency identified over 1,000 AI-enabled incidents globally.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+   "published": "2026-12-17T00:00:00Z",
+   "added": "2026-12-17T11:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
     }
    ]
   },
