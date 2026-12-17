@@ -7169,6 +7169,13 @@
 "sev": "critical",
 "summary": "Mercado Bitcoin, Brazil's largest cryptocurrency exchange, confirmed a cyberattack with over $46 million in funds leaving the platform. Blockchain security firms tracked the suspicious outflows following the breach. The exchange is investigating the incident. Users should secure their accounts and monitor for unauthorized activity on their crypto holdings."
 },
+"d38ef77397": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Microsoft December update fails on Windows 11, reinstall required",
+"sev": "info",
+"summary": "Microsoft acknowledged that KB5135566, the December 2026 security update for Windows 11 24H2 and later, fails to install with error 0x800f081f on some devices, sometimes after reaching 99 percent completion. The company initially suggested automatic repair through Windows Update, but some users may need to reinstall Windows to resolve the issue. Microsoft plans a fix in a future update with no timeline provided."
+},
 "d39a5d4bbf": {
 "cves": [],
 "date": "2026-12-12",
@@ -7929,6 +7936,13 @@
 "headline": "INIT Cloud Solutions cyberattack disrupts German transit apps",
 "sev": "high",
 "summary": "INIT Cloud Solutions, which powers German public transportation ticketing systems, suffered a cyberattack that disrupted services for a week. The incident affected major transportation apps across Germany. The company confirmed the security breach but details on the attacker, stolen data, or recovery status remain limited. Organizations relying on INIT services should verify system integrity and monitor for related incidents."
+},
+"f45f7337f9": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Candiru exploits WeChat with AI-assisted zero-click RCE",
+"sev": "high",
+"summary": "Citizen Lab researchers discovered that mercenary spyware firm Candiru developed a zero-click remote code execution exploit against WeChat using AI assistance. The exploit chained multiple simple vulnerabilities into a formidable attack. WeChat was notified in October and mitigated the issue. The firm's exposed server logs showed exploit attempts targeting users in China, Finland, Israel, and Yemen. Researchers warn AI will lower barriers to entry for exploit development across messaging apps."
 },
 "f4a18e0573": {
 "cves": [],

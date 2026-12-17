@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-17T12:00:40Z",
+ "updated": "2026-12-17T12:30:35Z",
  "cards": [
+  {
+   "id": "d38ef77397",
+   "headline": "Microsoft December update fails on Windows 11, reinstall required",
+   "summary": "Microsoft acknowledged that KB5135566, the December 2026 security update for Windows 11 24H2 and later, fails to install with error 0x800f081f on some devices, sometimes after reaching 99 percent completion. The company initially suggested automatic repair through Windows Update, but some users may need to reinstall Windows to resolve the issue. Microsoft plans a fix in a future update with no timeline provided.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "published": "2026-12-17T12:21:42Z",
+   "added": "2026-12-17T12:30:35Z",
+   "also": []
+  },
+  {
+   "id": "f45f7337f9",
+   "headline": "Candiru exploits WeChat with AI-assisted zero-click RCE",
+   "summary": "Citizen Lab researchers discovered that mercenary spyware firm Candiru developed a zero-click remote code execution exploit against WeChat using AI assistance. The exploit chained multiple simple vulnerabilities into a formidable attack. WeChat was notified in October and mitigated the issue. The firm's exposed server logs showed exploit attempts targeting users in China, Finland, Israel, and Yemen. Researchers warn AI will lower barriers to entry for exploit development across messaging apps.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+   "published": "2026-12-17T12:00:00Z",
+   "added": "2026-12-17T12:30:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
+    {
+     "id": "T1588",
+     "name": "Obtain Capabilities"
+    }
+   ]
+  },
   {
    "id": "0187562893",
    "headline": "Microsoft IIS2Bleed out-of-bounds read actively exploited",
