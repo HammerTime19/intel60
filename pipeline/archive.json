@@ -1437,12 +1437,26 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-150630": {
+"cvss": 9.2,
+"date": "2026-12-17",
+"desc": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-151084": {
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
 "epss": 0.0051,
 "epss0": 0.0042,
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-151113": {
+"cvss": 9.2,
+"date": "2026-12-17",
+"desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
 "kev": false,
 "sev": "critical"
 },
@@ -3782,6 +3796,16 @@
 "headline": "Maersk data breach as WhiteArmor demands $5 million",
 "sev": "high",
 "summary": "Shipping giant Maersk confirmed a data breach from a legacy system acquired in a previous acquisition. Threat actors gained unauthorized access and exfiltrated data. WhiteArmor ransomware group is demanding $5 million, indicating a ransomware attack. The incident affects Maersk's operations and customer information."
+},
+"4c405e0a3b": {
+"cves": [
+"CVE-2026-151113",
+"CVE-2026-150630"
+],
+"date": "2026-12-17",
+"headline": "PHP patches critical RCE flaws in Apache mod_php",
+"sev": "critical",
+"summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately."
 },
 "4c6744ea78": {
 "cves": [
