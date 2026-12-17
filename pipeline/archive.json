@@ -7469,6 +7469,13 @@
 "sev": "high",
 "summary": "FIFA, soccer's international governing body, confirmed that hackers accessed a limited set of personal and business information. The organization is working with authorities and law enforcement to investigate the incident. No details were provided about the number of affected individuals, data types accessed, or the attackers' identity. FIFA urged stakeholders to monitor for suspicious activity and offered guidance on account security."
 },
+"dc804eb1f5": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Hostile Harbor AitM kit compromises accounts in 18 seconds",
+"sev": "high",
+"summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has successfully compromised 2,890 accounts across 286 identities. After users click malicious links from spoofed Microsoft sign-in pages, the kit enrolls an attacker-controlled authenticator within 18 seconds, enabling business email compromise that bypasses password resets. Organizations should enforce MFA, monitor authenticator enrollments, and validate sign-in alerts."
+},
 "dd1c518d70": {
 "cves": [],
 "date": "2026-10-29",

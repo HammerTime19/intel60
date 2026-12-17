@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-17T19:01:14Z",
+ "updated": "2026-12-17T19:15:21Z",
  "cards": [
+  {
+   "id": "dc804eb1f5",
+   "headline": "Hostile Harbor AitM kit compromises accounts in 18 seconds",
+   "summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has successfully compromised 2,890 accounts across 286 identities. After users click malicious links from spoofed Microsoft sign-in pages, the kit enrolls an attacker-controlled authenticator within 18 seconds, enabling business email compromise that bypasses password resets. Organizations should enforce MFA, monitor authenticator enrollments, and validate sign-in alerts.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+   "published": "2026-12-17T18:55:47Z",
+   "added": "2026-12-17T19:15:21Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1621",
+     "name": "Multi-Factor Authentication Request Generation"
+    }
+   ]
+  },
   {
    "id": "1fb003b9e7",
    "headline": "Alberta cyberattack exposes 5.3 million residents' data",
