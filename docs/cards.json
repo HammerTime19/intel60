@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:30:34Z",
+ "updated": "2026-12-17T09:00:42Z",
  "cards": [
   {
    "id": "d8320cc8fc",
@@ -242,7 +242,7 @@
      "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…"
     }
    },
-   "cve_checked": "2026-12-17T02:30:38Z"
+   "cve_checked": "2026-12-17T09:00:42Z"
   },
   {
    "id": "d98356197d",
