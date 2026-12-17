@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-17T14:13:27Z",
+ "updated": "2026-12-17T14:30:39Z",
  "cards": [
+  {
+   "id": "83d6fe601a",
+   "headline": "Emperador ransomware targets Italian luxury fashion houses",
+   "summary": "Ransomware group Emperador claimed to have stolen data from Italian luxury brands Brunello Cucinelli, Loro Piana, Gucci, and Prada Group, demanding $1.55 million combined. Brunello Cucinelli confirmed a cyberattack on its investor relations server; Loro Piana found no sensitive data compromised. Alleged stolen data includes employee records, payment card information, and store details. Emperador, active since August, operates a ransomware-as-a-service model affecting over 70 victims.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+   "published": "2026-12-17T14:15:00Z",
+   "added": "2026-12-17T14:30:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ]
+  },
   {
    "id": "6183de788c",
    "headline": "TikTok fined €1.91 billion for addictive design",
@@ -7594,34 +7614,6 @@
     {
      "id": "T1204",
      "name": "User Execution"
-    }
-   ]
-  },
-  {
-   "id": "aee3105fdb",
-   "headline": "Device-code phishing plants rogue devices in 305 Entra tenants",
-   "summary": "Attackers used device-code phishing to register over 400 rogue Windows devices across 305 organizations' Microsoft Entra ID environments, gaining persistent access to 326 identities. The campaign began in November, with attackers obtaining valid tokens and Primary Refresh Tokens enabling SSO access to OneDrive, SharePoint, and Exchange. Organizations should immediately delete rogue devices, revoke sessions, reset credentials, and block device-code authentication via Conditional Access policies.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [
-    "Microsoft 365",
-    "Entra",
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-   "published": "2026-12-03T14:14:17Z",
-   "added": "2026-12-03T14:30:43Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
     }
    ]
   }
