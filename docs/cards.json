@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T13:00:45Z",
+ "updated": "2026-12-17T13:30:41Z",
  "cards": [
+  {
+   "id": "6183de788c",
+   "headline": "TikTok fined €1.91 billion for addictive design",
+   "summary": "The European Commission fined TikTok €1.91 billion for breaching the Digital Services Act by failing to address addictive design features including autoplay, infinite scroll, and personalized feeds. The Commission found these features fuel compulsive use, with 15% of minors spending over four hours daily on the platform. TikTok must submit remediation measures by May 2027 or face additional penalties.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+   "published": "2026-12-17T13:24:48Z",
+   "added": "2026-12-17T13:30:41Z",
+   "also": []
+  },
   {
    "id": "d38ef77397",
    "headline": "Microsoft December update fails on Windows 11, reinstall required",
@@ -282,7 +296,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-12-17T07:30:36Z"
+   "cve_checked": "2026-12-17T13:30:41Z"
   },
   {
    "id": "abbda4a40d",
@@ -552,7 +566,12 @@
    "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
    "published": "2026-12-16T17:00:55Z",
    "added": "2026-12-16T17:30:44Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/germany-android-malware-infection"
+    }
+   ]
   },
   {
    "id": "6d181fbae6",
@@ -7610,32 +7629,6 @@
     {
      "source": "Dark Reading",
      "url": "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
-    }
-   ]
-  },
-  {
-   "id": "63552b4885",
-   "headline": "Microsoft 365 Copilot ReLeak zero-click data theft",
-   "summary": "Three zero-click attacks called ReLeak bypass prompt injection defenses in Microsoft 365 Copilot, extracting confidential emails without user interaction. Malicious emails contain hidden instructions that Copilot parses when processing legitimate requests, exfiltrating data via image URLs, OneDrive links, or direct code execution. Microsoft patched all three paths between September and November.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "Microsoft 365"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-   "published": "2026-12-03T13:30:00Z",
-   "added": "2026-12-03T14:00:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1114",
-     "name": "Email Collection"
     }
    ]
   }
