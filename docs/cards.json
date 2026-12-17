@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T19:30:31Z",
+ "updated": "2026-12-17T20:00:51Z",
  "cards": [
+  {
+   "id": "6ced31b4e4",
+   "headline": "Iranian hackers target US think tank experts with RandApp",
+   "summary": "Iranian government-linked hackers impersonated CBS News and Atlantic Council to lure US officials and academics into installing DotNetAgent backdoor. The campaign, dubbed RandApp, ran from July through late July with fake guest-registration forms. Infrastructure activity correlated with US-Israel military actions against Iran. Organizations should distrust meeting links requesting terminal commands.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+   "published": "2026-12-17T19:41:41Z",
+   "added": "2026-12-17T20:00:51Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    },
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
   {
    "id": "dc804eb1f5",
    "headline": "Hostile Harbor AitM kit compromises accounts in 18 seconds",
@@ -285,6 +309,10 @@
     {
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
     }
    ],
    "attack": [
@@ -582,7 +610,7 @@
      "sev": null
     }
    },
-   "cve_checked": "2026-12-17T13:30:41Z"
+   "cve_checked": "2026-12-17T20:00:51Z"
   },
   {
    "id": "abbda4a40d",
