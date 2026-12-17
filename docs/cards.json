@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-17T15:00:49Z",
+ "updated": "2026-12-17T15:30:57Z",
  "cards": [
+  {
+   "id": "551f0b5fd3",
+   "headline": "Finland warns Russian spies targeting Signal users",
+   "summary": "SUPO alerts that Russian intelligence attempted to hijack Signal accounts of Finnish government, defense, and corporate employees through phishing. Attackers masquerade as Signal support or contacts to steal recovery keys or add trusted devices. Hijacked accounts enable message access, network mapping, and credible phishing to contacts.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/finland-supo-warns-russian-intelligence-signal-account-hijacking/",
+   "published": "2026-12-17T15:09:11Z",
+   "added": "2026-12-17T15:30:57Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
+  {
+   "id": "d5942b39bf",
+   "headline": "Skill rotsquatting attacks Fortune 500 AI agents",
+   "summary": "Bloom Security disclosed skill rotsquatting: rotted references in AI agent skills allow attackers to claim dangling package names and inject malicious code. Researchers found 3,749 dangling references and 2,692 registerable names across public marketplaces. Fortune 500 companies downloaded researcher-planted packages over 200,000 times in 48 hours.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+   "published": "2026-12-17T14:49:19Z",
+   "added": "2026-12-17T15:30:57Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ]
+  },
   {
    "id": "8b06de2473",
    "headline": "Redis development systems breached, CI/CD secrets and customer data stolen",
@@ -135,7 +179,12 @@
    "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
    "published": "2026-12-17T12:00:00Z",
    "added": "2026-12-17T12:30:35Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1203",
@@ -199,6 +248,10 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/google-ai-overview-ftc"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
     }
    ]
   },
@@ -7637,44 +7690,6 @@
     {
      "id": "T1505",
      "name": "Server Software Component"
-    }
-   ]
-  },
-  {
-   "id": "dbeb687fab",
-   "headline": "UK NCSC confirms separate new encryption threat",
-   "summary": "Britain's National Cyber Security Centre confirmed a newly discovered cryptographic vulnerability affecting algorithms currently in use, distinct from Anthropic's recent quantum attack research. The NSA learned of the threat through classified channels but declined public disclosure. The NCSC stated there is no immediate threat but emphasized post-quantum cryptography migration deadlines by 2030 are mandatory. Approximately 70% of UK internet traffic is already protected by post-quantum encryption.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/uk-cryptography-cyber-encryption",
-   "published": "2026-12-03T15:15:00Z",
-   "added": "2026-12-03T15:30:41Z",
-   "also": []
-  },
-  {
-   "id": "47ce23f970",
-   "headline": "ClickFix attacks evolve into multi-stage network intrusions",
-   "summary": "Huntress researchers reveal ClickFix malware campaigns escalating from simple infostealer downloads to sophisticated network attacks. Attackers use malvertising and compromised websites to deliver fake CAPTCHA verification pages, tricking users into pasting PowerShell commands that install remote access tools, perform lateral movement to domain controllers, hide payloads in image files, and abuse legitimate software. Defenders should block command pasting from browsers, enforce application allowlisting, and monitor for suspicious process chains and persistence mechanisms.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-   "published": "2026-12-03T15:01:11Z",
-   "added": "2026-12-03T15:30:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
     }
    ]
   }

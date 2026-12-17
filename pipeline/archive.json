@@ -4077,6 +4077,13 @@
 "sev": "high",
 "summary": "A suspected Chinese APT group has updated its EggStreme malware toolkit to evade security detection while targeting government organizations in the Philippines. The group rotates file hashes and infrastructure after exposure to maintain operational effectiveness. Organizations should monitor for evolved variants and strengthen detection mechanisms focusing on behavioral indicators rather than static signatures."
 },
+"551f0b5fd3": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Finland warns Russian spies targeting Signal users",
+"sev": "high",
+"summary": "SUPO alerts that Russian intelligence attempted to hijack Signal accounts of Finnish government, defense, and corporate employees through phishing. Attackers masquerade as Signal support or contacts to steal recovery keys or add trusted devices. Hijacked accounts enable message access, network mapping, and credible phishing to contacts."
+},
 "55254ad047": {
 "cves": [
 "CVE-2023-25915"
@@ -7243,6 +7250,13 @@
 "headline": "WordPress blocks six backdoored WP Connect plugins",
 "sev": "high",
 "summary": "WordPress removed six plugins from WP Connect after their developer account was compromised on November 22, 2026, allowing attackers to inject malicious code for arbitrary code execution. The WordPress plugins team detected and blocked the threat before official release. Sites with these plugins installed face code execution risk. Update immediately if installed."
+},
+"d5942b39bf": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Skill rotsquatting attacks Fortune 500 AI agents",
+"sev": "high",
+"summary": "Bloom Security disclosed skill rotsquatting: rotted references in AI agent skills allow attackers to claim dangling package names and inject malicious code. Researchers found 3,749 dangling references and 2,692 registerable names across public marketplaces. Fortune 500 companies downloaded researcher-planted packages over 200,000 times in 48 hours."
 },
 "d596e3f2ba": {
 "cves": [],
