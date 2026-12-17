@@ -504,6 +504,14 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-115560": {
+"cvss": 9.2,
+"date": "2026-12-17",
+"desc": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable…",
+"epss": 0.88119,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-115731": {
 "cvss": 9.4,
 "date": "2026-11-17",
@@ -875,6 +883,14 @@
 "kev": true,
 "name": "OSGeo GeoServer Incorrect Authorization Vulnerability",
 "sev": "high"
+},
+"CVE-2026-129289": {
+"cvss": 9.2,
+"date": "2026-12-17",
+"desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
+"epss": 0.51133,
+"kev": false,
+"sev": "critical"
 },
 "CVE-2026-129817": {
 "cvss": 9.8,
@@ -1424,6 +1440,13 @@
 "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
 "epss": 0.0051,
 "epss0": 0.0042,
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-151754": {
+"cvss": 9.2,
+"date": "2026-12-17",
+"desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
 "kev": false,
 "sev": "critical"
 },
@@ -4808,12 +4831,31 @@
 "sev": "high",
 "summary": "Researchers discovered attackers stole data from three AI inference providers for months without detection, including prompts marked for zero data retention. OpenRouter, an AI request gateway, dropped the three affected providers. The breach highlights security gaps in AI infrastructure and the need for better monitoring and incident detection at hosting firms."
 },
+"7829509fb2": {
+"cves": [
+"CVE-2026-151754"
+],
+"date": "2026-12-17",
+"headline": "Barracuda ESG critical flaw exploited to delete email logs",
+"sev": "critical",
+"summary": "Attackers exploited CVE-2026-151754 (CVSS 9.2) in Barracuda Email Security Gateway appliances to gain root access, install malware, and erase logs without authentication. The command injection flaw affects all firmware versions before 9.4.0.033 and requires network access to the appliance's web interface. Barracuda released patches and is contacting affected customers to check for signs of compromise including unexpected files, tasks, and log gaps."
+},
 "784b618051": {
 "cves": [],
 "date": "2026-12-07",
 "headline": "Greece investigates cyberattack on government tax portal",
 "sev": "high",
 "summary": "Greek authorities are investigating a cyberattack targeting state IT infrastructure supporting online tax services and government applications. The attack forced Greece's myAADE tax portal offline for three hours on Saturday. Officials found no evidence of personal data theft and have not identified the attacker. Citizens are advised to change Taxisnet passwords. Greek cybersecurity agencies suspect Chinese hackers may be responsible."
+},
+"7852360d63": {
+"cves": [
+"CVE-2026-115560",
+"CVE-2026-129289"
+],
+"date": "2026-12-17",
+"headline": "PHP Foundation schedules critical security release December 17",
+"sev": "high",
+"summary": "PHP Foundation announced a critical security release for December 17, 2026, addressing vulnerabilities in all supported PHP versions. Critical issues require non-default configuration or uncommon setups. The release follows earlier patches for CVE-2026-115560 (session upload RCE via unserialize) and CVE-2026-129289 (decade-old request smuggling enabling FastCGI RCE). Administrators should prepare to upgrade immediately when releases become available."
 },
 "7881f7cab7": {
 "cves": [],
