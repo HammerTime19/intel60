@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:15:21Z",
+ "updated": "2026-12-17T19:30:31Z",
  "cards": [
   {
    "id": "dc804eb1f5",
@@ -156,7 +156,12 @@
    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
    "published": "2026-12-17T14:41:17Z",
    "added": "2026-12-17T15:00:45Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    }
+   ],
    "attack": [
     {
      "id": "T1078",
@@ -7570,45 +7575,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
     }
    ]
-  },
-  {
-   "id": "13f39e1091",
-   "headline": "Critical Linux kernel flaw bypasses firewall rules via IPv6",
-   "summary": "CVE-2026-139281, a 21-year-old Linux Netfilter vulnerability with CVSS 9.1, allows remote attackers to bypass firewall rules using specially crafted IPv6 packets with long extension headers. The flaw causes packet misclassification, letting malicious traffic reach restricted services. Patches are available in Linux kernel 5.10.275+. Administrators should install updates or disable IPv6 as mitigation.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-139281"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-   "published": "2026-12-03T19:21:39Z",
-   "added": "2026-12-03T19:30:38Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-139281": {
-     "kev": false,
-     "epss": 0.01625,
-     "pct": 0.77422,
-     "cvss": 9.1,
-     "sev": "critical",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
-     "epss0": 0.01045
-    }
-   },
-   "cve_checked": "2026-12-03T19:30:41Z"
   }
  ]
 }
