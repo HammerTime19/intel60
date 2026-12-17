@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-17T20:00:51Z",
+ "updated": "2026-12-17T20:30:45Z",
  "cards": [
+  {
+   "id": "03ae1b5cd9",
+   "headline": "Booking.com third-party breach exposes ID verification data",
+   "summary": "Booking.com disclosed a breach at a third-party identity verification service provider that exposed personal information from identification documents and verification images. Booking.com's own systems were not compromised. The specific provider name, number of affected individuals, and breach timeline remain undisclosed. The company warns of phishing and fraud risks and recommends monitoring financial accounts, using unique passwords, and reporting suspicious activity immediately.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "published": "2026-12-17T20:19:23Z",
+   "added": "2026-12-17T20:30:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
   {
    "id": "6ced31b4e4",
    "headline": "Iranian hackers target US think tank experts with RandApp",
@@ -656,6 +676,31 @@
      "name": "Active Scanning"
     }
    ]
+  },
+  {
+   "id": "549ea2e5d4",
+   "headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
+   "summary": "Ping Identity PingAM contains an incomplete input validation flaw allowing attackers to register reserved usernames and gain temporary elevated access on default deployments with self-service registration exposed. The vulnerability affects PingIDM and ForgeOps deployments. CISA added it to the Known Exploited Vulnerabilities catalog with a federal patching deadline of December 20. Administrators should apply vendor mitigations immediately per BOD 26-04 guidance.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+   "published": "2026-12-17T00:00:00Z",
+   "added": "2026-12-17T20:30:44Z",
+   "also": [],
+   "cve_info": {
+    "CVE-2026-133146": {
+     "kev": true,
+     "cvss": 9.5,
+     "sev": "critical",
+     "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access."
+    }
+   },
+   "cve_checked": "2026-12-17T20:30:44Z"
   },
   {
    "id": "fe64bcefc2",
@@ -7582,25 +7627,6 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
-    }
-   ]
-  },
-  {
-   "id": "af273c212a",
-   "headline": "European Commission: Meta violated Digital Services Act with scam ads",
-   "summary": "The European Commission found Meta likely broke the Digital Services Act by failing to protect users from billions of fraudulent advertisements on Facebook and Instagram. Meta allegedly did not adequately assess risks, neglected to analyze scam tactics including AI-generated fake endorsements, and failed to deploy effective countermeasures. Violations can result in fines up to 6% of annual turnover. Meta retains the right to respond before final determination.",
-   "severity": "high",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
-   "published": "2026-12-03T20:18:00Z",
-   "added": "2026-12-03T20:30:37Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
     }
    ]
   }

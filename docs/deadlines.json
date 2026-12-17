@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:00:51Z",
+ "updated": "2026-12-17T20:30:44Z",
  "items": [
   {
    "cve": "CVE-2026-151754",
@@ -22,6 +22,17 @@
    "ransomware": false,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": "d8320cc8fc"
+  },
+  {
+   "cve": "CVE-2026-133146",
+   "vendor": "Ping Identity",
+   "product": "PingAM",
+   "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "549ea2e5d4"
   },
   {
    "cve": "CVE-2024-3157",

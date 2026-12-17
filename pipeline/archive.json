@@ -980,6 +980,15 @@
 "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
 "sev": "high"
 },
+"CVE-2026-133146": {
+"cvss": 9.5,
+"date": "2026-12-17",
+"desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+"due": "2026-12-20",
+"kev": true,
+"name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+"sev": "critical"
+},
 "CVE-2026-133275": {
 "cvss": 5.3,
 "date": "2026-12-14",
@@ -2054,6 +2063,13 @@
 "headline": "Trigram campaign targets devs with AI, blockchain infostealers",
 "sev": "high",
 "summary": "A large-scale phishing campaign called Trigram impersonates about 50 brands in the AI and blockchain sectors to trick developers into executing infostealer malware. The campaign targets developers across Europe and the U.S. Organizations should train staff to verify brand authenticity and avoid executing suspicious code, particularly when contacted about software tools."
+},
+"03ae1b5cd9": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Booking.com third-party breach exposes ID verification data",
+"sev": "high",
+"summary": "Booking.com disclosed a breach at a third-party identity verification service provider that exposed personal information from identification documents and verification images. Booking.com's own systems were not compromised. The specific provider name, number of affected individuals, and breach timeline remain undisclosed. The company warns of phishing and fraud risks and recommends monitoring financial accounts, using unique passwords, and reporting suspicious activity immediately."
 },
 "04dad7bd60": {
 "cves": [],
@@ -4097,6 +4113,15 @@
 "headline": "Sanctioned Cryptomus rebrands as Enigmoss with botnet resilience",
 "sev": "high",
 "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange sanctioned by the U.K. for processing billions benefiting Russian banks, has rebranded as Enigmoss. The platform adopted a botnet-like infrastructure enabling rapid domain swaps and fallback mechanisms to evade seizures. It previously rebranded after Canadian fines for anti-money laundering violations. The new SDKs automatically redirect merchant servers to backup domains when primary ones are blocked."
+},
+"549ea2e5d4": {
+"cves": [
+"CVE-2026-133146"
+],
+"date": "2026-12-17",
+"headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
+"sev": "high",
+"summary": "Ping Identity PingAM contains an incomplete input validation flaw allowing attackers to register reserved usernames and gain temporary elevated access on default deployments with self-service registration exposed. The vulnerability affects PingIDM and ForgeOps deployments. CISA added it to the Known Exploited Vulnerabilities catalog with a federal patching deadline of December 20. Administrators should apply vendor mitigations immediately per BOD 26-04 guidance."
 },
 "54d68ac6d4": {
 "cves": [],
