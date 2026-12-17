@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T23:02:01Z",
+ "updated": "2026-12-17T23:30:47Z",
  "cards": [
+  {
+   "id": "3101a052be",
+   "headline": "Russian man sentenced 100 months for oil-gas attacks",
+   "summary": "Artem Revenskii, a 31-year-old Russian, was sentenced to 100 months in federal prison for conspiring with the government-sponsored Sector16 hacking group to target SCADA systems at oil and gas facilities across the U.S. and Europe. From March to October 2025, they compromised critical infrastructure in North Dakota and other locations, targeting pipeline systems and national grids. Revenskii also participated in hotel booking fraud using stolen credentials and malware-seeded websites.",
+   "severity": "critical",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
+   "published": "2026-12-17T23:20:14Z",
+   "added": "2026-12-17T23:30:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1505",
+     "name": "Server Software Component"
+    },
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ]
+  },
   {
    "id": "03ae1b5cd9",
    "headline": "Booking.com third-party breach exposes ID verification data",
