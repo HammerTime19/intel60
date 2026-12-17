@@ -1085,10 +1085,10 @@
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
 "due": "2026-12-13",
 "epss": 0.685,
-"epss0": 0.0154,
+"epss0": 0.01662,
 "jump": {
 "at": "2026-12-15T15:30:55Z",
-"from": 0.0154
+"from": 0.01662
 },
 "kev": true,
 "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
