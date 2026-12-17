@@ -7767,6 +7767,13 @@
 "sev": "high",
 "summary": "ClickFix campaigns targeting cryptocurrency users exploit the legitimate OpenCode AI coding agent to deliver malicious instructions on compromised Windows systems. Attackers use fake CAPTCHA challenges to trigger PowerShell commands that install malicious browser extensions and OpenCode, then remotely instruct the AI agent via natural-language prompts to steal cookies, passwords, cryptocurrency wallets, and credentials. A scheduled task restores tools hourly. Delete the task and restrict PowerShell execution."
 },
+"ec7ab52d85": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Google pays $1 billion FTC fine for Gemini child privacy violations",
+"sev": "info",
+"summary": "Google agreed to a $1 billion settlement with the FTC, the largest penalty for violating children's privacy rules, over Gemini's default deployment to users under 13 without parental consent. The company failed to clearly disclose that AI features would be enabled by default and did not obtain parental approval. Google must now provide child-safe search without AI and delete collected personal data unless retention is permitted."
+},
 "ec95402e44": {
 "cves": [],
 "date": "2026-12-07",
@@ -7880,6 +7887,13 @@
 "headline": "SANSAR Linux cryptominer hides GPU activity with modified NVIDIA library",
 "sev": "high",
 "summary": "REF3364, a financially motivated threat actor, deployed SANSAR, a Rust-based malware that orchestrates CPU and GPU mining operations while concealing GPU workloads from detection. The malware receives commands via TOR and tampers with system monitoring to avoid discovery. Organizations running Linux infrastructure should monitor for unusual GPU resource consumption and analyze network traffic for TOR communications."
+},
+"f0b3597877": {
+"cves": [],
+"date": "2026-12-17",
+"headline": "Attackers abuse jsDelivr and Lowe's CDN for payment skimmers",
+"sev": "high",
+"summary": "Attackers deployed WebRTC-based payment card skimmers on eight websites through compromised jsDelivr and Lowe's CDNs, stealing card numbers, expiry dates, CVVs and customer details. The malware disguised itself as legitimate JavaScript libraries like jQuery and Vue. Lowe's compromised file was live for approximately nine hours; total affected customers unknown. Similar PaperCut campaigns targeted newspaper websites."
 },
 "f0b8696c25": {
 "cves": [],
