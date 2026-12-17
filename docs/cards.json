@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-17T07:05:20Z",
+ "updated": "2026-12-17T07:30:36Z",
  "cards": [
+  {
+   "id": "d8320cc8fc",
+   "headline": "Drupal JSON:API critical flaw actively exploited in wild",
+   "summary": "A critical vulnerability in Drupal's JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+   "published": "2026-12-17T07:14:15Z",
+   "added": "2026-12-17T07:30:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-154269": {
+     "kev": false,
+     "cvss": null,
+     "sev": null
+    }
+   },
+   "cve_checked": "2026-12-17T07:30:36Z"
+  },
   {
    "id": "abbda4a40d",
    "headline": "UAE, Saudi institutions targeted by hackers for hire",
@@ -7411,20 +7441,6 @@
      "url": "https://therecord.media/rotterdam-port-cyberattack-data"
     }
    ]
-  },
-  {
-   "id": "363403d277",
-   "headline": "Windows boot issues with outdated PxHlpa64.sys driver",
-   "summary": "Microsoft confirmed that Windows 11 updates released since October 2026 cause boot failures on systems with outdated PxHlpa64.sys drivers, commonly installed by disc-burning and Adobe software. Affected systems may experience startup loops, freezing, or Automatic Repair activation when virtualization-based security (VBS) is enabled. Users should update the driver to version 3.1.17 or later, or uninstall associated software before updating Windows.",
-   "severity": "high",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
-   "published": "2026-12-03T07:25:58Z",
-   "added": "2026-12-03T07:30:35Z",
-   "also": []
   }
  ]
 }

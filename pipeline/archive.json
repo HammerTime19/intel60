@@ -1427,6 +1427,10 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-154269": {
+"date": "2026-12-17",
+"kev": false
+},
 "CVE-2026-19868": {
 "cvss": 7.5,
 "date": "2026-11-06",
@@ -7153,6 +7157,15 @@
 "headline": "Ping Identity PingIDM privilege escalation flaws",
 "sev": "critical",
 "summary": "Ping Identity PingIDM contains two critical vulnerabilities: improper permissions preservation allowing privilege escalation via managed object copying (CVE-2026-80326), and incorrect permission assignment enabling arbitrary script execution by authenticated users (CVE-2026-80325). Both bypass security controls. CISA added these to the Known Exploitable Vulnerabilities catalog with December 7, 2026 federal patching deadline. Apply vendor mitigations immediately."
+},
+"d8320cc8fc": {
+"cves": [
+"CVE-2026-154269"
+],
+"date": "2026-12-17",
+"headline": "Drupal JSON:API critical flaw actively exploited in wild",
+"sev": "critical",
+"summary": "A critical vulnerability in Drupal's JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed."
 },
 "d87fe05e77": {
 "cves": [],
