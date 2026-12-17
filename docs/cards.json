@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:30:45Z",
+ "updated": "2026-12-17T21:00:40Z",
  "cards": [
   {
    "id": "03ae1b5cd9",
@@ -20,6 +20,37 @@
      "name": "Phishing"
     }
    ]
+  },
+  {
+   "id": "abc6c2fe5d",
+   "headline": "Node.js 26 JSON.parse critical RCE flaw patched",
+   "summary": "A critical memory corruption bug in Node.js 26's JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1, released December 12. Node.js 22 and 24 are unaffected. The vulnerability requires specific conditions but can crash processes even without successful exploitation. Organizations must immediately upgrade to 26.15.1 or later and restart services.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-143945"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+   "published": "2026-12-17T19:48:21Z",
+   "added": "2026-12-17T21:00:39Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-143945": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…"
+    }
+   },
+   "cve_checked": "2026-12-17T21:00:39Z"
   },
   {
    "id": "6ced31b4e4",

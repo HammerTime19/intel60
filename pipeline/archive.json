@@ -1338,6 +1338,13 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-143945": {
+"cvss": 9.8,
+"date": "2026-12-17",
+"desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-144435": {
 "cvss": 6.5,
 "date": "2026-12-10",
@@ -6435,6 +6442,15 @@
 "headline": "UAE, Saudi institutions targeted by hackers for hire",
 "sev": "high",
 "summary": "A mysterious threat group is collecting data on Gulf region policies and investment strategies on behalf of unknown clients. The hackers are targeting institutions in the UAE and Saudi Arabia. No victims or specific organizations have been named. Details on attack methods and scope remain limited. Organizations should monitor for unauthorized access attempts and data exfiltration."
+},
+"abc6c2fe5d": {
+"cves": [
+"CVE-2026-143945"
+],
+"date": "2026-12-17",
+"headline": "Node.js 26 JSON.parse critical RCE flaw patched",
+"sev": "critical",
+"summary": "A critical memory corruption bug in Node.js 26's JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1, released December 12. Node.js 22 and 24 are unaffected. The vulnerability requires specific conditions but can crash processes even without successful exploitation. Organizations must immediately upgrade to 26.15.1 or later and restart services."
 },
 "ac7a12437b": {
 "cves": [],
