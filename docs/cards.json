@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:00:38Z",
+ "updated": "2026-12-17T22:30:35Z",
  "cards": [
   {
    "id": "03ae1b5cd9",
@@ -7603,44 +7603,6 @@
     }
    },
    "cve_checked": "2026-12-04T19:01:13Z"
-  },
-  {
-   "id": "ef77bd9e02",
-   "headline": "Tens of thousands consumer devices found on critical networks",
-   "summary": "A new study reveals tens of thousands of consumer devices including game consoles and smartwatches are connected to operational technology and healthcare networks. These devices create potential security gaps and unauthorized entry points for attackers to exploit. Organizations should conduct network audits to identify and isolate consumer devices from critical infrastructure.",
-   "severity": "high",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-   "published": "2026-12-03T22:27:31Z",
-   "added": "2026-12-03T23:00:41Z",
-   "also": []
-  },
-  {
-   "id": "8d874a183f",
-   "headline": "Fake Meta Ad Manager apps on App Store steal Facebook accounts",
-   "summary": "Apple removed 19 fake apps impersonating Meta's Ad Manager from the App Store. The malicious apps, approved between November 18-30, displayed Meta-branded login screens and stole Facebook session cookies via a controlled browser, bypassing two-factor authentication. At least three apps contained code to harvest session tokens. After removal, similar apps quickly returned under different names, suggesting an ongoing campaign exploiting Apple's review process.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-   "published": "2026-12-03T22:14:03Z",
-   "added": "2026-12-03T22:30:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1539",
-     "name": "Steal Web Session Cookie"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
-    }
-   ]
   }
  ]
 }
