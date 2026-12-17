@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-17T17:30:34Z",
+ "updated": "2026-12-17T18:00:47Z",
  "items": [
+  {
+   "cve": "CVE-2026-151754",
+   "vendor": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "7829509fb2"
+  },
+  {
+   "cve": "CVE-2026-154269",
+   "vendor": "Drupal",
+   "product": "Core",
+   "name": "Drupal Core Missing Authorization Vulnerability",
+   "added": "2026-12-17",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "d8320cc8fc"
+  },
   {
    "cve": "CVE-2024-3157",
    "vendor": "Google",
