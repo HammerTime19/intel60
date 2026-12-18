@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-18T12:30:38Z",
+ "updated": "2026-12-18T13:00:52Z",
  "cards": [
+  {
+   "id": "f055506286",
+   "headline": "Microsoft security scan triggered major Azure outage",
+   "summary": "An internal Microsoft security scan exposed a dormant bug in Azure Host Agent on December 13-14, causing widespread outages across multiple regions affecting Key Vault, Kubernetes, DevOps, VMs, and databases. Over 99.9% of data was accessible within 11 hours; full recovery took 18.5 hours. Microsoft confirmed no malicious activity or unauthorized access. A permanent fix is expected by April 2027.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "published": "2026-12-18T12:53:57Z",
+   "added": "2026-12-18T13:00:50Z",
+   "also": []
+  },
+  {
+   "id": "3ae866dfdd",
+   "headline": "LiteLLM proxy flaws enable admin takeover and API key theft",
+   "summary": "Five critical flaws in LiteLLM AI gateway allow attackers with any valid key to gain full administrative control and steal provider API keys and master keys. Two critical CVE-equivalent issues (9.9 and 9.8 severity) enable credential exposure via malformed requests and privilege escalation through database injection. Patches in releases 1.108.33, 1.112.9, 1.113.7, and 1.114.1 fix all issues. Organizations should upgrade immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "published": "2026-12-18T12:02:23Z",
+   "added": "2026-12-18T13:00:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ]
+  },
   {
    "id": "e1dc9bae81",
    "headline": "Apache Traffic Server patches 39 flaws including two CVSS 10.0",
@@ -496,7 +536,12 @@
    "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
    "published": "2026-12-17T19:41:41Z",
    "added": "2026-12-17T20:00:51Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    }
+   ],
    "attack": [
     {
      "id": "T1598",

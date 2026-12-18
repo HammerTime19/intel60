@@ -3518,6 +3518,13 @@
 "sev": "high",
 "summary": "Check Point Research identified three distinct espionage clusters sharing infrastructure and malware code, tracked as SilentDelivery and other names, targeting telecommunications, government, military, research, and critical infrastructure across Latin America, Asia, and Europe over the past year. The campaigns use the Sparrow malware ecosystem for coordinated operations against multiple regions and sectors."
 },
+"3ae866dfdd": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "LiteLLM proxy flaws enable admin takeover and API key theft",
+"sev": "critical",
+"summary": "Five critical flaws in LiteLLM AI gateway allow attackers with any valid key to gain full administrative control and steal provider API keys and master keys. Two critical CVE-equivalent issues (9.9 and 9.8 severity) enable credential exposure via malformed requests and privilege escalation through database injection. Patches in releases 1.108.33, 1.112.9, 1.113.7, and 1.114.1 fix all issues. Organizations should upgrade immediately."
+},
 "3b8d0a7e0d": {
 "cves": [],
 "date": "2026-11-24",
@@ -8241,6 +8248,13 @@
 "headline": "Oracle PeopleSoft critical bug chains three SSRF flaws together",
 "sev": "critical",
 "summary": "CVE-2026-35273, exploited by ShinyHunters since May, comprises three chained vulnerabilities in Oracle PeopleSoft. The root cause is a server-side request forgery (SSRF) allowing attackers to reach an internal management interface by exploiting the system's trust of its loopback address. Oracle patched all three flaws under a single CVE identifier in June. Organizations should verify PeopleSoft patches have been applied."
+},
+"f055506286": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "Microsoft security scan triggered major Azure outage",
+"sev": "high",
+"summary": "An internal Microsoft security scan exposed a dormant bug in Azure Host Agent on December 13-14, causing widespread outages across multiple regions affecting Key Vault, Kubernetes, DevOps, VMs, and databases. Over 99.9% of data was accessible within 11 hours; full recovery took 18.5 hours. Microsoft confirmed no malicious activity or unauthorized access. A permanent fix is expected by April 2027."
 },
 "f0b3319bef": {
 "cves": [],
