@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:30:38Z",
+ "updated": "2026-12-18T14:00:52Z",
  "cards": [
   {
    "id": "f055506286",
@@ -7628,25 +7628,6 @@
    "published": "2026-12-04T14:13:00Z",
    "added": "2026-12-04T14:30:42Z",
    "also": []
-  },
-  {
-   "id": "9632142edc",
-   "headline": "Chrome to untrust P-256 certificates amid post-quantum concerns",
-   "summary": "Google will display full-page security warnings on websites using P-256 elliptic-curve certificates starting March 15, 2026, following NSA guidance on accelerating post-quantum cryptography adoption. Bruce Schneier reports unconfirmed speculation that P-256 may be cryptographically broken, though officials stress no immediate threat exists. Website operators must replace affected certificates before the deadline; users should keep software updated.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/cryptography-google-chrome-security",
-   "published": "2026-12-04T14:00:00Z",
-   "added": "2026-12-04T14:30:42Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
-    }
-   ]
   }
  ]
 }
