@@ -6277,6 +6277,13 @@
 "sev": "high",
 "summary": "The India-linked threat group PapRAT is conducting cyber espionage operations against organizations in South Asia, exploiting legitimate Windows functionality across three distinct attack chains. The campaign leverages built-in system tools to evade detection and establish persistence. Defenders should monitor for suspicious Windows process execution patterns and implement application whitelisting policies."
 },
+"96d4e41f6a": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "FreshBooks takes accounting platform offline after security threat",
+"sev": "high",
+"summary": "FreshBooks, a cloud-based accounting and invoicing platform, went offline for over 24 hours on December 17 after detecting a security threat. The company took systems offline as a precaution and conducted a full security review. FreshBooks found no indication that customer account information was impacted, though the nature of the threat remains undisclosed. Services were expected to be restored by the weekend."
+},
 "96de8a8fe0": {
 "cves": [],
 "date": "2026-11-03",
