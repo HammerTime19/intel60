@@ -1,6 +1,68 @@
 {
- "updated": "2026-12-18T06:30:39Z",
+ "updated": "2026-12-18T07:00:59Z",
  "cards": [
+  {
+   "id": "1cd8a463c6",
+   "headline": "1Password attacker stole customer account data via fake job interview",
+   "summary": "An attacker used a fake job interview coding exercise to compromise a 1Password developer's personal computer, stealing a GitHub token for internal repositories. The attacker deployed unreviewed malicious code that exported customer account records including names, emails, and authentication metadata. No encrypted vaults or vault keys were accessed. 1Password completed customer notifications December 1 and deployed fixes to close deployment pipeline gaps.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "published": "2026-12-18T06:04:58Z",
+   "added": "2026-12-18T07:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1105",
+     "name": "Ingress Tool Transfer"
+    }
+   ]
+  },
+  {
+   "id": "2621a25523",
+   "headline": "Acronis Backup cPanel flaws exploited for privilege escalation",
+   "summary": "Two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM are being exploited in limited targeted attacks. CVE-2026-152070 and CVE-2026-152079 require existing local access and low privileges to exploit. Fixed build 1.9.3.1039 is available. Affected hosting providers and their customers should update immediately and verify backup protection plans remain unchanged.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-152070",
+    "CVE-2026-152079"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "published": "2026-12-18T06:00:54Z",
+   "added": "2026-12-18T07:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1548",
+     "name": "Abuse Elevation Control Mechanism"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-152070": {
+     "kev": false,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039."
+    },
+    "CVE-2026-152079": {
+     "kev": false,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039."
+    }
+   },
+   "cve_checked": "2026-12-18T07:00:58Z"
+  },
   {
    "id": "e20f692d93",
    "headline": "ServiceNow AI Platform sandbox escape exploited",

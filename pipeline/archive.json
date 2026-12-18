@@ -1559,6 +1559,20 @@
 "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-152070": {
+"cvss": 8.8,
+"date": "2026-12-18",
+"desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-152079": {
+"cvss": 8.8,
+"date": "2026-12-18",
+"desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-152654": {
 "date": "2026-12-18",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
@@ -2770,6 +2784,13 @@
 "sev": "high",
 "summary": "BAE Systems confirmed that its incident disrupting US bankruptcy court notice systems for weeks did not result in data extraction or personal information breaches. The company disclosed no further operational impact. Courts have resumed normal operations. Organizations should monitor for follow-up disclosures on system integrity."
 },
+"1cd8a463c6": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "1Password attacker stole customer account data via fake job interview",
+"sev": "high",
+"summary": "An attacker used a fake job interview coding exercise to compromise a 1Password developer's personal computer, stealing a GitHub token for internal repositories. The attacker deployed unreviewed malicious code that exported customer account records including names, emails, and authentication metadata. No encrypted vaults or vault keys were accessed. 1Password completed customer notifications December 1 and deployed fixes to close deployment pipeline gaps."
+},
 "1cfea13344": {
 "cves": [
 "CVE-2026-124251"
@@ -2994,6 +3015,16 @@
 "headline": "Ukraine security fires officials in call center graft probe",
 "sev": "info",
 "summary": "Ukraine's security service dismissed two senior officials during a corruption investigation targeting an alleged criminal network that bribed law enforcement to protect fraudulent call centers and illegal operations. The probe reveals systemic corruption enabling organized crime. Ukraine's government and international partners should strengthen oversight of law enforcement agencies and prosecute involved officials to restore institutional integrity."
+},
+"2621a25523": {
+"cves": [
+"CVE-2026-152070",
+"CVE-2026-152079"
+],
+"date": "2026-12-18",
+"headline": "Acronis Backup cPanel flaws exploited for privilege escalation",
+"sev": "high",
+"summary": "Two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM are being exploited in limited targeted attacks. CVE-2026-152070 and CVE-2026-152079 require existing local access and low privileges to exploit. Fixed build 1.9.3.1039 is available. Affected hosting providers and their customers should update immediately and verify backup protection plans remain unchanged."
 },
 "266b3df327": {
 "cves": [],
