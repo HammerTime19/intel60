@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:30:37Z",
+ "updated": "2026-12-18T11:00:42Z",
  "cards": [
   {
    "id": "f23de44869",
@@ -7714,55 +7714,6 @@
      "name": "Brute Force"
     }
    ]
-  },
-  {
-   "id": "05b2285dfd",
-   "headline": "Veeam flaws from August now exploited in active attacks",
-   "summary": "Critical Veeam Service Provider Console vulnerabilities CVE-2026-58072 and CVE-2026-58073, patched in August, are now actively exploited in the wild according to Canada's Centre for Cyber Security. CVE-2026-58072 allows remote code execution via arbitrary file writes; CVE-2026-58073 enables unauthenticated credential theft. Administrators must update to version 9.3.0.35057 immediately. Ransomware gangs frequently target Veeam backups to steal data and prevent recovery.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-58072",
-    "CVE-2026-58073"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
-   "published": "2026-12-04T10:50:25Z",
-   "added": "2026-12-04T11:00:49Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-58072": {
-     "kev": true,
-     "epss": 0.01285,
-     "pct": 0.7163,
-     "cvss": 9.0,
-     "sev": "critical",
-     "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
-     "epss0": 0.00474
-    },
-    "CVE-2026-58073": {
-     "kev": true,
-     "epss": 0.01531,
-     "pct": 0.76098,
-     "cvss": 9.5,
-     "sev": "critical",
-     "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
-     "epss0": 0.00317
-    }
-   },
-   "cve_checked": "2026-12-04T11:00:58Z"
   }
  ]
 }
