@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-18T14:00:52Z",
+ "updated": "2026-12-18T14:30:43Z",
  "cards": [
+  {
+   "id": "f0c924e34c",
+   "headline": "FBI warns of fake CITA Lab North Korean crypto front",
+   "summary": "The FBI identified CITA Lab as a fake blockchain infrastructure company used by North Korean hacking group TraderTraitor to target cryptocurrency and DevOps employees since July 2026. Victims were lured through fraudulent job interviews and code review tests that installed malware, enabling credential theft and cryptocurrency theft. The campaign compromised employees at multiple crypto firms with access to critical systems. Infrastructure was taken offline in October; organizations should report any contact with CITA Lab to the FBI.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+   "published": "2026-12-18T14:20:00Z",
+   "added": "2026-12-18T14:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
   {
    "id": "f055506286",
    "headline": "Microsoft security scan triggered major Azure outage",
@@ -7589,44 +7615,6 @@
    "url": "https://therecord.media/texas-cyberattack-environmental-outage",
    "published": "2026-12-04T15:00:00Z",
    "added": "2026-12-04T15:30:43Z",
-   "also": []
-  },
-  {
-   "id": "1d8e19e466",
-   "headline": "Roblox-themed malware spreads via 820 YouTube videos",
-   "summary": "Attackers distributed eight malicious Chrome extensions through 253 YouTube channels using 820 videos accumulating over 3 million views, targeting Roblox players. Extensions steal session cookies, emails, messaging data, social media accounts, AI service credentials, passwords, payment cards and crypto wallet phrases. Some variants download additional infostealers and use ClickFix tactics to execute malware launchers.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
-   "published": "2026-12-04T14:15:23Z",
-   "added": "2026-12-04T14:30:42Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    },
-    {
-     "id": "T1539",
-     "name": "Steal Web Session Cookie"
-    }
-   ]
-  },
-  {
-   "id": "fe63541689",
-   "headline": "Polish National Institute of Public Health suffers cyber incident",
-   "summary": "Poland's National Institute of Public Health detected a cybersecurity incident on November 30 and restricted IT system access, disconnecting from external partners as precaution. No data breach confirmed and core patient services remain operational. Polish authorities are investigating and have filed a criminal complaint. No attribution made and incident details remain undisclosed.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
-   "published": "2026-12-04T14:13:00Z",
-   "added": "2026-12-04T14:30:42Z",
    "also": []
   }
  ]
