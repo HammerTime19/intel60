@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:31:02Z",
+ "updated": "2026-12-18T16:00:48Z",
  "cards": [
   {
    "id": "92642746f4",
@@ -42,6 +42,28 @@
     }
    },
    "cve_checked": "2026-12-18T15:30:55Z"
+  },
+  {
+   "id": "cd999295a3",
+   "headline": "Polish energy giants Orlen, Tauron hit by ransomware attacks",
+   "summary": "Two major Polish energy companies suffered cyberattacks: Orlen's ransomware incident disrupted fuel retail operations across Poland, Lithuania, Slovakia, and Czech Republic, forcing gas station closures and affecting Europe's largest oil refineries' production. Tauron's breach potentially exposed customer personal data. Neither disrupted energy production. Polish officials suspect Russian involvement, with Orlen suspected as the source.",
+   "severity": "critical",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+   "published": "2026-12-18T15:21:00Z",
+   "added": "2026-12-18T16:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ]
   },
   {
    "id": "890f0950b3",
