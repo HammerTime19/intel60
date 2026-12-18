@@ -4649,6 +4649,13 @@
 "sev": "high",
 "summary": "Citrix and Ivanti have released patches addressing critical and high-severity vulnerabilities. The flaws could allow attackers to tamper with certificate entries, achieve remote code execution, and compromise affected hosts. Details on specific CVEs and affected products are limited in available reporting. Organizations using Citrix and Ivanti solutions should apply patches promptly to mitigate exploitation risks."
 },
+"60eaf6ccf8": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "Cisco, Barracuda edge device flaws under active attack",
+"sev": "critical",
+"summary": "Cisco and Barracuda edge device vulnerabilities rated maximum severity are actively exploited. CISA added the flaws to the Known Exploited Vulnerabilities catalog. Organizations should patch or replace vulnerable edge devices immediately to prevent potential unauthorized access and network compromise."
+},
 "61106af58b": {
 "cves": [
 "CVE-2026-139934"
