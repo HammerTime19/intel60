@@ -1497,10 +1497,13 @@
 "sev": "critical"
 },
 "CVE-2026-154269": {
+"cvss": 5.3,
 "date": "2026-12-17",
+"desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
 "due": "2026-12-20",
 "kev": true,
-"name": "Drupal Core Missing Authorization Vulnerability"
+"name": "Drupal Core Missing Authorization Vulnerability",
+"sev": "medium"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
