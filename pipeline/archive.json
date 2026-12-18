@@ -1503,35 +1503,45 @@
 "cvss": 7.2,
 "date": "2026-12-18",
 "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab SQL Injection Vulnerability",
 "sev": "high"
 },
 "CVE-2026-146859": {
 "cvss": 7.2,
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab OS Command Injection Vulnerability",
 "sev": "high"
 },
 "CVE-2026-146868": {
 "cvss": 9.9,
 "date": "2026-12-18",
 "desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-146879": {
 "cvss": 6.5,
 "date": "2026-12-18",
 "desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
 "sev": "medium"
 },
 "CVE-2026-146888": {
 "cvss": 9.0,
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab OS Command Injection Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-147577": {
@@ -1695,18 +1705,22 @@
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"due": "2027-01-01",
 "epss": 0.0014,
 "epss0": 0.0014,
-"kev": false,
+"kev": true,
+"name": "Acronis Backup Improper Authorization Vulnerability",
 "sev": "high"
 },
 "CVE-2026-152079": {
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"due": "2027-01-01",
 "epss": 0.00818,
 "epss0": 0.00818,
-"kev": false,
+"kev": true,
+"name": "Acronis Backup OS Command Injection Vulnerability",
 "sev": "high"
 },
 "CVE-2026-152654": {
@@ -1731,7 +1745,9 @@
 "cvss": 7.8,
 "date": "2026-12-18",
 "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-"kev": false,
+"due": "2026-12-21",
+"kev": true,
+"name": "Mitel MiCollab Untrusted Search Path Vulnerability",
 "sev": "high"
 },
 "CVE-2026-19868": {
@@ -2041,7 +2057,7 @@
 "at": "2026-12-08T18:30:39Z",
 "from": 0.00697
 },
-"kev": true,
+"kev": false,
 "name": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
 "sev": "critical"
 },
@@ -2052,7 +2068,7 @@
 "due": "2026-12-07",
 "epss": 0.02003,
 "epss0": 0.00605,
-"kev": true,
+"kev": false,
 "name": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
 "sev": "high"
 },
