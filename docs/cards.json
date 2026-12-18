@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-18T11:00:42Z",
+ "updated": "2026-12-18T11:31:10Z",
  "cards": [
+  {
+   "id": "e1dc9bae81",
+   "headline": "Apache Traffic Server patches 39 flaws including two CVSS 10.0",
+   "summary": "Apache Software Foundation released fixes for 39 vulnerabilities in Apache Traffic Server, an open-source caching proxy. Two flaws score CVSS 10.0 (CVE-2026-150577 and CVE-2026-150543): one enables request smuggling to bypass inspection, the other causes the proxy to skip IP-based access rules. A third critical flaw (CVE-2026-150536) affects all versions through 10.2.1. Versions 9.2.17 and 10.2.2 patch all issues. No active exploitation reported; updates recommended immediately.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-150577",
+    "CVE-2026-150543",
+    "CVE-2026-150536",
+    "CVE-2026-150582"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "published": "2026-12-18T11:13:35Z",
+   "added": "2026-12-18T11:30:49Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-150577": {
+     "kev": false,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue."
+    },
+    "CVE-2026-150543": {
+     "kev": false,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue."
+    },
+    "CVE-2026-150536": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue."
+    },
+    "CVE-2026-150582": {
+     "kev": false,
+     "cvss": 8.6,
+     "sev": "high",
+     "desc": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue."
+    }
+   },
+   "cve_checked": "2026-12-18T11:31:09Z"
+  },
   {
    "id": "f23de44869",
    "headline": "Deloitte breach exposes 389,000 employee payroll records",
@@ -336,6 +388,20 @@
      "name": "Exploitation for Client Execution"
     }
    ]
+  },
+  {
+   "id": "da5dc26b98",
+   "headline": "22 UK retailers breached via shared suppliers in 10 days",
+   "summary": "At least 22 British brands including Sainsbury's, Boots, and Travelodge notified customers of cyber incidents in December, with hackers accessing personal data, home addresses, and medical prescriptions through compromised third-party service providers. Major breaches involved marketing platform Yotpo and payment processor Apexx, affecting airlines including Ryanair and Virgin Atlantic. The UK's NCSC reported a surge in AI-assisted cyberattacks since September. No evidence suggests the incidents are part of a coordinated campaign.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+   "published": "2026-12-18T00:00:00Z",
+   "added": "2026-12-18T11:30:49Z",
+   "also": []
   },
   {
    "id": "3101a052be",
@@ -1020,6 +1086,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
     }
    ],
    "attack": [
@@ -7675,43 +7745,6 @@
     {
      "id": "T1114",
      "name": "Email Collection"
-    }
-   ]
-  },
-  {
-   "id": "2bfe74fb19",
-   "headline": "ARTEX AI hacking tool spreads faster after GitHub takedown",
-   "summary": "After developers pulled ARTEX from GitHub in October 2026, 7,596 new exposed consoles appeared by November, up from under 10 weekly before. The LLM-driven penetration testing framework now has 4,200+ consoles online. Forks and translations proliferated; defenders should hunt for behavioral patterns like exact-interval login attempts rather than relying on tool-specific indicators, as frameworks rotate IPs and user agents rapidly.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "published": "2026-12-04T11:01:47Z",
-   "added": "2026-12-04T12:00:50Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1595",
-     "name": "Active Scanning"
-    },
-    {
-     "id": "T1110",
-     "name": "Brute Force"
     }
    ]
   }
