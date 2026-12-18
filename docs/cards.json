@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:00:45Z",
+ "updated": "2026-12-18T12:30:38Z",
  "cards": [
   {
    "id": "e1dc9bae81",
@@ -136,7 +136,8 @@
      "pct": 0.68357,
      "cvss": 9.8,
      "sev": "critical",
-     "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed."
+     "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+     "epss0": 0.01145
     },
     "CVE-2026-154269": {
      "kev": true,
@@ -295,7 +296,7 @@
      "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
     }
    },
-   "cve_checked": "2026-12-18T06:01:30Z"
+   "cve_checked": "2026-12-18T12:30:38Z"
   },
   {
    "id": "559a1aa04f",
