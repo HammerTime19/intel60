@@ -1478,6 +1478,41 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-146857": {
+"cvss": 7.2,
+"date": "2026-12-18",
+"desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-146859": {
+"cvss": 7.2,
+"date": "2026-12-18",
+"desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+"kev": false,
+"sev": "high"
+},
+"CVE-2026-146868": {
+"cvss": 9.9,
+"date": "2026-12-18",
+"desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…",
+"kev": false,
+"sev": "critical"
+},
+"CVE-2026-146879": {
+"cvss": 6.5,
+"date": "2026-12-18",
+"desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+"kev": false,
+"sev": "medium"
+},
+"CVE-2026-146888": {
+"cvss": 9.0,
+"date": "2026-12-18",
+"desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-147577": {
 "cvss": 9.8,
 "date": "2026-12-10",
@@ -1639,6 +1674,13 @@
 "kev": true,
 "name": "Drupal Core Missing Authorization Vulnerability",
 "sev": "medium"
+},
+"CVE-2026-155117": {
+"cvss": 7.8,
+"date": "2026-12-18",
+"desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"kev": false,
+"sev": "high"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -3663,6 +3705,13 @@
 "sev": "critical",
 "summary": "Project MONAI MONAI Label contains a path traversal vulnerability allowing unauthenticated remote attackers to write arbitrary files outside the intended directory, potentially achieving remote code execution. The flaw was added to CISA's Known Exploited Vulnerabilities catalog with a federal patching deadline. Administrators should apply vendor-provided mitigations immediately and evaluate internet exposure of affected systems."
 },
+"3f7cfb7c7d": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "SUOMIRAT Rust backdoor deployed via ClickFix WordPress attacks",
+"sev": "high",
+"summary": "A new Rust-based backdoor named SUOMIRAT is being delivered through ClickFix social engineering attacks on compromised WordPress sites via the KongTuke traffic distribution system. The malware features worming, persistence management, and monitoring of competing RATs like NodeSnake and Interlock. It uses DLL sideloading with legitimate Embarcadero binaries and communicates via WinHTTP. Organizations should patch WordPress immediately and monitor for KongTuke and ClickFix indicators."
+},
 "3f9c6dce42": {
 "cves": [
 "CVE-2026-101767"
@@ -5151,6 +5200,20 @@
 "headline": "Market research firm Ipsos investigating internal system breach",
 "sev": "high",
 "summary": "Ipsos, a global market research company, is investigating a breach of its internal systems. The incident was disclosed publicly on November 16, five days after the company filed a complaint with authorities. Details about the scope, affected data, or compromise timeline remain limited. Organizations should monitor for potential impacts if Ipsos data is involved in their operations."
+},
+"76687b0fff": {
+"cves": [
+"CVE-2026-146888",
+"CVE-2026-146879",
+"CVE-2026-146868",
+"CVE-2026-146859",
+"CVE-2026-146857",
+"CVE-2026-155117"
+],
+"date": "2026-12-18",
+"headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
+"sev": "critical",
+"summary": "Threat actors are actively exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, including two CVSS 10.0 flaws and several critical RCEs. Vulnerabilities allow unauthenticated remote code execution via command injection and hard-coded credentials. Mitel released patches and hardening scripts. Organizations running affected versions should update immediately to MiCollab 10.3.0.105+ or MiVB SVI R2.1.0.9-6+."
 },
 "77d976efa8": {
 "cves": [

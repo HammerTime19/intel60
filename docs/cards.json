@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-18T17:30:34Z",
+ "updated": "2026-12-18T18:01:27Z",
  "cards": [
+  {
+   "id": "3f7cfb7c7d",
+   "headline": "SUOMIRAT Rust backdoor deployed via ClickFix WordPress attacks",
+   "summary": "A new Rust-based backdoor named SUOMIRAT is being delivered through ClickFix social engineering attacks on compromised WordPress sites via the KongTuke traffic distribution system. The malware features worming, persistence management, and monitoring of competing RATs like NodeSnake and Interlock. It uses DLL sideloading with legitimate Embarcadero binaries and communicates via WinHTTP. Organizations should patch WordPress immediately and monitor for KongTuke and ClickFix indicators.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+   "published": "2026-12-18T17:45:31Z",
+   "added": "2026-12-18T18:00:51Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
+  {
+   "id": "76687b0fff",
+   "headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
+   "summary": "Threat actors are actively exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, including two CVSS 10.0 flaws and several critical RCEs. Vulnerabilities allow unauthenticated remote code execution via command injection and hard-coded credentials. Mitel released patches and hardening scripts. Organizations running affected versions should update immediately to MiCollab 10.3.0.105+ or MiVB SVI R2.1.0.9-6+.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-146888",
+    "CVE-2026-146879",
+    "CVE-2026-146868",
+    "CVE-2026-146859",
+    "CVE-2026-146857",
+    "CVE-2026-155117"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+   "published": "2026-12-18T17:44:35Z",
+   "added": "2026-12-18T18:00:51Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-146888": {
+     "kev": false,
+     "cvss": 9.0,
+     "sev": "critical",
+     "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026."
+    },
+    "CVE-2026-146879": {
+     "kev": false,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026."
+    },
+    "CVE-2026-146868": {
+     "kev": false,
+     "cvss": 9.9,
+     "sev": "critical",
+     "desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…"
+    },
+    "CVE-2026-146859": {
+     "kev": false,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026."
+    },
+    "CVE-2026-146857": {
+     "kev": false,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026."
+    },
+    "CVE-2026-155117": {
+     "kev": false,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026."
+    }
+   },
+   "cve_checked": "2026-12-18T18:01:26Z"
+  },
   {
    "id": "e37449124d",
    "headline": "Microsoft accelerates post-quantum cryptography migration to end 2027",
