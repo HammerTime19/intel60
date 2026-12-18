@@ -1,6 +1,59 @@
 {
- "updated": "2026-12-18T14:30:43Z",
+ "updated": "2026-12-18T14:55:34Z",
  "cards": [
+  {
+   "id": "890f0950b3",
+   "headline": "Multiple vendors: CISA KEV adds 22 flaws from Italian AI-assisted attacks",
+   "summary": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog on December 16, with 15 drawn from an Italian CSIRT November alert about AI agents compromising systems rapidly. Affected products include F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js, and Apache Tomcat; some patches are years old. The specific exploitation methods remain undisclosed. Defenders should prioritize patching these widely-targeted flaws.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-123007",
+    "CVE-2026-126533",
+    "CVE-2026-142748"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+   "published": "2026-12-18T14:36:17Z",
+   "added": "2026-12-18T14:55:19Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-123007": {
+     "kev": false,
+     "epss": 0.4884,
+     "pct": 0.98932,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…"
+    },
+    "CVE-2026-126533": {
+     "kev": false,
+     "epss": 0.00917,
+     "pct": 0.62005,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service account token. The garbage collector can get, list, watch, update, patch, and delete any resource in the cluster, including Secrets in every namespace. The issue is triggered by a crafted owner reference on an object the user creates; setting owner references requires no permission beyond creating the object. The garbage collector looks up the owner named in that reference through…"
+    },
+    "CVE-2026-142748": {
+     "kev": true,
+     "epss": 0.99808,
+     "pct": 0.99958,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network."
+    }
+   },
+   "cve_checked": "2026-12-18T14:55:33Z"
+  },
   {
    "id": "f0c924e34c",
    "headline": "FBI warns of fake CITA Lab North Korean crypto front",
@@ -230,6 +283,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
     }
    ],
    "attack": [

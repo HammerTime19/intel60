@@ -642,9 +642,9 @@
 },
 "CVE-2026-123007": {
 "cvss": 8.1,
-"date": "2026-11-18",
+"date": "2026-12-18",
 "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…",
-"epss": 0.46134,
+"epss": 0.4884,
 "epss0": 0.46134,
 "kev": false,
 "sev": "high"
@@ -832,6 +832,14 @@
 "epss0": 0.00379,
 "kev": false,
 "sev": "medium"
+},
+"CVE-2026-126533": {
+"cvss": 8.8,
+"date": "2026-12-18",
+"desc": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service account token. The garbage collector can get, list, watch, update, patch, and delete any resource in the cluster, including Secrets in every namespace. The issue is triggered by a crafted owner reference on an object the user creates; setting owner references requires no permission beyond creating the object. The garbage collector looks up the owner named in that reference through…",
+"epss": 0.00917,
+"kev": false,
+"sev": "high"
 },
 "CVE-2026-126714": {
 "cvss": 9.2,
@@ -1319,7 +1327,7 @@
 },
 "CVE-2026-142748": {
 "cvss": 9.8,
-"date": "2026-12-16",
+"date": "2026-12-18",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
 "due": "2026-12-12",
 "epss": 0.99797,
@@ -5755,6 +5763,17 @@
 "headline": "WhatsApp input validation flaw CVE-2026-23871 added to KEV",
 "sev": "high",
 "summary": "CISA added CVE-2026-23871 to the Known Exploited Vulnerabilities catalog. Meta Platforms WhatsApp contains improper input validation allowing attackers to leak a target's IP address via crafted Click to WhatsApp ad-reply messages containing media from attacker-controlled URLs. Apply vendor mitigations per CISA BOD 26-04 guidance; federal due date is December 23, 2026. No active exploitation reported."
+},
+"890f0950b3": {
+"cves": [
+"CVE-2026-123007",
+"CVE-2026-126533",
+"CVE-2026-142748"
+],
+"date": "2026-12-18",
+"headline": "Multiple vendors: CISA KEV adds 22 flaws from Italian AI-assisted attacks",
+"sev": "critical",
+"summary": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog on December 16, with 15 drawn from an Italian CSIRT November alert about AI agents compromising systems rapidly. Affected products include F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js, and Apache Tomcat; some patches are years old. The specific exploitation methods remain undisclosed. Defenders should prioritize patching these widely-targeted flaws."
 },
 "891448a7e5": {
 "cves": [],
