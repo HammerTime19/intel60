@@ -989,7 +989,7 @@
 },
 "CVE-2026-133146": {
 "cvss": 9.5,
-"date": "2026-12-17",
+"date": "2026-12-18",
 "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
 "due": "2026-12-20",
 "kev": true,
@@ -1550,7 +1550,7 @@
 },
 "CVE-2026-151754": {
 "cvss": 9.2,
-"date": "2026-12-17",
+"date": "2026-12-18",
 "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
 "due": "2026-12-20",
 "epss": 0.01145,
@@ -1580,7 +1580,7 @@
 },
 "CVE-2026-154269": {
 "cvss": 5.3,
-"date": "2026-12-17",
+"date": "2026-12-18",
 "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
 "due": "2026-12-20",
 "kev": true,
@@ -4986,6 +4986,17 @@
 "sev": "high",
 "summary": "Apache HTTP Server mod_rewrite contains an improper encoding vulnerability enabling attackers to execute scripts in protected directories or disclose CGI script source code, depending on rewrite rules and configuration. CISA added CVE-2024-38474 to its KEV catalog with December 19 patching deadline. Review and test rewrite rules before patching."
 },
+"73d77e45cf": {
+"cves": [
+"CVE-2026-133146",
+"CVE-2026-151754",
+"CVE-2026-154269"
+],
+"date": "2026-12-18",
+"headline": "CISA adds 21 flaws to KEV catalog including Ping Identity, Barracuda, Drupal",
+"sev": "critical",
+"summary": "CISA added 21 vulnerabilities to its Known Exploited Vulnerabilities catalog, including CVE-2026-133146 in Ping Identity PingAM (CVSS 9.5), CVE-2026-151754 in Barracuda ESG (CVSS 9.2), and CVE-2026-154269 in Drupal JSON:API (CVSS 5.3), all actively exploited. Additional flaws added were exploited via AI-assisted attack tools. Federal agencies must patch by December 20, 2026."
+},
 "73e090e83b": {
 "cves": [],
 "date": "2026-12-09",
@@ -5826,6 +5837,15 @@
 "sev": "high",
 "summary": "Apple removed 19 fake apps impersonating Meta's Ad Manager from the App Store. The malicious apps, approved between November 18-30, displayed Meta-branded login screens and stole Facebook session cookies via a controlled browser, bypassing two-factor authentication. At least three apps contained code to harvest session tokens. After removal, similar apps quickly returned under different names, suggesting an ongoing campaign exploiting Apple's review process."
 },
+"8dd5a2defa": {
+"cves": [
+"CVE-2026-152654"
+],
+"date": "2026-12-18",
+"headline": "SonicWall SMA 1000 authentication bypass exploited in suspected attacks",
+"sev": "critical",
+"summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052."
+},
 "8dd5d26e07": {
 "cves": [],
 "date": "2026-10-30",
@@ -5858,6 +5878,13 @@
 "headline": "Texas Workforce Commission portal down after account hijacks",
 "sev": "high",
 "summary": "Texas Workforce Commission has kept unemployment benefits and tax portals offline since last week for emergency maintenance following reports of account takeovers. Users reported their login details, MFA settings, email, and bank account information were changed without authorization. The agency has not disclosed the cause or scope of the breach and directed claimants to phone-based filing."
+},
+"8f64ba1416": {
+"cves": [],
+"date": "2026-12-18",
+"headline": "North Korea stole record $10 billion cryptocurrency in 2026",
+"sev": "high",
+"summary": "Cryptocurrency theft reached $10 billion in 2026, with North Korea's TraderTraitor group responsible for most losses. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers used social engineering and malware, moving stolen funds within minutes to evade freezing. Authorities recovered over $2.7 billion from Binance theft."
 },
 "9068a344a0": {
 "cves": [],

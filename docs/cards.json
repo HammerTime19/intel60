@@ -1,6 +1,86 @@
 {
- "updated": "2026-12-18T09:00:39Z",
+ "updated": "2026-12-18T09:31:07Z",
  "cards": [
+  {
+   "id": "8dd5a2defa",
+   "headline": "SonicWall SMA 1000 authentication bypass exploited in suspected attacks",
+   "summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "watch": [
+    "SonicWall"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "published": "2026-12-18T09:06:31Z",
+   "added": "2026-12-18T09:30:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-152654": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
+    }
+   },
+   "cve_checked": "2026-12-18T09:30:46Z"
+  },
+  {
+   "id": "73d77e45cf",
+   "headline": "CISA adds 21 flaws to KEV catalog including Ping Identity, Barracuda, Drupal",
+   "summary": "CISA added 21 vulnerabilities to its Known Exploited Vulnerabilities catalog, including CVE-2026-133146 in Ping Identity PingAM (CVSS 9.5), CVE-2026-151754 in Barracuda ESG (CVSS 9.2), and CVE-2026-154269 in Drupal JSON:API (CVSS 5.3), all actively exploited. Additional flaws added were exploited via AI-assisted attack tools. Federal agencies must patch by December 20, 2026.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-133146",
+    "CVE-2026-151754",
+    "CVE-2026-154269"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "published": "2026-12-18T08:56:08Z",
+   "added": "2026-12-18T09:30:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-133146": {
+     "kev": true,
+     "cvss": 9.5,
+     "sev": "critical",
+     "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access."
+    },
+    "CVE-2026-151754": {
+     "kev": true,
+     "epss": 0.01145,
+     "pct": 0.68357,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed."
+    },
+    "CVE-2026-154269": {
+     "kev": true,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1."
+    }
+   },
+   "cve_checked": "2026-12-18T09:31:05Z"
+  },
   {
    "id": "1cd8a463c6",
    "headline": "1Password attacker stole customer account data via fake job interview",
@@ -129,7 +209,12 @@
    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
    "published": "2026-12-18T05:21:26Z",
    "added": "2026-12-18T06:01:03Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",
@@ -213,6 +298,32 @@
    "cve_checked": "2026-12-18T06:02:17Z"
   },
   {
+   "id": "8f64ba1416",
+   "headline": "North Korea stole record $10 billion cryptocurrency in 2026",
+   "summary": "Cryptocurrency theft reached $10 billion in 2026, with North Korea's TraderTraitor group responsible for most losses. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers used social engineering and malware, moving stolen funds within minutes to evade freezing. Authorities recovered over $2.7 billion from Binance theft.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "published": "2026-12-18T00:00:00Z",
+   "added": "2026-12-18T09:30:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ]
+  },
+  {
    "id": "3101a052be",
    "headline": "Russian man sentenced 100 months for oil-gas attacks",
    "summary": "Artem Revenskii, a 31-year-old Russian, was sentenced to 100 months in federal prison for conspiring with the government-sponsored Sector16 hacking group to target SCADA systems at oil and gas facilities across the U.S. and Europe. From March to October 2025, they compromised critical infrastructure in North Dakota and other locations, targeting pipeline systems and national grids. Revenskii also participated in hotel booking fraud using stolen credentials and malware-seeded websites.",
@@ -224,7 +335,12 @@
    "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/",
    "published": "2026-12-17T23:20:14Z",
    "added": "2026-12-17T23:30:46Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced"
+    }
+   ],
    "attack": [
     {
      "id": "T1505",
@@ -847,6 +963,10 @@
     {
      "source": "CISA KEV",
      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
     }
    ],
    "attack": [
