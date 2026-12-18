@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-18T05:30:41Z",
+ "updated": "2026-12-18T06:02:18Z",
  "cards": [
+  {
+   "id": "e20f692d93",
+   "headline": "ServiceNow AI Platform sandbox escape exploited",
+   "summary": "ServiceNow patched CVE-2026-138442 (CVSS 9.3), a critical sandbox escape in ServiceNow AI Platform enabling unauthenticated arbitrary code execution. ServiceNow confirmed limited exploitation prior to remediation and notified affected customers. Two additional flaws (access control, XSS) also fixed. Patches deployed to hosted instances; self-hosted customers must apply updates immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-133518",
+    "CVE-2026-129922"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "published": "2026-12-18T05:21:43Z",
+   "added": "2026-12-18T06:01:03Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-138442": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…"
+    },
+    "CVE-2026-133518": {
+     "kev": false,
+     "cvss": 6.9,
+     "sev": "medium",
+     "desc": "ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Further, the vulnerability is addressed in the listed patches and hot fixes."
+    },
+    "CVE-2026-129922": {
+     "kev": false,
+     "cvss": 8.7,
+     "sev": "high",
+     "desc": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes."
+    }
+   },
+   "cve_checked": "2026-12-18T06:01:24Z"
+  },
+  {
+   "id": "7ad7d1ad5b",
+   "headline": "SonicWall SMA 1000 auth bypass exploited in wild",
+   "summary": "SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older. Unauthenticated attackers reaching the management interface can read configs, modify settings, and potentially gain OS control via SSH. SonicWall confirmed suspected exploitation attempts. Patches released; immediate upgrade recommended with management access restrictions.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "watch": [
+    "SonicWall"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+   "published": "2026-12-18T05:21:26Z",
+   "added": "2026-12-18T06:01:03Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-152654": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system."
+    }
+   },
+   "cve_checked": "2026-12-18T06:01:30Z"
+  },
+  {
+   "id": "559a1aa04f",
+   "headline": "Four VMware critical flaws enable VM escape and RCE",
+   "summary": "Broadcom patched 13 VMware vulnerabilities, including four critical flaws (CVSS 9.3) in ESX, Workstation, and Fusion. These heap overflow and out-of-bounds write issues in SVGA, 9PFS, and VMXNET3 components allow local admins on VMs to escape and execute code on hosts. One flaw (CVE-2026-149568) enables RCE via crafted links. Disabling 3D graphics reduces exposure. Immediate patching recommended.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-149556",
+    "CVE-2026-149557",
+    "CVE-2026-149558",
+    "CVE-2026-149568",
+    "CVE-2026-149559",
+    "CVE-2026-149565"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+   "published": "2026-12-18T05:18:19Z",
+   "added": "2026-12-18T06:01:03Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1068",
+     "name": "Exploitation for Privilege Escalation"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-149556": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host. VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5 VMware Telco Cloud Platform (ESX) 5.0.x: affected…"
+    },
+    "CVE-2026-149557": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2"
+    },
+    "CVE-2026-149558": {
+     "kev": false,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2"
+    },
+    "CVE-2026-149568": {
+     "kev": false,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Remote Console 13.x: fixed in 13.1.2"
+    },
+    "CVE-2026-149559": {
+     "kev": false,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder. VMware Workstation 26H1: fixed in 26H2"
+    },
+    "CVE-2026-149565": {
+     "kev": false,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…"
+    }
+   },
+   "cve_checked": "2026-12-18T06:02:17Z"
+  },
   {
    "id": "3101a052be",
    "headline": "Russian man sentenced 100 months for oil-gas attacks",
