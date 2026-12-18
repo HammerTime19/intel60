@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:30:44Z",
+ "updated": "2026-12-18T22:00:43Z",
  "cards": [
   {
    "id": "96d4e41f6a",
@@ -214,6 +214,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+    },
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
     }
    ],
    "attack": [
@@ -457,7 +461,7 @@
      "epss0": 0.00361
     }
    },
-   "cve_checked": "2026-12-18T15:31:02Z"
+   "cve_checked": "2026-12-18T22:00:43Z"
   },
   {
    "id": "73d77e45cf",
@@ -7941,30 +7945,6 @@
     }
    },
    "cve_checked": "2026-12-05T06:01:03Z"
-  },
-  {
-   "id": "524e2ebfc0",
-   "headline": "G.SKILL website compromised distributes malware backdoor",
-   "summary": "G.SKILL's official website was hacked to serve malware through modified software download links. The malware, disguised as Trident Z Lighting Control, abuses a legitimate Twake Desktop executable to run a JavaScript backdoor. The malware establishes persistence, communicates with a command server at privatel1layer.com, and allows remote code execution. Users should avoid G.SKILL downloads, treat affected machines as compromised, and perform clean Windows reinstallation if infected.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-   "published": "2026-12-04T21:56:42Z",
-   "added": "2026-12-04T22:00:46Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1189",
-     "name": "Drive-by Compromise"
-    }
-   ]
   }
  ]
 }
