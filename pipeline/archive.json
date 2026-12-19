@@ -2213,7 +2213,7 @@
 },
 "CVE-2026-98432": {
 "cvss": 9.8,
-"date": "2026-12-16",
+"date": "2026-12-19",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
 "epss": 0.86655,
 "epss0": 0.86655,
@@ -6619,6 +6619,15 @@
 "headline": "Imperialis group uses stolen credentials to target sister company",
 "sev": "high",
 "summary": "The Imperialis threat group leveraged credentials obtained from one company intrusion to conduct a coordinated attack against a related sister company. The incident demonstrates lateral expansion tactics using compromised credentials across connected organizations. No patch or immediate mitigation is mentioned; defenders should audit credential access logs and strengthen inter-company network segmentation."
+},
+"a325a7c33d": {
+"cves": [
+"CVE-2026-98432"
+],
+"date": "2026-12-19",
+"headline": "Linux kernel TCP flaw triggered without Multipath TCP",
+"sev": "critical",
+"summary": "Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without Multipath TCP enabled, contrary to earlier assumptions. The use-after-free flaw in IPv4 TCP connection setup affects kernels 4.4 and later. Patches available since October in versions 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10. Administrators must reboot into patched kernels; MPTCP disablement alone provides incomplete protection."
 },
 "a36fd360c1": {
 "cves": [],

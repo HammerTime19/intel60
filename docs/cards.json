@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-19T08:00:42Z",
+ "updated": "2026-12-19T08:29:19Z",
  "cards": [
+  {
+   "id": "a325a7c33d",
+   "headline": "Linux kernel TCP flaw triggered without Multipath TCP",
+   "summary": "Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without Multipath TCP enabled, contrary to earlier assumptions. The use-after-free flaw in IPv4 TCP connection setup affects kernels 4.4 and later. Patches available since October in versions 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10. Administrators must reboot into patched kernels; MPTCP disablement alone provides incomplete protection.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-98432"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "published": "2026-12-19T07:23:54Z",
+   "added": "2026-12-19T08:29:18Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-98432": {
+     "kev": false,
+     "epss": 0.86655,
+     "pct": 0.99745,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…"
+    }
+   },
+   "cve_checked": "2026-12-19T08:29:19Z"
+  },
   {
    "id": "2bccd79387",
    "headline": "Fake Meta Muse apps on Apple App Store steal Facebook accounts",
