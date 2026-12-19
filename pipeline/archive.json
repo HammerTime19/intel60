@@ -5827,6 +5827,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability, CVE-2026-125812, in the WP Rocket caching plugin allows attackers to execute arbitrary PHP code on WordPress sites. The flaw is being actively exploited in the wild. Site administrators should immediately update to the patched version and audit their sites for unauthorized code execution or backdoors."
 },
+"854a0a1dc0": {
+"cves": [],
+"date": "2026-12-19",
+"headline": "Threat actors push malware via fake GitHub bug fixes",
+"sev": "high",
+"summary": "Attackers are posting fake fixes to bug reports on GitHub across 45 repositories, including OpenAI Codex and Anthropic Claude Code. The tailored comments include PowerShell commands that fetch and execute malware from domain syslog.sbs, potentially infecting developers who run them. At least one developer reportedly executed the malicious command. Victims should immediately treat devices as compromised and rotate all credentials and tokens from clean machines."
+},
 "855a50efe0": {
 "cves": [],
 "date": "2026-11-22",
@@ -7954,6 +7961,13 @@
 "headline": "Telegram Android voice call flaw enables remote code execution",
 "sev": "critical",
 "summary": "A code execution vulnerability in Telegram for Android allowed attackers to run code on victim phones via voice calls. The attacker needed only a regular Telegram account to trigger the flaw when a user answered the call. Telegram patched the issue in version 12.10.4 released in late September and security firm NebuSec disclosed it on October 29. Users should update to version 12.10.4 or later immediately."
+},
+"dd53c142f6": {
+"cves": [],
+"date": "2026-12-19",
+"headline": "Konami breach exposes 2.24M accounts dating to 2003",
+"sev": "high",
+"summary": "Japanese gaming giant Konami disclosed a breach affecting 2.24 million customer registration records and 6 million shipping transactions dating from July 2003 to December 2026. Exposed data includes names, birthdates, phone numbers, addresses, emails, and purchase history, but no passwords or credit card information. Konami blocked attackers, suspended services, and is notifying customers. Users should avoid unsolicited communications claiming to be from Konami."
 },
 "dd9560d2d3": {
 "cves": [

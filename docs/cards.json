@@ -1,6 +1,44 @@
 {
- "updated": "2026-12-19T15:00:43Z",
+ "updated": "2026-12-19T15:31:01Z",
  "cards": [
+  {
+   "id": "854a0a1dc0",
+   "headline": "Threat actors push malware via fake GitHub bug fixes",
+   "summary": "Attackers are posting fake fixes to bug reports on GitHub across 45 repositories, including OpenAI Codex and Anthropic Claude Code. The tailored comments include PowerShell commands that fetch and execute malware from domain syslog.sbs, potentially infecting developers who run them. At least one developer reportedly executed the malicious command. Victims should immediately treat devices as compromised and rotate all credentials and tokens from clean machines.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+   "published": "2026-12-19T15:26:32Z",
+   "added": "2026-12-19T15:31:01Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    },
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ]
+  },
+  {
+   "id": "dd53c142f6",
+   "headline": "Konami breach exposes 2.24M accounts dating to 2003",
+   "summary": "Japanese gaming giant Konami disclosed a breach affecting 2.24 million customer registration records and 6 million shipping transactions dating from July 2003 to December 2026. Exposed data includes names, birthdates, phone numbers, addresses, emails, and purchase history, but no passwords or credit card information. Konami blocked attackers, suspended services, and is notifying customers. Users should avoid unsolicited communications claiming to be from Konami.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "published": "2026-12-19T15:17:34Z",
+   "added": "2026-12-19T15:31:01Z",
+   "also": []
+  },
   {
    "id": "a325a7c33d",
    "headline": "Linux kernel TCP flaw triggered without Multipath TCP",
@@ -7915,30 +7953,6 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
-    }
-   ]
-  },
-  {
-   "id": "3a40f2d15c",
-   "headline": "GL.iNet admits using reverse shells on routers during breach",
-   "summary": "GL.iNet confirmed it remotely accessed customer routers via reverse shells while responding to a November GoodCloud breach that exploited a permission configuration error. The unencrypted connections occurred November 20-21 with root privileges, potentially exposing devices to interception. GL.iNet has not disclosed authorization from customers, how many devices were accessed, or what commands were executed. Customers should update firmware and change exposed credentials.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-   "published": "2026-12-05T15:05:15Z",
-   "added": "2026-12-05T15:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1133",
-     "name": "External Remote Services"
-    },
-    {
-     "id": "T1059",
-     "name": "Command and Scripting Interpreter"
     }
    ]
   }
