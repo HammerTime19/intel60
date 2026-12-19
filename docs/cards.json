@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-19T07:00:38Z",
+ "updated": "2026-12-19T07:30:37Z",
  "cards": [
+  {
+   "id": "2bccd79387",
+   "headline": "Fake Meta Muse apps on Apple App Store steal Facebook accounts",
+   "summary": "Five fraudulent Meta Muse applications appeared on Apple's App Store to harvest Facebook credentials and hijack accounts despite two-factor authentication. The fake apps bypass App Store review by appearing as harmless AI tools, then remotely load a real Facebook login page to capture session tokens. Attackers gain full account access, controlling Pages, ads, budgets, and linked Instagram/WhatsApp. Users should uninstall the apps, sign out all sessions, and change passwords.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "published": "2026-12-19T06:57:04Z",
+   "added": "2026-12-19T07:30:37Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ]
+  },
   {
    "id": "f2bf7c7ca8",
    "headline": "Quest Diagnostics breach exposes 2.45M patient records",
@@ -708,7 +732,7 @@
      "epss0": 0.00361
     }
    },
-   "cve_checked": "2026-12-19T01:00:42Z"
+   "cve_checked": "2026-12-19T07:30:37Z"
   },
   {
    "id": "559a1aa04f",

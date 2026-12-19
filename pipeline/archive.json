@@ -3324,6 +3324,13 @@
 "sev": "critical",
 "summary": "Eight WordPress plugins from ExtendThemes totaling 225,000 installations were poisoned via malicious notification feeds. Improper output-escaping in the notification API allowed attackers to inject unescaped JavaScript executed in admin browsers. Exploitation confirmed in Kubio; malicious code created rogue admin accounts and installed backdoor plugins. All eight plugins removed from WordPress.org; vendors released fixes on December 6. Administrators should review access logs for 404 requests and audit user accounts."
 },
+"2bccd79387": {
+"cves": [],
+"date": "2026-12-19",
+"headline": "Fake Meta Muse apps on Apple App Store steal Facebook accounts",
+"sev": "high",
+"summary": "Five fraudulent Meta Muse applications appeared on Apple's App Store to harvest Facebook credentials and hijack accounts despite two-factor authentication. The fake apps bypass App Store review by appearing as harmless AI tools, then remotely load a real Facebook login page to capture session tokens. Attackers gain full account access, controlling Pages, ads, budgets, and linked Instagram/WhatsApp. Users should uninstall the apps, sign out all sessions, and change passwords."
+},
 "2be32b97a1": {
 "cves": [],
 "date": "2026-11-20",
