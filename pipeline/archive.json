@@ -1734,11 +1734,13 @@
 "sev": "high"
 },
 "CVE-2026-152654": {
+"cvss": 9.8,
 "date": "2026-12-18",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
 "epss": 0.01925,
 "epss0": 0.00361,
-"kev": false
+"kev": false,
+"sev": "critical"
 },
 "CVE-2026-154269": {
 "cvss": 5.3,

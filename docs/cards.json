@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:00:43Z",
+ "updated": "2026-12-20T21:30:48Z",
  "cards": [
   {
    "id": "a94fb8c502",
@@ -836,15 +836,15 @@
    "cve_info": {
     "CVE-2026-152654": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
      "epss": 0.01925,
      "pct": 0.81075,
      "epss0": 0.00361
     }
    },
-   "cve_checked": "2026-12-20T15:30:35Z"
+   "cve_checked": "2026-12-20T21:30:48Z"
   },
   {
    "id": "559a1aa04f",
@@ -7900,20 +7900,6 @@
     }
    },
    "cve_checked": "2026-12-07T07:01:08Z"
-  },
-  {
-   "id": "aed2d28d20",
-   "headline": "Liberty Mutual breach exposes 165K customer records",
-   "summary": "Data theft gang Redwire breached Liberty Mutual through a third-party photo submission vendor, claiming to have stolen 165,000 insurance records and 257,000 home photographs. The extortion group emailed affected customers on its dark web site but made no ransom demands. Liberty Mutual suspended the third-party vendor's access after discovery. The incident had no operational impact on company systems.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-   "published": "2026-12-06T21:01:30Z",
-   "added": "2026-12-06T21:30:44Z",
-   "also": []
   }
  ]
 }
