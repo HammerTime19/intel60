@@ -5938,6 +5938,13 @@
 "sev": "high",
 "summary": "Palo Alto Networks Unit 42 disclosed a cyber espionage campaign targeting Linux infrastructure at government and state-affiliated entities between October 2025 and April 2026. The threat group, tracked as CL-UNK-1211, deployed SysGoRAT malware and suspected AI-generated attack scripts. Defenders should review logs for SysGoRAT indicators and patch exposed Linux systems immediately."
 },
+"87a8c49ee2": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Guitar Center breach exposes 4.4M payment card records",
+"sev": "high",
+"summary": "US music retailer Guitar Center disclosed a data breach affecting nearly 4.4 million individuals, detected November 27 and reported December 16. Compromised data includes payment card numbers and financial account codes across multiple states. The breach's cause, duration, and whether it affected online or in-store transactions remain unclear. No cybercriminal group has claimed responsibility. Affected customers should monitor accounts for fraudulent charges."
+},
 "87e85b57a7": {
 "cves": [
 "CVE-2025-54249"
