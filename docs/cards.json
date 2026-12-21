@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:00:45Z",
+ "updated": "2026-12-21T18:30:37Z",
  "cards": [
   {
    "id": "1467247adf",
@@ -7907,45 +7907,6 @@
    "published": "2026-12-07T20:00:00Z",
    "added": "2026-12-07T20:30:42Z",
    "also": []
-  },
-  {
-   "id": "4f7e68e6c7",
-   "headline": "HashiCorp GitHub breach steals software release signing keys",
-   "summary": "Hackers compromised two HashiCorp bot accounts to inject credential-stealing workflows into 12 repositories including Vault and Terraform providers, exfiltrating production signing keys, cloud tokens, and Artifactory credentials. No malicious software was released to users, but future releases cannot be trusted without credential rotation confirmation from HashiCorp.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
-   "published": "2026-12-07T18:25:28Z",
-   "added": "2026-12-07T18:30:39Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1588",
-     "name": "Obtain Capabilities"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ]
   }
  ]
 }
