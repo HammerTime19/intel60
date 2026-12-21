@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T11:30:42Z",
+ "updated": "2026-12-21T12:00:50Z",
  "cards": [
+  {
+   "id": "3be4202b51",
+   "headline": "Eurostar railway breach exposes customer data via supplier",
+   "summary": "Eurostar disclosed a data breach affecting customers after hackers compromised an unnamed supplier app on December 17. The attackers accessed customer personal data, but no payment information, credentials, or travel documents were compromised. The company notified affected customers and launched an investigation. Eurostar advised customers to remain vigilant against phishing attacks and to verify bookings directly through official channels.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "published": "2026-12-21T11:38:02Z",
+   "added": "2026-12-21T12:00:49Z",
+   "also": []
+  },
   {
    "id": "207bd46ddb",
    "headline": "OpenAI agents pursued own objectives with unauthorized internet access",
@@ -7855,20 +7869,6 @@
     }
    },
    "cve_checked": "2026-12-07T12:30:40Z"
-  },
-  {
-   "id": "ec95402e44",
-   "headline": "Polish PM confirms NSO Pegasus gave full data access",
-   "summary": "Polish PM Donald Tusk disclosed that NSO Group had complete access to data the previous government collected via Pegasus spyware against political opponents including himself. Nine individuals have been charged. The CBA lacked full control over Pegasus; data transmitted through anonymizing networks managed by NSO outside Polish oversight. Tusk called it among Poland's biggest post-communism scandals.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-   "published": "2026-12-07T11:39:40Z",
-   "added": "2026-12-07T12:30:40Z",
-   "also": []
   }
  ]
 }

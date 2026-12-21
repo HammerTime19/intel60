@@ -3718,6 +3718,13 @@
 "sev": "critical",
 "summary": "Hackers compromised Deutz AG's SerDia engine-diagnostic software update service, infecting over 1,000 devices across hundreds of enterprises with credential-stealing malware. The attackers breached deutz-diagnose[.]de on December 2-3 and deployed malicious scripts harvesting browser sessions, Windows credentials, SSH keys, and cloud provider tokens. The campaign used AOF agentic framework. Organizations should isolate affected devices, rotate credentials, and block the updater pending vendor recovery guidance."
 },
+"3be4202b51": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Eurostar railway breach exposes customer data via supplier",
+"sev": "high",
+"summary": "Eurostar disclosed a data breach affecting customers after hackers compromised an unnamed supplier app on December 17. The attackers accessed customer personal data, but no payment information, credentials, or travel documents were compromised. The company notified affected customers and launched an investigation. Eurostar advised customers to remain vigilant against phishing attacks and to verify bookings directly through official channels."
+},
 "3c0c651efe": {
 "cves": [],
 "date": "2026-11-09",
