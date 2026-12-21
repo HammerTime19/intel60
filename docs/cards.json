@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:09:54Z",
+ "updated": "2026-12-21T06:30:41Z",
  "cards": [
   {
    "id": "922b219737",
@@ -7858,59 +7858,6 @@
      "name": "Supply Chain Compromise"
     }
    ]
-  },
-  {
-   "id": "21cec63788",
-   "headline": "Microsoft Exchange zero-day XSS exploited, patch delayed",
-   "summary": "CVE-2026-145693, a CVSS 9.3 cross-site scripting flaw in Exchange Server Subscription Edition's Outlook Web Access, is under active attack. Malicious emails trigger JavaScript in victims' webmail sessions, enabling mail theft. No patch available; temporary mitigation re-enabled. Exchange 2016/2019 unsupported. Permanent fix timeline unknown.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-145693"
-   ],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-   "published": "2026-12-07T06:16:21Z",
-   "added": "2026-12-07T07:00:58Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-145693": {
-     "kev": true,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-     "epss0": 0.03058,
-     "epss": 0.30282,
-     "pct": 0.98307,
-     "jump": {
-      "from": 0.03058,
-      "at": "2026-12-11T16:30:38Z"
-     }
-    }
-   },
-   "cve_checked": "2026-12-07T19:34:11Z"
   }
  ]
 }
