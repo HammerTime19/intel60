@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:30:48Z",
+ "updated": "2026-12-21T06:00:39Z",
  "cards": [
   {
    "id": "922b219737",
@@ -7911,34 +7911,6 @@
     }
    },
    "cve_checked": "2026-12-07T19:34:11Z"
-  },
-  {
-   "id": "a8d91b3007",
-   "headline": "Apache Submarine critical 9.8 flaw unpatched after retirement",
-   "summary": "Apache disclosed CVE-2026-129817, a critical CVSS 9.8 improper authentication flaw in Submarine ML platform that bypasses API authorization rules. All versions affected. Project retired July 2024, no patch planned. Administrators should restrict public access, audit API logs, and migrate to alternatives like Kubeflow or MLflow.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-129817"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-   "published": "2026-12-07T05:42:14Z",
-   "added": "2026-12-07T07:00:58Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-129817": {
-     "kev": false,
-     "epss": 0.0183,
-     "pct": 0.80044,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Improper Authentication vulnerability in Apache Submarine. This issue affects Apache Submarine: all versions. Authorization rules on the API can be bypassed. As this project is retired, we do not plan to release a version that fixes this issue. Users are recommended to find an alternative or restrict access to the instance to trusted users. NOTE: This vulnerability only affects products that are no longer supported by the maintainer.",
-     "epss0": 0.00926
-    }
-   },
-   "cve_checked": "2026-12-07T07:01:08Z"
   }
  ]
 }
