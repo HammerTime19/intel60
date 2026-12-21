@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-21T12:30:55Z",
+ "updated": "2026-12-21T13:00:56Z",
  "cards": [
+  {
+   "id": "fc6d92de1d",
+   "headline": "Nestlé breach exposes 1 million employee accounts via Microsoft Entra ID",
+   "summary": "Two cybercrime groups, Emperador and The Cabal, breached Nestlé's network and stole corporate data including Microsoft Entra ID records, employee information, payment logs, and customer data. The Cabal released 987,400 records; HIBP confirmed over 1 million unique email addresses with names, job titles, and phone numbers were exposed. Nestlé confirmed unauthorized access, notified authorities and affected individuals, and said operations were unaffected. The incident exposes the company's identity management system to credential harvesting risks.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Entra"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "published": "2026-12-21T12:56:24Z",
+   "added": "2026-12-21T13:00:55Z",
+   "also": []
+  },
   {
    "id": "3be4202b51",
    "headline": "Eurostar railway breach exposes customer data via supplier",
@@ -7864,29 +7880,6 @@
    "published": "2026-12-07T14:30:00Z",
    "added": "2026-12-07T15:00:51Z",
    "also": []
-  },
-  {
-   "id": "4df7c60d90",
-   "headline": "LG Energy Solution restarts factories after cyberattack shutdown",
-   "summary": "South Korean battery maker LG Energy Solution shut down worldwide manufacturing after detecting a cyberattack early Sunday, suspected to be ransomware. Seven of 15 U.S. facilities have resumed production after security checks. The company found no evidence of data theft or manufacturing control compromise. Investigation ongoing with authorities; impact assessment underway.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/lg-energy-cyberattack-factories",
-   "published": "2026-12-07T13:00:00Z",
-   "added": "2026-12-07T13:30:36Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
-    }
-   ]
   }
  ]
 }
