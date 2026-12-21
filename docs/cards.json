@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:00:42Z",
+ "updated": "2026-12-21T22:30:43Z",
  "cards": [
   {
    "id": "8b7adacdf4",
@@ -90,6 +90,10 @@
     {
      "source": "The Record",
      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/"
     }
    ]
   },
@@ -8018,26 +8022,6 @@
     {
      "id": "T1204",
      "name": "User Execution"
-    }
-   ]
-  },
-  {
-   "id": "cf2ee3bf2e",
-   "headline": "NHN Cloud breached via NVIDIA driver flaws, South Korea",
-   "summary": "NHN Cloud, a major South Korean cloud provider serving 7,200+ customers including banks and government agencies, was breached via NVIDIA GPU driver vulnerabilities. Attackers compromised containers in the Gwangju region starting November 29, installed malware, and established external communications with customer instances. No personal data exfiltration confirmed yet. The company has isolated affected nodes, revoked leaked privileges, and restored services. Customers should monitor suspicious communications with specific attacker IP addresses.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
-   "published": "2026-12-07T22:15:18Z",
-   "added": "2026-12-07T22:18:27Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
     }
    ]
   }
