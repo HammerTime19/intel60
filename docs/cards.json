@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:00:50Z",
+ "updated": "2026-12-21T12:30:55Z",
  "cards": [
   {
    "id": "3be4202b51",
@@ -14,6 +14,63 @@
    "published": "2026-12-21T11:38:02Z",
    "added": "2026-12-21T12:00:49Z",
    "also": []
+  },
+  {
+   "id": "993e626fc6",
+   "headline": "AuroraEx investment scam deploys rooting malware on Android, iOS",
+   "summary": "AuroraEx, a fraudulent investment platform, distributes GhostBroker on Android and DarkSwordBroker on iOS to steal from 150+ crypto wallet apps. GhostBroker exploits CVE-2026-43499 and CVE-2026-43284 to gain root access; DarkSwordBroker exploits CVE-2025-43520 on iOS. Both malware families target cryptocurrency wallets including MetaMask, Trust Wallet, and Coinbase. Users should avoid untrusted apps and investment scams, keep devices patched.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [
+    "CVE-2026-43499",
+    "CVE-2026-43284",
+    "CVE-2025-43520"
+   ],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "published": "2026-12-21T11:30:25Z",
+   "added": "2026-12-21T12:30:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-43499": {
+     "kev": false,
+     "epss": 0.01754,
+     "pct": 0.79146,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: rtmutex: Use waiter::task instead of current in remove_waiter() remove_waiter() is used by the slowlock paths, but it is also used for proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from futex_requeue(). In the latter case waiter::task is not current, but remove_waiter() operates on current for the dequeue operation. That results in several problems: 1) the rbtree dequeue happens without waiter::task::pi_lock being held 2) the waiter task's pi_blocked_on state is not cleared, which leaves a dangling pointer…"
+    },
+    "CVE-2026-43284": {
+     "kev": false,
+     "epss": 0.99415,
+     "pct": 0.99942,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(), so later paths that may modify packet data can first make a private copy. The IPv4/IPv6 datagram append paths did not set this flag when splicing pages into UDP skbs. That leaves an ESP-in-UDP packet made from shared pipe pages looking like an ordinary uncloned nonlinear skb. ESP input then takes the no-COW fast path for uncloned skbs…"
+    },
+    "CVE-2025-43520": {
+     "kev": true,
+     "epss": 0.00441,
+     "pct": 0.39929,
+     "cvss": 5.5,
+     "sev": "medium",
+     "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory."
+    }
+   },
+   "cve_checked": "2026-12-21T12:30:54Z"
   },
   {
    "id": "207bd46ddb",
@@ -7830,45 +7887,6 @@
      "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
     }
    ]
-  },
-  {
-   "id": "09617e01f3",
-   "headline": "TeamViewer RCE chain CVE-2026-125690 urges immediate patching",
-   "summary": "TeamViewer disclosed a maximum-severity vulnerability chain (CVE-2026-125690) in TeamViewer Remote, Tensor, and ONE allowing unauthenticated remote code execution with low complexity and no user interaction required. No public exploits or in-the-wild exploitation confirmed at publication. Server-side protections deployed; patch immediately or disable TeamViewer until updated.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-125690"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-   "published": "2026-12-07T12:21:42Z",
-   "added": "2026-12-07T12:30:40Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-125690": {
-     "kev": false,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "A chain of vulnerabilities in TeamViewer Remote, Tensor and ONE clients could allow an unauthenticated attacker to achieve remote code execution (RCE). Fixed versions are available for all affected products and platforms. Users are strongly advised to update immediately. Further technical details are withheld temporarily to reduce the risk of exploitation.",
-     "epss0": 0.02527,
-     "epss": 0.08437,
-     "pct": 0.95251
-    }
-   },
-   "cve_checked": "2026-12-07T12:30:40Z"
   }
  ]
 }
