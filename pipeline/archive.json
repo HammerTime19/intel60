@@ -675,8 +675,12 @@
 "cvss": 8.1,
 "date": "2026-12-18",
 "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…",
-"epss": 0.4884,
+"epss": 0.9065,
 "epss0": 0.4884,
+"jump": {
+"at": "2026-12-21T21:00:48Z",
+"from": 0.4884
+},
 "kev": false,
 "sev": "high"
 },
@@ -715,7 +719,7 @@
 "date": "2026-12-16",
 "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
 "due": "2026-12-18",
-"epss": 0.85561,
+"epss": 0.86046,
 "epss0": 0.20709,
 "jump": {
 "at": "2026-12-16T17:00:52Z",
@@ -1335,7 +1339,7 @@
 "date": "2026-12-16",
 "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
 "due": "2026-12-18",
-"epss": 0.32436,
+"epss": 0.34091,
 "epss0": 0.05861,
 "jump": {
 "at": "2026-12-16T17:00:52Z",
@@ -1566,7 +1570,7 @@
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.03068,
+"epss": 0.0408,
 "epss0": 0.03068,
 "kev": true,
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -1695,7 +1699,7 @@
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
-"epss": 0.02319,
+"epss": 0.02493,
 "epss0": 0.00513,
 "kev": false,
 "sev": "critical"
@@ -1713,7 +1717,7 @@
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
-"epss": 0.0241,
+"epss": 0.02592,
 "epss0": 0.00533,
 "kev": false,
 "sev": "critical"
@@ -1734,7 +1738,7 @@
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
 "due": "2027-01-01",
-"epss": 0.00801,
+"epss": 0.01124,
 "epss0": 0.0014,
 "kev": true,
 "name": "Acronis Backup Improper Authorization Vulnerability",
@@ -1755,7 +1759,7 @@
 "cvss": 9.8,
 "date": "2026-12-18",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
-"epss": 0.01925,
+"epss": 0.01991,
 "epss0": 0.00361,
 "kev": false,
 "sev": "critical"
@@ -1776,7 +1780,7 @@
 "date": "2026-12-18",
 "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.00601,
+"epss": 0.00642,
 "epss0": 0.00601,
 "kev": true,
 "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
@@ -6105,6 +6109,13 @@
 "headline": "US sanctions Prince Group scam center affiliates",
 "sev": "info",
 "summary": "The US government imposed sanctions on four individuals and 41 companies affiliated with Prince Group, a Cambodian operation running a billion-dollar scam scheme. The action targets financial networks supporting the fraudulent enterprise. Prince Group has been identified as a major organized crime operation exploiting victims globally. Organizations should monitor for connections to sanctioned entities and report suspicious transactions."
+},
+"8b7adacdf4": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Congress extends Section 702 surveillance powers through June 2026",
+"sev": "info",
+"summary": "Congress reauthorized Section 702 of the Foreign Intelligence Surveillance Act for six months through June 2026, allowing warrantless government surveillance of foreign targets' bulk communications. The extension restricts the FISA court's ability to unilaterally extend the program beyond June and requires declassification of a secret court opinion within 45 days. Democrats plan reforms in 2026 addressing surveillance of Americans' communications without additional judicial oversight."
 },
 "8ba2d9ec8f": {
 "cves": [],
