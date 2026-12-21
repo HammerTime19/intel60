@@ -1,6 +1,45 @@
 {
- "updated": "2026-12-21T03:30:35Z",
+ "updated": "2026-12-21T04:00:42Z",
  "cards": [
+  {
+   "id": "922b219737",
+   "headline": "Keycloak authentication bypass exploited in account takeovers",
+   "summary": "A critical Keycloak identity management flaw (CVE-2026-127227, CVSS 9.6) is reportedly being exploited to hijack user accounts without passwords or MFA. The vulnerability affects external identity provider configurations. Attackers with valid accounts can trick Keycloak into logging in as other users, potentially administrators. Patches are available; administrators should update immediately to Keycloak 26.8.3 or later.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-127227"
+   ],
+   "watch": [
+    "Entra"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "published": "2026-12-21T03:53:54Z",
+   "added": "2026-12-21T04:00:41Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-127227": {
+     "kev": false,
+     "epss": 0.01479,
+     "pct": 0.75317,
+     "cvss": 9.6,
+     "sev": "critical",
+     "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA)."
+    }
+   },
+   "cve_checked": "2026-12-21T04:00:42Z"
+  },
   {
    "id": "a94fb8c502",
    "headline": "Senate blocks Kirsten Davies National Cyber Director nomination",

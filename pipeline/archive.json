@@ -882,6 +882,14 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-127227": {
+"cvss": 9.6,
+"date": "2026-12-21",
+"desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
+"epss": 0.01479,
+"kev": false,
+"sev": "critical"
+},
 "CVE-2026-12744": {
 "cvss": 9.8,
 "date": "2026-12-09",
@@ -6160,6 +6168,15 @@
 "headline": "Apache HTTP/2 heap corruption CVE-2026-137827 enables RCE",
 "sev": "critical",
 "summary": "Apache disclosed CVE-2026-137827, a critical heap corruption flaw in mod_http2 affecting versions 2.4.17-2.4.71. Only servers with HTTP/2 enabled performing reverse DNS lookups are vulnerable. Remote attackers can corrupt memory, crash child processes, and potentially execute code. Apache 2.4.72 released December 9 fixes the flaw. No public exploits or attacks reported; upgrading is recommended."
+},
+"922b219737": {
+"cves": [
+"CVE-2026-127227"
+],
+"date": "2026-12-21",
+"headline": "Keycloak authentication bypass exploited in account takeovers",
+"sev": "critical",
+"summary": "A critical Keycloak identity management flaw (CVE-2026-127227, CVSS 9.6) is reportedly being exploited to hijack user accounts without passwords or MFA. The vulnerability affects external identity provider configurations. Attackers with valid accounts can trick Keycloak into logging in as other users, potentially administrators. Patches are available; administrators should update immediately to Keycloak 26.8.3 or later."
 },
 "923e1bc8d6": {
 "cves": [],
