@@ -3496,6 +3496,13 @@
 "sev": "critical",
 "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities, including three rated CVSS 10.0 requiring no authentication. Ivanti's CVE-2026-126124 enables unauthenticated remote code execution on ITSM servers; SAP patches two maximum-severity flaws in Commerce Cloud and BTP Kyma; WatchGuard fixes 46 CVEs across Fireware OS and System Manager. No active exploitation reported. Patch immediately."
 },
+"31472bf1e9": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Silver Fox deploys ValleyRAT via Telegram phishing in Belarus",
+"sev": "high",
+"summary": "Chinese threat actor Silver Fox expanded from Asian and Russian targets to Belarus, distributing ValleyRAT malware via Telegram phishing messages containing malicious shortcuts. The multi-stage attack leverages legitimate binary sideloading to deliver the RAT, which steals data, executes commands, and captures screenshots. Kaspersky and Palo Alto Networks observed similar infection chains in December 2026, suggesting widespread deployment across regions."
+},
 "3189ce2b4e": {
 "cves": [],
 "date": "2026-11-05",
@@ -6330,6 +6337,13 @@
 "sev": "info",
 "summary": "A Moscow court has ordered mandatory psychiatric treatment for a programmer involved in a 2021 cyberattack against Russia's state-owned postal service. The court's decision marks a legal consequence for the individual's role in the breach. No new technical details or impacts were disclosed in this sentencing development."
 },
+"9559a4de8e": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Google Messages RCS flaw chains to zero-click native code execution",
+"sev": "high",
+"summary": "Researcher Gabriele Digregorio discovered a path traversal in Google Messages that chains to zero-click code execution via RCS attachments. The attack exploits filename handling to plant forged settings files, hijack spam filtering, and execute native code through TinyScheme interpreter and heap corruption. Google patched the entry point in recent builds; two underlying flaws remain unfixed but unreachable via the original chain."
+},
 "955f969e9d": {
 "cves": [],
 "date": "2026-11-04",
@@ -6478,6 +6492,13 @@
 "headline": "Alpine Linux GitLab attacked with CVSS 10.0 flaw",
 "sev": "high",
 "summary": "An attacker attempted to exploit CVE-2026-97229, a critical GitLab vulnerability with a perfect CVSS score of 10.0, on Alpine Linux's GitLab server one week after GitLab released patches. The flaw allows unauthenticated code execution through a crafted CI configuration regular expression. Alpine Linux found no evidence the attack succeeded but has since secured the vulnerability."
+},
+"9adcd35687": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "ShinyHunters hacker charged with plotting murders of researcher, member",
+"sev": "info",
+"summary": "Dutch prosecutors charged 24-year-old Pepijn van der Stap with arranging murders of Google threat intelligence specialist Austin Larsen and a former ShinyHunters member. Van der Stap, linked to major breaches at Odido, Pornhub, and Ticketmaster, allegedly played a leadership role in the group since March 2025 while in custody. Police seized 2 million euros in cryptocurrency; the investigation continues."
 },
 "9aeecdebea": {
 "cves": [],
@@ -8141,6 +8162,13 @@
 "headline": "Shai-Hulud supply chain worm targets AI agent configs",
 "sev": "high",
 "summary": "A variant of the Shai-Hulud supply chain worm has emerged targeting AI coding agent configuration files on GitHub. Over 400 repositories across 50 GitHub accounts have been affected so far. The worm spreads through compromised dependencies in development environments used by AI agents, potentially enabling attackers to inject malicious code into AI-assisted development workflows."
+},
+"dfc95b7439": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
+"sev": "high",
+"summary": "Ivanti suspended its cloud ITSM service after attackers accessed integration credentials used to authenticate with customer systems. Attackers used stolen credentials to sign into customer Microsoft 365 environments from Asia-Pacific IP addresses, accessed directory information via Microsoft Graph, and initiated activity on December 17. Ivanti advises customers to rotate all integration secrets and monitor for unauthorized application sign-ins."
 },
 "dfcd48a830": {
 "cves": [],

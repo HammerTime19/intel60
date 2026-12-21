@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-21T18:30:37Z",
+ "updated": "2026-12-21T19:01:17Z",
  "cards": [
+  {
+   "id": "dfc95b7439",
+   "headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
+   "summary": "Ivanti suspended its cloud ITSM service after attackers accessed integration credentials used to authenticate with customer systems. Attackers used stolen credentials to sign into customer Microsoft 365 environments from Asia-Pacific IP addresses, accessed directory information via Microsoft Graph, and initiated activity on December 17. Ivanti advises customers to rotate all integration secrets and monitor for unauthorized application sign-ins.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Entra",
+    "Ivanti"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "published": "2026-12-21T18:53:31Z",
+   "added": "2026-12-21T19:01:15Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ]
+  },
+  {
+   "id": "9adcd35687",
+   "headline": "ShinyHunters hacker charged with plotting murders of researcher, member",
+   "summary": "Dutch prosecutors charged 24-year-old Pepijn van der Stap with arranging murders of Google threat intelligence specialist Austin Larsen and a former ShinyHunters member. Van der Stap, linked to major breaches at Odido, Pornhub, and Ticketmaster, allegedly played a leadership role in the group since March 2025 while in custody. Police seized 2 million euros in cryptocurrency; the investigation continues.",
+   "severity": "info",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "published": "2026-12-21T18:33:29Z",
+   "added": "2026-12-21T19:01:15Z",
+   "also": []
+  },
+  {
+   "id": "9559a4de8e",
+   "headline": "Google Messages RCS flaw chains to zero-click native code execution",
+   "summary": "Researcher Gabriele Digregorio discovered a path traversal in Google Messages that chains to zero-click code execution via RCS attachments. The attack exploits filename handling to plant forged settings files, hijack spam filtering, and execute native code through TinyScheme interpreter and heap corruption. Google patched the entry point in recent builds; two underlying flaws remain unfixed but unreachable via the original chain.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "published": "2026-12-21T18:09:44Z",
+   "added": "2026-12-21T19:01:15Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ]
+  },
+  {
+   "id": "31472bf1e9",
+   "headline": "Silver Fox deploys ValleyRAT via Telegram phishing in Belarus",
+   "summary": "Chinese threat actor Silver Fox expanded from Asian and Russian targets to Belarus, distributing ValleyRAT malware via Telegram phishing messages containing malicious shortcuts. The multi-stage attack leverages legitimate binary sideloading to deliver the RAT, which steals data, executes commands, and captures screenshots. Kaspersky and Palo Alto Networks observed similar infection chains in December 2026, suggesting widespread deployment across regions.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "published": "2026-12-21T17:56:57Z",
+   "added": "2026-12-21T19:01:15Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ]
+  },
   {
    "id": "1467247adf",
    "headline": "LastPass phishing campaign LimoLane targets master passwords, MFA",
