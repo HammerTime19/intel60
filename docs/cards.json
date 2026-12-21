@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:30:43Z",
+ "updated": "2026-12-21T22:56:47Z",
  "cards": [
   {
    "id": "8b7adacdf4",
@@ -7995,35 +7995,6 @@
    "published": "2026-12-08T00:00:00Z",
    "added": "2026-12-08T11:00:47Z",
    "also": []
-  },
-  {
-   "id": "6f738bba59",
-   "headline": "GitHub flooded with fake apps distributing infostealers",
-   "summary": "Threat actors created hundreds of fake GitHub repositories impersonating popular Windows applications like ChatGPT, Zoom, and security products to distribute information-stealing malware via ClickFix attacks. The campaign uses malicious repositories with artificially inflated star counts directing users to fraudulent download sites that execute PowerShell commands downloading infostealer malware. GitHub removed most repositories, but the campaign remains active with hundreds more accounts created. Users should assume compromise if they executed these commands, run full malware scans, reset passwords from clean devices, and revoke active sessions.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-   "published": "2026-12-07T22:32:02Z",
-   "added": "2026-12-07T23:00:41Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
-    }
-   ]
   }
  ]
 }
