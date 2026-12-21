@@ -2772,6 +2772,13 @@
 "sev": "critical",
 "summary": "CVE-2026-127507 in Oracle Database (CVSS 9.8) exists for 24 years, enabling unauthenticated attackers with network access to execute arbitrary OS commands as the Oracle system user via XML DB. Affects versions 19.3-19.32, 21.3-21.24, and 23.4.0-23.26.3. Fixed in patched builds released yesterday. No known exploitation yet. Restrict database listener access and block XML DB HTTP paths until patched."
 },
+"1467247adf": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "LastPass phishing campaign LimoLane targets master passwords, MFA",
+"sev": "high",
+"summary": "LastPass warns of phishing emails impersonating security alerts to steal master passwords and MFA codes. The LimoLane campaign, active since December 16, uses compromised email accounts and fake login pages mimicking LastPass. The phishing kit relays credentials to legitimate LastPass services in real time, potentially allowing attackers vault access. No confirmed account compromises reported. Users should enable FIDO2 or passkey MFA."
+},
 "148f7e8fc3": {
 "cves": [],
 "date": "2026-11-17",

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-21T16:01:00Z",
+ "updated": "2026-12-21T16:03:35Z",
  "cards": [
+  {
+   "id": "1467247adf",
+   "headline": "LastPass phishing campaign LimoLane targets master passwords, MFA",
+   "summary": "LastPass warns of phishing emails impersonating security alerts to steal master passwords and MFA codes. The LimoLane campaign, active since December 16, uses compromised email accounts and fake login pages mimicking LastPass. The phishing kit relays credentials to legitimate LastPass services in real time, potentially allowing attackers vault access. No confirmed account compromises reported. Users should enable FIDO2 or passkey MFA.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "published": "2026-12-21T16:01:21Z",
+   "added": "2026-12-21T16:03:35Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ]
+  },
   {
    "id": "cee293d629",
    "headline": "Coinbase customers' KYC data exposed via AU10TIX breach",
