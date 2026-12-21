@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-21T19:01:17Z",
+ "updated": "2026-12-21T19:30:47Z",
  "cards": [
+  {
+   "id": "58779bbaf7",
+   "headline": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "summary": "Chinese-linked threat group O-UNC-103 launched ARTEX AI-assisted attacks against U.S. semiconductor makers, federal agencies, and media firms starting November 2026. Initial access exploited stolen credentials and API tokens; attackers used AI agents to create persistence accounts, disable MFA, and probe OAuth misconfigurations. Compromised systems included Microsoft 365, cloud consoles, CI/CD pipelines, and VPNs. No data theft confirmed. Defenders should enforce MFA, secure privileged accounts, and audit OAuth configurations.",
+   "severity": "critical",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "published": "2026-12-21T19:02:59Z",
+   "added": "2026-12-21T19:30:46Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1098",
+     "name": "Account Manipulation"
+    }
+   ]
+  },
   {
    "id": "dfc95b7439",
    "headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
