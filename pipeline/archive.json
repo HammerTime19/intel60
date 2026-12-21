@@ -4425,6 +4425,13 @@
 "sev": "high",
 "summary": "Britain's ruling Labour Party took digital campaigning and membership platforms offline after a cyber incident. The party has not disclosed attack details, timeline, or responsibility. It is investigating whether member and supporter personal data was compromised. The NCSC is supporting the response. Tools affected include Contact Creator, which holds voter contact details."
 },
+"52d266e151": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Libyan telecom provider hacked, government services disrupted",
+"sev": "high",
+"summary": "Hackers attacked Libya Telecom and Technology (LTT), disrupting access to government websites. Authorities are investigating the attack's origin and extent. The incident raised concerns about Libya's digital infrastructure security, potentially linking to recent civil registry breaches involving fraudulent identity documents. No threat actor identified."
+},
 "53877e7ba1": {
 "cves": [],
 "date": "2026-11-09",
@@ -7705,6 +7712,13 @@
 "headline": "Akira ransomware gang dismantled in 12-country operation",
 "sev": "high",
 "summary": "Law enforcement from 12 countries arrested one suspect in Romania and seized over 300 servers and domains from the Akira ransomware gang. The financially motivated group claimed $244 million in proceeds as of September 2025, primarily targeting small and medium businesses in manufacturing, education, IT, healthcare, finance and agriculture. Investigators linked Akira to Conti, Karakurt and other Russian-speaking networks, recovering 3 million euros in cryptocurrency."
+},
+"cee293d629": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Coinbase customers' KYC data exposed via AU10TIX breach",
+"sev": "high",
+"summary": "Attackers exploited a vulnerability in identity verification provider AU10TIX to access Coinbase customer KYC records including names, ID numbers, dates of birth, and ID images. The breach occurred on AU10TIX systems, not Coinbase infrastructure. No SSNs, payment info, or login credentials were exposed. Stolen data could enable impersonation and fraudulent account opening."
 },
 "cf2ee3bf2e": {
 "cves": [],

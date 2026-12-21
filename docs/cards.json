@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-21T15:00:38Z",
+ "updated": "2026-12-21T15:30:46Z",
  "cards": [
+  {
+   "id": "cee293d629",
+   "headline": "Coinbase customers' KYC data exposed via AU10TIX breach",
+   "summary": "Attackers exploited a vulnerability in identity verification provider AU10TIX to access Coinbase customer KYC records including names, ID numbers, dates of birth, and ID images. The breach occurred on AU10TIX systems, not Coinbase infrastructure. No SSNs, payment info, or login credentials were exposed. Stolen data could enable impersonation and fraudulent account opening.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "published": "2026-12-21T15:26:55Z",
+   "added": "2026-12-21T15:30:45Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "52d266e151",
+   "headline": "Libyan telecom provider hacked, government services disrupted",
+   "summary": "Hackers attacked Libya Telecom and Technology (LTT), disrupting access to government websites. Authorities are investigating the attack's origin and extent. The incident raised concerns about Libya's digital infrastructure security, potentially linking to recent civil registry breaches involving fraudulent identity documents. No threat actor identified.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+   "published": "2026-12-21T15:00:00Z",
+   "added": "2026-12-21T15:30:45Z",
+   "also": []
+  },
   {
    "id": "fc6d92de1d",
    "headline": "Nestlé breach exposes 1 million employee accounts via Microsoft Entra ID",
