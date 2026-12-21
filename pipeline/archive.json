@@ -3731,6 +3731,13 @@
 "sev": "critical",
 "summary": "Five critical flaws in LiteLLM AI gateway allow attackers with any valid key to gain full administrative control and steal provider API keys and master keys. Two critical CVE-equivalent issues (9.9 and 9.8 severity) enable credential exposure via malformed requests and privilege escalation through database injection. Patches in releases 1.108.33, 1.112.9, 1.113.7, and 1.114.1 fix all issues. Organizations should upgrade immediately."
 },
+"3b27e6fce4": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Yazio fitness app breached, 26.5M users' personal data exposed",
+"sev": "high",
+"summary": "Yazio, a nutrition and fitness tracker app with 50 million Google Play downloads, suffered a breach in its data analytics environment on November 15, discovered three days later. The compromise exposed personal data for 26.5 million users, including names, emails, dates of birth, weight, height, dietary goals, subscription info, and location data. Passwords and financial information were not compromised. Yazio has implemented security measures and urged users to watch for phishing attempts using their exposed details."
+},
 "3b8d0a7e0d": {
 "cves": [],
 "date": "2026-11-24",
