@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:00:48Z",
+ "updated": "2026-12-21T14:31:00Z",
  "cards": [
   {
    "id": "fc6d92de1d",
@@ -122,7 +122,8 @@
      "pct": 0.79146,
      "cvss": 7.8,
      "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: rtmutex: Use waiter::task instead of current in remove_waiter() remove_waiter() is used by the slowlock paths, but it is also used for proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from futex_requeue(). In the latter case waiter::task is not current, but remove_waiter() operates on current for the dequeue operation. That results in several problems: 1) the rbtree dequeue happens without waiter::task::pi_lock being held 2) the waiter task's pi_blocked_on state is not cleared, which leaves a dangling pointer…"
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: rtmutex: Use waiter::task instead of current in remove_waiter() remove_waiter() is used by the slowlock paths, but it is also used for proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from futex_requeue(). In the latter case waiter::task is not current, but remove_waiter() operates on current for the dequeue operation. That results in several problems: 1) the rbtree dequeue happens without waiter::task::pi_lock being held 2) the waiter task's pi_blocked_on state is not cleared, which leaves a dangling pointer…",
+     "epss0": 0.01754
     },
     "CVE-2026-43284": {
      "kev": false,
@@ -130,7 +131,8 @@
      "pct": 0.99942,
      "cvss": 8.8,
      "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(), so later paths that may modify packet data can first make a private copy. The IPv4/IPv6 datagram append paths did not set this flag when splicing pages into UDP skbs. That leaves an ESP-in-UDP packet made from shared pipe pages looking like an ordinary uncloned nonlinear skb. ESP input then takes the no-COW fast path for uncloned skbs…"
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(), so later paths that may modify packet data can first make a private copy. The IPv4/IPv6 datagram append paths did not set this flag when splicing pages into UDP skbs. That leaves an ESP-in-UDP packet made from shared pipe pages looking like an ordinary uncloned nonlinear skb. ESP input then takes the no-COW fast path for uncloned skbs…",
+     "epss0": 0.99415
     },
     "CVE-2025-43520": {
      "kev": true,
@@ -138,7 +140,8 @@
      "pct": 0.39929,
      "cvss": 5.5,
      "sev": "medium",
-     "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory."
+     "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory.",
+     "epss0": 0.00441
     }
    },
    "cve_checked": "2026-12-21T12:30:54Z"
@@ -7929,20 +7932,6 @@
    "source": "The Record",
    "url": "https://therecord.media/greece-tax-portal-myaade-disruption",
    "published": "2026-12-07T14:32:00Z",
-   "added": "2026-12-07T15:00:51Z",
-   "also": []
-  },
-  {
-   "id": "70d763dd11",
-   "headline": "Reddit agrees £14.4 million fine for child safety failures",
-   "summary": "Reddit agreed to pay nearly £19 million to the UK's Information Commissioner's Office for failing to protect children online. The ICO found Reddit lacked robust age verification, allowing children under 13 to access adult content, and failed to lawfully process minors' personal data. Reddit initially disagreed but withdrew its appeal. The company stated it remains committed to privacy and online safety.",
-   "severity": "high",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/reddit-online-safety-uk-fine",
-   "published": "2026-12-07T14:30:00Z",
    "added": "2026-12-07T15:00:51Z",
    "also": []
   }
