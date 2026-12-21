@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:00:56Z",
+ "updated": "2026-12-21T13:30:43Z",
  "cards": [
   {
    "id": "fc6d92de1d",
@@ -18,6 +18,56 @@
    "also": []
   },
   {
+   "id": "e28c0645ad",
+   "headline": "Nearly 5000 fake AI agent skills deploy Windows infostealer",
+   "summary": "Approximately 4,980 malicious skills flooded skills.sh and GitHub repositories to distribute a Windows infostealer that steals passwords, cookies, wallet data, and screenshots. Fake installs artificially inflated rankings. The infostealer uses Ethereum smart contracts to locate command servers. No confirmed victims reported yet, but affected developers should check for dxgibudget.exe.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "published": "2026-12-21T12:29:54Z",
+   "added": "2026-12-21T13:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    },
+    {
+     "id": "T1005",
+     "name": "Data from Local System"
+    }
+   ]
+  },
+  {
+   "id": "448dec40e6",
+   "headline": "Attackers exploit unmerged pull requests across open-source projects",
+   "summary": "Attackers opened pull requests in unmerged status to execute malicious code during CI/CD builds across 11 open-source projects including Gemini CLI, Genesis, and tRPC. The technique extracted API keys, environment variables, and private repository contents. A second wave followed using similar methods. No confirmed secret theft occurred, but encrypted artifacts contain unknown stolen data.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "published": "2026-12-21T12:21:36Z",
+   "added": "2026-12-21T13:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1059",
+     "name": "Command and Scripting Interpreter"
+    }
+   ]
+  },
+  {
    "id": "3be4202b51",
    "headline": "Eurostar railway breach exposes customer data via supplier",
    "summary": "Eurostar disclosed a data breach affecting customers after hackers compromised an unnamed supplier app on December 17. The attackers accessed customer personal data, but no payment information, credentials, or travel documents were compromised. The company notified affected customers and launched an investigation. Eurostar advised customers to remain vigilant against phishing attacks and to verify bookings directly through official channels.",
@@ -29,7 +79,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
    "published": "2026-12-21T11:38:02Z",
    "added": "2026-12-21T12:00:49Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
+    }
+   ]
   },
   {
    "id": "993e626fc6",
@@ -698,7 +753,12 @@
    "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
    "published": "2026-12-18T11:13:35Z",
    "added": "2026-12-18T11:30:49Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
+    }
+   ],
    "attack": [
     {
      "id": "T1190",

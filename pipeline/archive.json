@@ -3971,6 +3971,13 @@
 "sev": "high",
 "summary": "Beget, a major Russian web hosting provider, experienced a cyberattack that destroyed data across its cloud infrastructure and disrupted hundreds of hosted websites. The attack caused significant service outages. Restoration efforts are underway but recovery timeline is unclear. Customers are facing data loss and extended downtime across their hosted services."
 },
+"448dec40e6": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Attackers exploit unmerged pull requests across open-source projects",
+"sev": "high",
+"summary": "Attackers opened pull requests in unmerged status to execute malicious code during CI/CD builds across 11 open-source projects including Gemini CLI, Genesis, and tRPC. The technique extracted API keys, environment variables, and private repository contents. A second wave followed using similar methods. No confirmed secret theft occurred, but encrypted artifacts contain unknown stolen data."
+},
 "44d4ce5377": {
 "cves": [],
 "date": "2026-12-14",
@@ -8190,6 +8197,13 @@
 "headline": "Microsoft researchers show AI agents backdoored via neurons",
 "sev": "high",
 "summary": "Researchers demonstrated that AI models can be compromised by editing fewer than 10 rarely used neurons without retraining, injecting hidden backdoors. When a trigger appears, the model executes attacker commands with the agent's own permissions. The attack requires ability to modify model weights. This technique highlights emerging supply-chain risks for organizations deploying AI agents, particularly where model integrity cannot be verified."
+},
+"e28c0645ad": {
+"cves": [],
+"date": "2026-12-21",
+"headline": "Nearly 5000 fake AI agent skills deploy Windows infostealer",
+"sev": "high",
+"summary": "Approximately 4,980 malicious skills flooded skills.sh and GitHub repositories to distribute a Windows infostealer that steals passwords, cookies, wallet data, and screenshots. Fake installs artificially inflated rankings. The infostealer uses Ethereum smart contracts to locate command servers. No confirmed victims reported yet, but affected developers should check for dxgibudget.exe."
 },
 "e2b7ebdc24": {
 "cves": [],
