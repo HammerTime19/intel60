@@ -4364,6 +4364,13 @@
 "sev": "high",
 "summary": "South Korean battery maker LG Energy Solution shut down worldwide manufacturing after detecting a cyberattack early Sunday, suspected to be ransomware. Seven of 15 U.S. facilities have resumed production after security checks. The company found no evidence of data theft or manufacturing control compromise. Investigation ongoing with authorities; impact assessment underway."
 },
+"4e3d83064b": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "Demon Cookies phishing kit steals M365 accounts bypassing MFA",
+"sev": "high",
+"summary": "Researchers disclosed an adversary-in-the-middle phishing kit called Demon Cookies that harvests Microsoft 365 credentials despite multi-factor authentication. The attack uses fake Adobe Sign requests to redirect victims to credential-stealing pages, then to lookalike M365 login portals. Admin panels operate in France, Turkey, Germany, Netherlands, Romania, Spain, and Singapore. Related phishing-as-a-service platforms target banking and AI services."
+},
 "4eafb481bf": {
 "cves": [],
 "date": "2026-10-30",
@@ -7047,6 +7054,13 @@
 "sev": "high",
 "summary": "Threat actors are increasingly using eBPF (extended Berkeley Packet Filter) rootkits to hide malicious activity on Linux systems while evading traditional detection methods. Unlike traditional rootkits, eBPF malware runs without loading kernel modules, making it harder to detect. Security researchers at Flare discovered the techniques spreading through underground forums, where attackers share rootkit source code, tutorials, and exploits targeting Linux infrastructure."
 },
+"a93e102c77": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "FTC sues Roblox for failing to protect children from predators",
+"sev": "info",
+"summary": "The FTC and Pennsylvania and Utah filed a 122-page complaint against Roblox, alleging the gaming platform failed to protect minors despite knowing sexual predators use chat features to groom victims. Roblox lacked parental controls, allowed unrestricted cross-age chatting until late 2024, and failed to filter communications consistently. Over 20 lawsuits and multiple criminal cases involving child exploitation on Roblox preceded this action."
+},
 "a94fb8c502": {
 "cves": [],
 "date": "2026-12-20",
@@ -7263,6 +7277,13 @@
 "headline": "Intel Etherscape VM escape via network card driver flaws",
 "sev": "high",
 "summary": "Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through vulnerabilities in network card drivers used for hardware acceleration. Attackers exploit SR-IOV technology by sending crafted commands to gain host kernel privileges and access other customers' data. Intel identified 25+ additional similar flaws across vendor hardware and released open source fuzzing tools for detection."
+},
+"b0131a4859": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "W3C breached via HTML Validator critical flaw, passwords stolen",
+"sev": "critical",
+"summary": "An attacker exploited a critical remote code execution flaw in W3C's Nu HTML Checker (CVSS 9.8) to breach the organization's network, accessing account password hashes, staff and board emails, member records, and source code for 32 hours. The vulnerability allowed unauthenticated command execution via Schematron schemas. W3C reset all passwords and released fix version 26.12.22. Self-hosted operators must upgrade immediately."
 },
 "b05bf7cff1": {
 "cves": [],

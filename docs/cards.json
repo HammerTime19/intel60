@@ -1,6 +1,40 @@
 {
- "updated": "2026-12-22T18:12:30Z",
+ "updated": "2026-12-22T18:30:48Z",
  "cards": [
+  {
+   "id": "a93e102c77",
+   "headline": "FTC sues Roblox for failing to protect children from predators",
+   "summary": "The FTC and Pennsylvania and Utah filed a 122-page complaint against Roblox, alleging the gaming platform failed to protect minors despite knowing sexual predators use chat features to groom victims. Roblox lacked parental controls, allowed unrestricted cross-age chatting until late 2024, and failed to filter communications consistently. Over 20 lawsuits and multiple criminal cases involving child exploitation on Roblox preceded this action.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+   "published": "2026-12-22T18:14:00Z",
+   "added": "2026-12-22T18:30:47Z",
+   "also": []
+  },
+  {
+   "id": "b0131a4859",
+   "headline": "W3C breached via HTML Validator critical flaw, passwords stolen",
+   "summary": "An attacker exploited a critical remote code execution flaw in W3C's Nu HTML Checker (CVSS 9.8) to breach the organization's network, accessing account password hashes, staff and board emails, member records, and source code for 32 hours. The vulnerability allowed unauthenticated command execution via Schematron schemas. W3C reset all passwords and released fix version 26.12.22. Self-hosted operators must upgrade immediately.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "published": "2026-12-22T17:42:41Z",
+   "added": "2026-12-22T18:30:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "3e9c6ee4d1",
    "headline": "UK Labour Party confirms member data breach",
@@ -14,6 +48,34 @@
    "published": "2026-12-22T17:39:00Z",
    "added": "2026-12-22T18:00:47Z",
    "also": []
+  },
+  {
+   "id": "4e3d83064b",
+   "headline": "Demon Cookies phishing kit steals M365 accounts bypassing MFA",
+   "summary": "Researchers disclosed an adversary-in-the-middle phishing kit called Demon Cookies that harvests Microsoft 365 credentials despite multi-factor authentication. The attack uses fake Adobe Sign requests to redirect victims to credential-stealing pages, then to lookalike M365 login portals. Admin panels operate in France, Turkey, Germany, Netherlands, Romania, Spain, and Singapore. Related phishing-as-a-service platforms target banking and AI services.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Exchange",
+    "Google Workspace"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "published": "2026-12-22T17:31:20Z",
+   "added": "2026-12-22T18:30:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1557",
+     "name": "Adversary-in-the-Middle"
+    }
+   ]
   },
   {
    "id": "dfc21351ab",
