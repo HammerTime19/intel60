@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T11:00:47Z",
+ "updated": "2026-12-22T11:20:38Z",
  "cards": [
+  {
+   "id": "935ffd840a",
+   "headline": "Beijing targets US AI engineers via talent programs, theft",
+   "summary": "The State Department sanctioned five China-based entities, including incubator MiraclePlus, for supporting engineer Linwei Ding's theft of AI trade secrets from Google. Beyond the Thousand Talents program, China deploys 200+ provincial talent recruitment plans targeting AI researchers and engineers. The government pursues model weights, training data, and system designs as strategic assets. Companies should strengthen insider risk programs by monitoring foreign collaborations and treating AI model access as sensitive material.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+   "published": "2026-12-22T11:00:00Z",
+   "added": "2026-12-22T11:20:38Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1588",
+     "name": "Obtain Capabilities"
+    }
+   ]
+  },
   {
    "id": "6897a54dd1",
    "headline": "OpenWrt patches 13-year-old unauthenticated root access flaw",
@@ -188,6 +208,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
     }
    ],
    "attack": [
@@ -7968,34 +7992,6 @@
     }
    },
    "cve_checked": "2026-12-08T18:30:39Z"
-  },
-  {
-   "id": "053de5e9cb",
-   "headline": "Linux kernel TCP port hijacking flaw CVE-2026-143532 patched",
-   "summary": "A nine-year-old Linux kernel flaw (CVE-2026-143532) allows unprivileged local users to hijack TCP ports listening on IPv4 without IPv6 support, redirecting incoming connections to the attacker. The bug existed since kernel 4.11 (April 2017) due to incomplete cache comparison. Fixes available in stable releases 6.1.194, 6.6.164, 6.12.121, 6.18.67, and 7.3.8. No attacks documented. Administrators should restrict unprivileged port binding as interim mitigation.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-143532"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "published": "2026-12-08T11:20:18Z",
-   "added": "2026-12-08T13:00:42Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-143532": {
-     "kev": false,
-     "epss": 0.00819,
-     "pct": 0.59023,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Fix the SO_REUSEPORT bind cache admitting a conflicting socket When the port is in the FASTREUSEPORT_STRICT state, inet_csk_get_port() skips the bind conflict check if sk_reuseport_match() finds the new socket's address covered by the socket cached in tb->fast_*. This is only safe if both sockets match on everything inet_bind_conflict() reads. The cache misses some of it: - It does not record sk_bound_dev_if or sk_reuse. - It records the family and IPV6_V6ONLY but never compares them with the new socket, so a cached…",
-     "epss0": 0.00388
-    }
-   },
-   "cve_checked": "2026-12-08T13:00:42Z"
   }
  ]
 }
