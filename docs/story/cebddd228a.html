@@ -72,9 +72,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -95,10 +106,12 @@ footer a { margin-right: 1rem; }
 </div></header>
 <main><div class="wrap">
   <article>
-    <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-16T08:29:14Z">Dec 16, 2026</time></div>
+    <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-16T08:29:14Z">Dec 16, 2026</time></div>
     <h1>CISA: Ransomware gangs exploit VMware vgauth bypass flaw</h1>
-    <p class="lede">CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance.</p>
+    <p class="why">Why critical: exploited (CISA), used in ransomware, CVSS 3.9, 16% exploit odds. <span>Rated by fixed rules, not AI.</span></p><p class="lede">CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance.</p>
   </article>
+<section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>VMware Tools</td><td>Not stated</td><td>Not stated</td></tr></table><p style="margin-top:0.75rem"><b>No fixed version in the official record.</b> That doesn't mean there is no fix: check the vendor.</p><p style="margin-top:1rem"><a class="btn primary" href="https://www.vmware.com/security/advisories/VMSA-2023-0013.html" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2023-06-13">Jun 13, 2023</time><b>CVE published</b></li><li class=hot><time datetime="2023-06-23">Jun 23, 2023</time><b>CISA confirmed attacks, federal patch deadline Jul 14</b></li><li class=hot><time datetime="2026-12-16">Dec 16, 2026</time><a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/" rel="noopener">CISA: Ransomware gangs exploit VMware vgauth bypass flaw</a> <span class="muted">BleepingComputer</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2023-20867">CVE-2023-20867</a> <span class="chip">CVSS 3.9</span> <span class="chip">EPSS 16%</span> <span class="chip kev">Exploited (CISA KEV)</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
   <section><h2>Source</h2><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>

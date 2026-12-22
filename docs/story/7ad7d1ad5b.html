@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SonicWall SMA 1000 auth bypass exploited in wild | Intel60</title>
-<meta name="description" content="SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older…">
+<title>SonicWall SMA 1000 authentication bypass exploited in suspected attacks | Intel60</title>
+<meta name="description" content="SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x…">
 <link rel="canonical" href="https://intel60.app/story/7ad7d1ad5b">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="SonicWall SMA 1000 auth bypass exploited in wild | Intel60">
-<meta property="og:description" content="SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older…">
+<meta property="og:title" content="SonicWall SMA 1000 authentication bypass exploited in suspected attacks | Intel60">
+<meta property="og:description" content="SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x…">
 <meta property="og:url" content="https://intel60.app/story/7ad7d1ad5b">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -72,9 +72,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -86,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "SonicWall SMA 1000 auth bypass exploited in wild", "description": "SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older. Unauthenticated attackers reaching the management interface can read configs, modify settings, and potentially gain OS control via SSH. SonicWall confirmed suspected exploitation attempts. Patches released; immediate upgrade recommended with management access restrictions.", "datePublished": "2026-12-18T05:21:26Z", "dateModified": "2026-12-18T06:01:03Z", "url": "https://intel60.app/story/7ad7d1ad5b", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html", "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "SonicWall SMA 1000 authentication bypass exploited in suspected attacks", "description": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052.", "datePublished": "2026-12-18T05:21:26Z", "dateModified": "2026-12-18T09:06:31Z", "url": "https://intel60.app/story/7ad7d1ad5b", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/", "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/", "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -96,12 +107,14 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-18T05:21:26Z">Dec 18, 2026</time></div>
-    <h1>SonicWall SMA 1000 auth bypass exploited in wild</h1>
-    <p class="lede">SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older. Unauthenticated attackers reaching the management interface can read configs, modify settings, and potentially gain OS control via SSH. SonicWall confirmed suspected exploitation attempts. Patches released; immediate upgrade recommended with management access restrictions.</p>
+    <h1>SonicWall SMA 1000 authentication bypass exploited in suspected attacks</h1>
+    <p class="why">Why critical: attacks suspected (The Hacker News), CVSS 9.8, no login needed. <span>Rated by fixed rules, not AI.</span></p><p class="lede">SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052.</p>
   </article>
+<section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>SMA1000</td><td>12.4.3-03670 (platform-hotfix) and older versions</td><td>Not stated</td></tr></table><p style="margin-top:0.75rem"><b>No fixed version in the official record.</b> That doesn't mean there is no fix: check the vendor.</p><p style="margin-top:1rem"><a class="btn primary" href="https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-17">Dec 17, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-18">Dec 18, 2026</time><a href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/" rel="noopener">SonicWall SMA 1000 authentication bypass exploited in suspected attacks</a> <span class="muted">SecurityWeek</span></li><li class=hot><time datetime="2026-12-18">Dec 18, 2026</time><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" rel="noopener">SonicWall SMA 1000 auth bypass exploited in wild</a> <span class="muted">The Hacker News</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-152654">CVE-2026-152654</a> <span class="chip">CVSS 9.8</span> <span class="chip">EPSS 2%</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
-  <section><h2>Sources</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>

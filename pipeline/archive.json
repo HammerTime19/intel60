@@ -7,64 +7,248 @@
 "kev": false
 },
 "CVE-2017-10271": {
+"affects": "WebLogic Server 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0, 12.2.1.2.0",
+"cna_cvss": 7.5,
 "cvss": 7.5,
 "date": "2026-12-18",
 "desc": "Vulnerability in the Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS Security). Supported versions that are affected are 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and 12.2.1.2.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3 to compromise Oracle WebLogic Server. Successful attacks of this vulnerability can result in takeover of Oracle WebLogic Server. CVSS 3.0 Base Score 7.5 (Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H).",
+"disclosed": "2017-10-19",
+"due": "2022-08-10",
 "epss": 0.99994,
 "epss0": 0.99994,
 "kev": true,
-"sev": "high"
+"kev_added": "2022-02-10",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3.6.0.0",
+"12.1.3.0.0",
+"12.2.1.1.0",
+"12.2.1.2.0"
+],
+"fixed": [],
+"name": "WebLogic Server"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+"vendor": "Oracle Corporation"
 },
 "CVE-2020-2555": {
+"affects": "WebCenter Portal and 1 more product",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-18",
 "desc": "Vulnerability in the Oracle Coherence product of Oracle Fusion Middleware (component: Caching,CacheStore,Invocation). Supported versions that are affected are 3.7.1.0, 12.1.3.0.0, 12.2.1.3.0 and 12.2.1.4.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3 to compromise Oracle Coherence. Successful attacks of this vulnerability can result in takeover of Oracle Coherence. CVSS 3.0 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+"disclosed": "2020-01-15",
+"due": "2022-05-03",
 "epss": 0.97116,
 "epss0": 0.97116,
 "kev": true,
-"sev": "critical"
+"kev_added": "2021-11-03",
+"product_count": 2,
+"products": [
+{
+"affected": [
+"12.2.1.3.0",
+"12.2.1.4.0"
+],
+"fixed": [],
+"name": "WebCenter Portal"
+},
+{
+"affected": [
+"4.2.0.2.0",
+"4.2.0.3.0",
+"4.3.0.1.0-4.3.0.6.0",
+"4.4.0.0.0",
+"4.4.0.2.0"
+],
+"fixed": [],
+"name": "Utilities Framework"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Oracle Corporation"
 },
 "CVE-2022-0342": {
+"advisory": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml",
+"affects": "USG/ZyWALL series firmware and 4 more products",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "An authentication bypass vulnerability in the CGI program of Zyxel USG/ZyWALL series firmware versions 4.20 through 4.70, USG FLEX series firmware versions 4.50 through 5.20, ATP series firmware versions 4.32 through 5.20, VPN series firmware versions 4.30 through 5.20, and NSG series firmware versions V1.20 through V1.33 Patch 4, which could allow an attacker to bypass the web authentication and obtain administrative access of the device.",
+"disclosed": "2022-03-28",
 "due": "2026-12-19",
 "epss": 0.99844,
 "epss0": 0.94874,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Zyxel Multiple Firewalls Improper Authentication Vulnerability",
-"sev": "critical"
+"product_count": 5,
+"products": [
+{
+"affected": [
+"4.20 through 4.70"
+],
+"fixed": [],
+"name": "USG/ZyWALL series firmware"
+},
+{
+"affected": [
+"4.50 through 5.20"
+],
+"fixed": [],
+"name": "USG FLEX series firmware"
+},
+{
+"affected": [
+"4.32 through 5.20"
+],
+"fixed": [],
+"name": "ATP series firmware"
+},
+{
+"affected": [
+"4.30 through 5.20"
+],
+"fixed": [],
+"name": "VPN series firmware"
+},
+{
+"affected": [
+"1.20 through 1.33 Patch 4"
+],
+"fixed": [],
+"name": "NSG series firmware"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Zyxel"
 },
 "CVE-2022-26771": {
+"advisory": "https://support.apple.com/en-us/HT213258",
+"affects": "watchOS before 8.6, before 15.5",
+"cna_cvss": 8.4,
 "cvss": 7.8,
 "date": "2026-12-16",
 "desc": "A memory corruption issue was addressed with improved state management. This issue is fixed in watchOS 8.6, tvOS 15.5, iOS 15.5 and iPadOS 15.5. A malicious application may be able to execute arbitrary code with kernel privileges.",
+"disclosed": "2022-05-26",
 "due": "2026-12-19",
 "epss": 0.028,
 "epss0": 0.01104,
+"fixed_in": "8.6, 15.5",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 8.6",
+"before 15.5"
+],
+"fixed": [
+"8.6",
+"15.5"
+],
+"name": "watchOS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apple"
 },
 "CVE-2022-32793": {
+"advisory": "https://lists.fedoraproject.org/archives/list/package-announce%40lists.fedoraproject.org/message/7SETAAXEPGNBMYKTUDFEZHS5LGSQ64QL/",
+"affects": "macOS and 2 more products",
+"cna_cvss": 7.5,
 "cvss": 7.5,
 "date": "2026-12-16",
 "desc": "Multiple out-of-bounds write issues were addressed with improved bounds checking. This issue is fixed in macOS Monterey 12.5, watchOS 8.7, tvOS 15.6, iOS 15.6 and iPadOS 15.6. An app may be able to disclose kernel memory.",
+"disclosed": "2022-08-24",
 "due": "2026-12-19",
 "epss": 0.02247,
 "epss0": 0.0119,
+"fixed_in": "Depends on the product",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Apple Multiple Products Out-of-Bounds Write Vulnerability",
-"sev": "high"
+"product_count": 3,
+"products": [
+{
+"affected": [
+"before 12.5"
+],
+"fixed": [
+"12.5"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 15.6"
+],
+"fixed": [
+"15.6"
+],
+"name": "tvOS"
+},
+{
+"affected": [
+"before 8.7",
+"before 15.6"
+],
+"fixed": [
+"8.7",
+"15.6"
+],
+"name": "watchOS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+"vendor": "Apple"
 },
 "CVE-2023-20867": {
+"advisory": "https://www.vmware.com/security/advisories/VMSA-2023-0013.html",
+"affects": "VMware Tools",
+"cna_cvss": 3.9,
 "cvss": 3.9,
 "date": "2026-12-16",
 "desc": "A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine.",
+"disclosed": "2023-06-13",
+"due": "2023-07-14",
 "epss": 0.16345,
 "epss0": 0.13638,
 "kev": true,
-"sev": "low"
+"kev_added": "2023-06-23",
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [],
+"name": "VMware Tools"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "low",
+"vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:L/A:N",
+"vendor": "VMware"
 },
 "CVE-2023-25915": {
 "cvss": 8.8,
@@ -78,9 +262,13 @@
 "sev": "high"
 },
 "CVE-2023-45648": {
+"advisory": "https://lists.apache.org/thread/2pv8yz1pyp088tsxfb7ogltk9msk0jdp",
+"affects": "Apache Tomcat 11.0.0-M1 to 11.0.0-M11, 10.1.0-M1 to 10.1.13, 9.0.0-M1 to 9.0.81, 8.5.0 to 8.5.93",
+"cna_cvss": 5.3,
 "cvss": 5.3,
 "date": "2026-12-16",
 "desc": "Improper Input Validation vulnerability in Apache Tomcat.Tomcat from 11.0.0-M1 through 11.0.0-M11, from 10.1.0-M1 through 10.1.13, from 9.0.0-M1 through 9.0.81 and from 8.5.0 through 8.5.93 did not correctly parse HTTP trailer headers. A specially crafted, invalid trailer header could cause Tomcat to treat a single request as multiple requests leading to the possibility of request smuggling when behind a reverse proxy. Older, EOL versions may also be affected. Users are recommended to upgrade to version 11.0.0-M12 onwards, 10.1.14 onwards, 9.0.81 onwards or 8.5.94 onwards, which fix the issue.",
+"disclosed": "2023-10-10",
 "due": "2026-12-19",
 "epss": 0.27812,
 "epss0": 0.05883,
@@ -89,8 +277,26 @@
 "from": 0.05883
 },
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Apache Tomcat Improper Input Validation Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"11.0.0-M1 to 11.0.0-M11",
+"10.1.0-M1 to 10.1.13",
+"9.0.0-M1 to 9.0.81",
+"8.5.0 to 8.5.93"
+],
+"fixed": [],
+"name": "Apache Tomcat"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2024-10441": {
 "cvss": 9.8,
@@ -104,24 +310,67 @@
 "sev": "critical"
 },
 "CVE-2024-23497": {
+"affects": "Intel(R) Ethernet Network Controllers and Adapters before version 28.3",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-11",
 "desc": "Out-of-bounds write in Linux kernel mode driver for some Intel(R) Ethernet Network Controllers and Adapters before version 28.3 may allow an authenticated user to potentially enable escalation of privilege via local access.",
+"disclosed": "2024-08-14",
 "epss": 0.00183,
 "epss0": 0.00183,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before version 28.3"
+],
+"fixed": [],
+"name": "Intel(R) Ethernet Network Controllers and Adapters"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H"
 },
 "CVE-2024-25608": {
+"advisory": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/cve-2024-25608",
+"affects": "Portal and 1 more product",
+"cna_cvss": 6.1,
 "cvss": 6.1,
 "date": "2026-12-16",
 "desc": "HtmlUtil.escapeRedirect in Liferay Portal 7.2.0 through 7.4.3.18, and older unsupported versions, and Liferay DXP 7.4 before update 19, 7.3 before update 4, 7.2 before fix pack 19, and older unsupported versions can be circumvented by using the 'REPLACEMENT CHARACTER' (U+FFFD), which allows remote attackers to redirect users to arbitrary external URLs via the (1) 'redirect` parameter (2) `FORWARD_URL` parameter, (3) `noSuchEntryRedirect` parameter, and (4) others parameters that rely on HtmlUtil.escapeRedirect.",
+"disclosed": "2024-02-20",
 "due": "2026-12-30",
 "epss": 0.02058,
 "epss0": 0.00968,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Liferay Portal and DXP Open Redirect Vulnerability",
-"sev": "medium"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"7.2.0 to 7.4.3.18"
+],
+"fixed": [],
+"name": "Portal"
+},
+{
+"affected": [
+"7.4.13 to 7.4.13.u18",
+"7.3.10 to 7.3.10-dxp-3",
+"7.2.10 to 7.2.10-dxp-18"
+],
+"fixed": [],
+"name": "DXP"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+"vendor": "Liferay"
 },
 "CVE-2024-27834": {
 "cvss": 5.5,
@@ -133,66 +382,206 @@
 "sev": "medium"
 },
 "CVE-2024-3157": {
+"advisory": "https://chromereleases.googleblog.com/2024/04/stable-channel-update-for-desktop_10.html",
+"affects": "Chrome before 123.0.6312.122",
+"cna_cvss": 8.3,
 "cvss": 9.6,
 "date": "2026-12-16",
 "desc": "Out of bounds memory access in Compositing in Google Chrome prior to 123.0.6312.122 allowed a remote attacker who had compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. (Chromium security severity: High)",
+"disclosed": "2024-04-10",
 "due": "2026-12-30",
 "epss": 0.01891,
 "epss0": 0.00857,
+"fixed_in": "123.0.6312.122",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Google Chromium Out-of-Bounds Write Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 123.0.6312.122"
+],
+"fixed": [
+"123.0.6312.122"
+],
+"name": "Chrome"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H",
+"vendor": "Google"
 },
 "CVE-2024-37152": {
+"affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
+"cna_cvss": 5.3,
 "cvss": 7.5,
 "date": "2026-12-16",
 "desc": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. The vulnerability allows unauthorized access to the sensitive settings exposed by /api/v1/settings endpoint without authentication. All sensitive settings are hidden except passwordPattern. This vulnerability is fixed in 2.11.3, 2.10.12, and 2.9.17.",
+"disclosed": "2024-06-06",
 "due": "2026-12-19",
 "epss": 0.20011,
 "epss0": 0.02348,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Argo Project Argo CD Improper Authentication Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 2.9.3, < 2.9.17",
+">= 2.10.0, < 2.10.12",
+">= 2.11.0, < 2.11.3"
+],
+"fixed": [],
+"name": "argo-cd"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+"vendor": "argoproj"
 },
 "CVE-2024-38474": {
+"advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
+"affects": "Apache HTTP Server 2.4.0 to 2.4.59",
+"cna_cvss": 8.1,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "Substitution encoding issue in mod_rewrite in Apache HTTP Server 2.4.59 and earlier allows attacker to execute scripts in directories permitted by the configuration but not directly reachable by any URL or source disclosure of scripts meant to only to be executed as CGI. Users are recommended to upgrade to version 2.4.60, which fixes this issue. Some RewriteRules that capture and substitute unsafely will now fail unless rewrite flag \"UnsafeAllow3F\" is specified.",
+"disclosed": "2024-07-01",
 "due": "2026-12-19",
 "epss": 0.04449,
 "epss0": 0.02456,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.4.0 to 2.4.59"
+],
+"fixed": [],
+"name": "Apache HTTP Server"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2024-55591": {
+"advisory": "https://fortiguard.fortinet.com/psirt/FG-IR-24-535",
+"affects": "FortiOS and 1 more product",
+"cna_cvss": 9.6,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS version 7.0.0 through 7.0.16 and FortiProxy version 7.0.0 through 7.0.19 and 7.2.0 through 7.2.12 allows a remote attacker to gain super-admin privileges via crafted requests to Node.js websocket module.",
+"disclosed": "2025-01-14",
+"due": "2025-01-21",
 "epss": 0.95938,
 "epss0": 0.95938,
 "kev": true,
-"sev": "critical"
+"kev_added": "2025-01-14",
+"product_count": 2,
+"products": [
+{
+"affected": [
+"7.0.0 to 7.0.16"
+],
+"fixed": [],
+"name": "FortiOS"
+},
+{
+"affected": [
+"7.2.0 to 7.2.12",
+"7.0.0 to 7.0.19"
+],
+"fixed": [],
+"name": "FortiProxy"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to FortiOS version 7.0.17 or above; Upgrade to FortiProxy version 7.2.13 or above; Upgrade to FortiProxy version 7.0.20 or above",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2025-24472": {
+"advisory": "https://fortiguard.fortinet.com/psirt/FG-IR-24-535",
+"affects": "FortiOS and 1 more product",
+"cna_cvss": 8.1,
 "cvss": 8.1,
 "date": "2026-12-10",
 "desc": "An Authentication Bypass Using an Alternate Path or Channel vulnerability [CWE-288] affecting FortiOS 7.0.0 through 7.0.16 and FortiProxy 7.2.0 through 7.2.12, 7.0.0 through 7.0.19 may allow a remote unauthenticated attacker with prior knowledge of upstream and downstream devices serial numbers to gain super-admin privileges on the downstream device, if the Security Fabric is enabled, via crafted CSF proxy requests.",
+"disclosed": "2025-02-11",
+"due": "2025-04-08",
 "epss": 0.07188,
 "epss0": 0.07188,
 "kev": true,
-"sev": "high"
+"kev_added": "2025-03-18",
+"product_count": 2,
+"products": [
+{
+"affected": [
+"7.0.0 to 7.0.16"
+],
+"fixed": [],
+"name": "FortiOS"
+},
+{
+"affected": [
+"7.2.0 to 7.2.12",
+"7.0.0 to 7.0.19"
+],
+"fixed": [],
+"name": "FortiProxy"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "high",
+"solution": "Upgrade to FortiOS version 7.0.17 or above; Upgrade to FortiProxy version 7.2.13 or above; Upgrade to FortiProxy version 7.0.20 or above",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2025-29927": {
+"affects": "next.js >= 11.1.4, < 12.3.5, >= 14.0.0, < 14.2.25, >= 15.0.0, < 15.2.3, >= 13.0.0, < 13.5.9",
+"cna_cvss": 9.1,
 "cvss": 9.1,
 "date": "2026-12-16",
 "desc": "Next.js is a React framework for building full-stack web applications. Starting in version 1.11.4 and prior to versions 12.3.5, 13.5.9, 14.2.25, and 15.2.3, it is possible to bypass authorization checks within a Next.js application, if the authorization check occurs in middleware. If patching to a safe version is infeasible, it is recommend that you prevent external user requests which contain the x-middleware-subrequest header from reaching your Next.js application. This vulnerability is fixed in 12.3.5, 13.5.9, 14.2.25, and 15.2.3.",
+"disclosed": "2025-03-21",
 "due": "2026-12-19",
 "epss": 0.99705,
 "epss0": 0.99225,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Vercel Next.js Improper Authorization Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 11.1.4, < 12.3.5",
+">= 14.0.0, < 14.2.25",
+">= 15.0.0, < 15.2.3",
+">= 13.0.0, < 13.5.9"
+],
+"fixed": [],
+"name": "next.js"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "vercel"
 },
 "CVE-2025-31324": {
 "cvss": 9.8,
@@ -203,15 +592,47 @@
 "sev": "critical"
 },
 "CVE-2025-4123": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2025-4123/",
+"affects": "Grafana 10.4.18+security-01 to before 10.4.19, 11.2.9+security-01 to before 11.2.10, 11.3.6+security-01 to before 11.3.7, 11.4.4+security-01 to before 11.4.5 and 3 more",
+"cna_cvss": 7.6,
 "cvss": 6.1,
 "date": "2026-12-16",
 "desc": "A cross-site scripting (XSS) vulnerability exists in Grafana caused by combining a client path traversal and open redirect. This allows attackers to redirect users to a website that hosts a frontend plugin that will execute arbitrary JavaScript. This vulnerability does not require editor permissions and if anonymous access is enabled, the XSS will work. If the Grafana Image Renderer plugin is installed, it is possible to exploit the open redirect to achieve a full read SSRF. The default Content-Security-Policy (CSP) in Grafana will block the XSS though the `connect-src` directive.",
+"disclosed": "2025-05-22",
 "due": "2026-12-30",
 "epss": 0.9881,
 "epss0": 0.97396,
+"fixed_in": "10.4.19, 11.2.10, 11.3.7, 11.4.5 and 3 more",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Grafana Cross-Site Scripting and Open Redirect Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.4.18+security-01 to before 10.4.19",
+"11.2.9+security-01 to before 11.2.10",
+"11.3.6+security-01 to before 11.3.7",
+"11.4.4+security-01 to before 11.4.5",
+"11.5.4+security-01 to before 11.5.5",
+"11.6.1+security-01 to before 11.6.2"
+],
+"fixed": [
+"10.4.19",
+"11.2.10",
+"11.3.7",
+"11.4.5",
+"11.5.5",
+"11.6.2"
+],
+"name": "Grafana"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+"vendor": "Grafana"
 },
 "CVE-2025-42884": {
 "cvss": 6.5,
@@ -225,51 +646,199 @@
 "sev": "medium"
 },
 "CVE-2025-43520": {
+"advisory": "https://support.apple.com/en-us/125632",
+"affects": "iOS and iPadOS and 4 more products",
+"cna_cvss": 5.5,
 "cvss": 5.5,
 "date": "2026-12-21",
 "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory.",
+"disclosed": "2025-12-12",
+"due": "2026-04-03",
 "epss": 0.00469,
 "epss0": 0.00441,
+"fixed_in": "Depends on the product",
 "kev": true,
-"sev": "medium"
+"kev_added": "2026-03-20",
+"product_count": 5,
+"products": [
+{
+"affected": [
+"before 18.7.2",
+"before 26.1"
+],
+"fixed": [
+"18.7.2",
+"26.1"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 14.8.2",
+"before 15.7.2",
+"before 26.1"
+],
+"fixed": [
+"14.8.2",
+"15.7.2",
+"26.1"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 26.1"
+],
+"fixed": [
+"26.1"
+],
+"name": "tvOS"
+},
+{
+"affected": [
+"before 26.1"
+],
+"fixed": [
+"26.1"
+],
+"name": "visionOS"
+},
+{
+"affected": [
+"before 26.1"
+],
+"fixed": [
+"26.1"
+],
+"name": "watchOS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+"vendor": "Apple"
 },
 "CVE-2025-4388": {
+"advisory": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4388",
+"affects": "Portal and 1 more product",
+"cna_cvss": 6.9,
 "cvss": 6.1,
 "date": "2026-12-16",
 "desc": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.131, and Liferay DXP 2024.Q4.0 through 2024.Q4.5, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.12, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/marketplace/marketplace-app-manager-web.",
+"disclosed": "2025-05-06",
 "due": "2026-12-19",
 "epss": 0.17143,
 "epss0": 0.03895,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-"sev": "medium"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"7.4.0 to 7.4.3.131"
+],
+"fixed": [],
+"name": "Portal"
+},
+{
+"affected": [
+"7.4.13 to 7.4.13-u92",
+"2024.Q1.1 to 2024.Q1.12",
+"2024.Q2.0 to 2024.Q2.13",
+"2024.Q3.1 to 2024.Q3.13",
+"2024.Q4.0 to 2024.Q4.5"
+],
+"fixed": [],
+"name": "DXP"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:L/SI:L/SA:N",
+"vendor": "Liferay"
 },
 "CVE-2025-4576": {
+"advisory": "https://liferay.dev/portal/security/known-vulnerabilities/-/asset_publisher/jekt/content/CVE-2025-4576",
+"affects": "Portal and 1 more product",
+"cna_cvss": 6.9,
 "cvss": 6.1,
 "date": "2026-12-16",
 "desc": "A reflected cross-site scripting (XSS) vulnerability in the Liferay Portal 7.4.0 through 7.4.3.133, and Liferay DXP 2025.Q1.0 through 2025.Q1.4 ,2024.Q4.0 through 2024.Q4.7, 2024.Q3.1 through 2024.Q3.13, 2024.Q2.0 through 2024.Q2.13, 2024.Q1.1 through 2024.Q1.15, 7.4 GA through update 92 allows an remote non-authenticated attacker to inject JavaScript into the modules/apps/blogs/blogs-web/src/main/resources/META-INF/resources/blogs/entry_cover_image_caption.jsp",
+"disclosed": "2025-08-08",
 "due": "2026-12-19",
 "epss": 0.03507,
 "epss0": 0.00648,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Liferay Portal and DXP Cross-Site Scripting Vulnerability",
-"sev": "medium"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"7.4.0 to 7.4.3.132"
+],
+"fixed": [],
+"name": "Portal"
+},
+{
+"affected": [
+"7.4.13 to 7.4.13-u92",
+"2024.Q1.1 to 2024.Q1.15",
+"2024.Q2.0 to 2024.Q2.13",
+"2024.Q3.1 to 2024.Q3.13",
+"2024.Q4.0 to 2024.Q4.7",
+"2025.Q1.0 to 2025.Q1.4"
+],
+"fixed": [],
+"name": "DXP"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:L/SI:N/SA:N",
+"vendor": "Liferay"
 },
 "CVE-2025-46337": {
+"affects": "ADOdb < 5.22.9",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-16",
 "desc": "ADOdb is a PHP database class library that provides abstractions for performing queries and managing databases. Prior to version 5.22.9, improper escaping of a query parameter may allow an attacker to execute arbitrary SQL statements when the code using ADOdb connects to a PostgreSQL database and calls pg_insert_id() with user-supplied data. This issue has been patched in version 5.22.9.",
+"disclosed": "2025-05-01",
 "due": "2026-12-19",
 "epss": 0.01602,
 "epss0": 0.00771,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "ADOdb SQL Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"< 5.22.9"
+],
+"fixed": [],
+"name": "ADOdb"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
+"vendor": "ADOdb"
 },
 "CVE-2025-54249": {
+"advisory": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html",
+"affects": "Adobe Experience Manager 6.5.23.0 and earlier",
+"cna_cvss": 6.5,
 "cvss": 6.5,
 "date": "2026-12-16",
 "desc": "Adobe Experience Manager versions 6.5.23.0 and earlier are affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in a Security feature bypass. A low-privileged attacker could leverage this vulnerability to manipulate server-side requests and bypass security controls allowing unauthorized read access.",
+"disclosed": "2025-09-09",
 "due": "2026-12-30",
 "epss": 0.25785,
 "epss0": 0.02248,
@@ -278,8 +847,23 @@
 "from": 0.02248
 },
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Adobe Experience Manager Server-Side Request Forgery Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"6.5.23.0 and earlier"
+],
+"fixed": [],
+"name": "Adobe Experience Manager"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+"vendor": "Adobe"
 },
 "CVE-2025-55182": {
 "cvss": 10.0,
@@ -291,15 +875,64 @@
 "sev": "critical"
 },
 "CVE-2026-0342": {
+"advisory": "https://security.paloaltonetworks.com/CVE-2026-0342",
+"affects": "Cloud NGFW and 2 more products",
+"cna_cvss": 8.3,
 "cvss": 8.3,
 "date": "2026-12-10",
 "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to…",
+"disclosed": "2026-12-09",
 "due": "2026-12-24",
 "epss": 0.04342,
 "epss0": 0.00426,
+"fixed_in": "Depends on the product",
 "kev": true,
+"kev_added": "2026-12-10",
 "name": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
-"sev": "high"
+"product_count": 3,
+"products": [
+{
+"affected": [],
+"fixed": [],
+"name": "Cloud NGFW"
+},
+{
+"affected": [
+"12.2.0 to before 12.2.4-h5",
+"12.1.0 to before 12.1.11-h1",
+"11.2.0 to before 11.2.16-h4",
+"11.1.0 to before 11.1.16-h8",
+"10.2.0 to before 10.2.18-h16"
+],
+"fixed": [
+"12.2.4-h5",
+"12.1.11-h1",
+"11.2.16-h4",
+"11.1.16-h8",
+"10.2.18-h16"
+],
+"name": "PAN-OS"
+},
+{
+"affected": [
+"12.1.0 to before 12.1.10-h7",
+"11.2.0 to before 11.2.7-h26",
+"10.2.0 to before 10.2.10-h46"
+],
+"fixed": [
+"12.1.10-h7",
+"11.2.7-h26",
+"10.2.10-h46"
+],
+"name": "Prisma Access"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"solution": "VERSION MINOR VERSION SUGGESTED SOLUTION; Cloud NGFW No action needed.; PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later.; PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later.; 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later.; 12.1.5…",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
+"vendor": "Palo Alto Networks"
 },
 "CVE-2026-101767": {
 "cvss": 9.8,
@@ -345,41 +978,156 @@
 "sev": "high"
 },
 "CVE-2026-105133": {
+"advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
+"affects": "AhsayCBS 9.15.2.0, 9.15.2.1, 9.15.2.2, 9.15.2.3 and 111 more",
+"cna_cvss": 6.9,
 "cvss": 7.3,
 "date": "2026-12-16",
 "desc": "A vulnerability was detected in Ahsay AhsayCBS up to 9.15.2.69/10.3.4.44. This affects the function checkSysPwd of the file com/ahsay/obs/api/ApiStructsAction.java of the component API. Performing a manipulation of the argument random results in improper authentication. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 9.15.2.70 and 10.3.4.45 is able to mitigate this issue. It is recommended to upgrade the affected component. The initial patch did not fix the security vulnerability properly. An update of the CVE entry to reflect…",
+"disclosed": "2026-10-04",
 "due": "2026-10-17",
 "epss": 0.84478,
 "epss0": 0.84478,
 "kev": true,
+"kev_added": "2026-10-14",
 "name": "Ahsay AhsayCBS Improper Authentication Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.15.2.0",
+"9.15.2.1",
+"9.15.2.2",
+"9.15.2.3",
+"9.15.2.4",
+"9.15.2.5"
+],
+"fixed": [],
+"name": "AhsayCBS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:A",
+"vendor": "Ahsay"
 },
 "CVE-2026-105134": {
+"advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
+"affects": "AhsayCBS 9.15.2.0, 9.15.2.1, 9.15.2.2, 9.15.2.3 and 111 more",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-16",
 "desc": "A flaw has been found in Ahsay AhsayCBS up to 9.15.2.69/10.3.4.44. This vulnerability affects unknown code of the file /rps/api/json/UpdateReceivers.do of the component Replication Receiver. Executing a manipulation of the argument random can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 9.15.2.70 and 10.3.4.45 is able to resolve this issue. Upgrading the affected component is advised. The initial patch did not fix the security vulnerability properly. An update of the CVE entry to reflect this…",
+"disclosed": "2026-10-04",
 "due": "2026-10-17",
 "epss": 0.88124,
 "epss0": 0.87443,
 "kev": true,
+"kev_added": "2026-10-14",
 "name": "Ahsay AhsayCBS Command Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.15.2.0",
+"9.15.2.1",
+"9.15.2.2",
+"9.15.2.3",
+"9.15.2.4",
+"9.15.2.5"
+],
+"fixed": [],
+"name": "AhsayCBS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
+"vendor": "Ahsay"
 },
 "CVE-2026-105519": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+"affects": "Microsoft Visual Studio 2017 version 15.9 and 19 more products",
+"cna_cvss": 8.1,
 "cvss": 8.1,
 "date": "2026-12-14",
 "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+"disclosed": "2026-12-10",
 "due": "2026-12-13",
 "epss": 0.9918,
 "epss0": 0.09476,
+"fixed_in": "Depends on the product",
 "jump": {
 "at": "2026-12-12T18:00:53Z",
 "from": 0.09476
 },
 "kev": true,
+"kev_added": "2026-12-10",
 "name": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-"sev": "high"
+"product_count": 20,
+"products": [
+{
+"affected": [
+"15.9.0 to before 15.9.87"
+],
+"fixed": [
+"15.9.87"
+],
+"name": "Microsoft Visual Studio 2017 version 15.9"
+},
+{
+"affected": [
+"16.11.0 to before 16.11.65"
+],
+"fixed": [
+"16.11.65"
+],
+"name": "Microsoft Visual Studio 2019 version 16.11"
+},
+{
+"affected": [
+"17.14.0 to before 17.14.47"
+],
+"fixed": [
+"17.14.47"
+],
+"name": "Microsoft Visual Studio 2022 version 17.14"
+},
+{
+"affected": [
+"18.11.0 to before 18.11.6"
+],
+"fixed": [
+"18.11.6"
+],
+"name": "Microsoft Visual Studio 2026 version 18.11"
+},
+{
+"affected": [
+"18.0 to before 18.13.1"
+],
+"fixed": [
+"18.13.1"
+],
+"name": "Microsoft Visual Studio 2026 version 18.13"
+},
+{
+"affected": [
+"10.0.14393.0 to before 10.0.14393.9784"
+],
+"fixed": [
+"10.0.14393.9784"
+],
+"name": "Windows 10 Version 1607"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"vendor": "Microsoft"
 },
 "CVE-2026-109618": {
 "cvss": 9.8,
@@ -413,31 +1161,80 @@
 "sev": "critical"
 },
 "CVE-2026-111182": {
+"affects": "orjson 2.0.10 to 3.13.0",
+"cna_cvss": 8.2,
 "cvss": 8.2,
 "date": "2026-12-10",
 "desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
+"disclosed": "2026-12-10",
 "epss": 0.00728,
 "epss0": 0.00655,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.0.10 to 3.13.0"
+],
+"fixed": [],
+"name": "orjson"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
+"vendor": "ijl"
 },
 "CVE-2026-111186": {
+"affects": "orjson 3.12.0, 3.13.0",
+"cna_cvss": 8.4,
 "cvss": 8.4,
 "date": "2026-12-10",
 "desc": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of…",
+"disclosed": "2026-12-10",
 "epss": 0.00487,
 "epss0": 0.00533,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.12.0",
+"3.13.0"
+],
+"fixed": [],
+"name": "orjson"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "ijl"
 },
 "CVE-2026-111189": {
+"affects": "orjson 3.5.0 to 3.13.0",
+"cna_cvss": 6.8,
 "cvss": 6.8,
 "date": "2026-12-10",
 "desc": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+"disclosed": "2026-12-10",
 "epss": 0.00439,
 "epss0": 0.00401,
 "kev": false,
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.5.0 to 3.13.0"
+],
+"fixed": [],
+"name": "orjson"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
+"vendor": "ijl"
 },
 "CVE-2026-111357": {
 "cvss": 7.0,
@@ -523,13 +1320,88 @@
 "sev": "low"
 },
 "CVE-2026-114015": {
+"advisory": "https://support.apple.com/en-us/150281",
+"affects": "HomePod and 8 more products",
+"cna_cvss": 8.1,
 "cvss": 8.1,
 "date": "2026-12-22",
 "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
+"disclosed": "2026-12-21",
 "epss": 0.00885,
 "epss0": 0.00885,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "high"
+"product_count": 9,
+"products": [
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "HomePod"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "HomeView Software"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "Safari"
+},
+{
+"affected": [
+"before 18.7.13",
+"before 27.3.1"
+],
+"fixed": [
+"18.7.13",
+"27.3.1"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 17.7.12",
+"before 26.7.5"
+],
+"fixed": [
+"17.7.12",
+"26.7.5"
+],
+"name": "iPadOS"
+},
+{
+"affected": [
+"before 14.8.10",
+"before 15.8.5",
+"before 26.7.5",
+"before 27.3.1"
+],
+"fixed": [
+"14.8.10",
+"15.8.5",
+"26.7.5",
+"27.3.1"
+],
+"name": "macOS"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apple"
 },
 "CVE-2026-114713": {
 "cvss": 8.6,
@@ -549,13 +1421,39 @@
 "sev": "high"
 },
 "CVE-2026-115560": {
+"advisory": "https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx",
+"affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
+"cna_cvss": 9.2,
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable…",
+"disclosed": "2026-11-19",
 "epss": 0.88119,
 "epss0": 0.88119,
+"fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 8.2.36",
+"8.3.0 to before 8.3.37",
+"8.4.0 to before 8.4.28",
+"8.5.0 to before 8.5.13"
+],
+"fixed": [
+"8.2.36",
+"8.3.37",
+"8.4.28",
+"8.5.13"
+],
+"name": "PHP"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PHP Group"
 },
 "CVE-2026-115731": {
 "cvss": 9.4,
@@ -628,46 +1526,122 @@
 "sev": "high"
 },
 "CVE-2026-120017": {
+"affects": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provi SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750 and 12 more",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-16",
 "desc": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
+"disclosed": "2026-11-10",
 "due": "2026-12-19",
 "epss": 0.01303,
 "epss0": 0.0044,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"SAP_BASIS 702",
+"SAP_BASIS 731",
+"SAP_BASIS 740",
+"SAP_BASIS 750",
+"SAP_BASIS 751",
+"SAP_BASIS 752"
+],
+"fixed": [],
+"name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provi"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "SAP_SE"
 },
 "CVE-2026-120164": {
+"affects": "SAP Kyma API Gateway <= 3.12.1",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "SAP Kyma API Gateway does not correctly enforce authorization rules when certain routing configurations overlap. An unauthenticated attacker could send specially crafted requests to reach protected functionality that should otherwise require authentication. Successful exploitation could allow the attacker to read sensitive backend data and modify records, resulting in a high impact on confidentiality and integrity. There is no impact on availability.",
+"disclosed": "2026-12-08",
 "epss": 0.01243,
 "epss0": 0.00543,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"<= 3.12.1"
+],
+"fixed": [],
+"name": "SAP Kyma API Gateway"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+"vendor": "SAP_SE"
 },
 "CVE-2026-120171": {
+"affects": "SAP Commerce Cloud (yForms) COM_CLOUD 2211-JDK21",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "A configuration issue in affected SAP Commerce Cloud deployments resulted in unintended external access to a component within the environment. An unauthenticated attacker could use this access to perform unauthorized operations, including modifications to content, potentially resulting in a high impact on the Confidentiality, Integrity, and Availability of the application.",
+"disclosed": "2026-12-08",
 "epss": 0.00598,
 "epss0": 0.00402,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"COM_CLOUD 2211-JDK21"
+],
+"fixed": [],
+"name": "SAP Commerce Cloud (yForms)"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "SAP_SE"
 },
 "CVE-2026-120505": {
 "date": "2026-12-10",
-"kev": false
+"kev": false,
+"rec_at": true
 },
 "CVE-2026-120506": {
+"affects": "orjson 3.10.6 to 3.13.0, 3.8.4 to 3.8.9, 3.8.4 to 3.8.6, 3.8.4 and 1 more",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as…",
+"disclosed": "2026-12-08",
 "epss": 0.02008,
 "epss0": 0.00409,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.10.6 to 3.13.0",
+"3.8.4 to 3.8.9",
+"3.8.4 to 3.8.6",
+"3.8.4",
+"3.8.6"
+],
+"fixed": [],
+"name": "orjson"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "orjson"
 },
 "CVE-2026-120705": {
 "cvss": 8.6,
@@ -681,17 +1655,52 @@
 "sev": "high"
 },
 "CVE-2026-123007": {
+"advisory": "https://my.f5.com/manage/s/article/K000163926",
+"affects": "NGINX Plus and 1 more product",
+"cna_cvss": 8.1,
 "cvss": 8.1,
 "date": "2026-12-18",
 "desc": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR. Impact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no…",
+"disclosed": "2026-11-18",
 "epss": 0.9065,
 "epss0": 0.4884,
+"fixed_in": "Depends on the product",
 "jump": {
 "at": "2026-12-21T21:00:48Z",
 "from": 0.4884
 },
 "kev": false,
-"sev": "high"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"37.1.0 to before 37.3.0.1",
+"37.0.0 to before 37.0.8.1",
+"R33"
+],
+"fixed": [
+"37.3.0.1",
+"37.0.8.1"
+],
+"name": "NGINX Plus"
+},
+{
+"affected": [
+"1.31.0 to before 1.31.9",
+"1.30.0 to before 1.30.7",
+"1.9.5"
+],
+"fixed": [
+"1.31.9",
+"1.30.7"
+],
+"name": "NGINX Open Source"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "F5"
 },
 "CVE-2026-123039": {
 "cvss": 7.8,
@@ -724,19 +1733,71 @@
 "sev": "critical"
 },
 "CVE-2026-123903": {
+"affects": "VMware vCenter Server and 3 more products",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
+"disclosed": "2026-11-26",
 "due": "2026-12-18",
 "epss": 0.86046,
 "epss0": 0.20709,
+"fixed_in": "Depends on the product",
 "jump": {
 "at": "2026-12-16T17:00:52Z",
 "from": 0.20709
 },
 "kev": true,
+"kev_added": "2026-12-15",
 "name": "Broadcom VMware vCenter Server Improper Authentication Vulnerability",
-"sev": "critical"
+"product_count": 4,
+"products": [
+{
+"affected": [
+"9.1.x.x to before 9.1.2",
+"9.0.x.x to before 9.0.2.0300",
+"8.0 to before 8.0 U3m"
+],
+"fixed": [
+"9.1.2",
+"9.0.2.0300",
+"8.0 U3m"
+],
+"name": "VMware vCenter Server"
+},
+{
+"affected": [
+"5.x to before 5.2.5"
+],
+"fixed": [
+"5.2.5"
+],
+"name": "VMware Cloud Foundation"
+},
+{
+"affected": [
+"3.0",
+"4.x",
+"5.0.x",
+"5.1.x",
+"5.2"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Platform"
+},
+{
+"affected": [
+"3.0"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Infrastructure"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-124194": {
 "cvss": 6.5,
@@ -822,13 +1883,36 @@
 "sev": "medium"
 },
 "CVE-2026-125350": {
+"advisory": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
+"affects": "Chrome before 157.0.8103.50",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-15",
 "desc": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
+"disclosed": "2026-11-10",
+"due": "2026-11-24",
 "epss": 0.06511,
 "epss0": 0.068,
+"fixed_in": "157.0.8103.50",
 "kev": true,
-"sev": "high"
+"kev_added": "2026-11-10",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 157.0.8103.50"
+],
+"fixed": [
+"157.0.8103.50"
+],
+"name": "Chrome"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "Google"
 },
 "CVE-2026-125690": {
 "cvss": 10.0,
@@ -853,13 +1937,41 @@
 "sev": "critical"
 },
 "CVE-2026-126124": {
+"advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs",
+"affects": "IT Service Management and 1 more product",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-09",
 "desc": "Deserialization of untrusted data in Ivanti IT Service Management before version 2026.3.1.3, and Ivanti IT Service Management (On-Prem) before version 2025.3 Nov 2026 Security Patch, 2025.4 Nov 2026 Security Patch, 2026.1 Nov 2026 Security Patch, and 2026.2 Nov 2026 Security Patch allows a remote unauthenticated attacker to achieve remote code execution.",
+"disclosed": "2026-12-08",
 "epss": 0.0386,
 "epss0": 0.02989,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [],
+"fixed": [
+"2026.3.1.3"
+],
+"name": "IT Service Management"
+},
+{
+"affected": [],
+"fixed": [
+"2025.3 Nov 2026 Security Patch",
+"2025.4 Nov 2026 Security Patch",
+"2026.1 Nov 2026 Security Patch",
+"2026.2 Nov 2026 Security Patch"
+],
+"name": "Ivanti IT Service Management (On-Prem)"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Ivanti"
 },
 "CVE-2026-126325": {
 "cvss": 9.0,
@@ -878,13 +1990,54 @@
 "sev": "medium"
 },
 "CVE-2026-126533": {
+"affects": "kube-controller-manager and 1 more product",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service account token. The garbage collector can get, list, watch, update, patch, and delete any resource in the cluster, including Secrets in every namespace. The issue is triggered by a crafted owner reference on an object the user creates; setting owner references requires no permission beyond creating the object. The garbage collector looks up the owner named in that reference through…",
+"disclosed": "2026-12-09",
 "epss": 0.00958,
 "epss0": 0.00917,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "high"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"1.37.0 to before 1.37.4",
+"1.36.0 to before 1.36.8",
+"1.35.0 to before 1.35.12",
+"1.12.0 to before 1.35.0"
+],
+"fixed": [
+"1.37.4",
+"1.36.8",
+"1.35.12",
+"1.35.0"
+],
+"name": "kube-controller-manager"
+},
+{
+"affected": [
+"0.37.0 to before 0.37.4",
+"0.36.0 to before 0.36.8",
+"0.35.0 to before 0.35.12",
+"0.16.0 to before 0.35.0"
+],
+"fixed": [
+"0.37.4",
+"0.36.8",
+"0.35.12",
+"0.35.0"
+],
+"name": "client-go"
+}
+],
+"rec_at": true,
+"sev": "high",
+"solution": "Upgrade kube-controller-manager to v1.37.4, v1.36.8, or v1.35.12 or later. Components that pass user-controlled names or namespaces to the k8s.io/client-go metadata client should update k8s.io/client-go to v0.37.4, v0.36.8, or v0.35.12 or later. See…",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Kubernetes"
 },
 "CVE-2026-126714": {
 "cvss": 9.2,
@@ -905,36 +2058,131 @@
 "sev": "critical"
 },
 "CVE-2026-127227": {
+"advisory": "https://access.redhat.com/errata/RHSA-2026:115616",
+"affects": "Red Hat build of Keycloak 26.4 and 6 more products",
+"cna_cvss": 9.6,
 "cvss": 9.6,
 "date": "2026-12-21",
 "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
+"disclosed": "2026-12-15",
 "epss": 0.01485,
 "epss0": 0.01479,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 7,
+"products": [
+{
+"affected": [],
+"fixed": [
+"26.4.19-2",
+"26.4-33",
+"26.4-34"
+],
+"name": "Red Hat build of Keycloak 26.4"
+},
+{
+"affected": [],
+"fixed": [
+"26.6.10-2",
+"26.6-28",
+"26.6-29"
+],
+"name": "Red Hat build of Keycloak 26.6"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Single Sign-On 7.6.15"
+},
+{
+"affected": [],
+"fixed": [
+"0:18.0.22-1.redhat_00002.1.el7sso"
+],
+"name": "Red Hat Single Sign-On 7.6 for RHEL 7"
+},
+{
+"affected": [],
+"fixed": [
+"0:18.0.22-1.redhat_00002.1.el8sso"
+],
+"name": "Red Hat Single Sign-On 7.6 for RHEL 8"
+},
+{
+"affected": [],
+"fixed": [
+"0:18.0.22-1.redhat_00002.1.el9sso"
+],
+"name": "Red Hat Single Sign-On 7.6 for RHEL 9"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:N",
+"vendor": "Red Hat"
 },
 "CVE-2026-12744": {
+"advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Neurons-for-ITSM-Multiple-CVEs?language=en_US",
+"affects": "Neurons for ITSM",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-09",
 "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
+"disclosed": "2026-09-08",
 "epss": 0.02255,
 "epss0": 0.02255,
+"fixed_in": "2026.2",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [
+"2026.2"
+],
+"name": "Neurons for ITSM"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Ivanti"
 },
 "CVE-2026-12745": {
+"advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Neurons-for-ITSM-Multiple-CVEs?language=en_US",
+"affects": "Neurons for ITSM",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-09",
 "desc": "A Deserialization of Untrusted Data vulnerability in Ivanti Neurons for ITSM before 2026.2 allows a remote unauthenticated attacker to execute arbitrary code on the server.",
+"disclosed": "2026-09-08",
 "epss": 0.02179,
 "epss0": 0.02179,
+"fixed_in": "2026.2",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [
+"2026.2"
+],
+"name": "Neurons for ITSM"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Ivanti"
 },
 "CVE-2026-127507": {
+"advisory": "https://www.oracle.com/security-alerts/cspudec2026.html",
+"affects": "Oracle Database Server 19.3 to 19.32, 21.3 to 21.24, 23.4.0 to 23.26.3",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
+"disclosed": "2026-12-15",
 "epss": 0.50645,
 "epss0": 0.00923,
 "jump": {
@@ -942,7 +2190,22 @@
 "from": 0.00923
 },
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"19.3 to 19.32",
+"21.3 to 21.24",
+"23.4.0 to 23.26.3"
+],
+"fixed": [],
+"name": "Oracle Database Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Oracle Corporation"
 },
 "CVE-2026-129243": {
 "cvss": 8.6,
@@ -956,13 +2219,39 @@
 "sev": "high"
 },
 "CVE-2026-129289": {
+"advisory": "https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6",
+"affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
+"cna_cvss": 9.2,
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
+"disclosed": "2026-11-19",
 "epss": 0.52915,
 "epss0": 0.51133,
+"fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 8.2.36",
+"8.3.0 to before 8.3.37",
+"8.4.0 to before 8.4.28",
+"8.5.0 to before 8.5.13"
+],
+"fixed": [
+"8.2.36",
+"8.3.37",
+"8.4.28",
+"8.5.13"
+],
+"name": "PHP"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PHP Group"
 },
 "CVE-2026-129817": {
 "cvss": 9.8,
@@ -974,13 +2263,43 @@
 "sev": "critical"
 },
 "CVE-2026-129922": {
+"advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+"affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 10 more",
+"cna_cvss": 8.7,
 "cvss": 8.7,
 "date": "2026-12-18",
 "desc": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
+"disclosed": "2026-12-17",
 "epss": 0.00914,
 "epss0": 0.00497,
+"fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 10 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before Yokohama Patch 13 Hot Fix 5a",
+"before Zurich Patch 12",
+"before Zurich Patch 12a",
+"before Zurich Patch 12b",
+"before Zurich Patch 13",
+"before Australia Patch 5a"
+],
+"fixed": [
+"Yokohama Patch 13 Hot Fix 5a",
+"Zurich Patch 12",
+"Zurich Patch 12a",
+"Zurich Patch 12b",
+"Zurich Patch 13",
+"Australia Patch 5a"
+],
+"name": "ServiceNow AI Platform"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
+"vendor": "ServiceNow"
 },
 "CVE-2026-129975": {
 "cvss": 8.1,
@@ -992,35 +2311,112 @@
 "sev": "high"
 },
 "CVE-2026-130807": {
+"advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
+"affects": "Apache HTTP Server 2.4.17 to 2.4.71",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
+"disclosed": "2026-12-10",
 "epss": 0.01509,
 "epss0": 0.01339,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.4.17 to 2.4.71"
+],
+"fixed": [],
+"name": "Apache HTTP Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-131524": {
+"advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+"affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Soft and 1 more product",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-17",
 "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
+"disclosed": "2026-12-16",
 "due": "2026-12-19",
 "epss": 0.09849,
 "epss0": 0.09441,
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"9.16.1",
+"9.16.1.28",
+"9.16.2",
+"9.16.2.3",
+"9.16.2.7",
+"9.16.2.11"
+],
+"fixed": [],
+"name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Soft"
+},
+{
+"affected": [
+"7.0.0",
+"7.0.0.1",
+"7.0.1",
+"7.0.1.1",
+"7.0.2",
+"7.2.0"
+],
+"fixed": [],
+"name": "Cisco Secure Firewall Threat Defense (FTD) Software"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Cisco"
 },
 "CVE-2026-131530": {
+"advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+"affects": "Cisco Secure Email 14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620 and 21 more",
+"cna_cvss": 6.5,
 "cvss": 6.5,
 "date": "2026-12-10",
 "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
+"disclosed": "2026-12-09",
 "due": "2026-12-12",
 "epss": 0.10178,
 "epss0": 0.02379,
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"14.0.0-698",
+"13.5.1-277",
+"13.0.0-392",
+"14.2.0-620",
+"13.0.5-007",
+"13.5.4-038"
+],
+"fixed": [],
+"name": "Cisco Secure Email"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+"vendor": "Cisco"
 },
 "CVE-2026-131914": {
 "cvss": 9.3,
@@ -1056,70 +2452,189 @@
 "sev": "high"
 },
 "CVE-2026-133146": {
+"advisory": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
+"affects": "PingAM 8.1.0 to 8.1.1, 8.0.0 to 8.0.2, 7.5.0 to 7.5.3, 7.4.0 to 7.4.2 and 4 more",
+"cna_cvss": 9.5,
 "cvss": 9.5,
 "date": "2026-12-18",
 "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+"disclosed": "2026-12-17",
 "due": "2026-12-20",
 "epss": 0.02874,
 "epss0": 0.0085,
 "kev": true,
+"kev_added": "2026-12-17",
 "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"8.1.0 to 8.1.1",
+"8.0.0 to 8.0.2",
+"7.5.0 to 7.5.3",
+"7.4.0 to 7.4.2",
+"7.3.0 to 7.3.3",
+"7.2.0 to 7.2.2"
+],
+"fixed": [],
+"name": "PingAM"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+"vendor": "Ping Identity"
 },
 "CVE-2026-133275": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+"affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+"cna_cvss": 5.3,
 "cvss": 5.3,
 "date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
+"disclosed": "2026-11-19",
 "due": "2026-11-28",
 "epss": 0.00903,
 "epss0": 0.00903,
 "kev": true,
+"kev_added": "2026-11-25",
 "name": "Mitel MiCollab Unrestricted Upload of File with Dangerous Type Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3 (10.3.0.18) and earlier"
+],
+"fixed": [],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+"vendor": "Mitel"
 },
 "CVE-2026-133303": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+"affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+"cna_cvss": 9.0,
 "cvss": 9.8,
 "date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
+"disclosed": "2026-11-19",
 "due": "2026-11-28",
 "epss": 0.01551,
 "epss0": 0.01551,
 "kev": true,
+"kev_added": "2026-11-25",
 "name": "Mitel MiCollab XML Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3 (10.3.0.18) and earlier"
+],
+"fixed": [],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-133311": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+"affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+"cna_cvss": 5.9,
 "cvss": 5.9,
 "date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
+"disclosed": "2026-11-19",
 "due": "2026-12-09",
 "epss": 0.01128,
 "epss0": 0.01128,
 "kev": true,
+"kev_added": "2026-11-25",
 "name": "Mitel MiCollab Weak Authentication Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3 (10.3.0.18) and earlier"
+],
+"fixed": [],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+"vendor": "Mitel"
 },
 "CVE-2026-133323": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+"affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+"cna_cvss": 10.0,
 "cvss": 9.8,
 "date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
+"disclosed": "2026-11-19",
 "due": "2026-11-28",
 "epss": 0.12422,
 "epss0": 0.12422,
 "kev": true,
+"kev_added": "2026-11-25",
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3 (10.3.0.18) and earlier"
+],
+"fixed": [],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-133324": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+"affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+"cna_cvss": 5.3,
 "cvss": 5.3,
 "date": "2026-12-14",
 "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
+"disclosed": "2026-11-19",
 "due": "2026-11-28",
 "epss": 0.00973,
 "epss0": 0.00973,
 "kev": true,
+"kev_added": "2026-11-25",
 "name": "Mitel MiCollab Not Failing Securely Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.3 (10.3.0.18) and earlier"
+],
+"fixed": [],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+"vendor": "Mitel"
 },
 "CVE-2026-133469": {
 "cvss": 9.8,
@@ -1137,13 +2652,43 @@
 "sev": "critical"
 },
 "CVE-2026-133518": {
+"advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+"affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 13 more",
+"cna_cvss": 6.9,
 "cvss": 6.9,
 "date": "2026-12-18",
 "desc": "ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Further, the vulnerability is addressed in the listed patches and hot fixes.",
+"disclosed": "2026-12-17",
 "epss": 0.01005,
 "epss0": 0.00419,
+"fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 13 more",
 "kev": false,
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before Yokohama Patch 13 Hot Fix 5a",
+"before Zurich Patch 12",
+"before Zurich Patch 12a",
+"before Zurich Patch 12b",
+"before Zurich Patch 13",
+"before Zurich Patch 14"
+],
+"fixed": [
+"Yokohama Patch 13 Hot Fix 5a",
+"Zurich Patch 12",
+"Zurich Patch 12a",
+"Zurich Patch 12b",
+"Zurich Patch 13",
+"Zurich Patch 14"
+],
+"name": "ServiceNow AI Platform"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+"vendor": "ServiceNow"
 },
 "CVE-2026-133968": {
 "cvss": 9.8,
@@ -1190,28 +2735,67 @@
 "sev": "medium"
 },
 "CVE-2026-136270": {
+"advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+"affects": "glibc 2.2 to 2.44",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-09",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+"disclosed": "2026-12-08",
 "epss": 0.00238,
 "epss0": 0.00144,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.2 to 2.44"
+],
+"fixed": [],
+"name": "glibc"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "The GNU C Library"
 },
 "CVE-2026-136858": {
+"advisory": "https://www.jetbrains.com/privacy-security/issues-fixed/",
+"affects": "TeamCity before 2026.3, 2026.2.3, 2026.1.7",
+"cna_cvss": 9.1,
 "cvss": 9.1,
 "date": "2026-12-10",
 "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
+"disclosed": "2026-12-02",
 "due": "2026-12-13",
 "epss": 0.685,
 "epss0": 0.01662,
+"fixed_in": "2026.3, 2026.2.3, 2026.1.7",
 "jump": {
 "at": "2026-12-15T15:30:55Z",
 "from": 0.01662
 },
 "kev": true,
+"kev_added": "2026-12-10",
 "name": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 2026.3, 2026.2.3, 2026.1.7"
+],
+"fixed": [
+"2026.3, 2026.2.3, 2026.1.7"
+],
+"name": "TeamCity"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "JetBrains"
 },
 "CVE-2026-137330": {
 "cvss": 9.8,
@@ -1223,13 +2807,30 @@
 "sev": "critical"
 },
 "CVE-2026-137827": {
+"advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
+"affects": "Apache HTTP Server 2.4.17 to 2.4.71",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…",
+"disclosed": "2026-12-10",
 "epss": 0.0294,
 "epss0": 0.02884,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.4.17 to 2.4.71"
+],
+"fixed": [],
+"name": "Apache HTTP Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-137843": {
 "cvss": 8.1,
@@ -1241,15 +2842,47 @@
 "sev": "high"
 },
 "CVE-2026-138442": {
+"advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+"affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 10 Hot Fix 4b, before Zurich Patch 12, before Zurich Patch 12a and 8 more",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-22",
 "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
+"disclosed": "2026-12-17",
 "due": "2026-12-25",
 "epss": 0.01582,
 "epss0": 0.00624,
+"fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Zurich Patch 12, Zurich Patch 12a and 8 more",
 "kev": true,
+"kev_added": "2026-12-22",
 "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before Yokohama Patch 13 Hot Fix 5a",
+"before Zurich Patch 10 Hot Fix 4b",
+"before Zurich Patch 12",
+"before Zurich Patch 12a",
+"before Zurich Patch 13",
+"before Australia Patch 5"
+],
+"fixed": [
+"Yokohama Patch 13 Hot Fix 5a",
+"Zurich Patch 10 Hot Fix 4b",
+"Zurich Patch 12",
+"Zurich Patch 12a",
+"Zurich Patch 13",
+"Australia Patch 5"
+],
+"name": "ServiceNow AI Platform"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "ServiceNow"
 },
 "CVE-2026-139281": {
 "cvss": 9.1,
@@ -1272,9 +2905,12 @@
 "sev": "critical"
 },
 "CVE-2026-140097": {
+"affects": "vite and 1 more product",
+"cna_cvss": 9.1,
 "cvss": 9.1,
 "date": "2026-12-11",
 "desc": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external: and __vite-optional-peer-dep: virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files…",
+"disclosed": "2026-11-30",
 "due": "2026-12-14",
 "epss": 0.59478,
 "epss0": 0.0233,
@@ -1283,152 +2919,569 @@
 "from": 0.0233
 },
 "kev": true,
+"kev_added": "2026-12-11",
 "name": "Vite Improper Encoding or Escaping of Output Vulnerability",
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+">= 4.0.0, < 6.4.6",
+">= 7.0.0, < 7.3.8",
+">= 8.0.0, < 8.1.7",
+">= 8.2.0, < 8.2.5",
+">= 8.3.0, < 8.3.7"
+],
+"fixed": [],
+"name": "vite"
+},
+{
+"affected": [
+"< 1.5.1"
+],
+"fixed": [],
+"name": "vite-plus"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+"vendor": "vitejs"
 },
 "CVE-2026-141110": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
+"affects": "NetScaler SVM before 14.1-73.64, before 13.1-64.43",
+"cna_cvss": 9.4,
 "cvss": 9.4,
 "date": "2026-12-15",
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+"disclosed": "2026-12-10",
 "epss": 0.00979,
-"epss0": 0.00427,
+"epss0": 0.00781,
+"fixed_in": "14.1-73.64, 13.1-64.43",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43"
+],
+"name": "NetScaler SVM"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Citrix"
 },
 "CVE-2026-141111": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
+"affects": "NetScaler ADC and 1 more product",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"disclosed": "2026-12-10",
 "epss": 0.00815,
 "epss0": 0.00605,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43",
+"before 14.1-73.64 FIPS",
+"before 13.1-37.296 FIPS and NDcPP"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43",
+"14.1-73.64 FIPS",
+"13.1-37.296 FIPS and NDcPP"
+],
+"name": "NetScaler ADC"
+},
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43"
+],
+"name": "NetScaler Gateway"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+"vendor": "Citrix"
 },
 "CVE-2026-141112": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
+"affects": "NetScaler ADC and 1 more product",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"disclosed": "2026-12-10",
 "epss": 0.00848,
 "epss0": 0.00648,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43",
+"before 14.1-73.64 FIPS",
+"before 13.1-37.296 FIPS and NDcPP"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43",
+"14.1-73.64 FIPS",
+"13.1-37.296 FIPS and NDcPP"
+],
+"name": "NetScaler ADC"
+},
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43"
+],
+"name": "NetScaler Gateway"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+"vendor": "Citrix"
 },
 "CVE-2026-141113": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
+"affects": "NetScaler ADC and 1 more product",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-11",
 "desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+"disclosed": "2026-12-10",
 "epss": 0.00848,
 "epss0": 0.00648,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43",
+"before 14.1-73.64 FIPS",
+"before 13.1-37.296 FIPS and NDcPP"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43",
+"14.1-73.64 FIPS",
+"13.1-37.296 FIPS and NDcPP"
+],
+"name": "NetScaler ADC"
+},
+{
+"affected": [
+"before 14.1-73.64",
+"before 13.1-64.43"
+],
+"fixed": [
+"14.1-73.64",
+"13.1-64.43"
+],
+"name": "NetScaler Gateway"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
+"vendor": "Citrix"
 },
 "CVE-2026-141122": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697402",
+"affects": "NetScaler Console before 14.1-74.36",
+"cna_cvss": 9.4,
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"disclosed": "2026-12-10",
 "epss": 0.00702,
 "epss0": 0.0046,
+"fixed_in": "14.1-74.36",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 14.1-74.36"
+],
+"fixed": [
+"14.1-74.36"
+],
+"name": "NetScaler Console"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Citrix"
 },
 "CVE-2026-141123": {
+"advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697402",
+"affects": "NetScaler Console before 14.1-74.36",
+"cna_cvss": 9.4,
 "cvss": 9.4,
 "date": "2026-12-11",
 "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+"disclosed": "2026-12-10",
 "epss": 0.01662,
 "epss0": 0.00795,
+"fixed_in": "14.1-74.36",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 14.1-74.36"
+],
+"fixed": [
+"14.1-74.36"
+],
+"name": "NetScaler Console"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Citrix"
 },
 "CVE-2026-141275": {
+"advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393",
+"affects": "Virtual Traffic Manager",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-09",
 "desc": "Missing authentication in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote unauthenticated attacker to bypass administrator authentication, resulting in full administrative access to the application.",
+"disclosed": "2026-12-08",
 "epss": 0.04348,
 "epss0": 0.05121,
+"fixed_in": "22.9R7",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [
+"22.9R7"
+],
+"name": "Virtual Traffic Manager"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Ivanti"
 },
 "CVE-2026-142119": {
+"advisory": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9",
+"affects": "OnlyOffice Workspace 1.0 to 12.8.0",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
+"disclosed": "2026-12-07",
 "due": "2026-12-18",
 "epss": 0.34091,
 "epss0": 0.05861,
+"fixed_in": "12.9.0",
 "jump": {
 "at": "2026-12-16T17:00:52Z",
 "from": 0.05861
 },
 "kev": true,
+"kev_added": "2026-12-15",
 "name": "ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"1.0 to 12.8.0"
+],
+"fixed": [
+"12.9.0"
+],
+"name": "OnlyOffice Workspace"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to ONLYOFFICE Workspace 12.9.0 or later.",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "OnlyOffice"
 },
 "CVE-2026-142383": {
+"advisory": "https://fortiguard.fortinet.com/psirt/#7607",
+"affects": "FortiWeb 8.0.2 to 8.0.5, 7.6.5 to 7.6.9, 7.4.10 to 7.4.13, 7.2.12",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
-"desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+"desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+"disclosed": "2026-12-09",
 "due": "2026-12-19",
 "epss": 0.75921,
-"epss0": 0.0166,
+"epss0": 0.02469,
 "jump": {
 "at": "2026-12-18T18:30:43Z",
-"from": 0.0166
+"from": 0.02469
 },
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Fortinet FortiWeb Path Traversal Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"8.0.2 to 8.0.5",
+"7.6.5 to 7.6.9",
+"7.4.10 to 7.4.13",
+"7.2.12"
+],
+"fixed": [],
+"name": "FortiWeb"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to FortiWeb version 8.0.6 or above; Upgrade to FortiWeb version 7.6.10 or above; Upgrade to FortiWeb version 7.4.14 or above; Upgrade to FortiWeb version 7.2.13 or above",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2026-142393": {
+"advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-Virtual-Traffic-Manager-CVE-2026-141275-CVE-2026-142393",
+"affects": "Virtual Traffic Manager",
+"cna_cvss": 7.2,
 "cvss": 7.2,
 "date": "2026-12-09",
 "desc": "OS command injection in Ivanti Virtual Traffic Manager before version 22.9R7 allows a remote authenticated attacker with admin privileges to achieve remote code execution.",
+"disclosed": "2026-12-08",
 "epss": 0.03348,
 "epss0": 0.03348,
+"fixed_in": "22.9R7",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [
+"22.9R7"
+],
+"name": "Virtual Traffic Manager"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Ivanti"
 },
 "CVE-2026-142511": {
+"advisory": "https://psirt.watchguard.com/CVE-2026-142511",
+"affects": "WatchGuard System Manager 12.0 to before 2026.5",
+"cna_cvss": 9.9,
 "cvss": 9.9,
 "date": "2026-12-09",
 "desc": "A missing authentication vulnerability in WatchGuard System Manager's Management Server agent interface allows a remote, unauthenticated attacker to retrieve sensitive configuration data and modify server configuration or credential store entries through an exposed management endpoint.",
+"disclosed": "2026-12-08",
 "epss": 0.0138,
 "epss0": 0.0138,
+"fixed_in": "2026.5",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"12.0 to before 2026.5"
+],
+"fixed": [
+"2026.5"
+],
+"name": "WatchGuard System Manager"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "WatchGuard System Manager 2026.5",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
+"vendor": "WatchGuard"
 },
 "CVE-2026-142748": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
+"affects": "Microsoft .NET Framework 3.5 and 6 more products",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-18",
 "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+"disclosed": "2026-12-08",
 "due": "2026-12-12",
 "epss": 0.9984,
-"epss0": 0.09176,
+"epss0": 0.99808,
+"fixed_in": "Depends on the product",
 "jump": {
 "at": "2026-12-10T15:00:53Z",
 "from": 0.09176
 },
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "Microsoft .NET Framework Code Injection Vulnerability",
-"sev": "critical"
+"product_count": 7,
+"products": [
+{
+"affected": [
+"3.5.0 to before 2.0.50727.9192"
+],
+"fixed": [
+"2.0.50727.9192"
+],
+"name": "Microsoft .NET Framework 3.5"
+},
+{
+"affected": [
+"3.0.0.0 to before 2.0.50727.8990 AND 4.7.4152.0"
+],
+"fixed": [
+"2.0.50727.8990 AND 4.7.4152.0"
+],
+"name": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2"
+},
+{
+"affected": [
+"4.7.0 to before 2.0.50727.9077 AND 4.7.4152.0"
+],
+"fixed": [
+"2.0.50727.9077 AND 4.7.4152.0"
+],
+"name": "Microsoft .NET Framework 3.5 AND 4.7.2"
+},
+{
+"affected": [
+"4.8.0 to before 2.0.50727.9077 AND 4.8.4813.0"
+],
+"fixed": [
+"2.0.50727.9077 AND 4.8.4813.0"
+],
+"name": "Microsoft .NET Framework 3.5 AND 4.8"
+},
+{
+"affected": [
+"4.8.1 to before 2.0.50727.9192 AND 4.8.9366.0"
+],
+"fixed": [
+"2.0.50727.9192 AND 4.8.9366.0"
+],
+"name": "Microsoft .NET Framework 3.5 AND 4.8.1"
+},
+{
+"affected": [
+"4.8.0 to before 4.8.4813.0"
+],
+"fixed": [
+"4.8.4813.0"
+],
+"name": "Microsoft .NET Framework 4.8"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"vendor": "Microsoft"
 },
 "CVE-2026-143204": {
+"affects": "Linux 2.6.12 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-10",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…",
+"disclosed": "2026-12-03",
 "epss": 0.00345,
 "epss0": 0.00164,
+"fixed_in": "6.1.194, 6.6.164, 6.12.120, 6.18.66 and 2 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.6.12 onwards"
+],
+"fixed": [
+"6.1.194",
+"6.6.164",
+"6.12.120",
+"6.18.66",
+"7.3.7",
+"7.4"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-143466": {
+"affects": "Linux 2.6.12 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-10",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997, but only two years later, it was removed from RFC 2553 in 1999. In 2026, modern applications natively support dual-stack sockets; notably, systemd's socket activation does not use IPV6_ADDRFORM. Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN. Let's remove IPV6_ADDRFORM. Later, we can…",
+"disclosed": "2026-12-07",
 "epss": 0.00345,
 "epss0": 0.00164,
+"fixed_in": "6.1.194, 6.6.164, 6.12.121, 6.18.67 and 2 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.6.12 onwards"
+],
+"fixed": [
+"6.1.194",
+"6.6.164",
+"6.12.121",
+"6.18.67",
+"7.3.8",
+"7.4"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-143532": {
 "cvss": 7.8,
@@ -1440,53 +3493,190 @@
 "sev": "high"
 },
 "CVE-2026-143945": {
+"advisory": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
+"affects": "node 26.0.0 to before 26.15.1",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-17",
 "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
+"disclosed": "2026-12-17",
 "epss": 0.17675,
 "epss0": 0.01224,
+"fixed_in": "26.15.1",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"26.0.0 to before 26.15.1"
+],
+"fixed": [
+"26.15.1"
+],
+"name": "node"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "nodejs"
 },
 "CVE-2026-144435": {
+"advisory": "https://my.f5.com/manage/s/article/K000163962",
+"affects": "F5 AI Guardrails and Red Team 10.102.0.7 to before 10.160.5.1",
+"cna_cvss": 6.5,
 "cvss": 6.5,
 "date": "2026-12-10",
 "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
+"disclosed": "2026-12-09",
 "due": "2026-12-23",
 "epss": 0.05105,
 "epss0": 0.0249,
+"fixed_in": "10.160.5.1",
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.102.0.7 to before 10.160.5.1"
+],
+"fixed": [
+"10.160.5.1"
+],
+"name": "F5 AI Guardrails and Red Team"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "F5"
 },
 "CVE-2026-145112": {
+"advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
+"affects": "glibc 2.3",
+"cna_cvss": 3.7,
 "cvss": 3.7,
 "date": "2026-12-09",
 "desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function.",
+"disclosed": "2026-12-08",
 "epss": 0.00388,
 "epss0": 0.00388,
 "kev": false,
-"sev": "low"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.3"
+],
+"fixed": [],
+"name": "glibc"
+}
+],
+"rec_at": true,
+"sev": "low",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
+"vendor": "The GNU C Library"
 },
 "CVE-2026-145443": {
+"advisory": "https://support.apple.com/en-us/150281",
+"affects": "HomeView Software and 4 more products",
+"cna_cvss": 6.5,
 "cvss": 6.5,
 "date": "2026-12-22",
 "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1 and iPadOS 27.3.1, macOS Golden Gate 27.3.1, visionOS 27.3.1. A website may be able to determine a user's IP address with Private Relay turned on.",
+"disclosed": "2026-12-21",
 "epss": 0.00732,
 "epss0": 0.00732,
+"fixed_in": "27.3.1",
 "kev": false,
-"sev": "medium"
+"product_count": 5,
+"products": [
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "HomeView Software"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "Safari"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "visionOS"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N",
+"vendor": "Apple"
 },
 "CVE-2026-145459": {
+"advisory": "https://support.apple.com/en-us/150281",
+"affects": "iOS and iPadOS before 27.3.1",
+"cna_cvss": 7.0,
 "cvss": 7.0,
 "date": "2026-12-22",
 "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+"disclosed": "2026-12-21",
 "due": "2026-12-25",
 "epss": 0.00355,
 "epss0": 0.00355,
+"fixed_in": "27.3.1",
 "kev": true,
+"kev_added": "2026-12-22",
 "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 27.3.1"
+],
+"fixed": [
+"27.3.1"
+],
+"name": "iOS and iPadOS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "Apple"
 },
 "CVE-2026-145693": {
 "cvss": 9.3,
@@ -1504,322 +3694,1204 @@
 "sev": "critical"
 },
 "CVE-2026-145705": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
+"affects": "Windows 10 Version 1809 and 11 more products",
+"cna_cvss": 7.5,
 "cvss": 7.5,
 "date": "2026-12-17",
 "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
+"disclosed": "2026-12-08",
 "due": "2026-12-19",
 "epss": 0.80786,
 "epss0": 0.01317,
+"fixed_in": "Depends on the product",
 "jump": {
 "at": "2026-12-13T18:31:17Z",
 "from": 0.01317
 },
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Microsoft Windows Out-of-bounds Read Vulnerability",
-"sev": "high"
+"product_count": 12,
+"products": [
+{
+"affected": [
+"10.0.17763.0 to before 10.0.17763.9623"
+],
+"fixed": [
+"10.0.17763.9623"
+],
+"name": "Windows 10 Version 1809"
+},
+{
+"affected": [
+"10.0.19044.0 to before 10.0.19044.7940"
+],
+"fixed": [
+"10.0.19044.7940"
+],
+"name": "Windows 10 Version 21H2"
+},
+{
+"affected": [
+"10.0.19045.0 to before 10.0.19045.7940"
+],
+"fixed": [
+"10.0.19045.7940"
+],
+"name": "Windows 10 Version 22H2"
+},
+{
+"affected": [
+"10.0.26100.0 to before 10.0.26100.10248"
+],
+"fixed": [
+"10.0.26100.10248"
+],
+"name": "Windows 11 Version 24H2"
+},
+{
+"affected": [
+"10.0.26200.0 to before 10.0.26200.10248"
+],
+"fixed": [
+"10.0.26200.10248"
+],
+"name": "Windows 11 Version 25H2"
+},
+{
+"affected": [
+"10.0.28000.0 to before 10.0.28000.3779"
+],
+"fixed": [
+"10.0.28000.3779"
+],
+"name": "Windows 11 version 26H1"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+"vendor": "Microsoft"
 },
 "CVE-2026-145717": {
+"advisory": "https://my.f5.com/manage/s/article/K000163963",
+"affects": "BIG-IP 21.1.0 to before 21.1.0.4.0.48.3-EHF, 17.5.0, 17.1.0",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+"disclosed": "2026-12-09",
 "due": "2026-12-12",
 "epss": 0.13865,
 "epss0": 0.04357,
+"fixed_in": "21.1.0.4.0.48.3-EHF",
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"21.1.0 to before 21.1.0.4.0.48.3-EHF",
+"17.5.0",
+"17.1.0"
+],
+"fixed": [
+"21.1.0.4.0.48.3-EHF"
+],
+"name": "BIG-IP"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "F5"
 },
 "CVE-2026-145930": {
+"affects": "Linux 4.20 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-16",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…",
+"disclosed": "2026-12-16",
 "epss": 0.00608,
 "epss0": 0.00887,
+"fixed_in": "6.1.195, 6.6.165, 6.12.122, 6.18.68 and 2 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.20 onwards"
+],
+"fixed": [
+"6.1.195",
+"6.6.165",
+"6.12.122",
+"6.18.68",
+"7.3.9",
+"7.4"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-146837": {
+"advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
+"affects": "glibc 2.0",
+"cna_cvss": 7.0,
 "cvss": 7.0,
 "date": "2026-12-09",
 "desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…",
+"disclosed": "2026-12-08",
 "epss": 0.00357,
 "epss0": 0.00357,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.0"
+],
+"fixed": [],
+"name": "glibc"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "The GNU C Library"
 },
 "CVE-2026-146838": {
+"advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
+"affects": "glibc 2.0 to 2.44",
+"cna_cvss": 7.4,
 "cvss": 7.4,
 "date": "2026-12-09",
 "desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale.",
+"disclosed": "2026-12-08",
 "epss": 0.00205,
 "epss0": 0.00198,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.0 to 2.44"
+],
+"fixed": [],
+"name": "glibc"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "The GNU C Library"
 },
 "CVE-2026-146857": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
+"cna_cvss": 7.2,
 "cvss": 7.2,
 "date": "2026-12-18",
 "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.01488,
 "epss0": 0.01649,
+"fixed_in": "10.3 HF1 (10.3.0.105)",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab SQL Injection Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-146859": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
+"cna_cvss": 7.2,
 "cvss": 7.2,
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.03163,
 "epss0": 0.03403,
+"fixed_in": "10.3 HF1 (10.3.0.105)",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-146868": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab and 1 more product",
+"cna_cvss": 9.9,
 "cvss": 9.9,
 "date": "2026-12-18",
 "desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.02451,
 "epss0": 0.02095,
+"fixed_in": "Depends on the product",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+},
+{
+"affected": [
+"before R2.1.0.9-6"
+],
+"fixed": [
+"R2.1.0.9-6"
+],
+"name": "MiVoice Business Solution Virtual Instance (MiVB SVI)"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-146879": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
+"cna_cvss": 6.5,
 "cvss": 6.5,
 "date": "2026-12-18",
 "desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.01376,
 "epss0": 0.01572,
+"fixed_in": "10.3 HF1 (10.3.0.105)",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+"vendor": "Mitel"
 },
 "CVE-2026-146888": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
+"cna_cvss": 9.0,
 "cvss": 9.0,
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.03843,
 "epss0": 0.03068,
+"fixed_in": "10.3 HF1 (10.3.0.105)",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-147577": {
+"advisory": "https://fortiguard.fortinet.com/psirt/#9222",
+"affects": "FortiAnalyzer and 3 more products",
+"cna_cvss": 9.6,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+"disclosed": "2026-12-09",
 "due": "2026-12-13",
 "epss": 0.10608,
 "epss0": 0.00991,
 "kev": true,
+"kev_added": "2026-12-10",
 "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
-"sev": "critical"
+"product_count": 4,
+"products": [
+{
+"affected": [
+"8.0.1 to 8.0.2",
+"7.6.8"
+],
+"fixed": [],
+"name": "FortiAnalyzer"
+},
+{
+"affected": [
+"8.0.1 to 8.0.2",
+"7.6.8"
+],
+"fixed": [],
+"name": "FortiAnalyzer Cloud"
+},
+{
+"affected": [
+"8.0.1 to 8.0.2",
+"7.6.8"
+],
+"fixed": [],
+"name": "FortiManager"
+},
+{
+"affected": [
+"8.0.1 to 8.0.2",
+"7.6.8"
+],
+"fixed": [],
+"name": "FortiManager Cloud"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to FortiAnalyzer version 8.0.3 or above; Upgrade to FortiAnalyzer version 7.6.9 or above; Upgrade to FortiAnalyzer Cloud version 8.0.3 or above; Upgrade to FortiAnalyzer Cloud version 7.6.9 or above; Upgrade to FortiManager version 8.0.3 or above; Upgrade to FortiManager version 7.6.9 or…",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2026-149137": {
+"advisory": "https://fortiguard.fortinet.com/psirt/#8637",
+"affects": "FortiAnalyzer and 3 more products",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
+"disclosed": "2026-12-09",
 "epss": 0.01808,
 "epss0": 0.01031,
 "kev": false,
-"sev": "critical"
+"product_count": 4,
+"products": [
+{
+"affected": [
+"8.0.0 to 8.0.1",
+"7.6.0 to 7.6.7",
+"7.4.0 to 7.4.11",
+"7.2.0 to 7.2.12"
+],
+"fixed": [],
+"name": "FortiAnalyzer"
+},
+{
+"affected": [
+"8.0.1",
+"7.6.0 to 7.6.7",
+"7.4.1 to 7.4.11",
+"7.2.1 to 7.2.12"
+],
+"fixed": [],
+"name": "FortiAnalyzer Cloud"
+},
+{
+"affected": [
+"8.0.0 to 8.0.1",
+"7.6.0 to 7.6.7",
+"7.4.0 to 7.4.11",
+"7.2.0 to 7.2.12"
+],
+"fixed": [],
+"name": "FortiManager"
+},
+{
+"affected": [
+"8.0.1",
+"7.6.0 to 7.6.7",
+"7.4.1 to 7.4.11",
+"7.2.1 to 7.2.12"
+],
+"fixed": [],
+"name": "FortiManager Cloud"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to FortiAnalyzer version 8.0.2 or above; Upgrade to FortiAnalyzer version 7.6.8 or above; Upgrade to FortiAnalyzer version 7.4.12 or above; Upgrade to FortiAnalyzer version 7.2.13 or above; Upgrade to FortiAnalyzer Cloud version 8.0.2 or above; Upgrade to FortiAnalyzer Cloud version 7.6.8…",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2026-149138": {
+"advisory": "https://fortiguard.fortinet.com/psirt/#8531",
+"affects": "FortiAuthenticator 8.0.0 to 8.0.4, 6.6.0 to 6.6.11",
+"cna_cvss": 9.1,
 "cvss": 9.1,
 "date": "2026-12-10",
 "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
+"disclosed": "2026-12-09",
 "epss": 0.00895,
 "epss0": 0.00683,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"8.0.0 to 8.0.4",
+"6.6.0 to 6.6.11"
+],
+"fixed": [],
+"name": "FortiAuthenticator"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to FortiAuthenticator version 8.0.5 or above; Upgrade to FortiAuthenticator version 6.6.12 or above",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C",
+"vendor": "Fortinet"
 },
 "CVE-2026-149556": {
+"affects": "VMware ESX and 4 more products",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-18",
 "desc": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host. VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5 VMware Telco Cloud Platform (ESX) 5.0.x: affected…",
+"disclosed": "2026-12-17",
 "epss": 0.00476,
 "epss0": 0.00192,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "critical"
+"product_count": 5,
+"products": [
+{
+"affected": [
+"9.1.x.x to before ESXi-9.1.2.0-25946735",
+"9.0.x.x to before ESXi-9.0.2.0200-25953133",
+"8.0 to before ESXi80U3m-25926933"
+],
+"fixed": [
+"ESXi-9.1.2.0-25946735",
+"ESXi-9.0.2.0200-25953133",
+"ESXi80U3m-25926933"
+],
+"name": "VMware ESX"
+},
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Workstation"
+},
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Fusion"
+},
+{
+"affected": [
+"5.x to before 5.2.5"
+],
+"fixed": [
+"5.2.5"
+],
+"name": "VMware Cloud Foundation (ESX)"
+},
+{
+"affected": [
+"5.0.x",
+"5.1.x"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Platform (ESX)"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-149557": {
+"affects": "VMware Workstation and 1 more product",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-18",
 "desc": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
+"disclosed": "2026-12-17",
 "epss": 0.00446,
 "epss0": 0.00192,
+"fixed_in": "26H2",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Workstation"
+},
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Fusion"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-149558": {
+"affects": "VMware Workstation and 1 more product",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-18",
 "desc": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
+"disclosed": "2026-12-17",
 "epss": 0.00464,
 "epss0": 0.00192,
+"fixed_in": "26H2",
 "kev": false,
-"sev": "critical"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Workstation"
+},
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Fusion"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-149559": {
+"affects": "VMware Workstation 26H1 to before 26H2",
+"cna_cvss": 8.1,
 "cvss": 8.1,
 "date": "2026-12-18",
 "desc": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder. VMware Workstation 26H1: fixed in 26H2",
+"disclosed": "2026-12-17",
 "epss": 0.00406,
 "epss0": 0.00158,
+"fixed_in": "26H2",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Workstation"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-149565": {
+"affects": "VMware vCenter and 3 more products",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…",
+"disclosed": "2026-12-17",
 "epss": 0.0089,
 "epss0": 0.0045,
+"fixed_in": "9.1.2.0100, 8.0 U3n",
 "kev": false,
-"sev": "high"
+"product_count": 4,
+"products": [
+{
+"affected": [
+"9.1.x.x to before 9.1.2.0100",
+"9.0.x.x",
+"8.0 to before 8.0 U3n"
+],
+"fixed": [
+"9.1.2.0100",
+"8.0 U3n"
+],
+"name": "VMware vCenter"
+},
+{
+"affected": [
+"5.x"
+],
+"fixed": [],
+"name": "VMware Cloud Foundation (vCenter)"
+},
+{
+"affected": [
+"3.0",
+"4.x",
+"5.0.x",
+"5.1.x",
+"5.2"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Platform (vCenter)"
+},
+{
+"affected": [
+"3.0"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Infrastructure (vCenter)"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-149568": {
+"affects": "VMware Workstation and 2 more products",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Remote Console 13.x: fixed in 13.1.2",
+"disclosed": "2026-12-17",
 "epss": 0.01162,
 "epss0": 0.00527,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "high"
+"product_count": 3,
+"products": [
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Workstation"
+},
+{
+"affected": [
+"26H1 to before 26H2"
+],
+"fixed": [
+"26H2"
+],
+"name": "VMware Fusion"
+},
+{
+"affected": [
+"13.x to before 13.1.2"
+],
+"fixed": [
+"13.1.2"
+],
+"name": "VMware Remote Console"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "VMware"
 },
 "CVE-2026-150536": {
+"advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
+"affects": "Apache Traffic Server 9.0.0 to 9.2.16, 10.0.0 to 10.1.5, 10.2.0 to 10.2.1",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-18",
 "desc": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+"disclosed": "2026-12-17",
 "epss": 0.00662,
 "epss0": 0.00339,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.0.0 to 9.2.16",
+"10.0.0 to 10.1.5",
+"10.2.0 to 10.2.1"
+],
+"fixed": [],
+"name": "Apache Traffic Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-150543": {
+"advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
+"affects": "Apache Traffic Server 10.2.0 to 10.2.1",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-18",
 "desc": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
+"disclosed": "2026-12-17",
 "epss": 0.0079,
 "epss0": 0.00404,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.2.0 to 10.2.1"
+],
+"fixed": [],
+"name": "Apache Traffic Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-150577": {
+"advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
+"affects": "Apache Traffic Server 9.2.15 to 9.2.16, 10.1.4 to 10.1.5, 10.2.0 to 10.2.1",
+"cna_cvss": 10.0,
 "cvss": 10.0,
 "date": "2026-12-18",
 "desc": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+"disclosed": "2026-12-17",
 "epss": 0.00729,
 "epss0": 0.00427,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.2.15 to 9.2.16",
+"10.1.4 to 10.1.5",
+"10.2.0 to 10.2.1"
+],
+"fixed": [],
+"name": "Apache Traffic Server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-150582": {
+"advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
+"affects": "Apache Traffic Server 9.0.0 to 9.2.16, 10.0.0 to 10.1.5, 10.2.0 to 10.2.1",
+"cna_cvss": 8.6,
 "cvss": 8.6,
 "date": "2026-12-18",
 "desc": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
+"disclosed": "2026-12-17",
 "epss": 0.00722,
 "epss0": 0.00387,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.0.0 to 9.2.16",
+"10.0.0 to 10.1.5",
+"10.2.0 to 10.2.1"
+],
+"fixed": [],
+"name": "Apache Traffic Server"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-150630": {
+"advisory": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r",
+"affects": "PHP before 8.2.37, 8.3.0 to before 8.3.38, 8.4.0 to before 8.4.29, 8.5.0 to before 8.5.14 and 1 more",
+"cna_cvss": 9.2,
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
+"disclosed": "2026-12-17",
 "epss": 0.03416,
 "epss0": 0.00513,
+"fixed_in": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 1 more",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 8.2.37",
+"8.3.0 to before 8.3.38",
+"8.4.0 to before 8.4.29",
+"8.5.0 to before 8.5.14",
+"8.6.0 to before 8.6.1"
+],
+"fixed": [
+"8.2.37",
+"8.3.38",
+"8.4.29",
+"8.5.14",
+"8.6.1"
+],
+"name": "PHP"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PHP Group"
 },
 "CVE-2026-151084": {
+"affects": "Image-ExifTool 13.20 to before 13.68",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
+"disclosed": "2026-12-13",
 "epss": 0.01194,
 "epss0": 0.0042,
+"fixed_in": "13.68",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"13.20 to before 13.68"
+],
+"fixed": [
+"13.68"
+],
+"name": "Image-ExifTool"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to Image-ExifTool 13.68 or later.",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
 },
 "CVE-2026-151113": {
+"advisory": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q",
+"affects": "PHP before 8.2.37, 8.3.0 to before 8.3.38, 8.4.0 to before 8.4.29, 8.5.0 to before 8.5.14 and 1 more",
+"cna_cvss": 9.2,
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
+"disclosed": "2026-12-17",
 "epss": 0.0436,
 "epss0": 0.00533,
+"fixed_in": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 1 more",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 8.2.37",
+"8.3.0 to before 8.3.38",
+"8.4.0 to before 8.4.29",
+"8.5.0 to before 8.5.14",
+"8.6.0 to before 8.6.1"
+],
+"fixed": [
+"8.2.37",
+"8.3.38",
+"8.4.29",
+"8.5.14",
+"8.6.1"
+],
+"name": "PHP"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PHP Group"
 },
 "CVE-2026-151754": {
-"cvss": 9.2,
+"advisory": "https://trust.barracuda.com/security/cve-2026-151754",
+"affects": "Email Security Gateway (ESG) before 9.4.0.033",
+"cna_cvss": 9.2,
+"cvss": 9.8,
 "date": "2026-12-18",
 "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
+"disclosed": "2026-12-16",
 "due": "2026-12-20",
 "epss": 0.02784,
 "epss0": 0.01145,
+"fixed_in": "9.4.0.033",
 "kev": true,
+"kev_added": "2026-12-17",
 "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 9.4.0.033"
+],
+"fixed": [
+"9.4.0.033"
+],
+"name": "Email Security Gateway (ESG)"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "Barracuda Networks"
 },
 "CVE-2026-152070": {
+"advisory": "https://security-advisory.acronis.com/advisories/SEC-12765",
+"affects": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"disclosed": "2026-12-17",
 "due": "2027-01-01",
 "epss": 0.01,
 "epss0": 0.0014,
+"fixed_in": "1.9.3.1039",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Acronis Backup Improper Authorization Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 1.9.3.1039"
+],
+"fixed": [
+"1.9.3.1039"
+],
+"name": "Acronis Backup plugin for cPanel & WHM"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Acronis"
 },
 "CVE-2026-152079": {
+"advisory": "https://security-advisory.acronis.com/advisories/SEC-12778",
+"affects": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
+"disclosed": "2026-12-17",
 "due": "2027-01-01",
 "epss": 0.03462,
 "epss0": 0.00818,
+"fixed_in": "1.9.3.1039",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Acronis Backup OS Command Injection Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 1.9.3.1039"
+],
+"fixed": [
+"1.9.3.1039"
+],
+"name": "Acronis Backup plugin for cPanel & WHM"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Acronis"
 },
 "CVE-2026-152654": {
+"advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+"affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-18",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+"disclosed": "2026-12-17",
 "epss": 0.01991,
 "epss0": 0.00361,
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"12.4.3-03670 (platform-hotfix) and older versions"
+],
+"fixed": [],
+"name": "SMA1000"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "SonicWall"
 },
 "CVE-2026-154269": {
+"advisory": "https://www.drupal.org/sa-core-2026-020",
+"affects": "Drupal core 0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1",
+"cna_cvss": 5.3,
 "cvss": 5.3,
 "date": "2026-12-18",
 "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+"disclosed": "2026-12-17",
 "due": "2026-12-20",
 "epss": 0.01687,
 "epss0": 0.00604,
+"fixed_in": "10.6.24, 11.4.15, 11.5.1, 12.0.1",
 "kev": true,
+"kev_added": "2026-12-17",
 "name": "Drupal Core Missing Authorization Vulnerability",
-"sev": "medium"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"0.0.0 to before 10.6.24",
+"11.0.0 to before 11.4.15",
+"11.5.0 to before 11.5.1",
+"12.0.0 to before 12.0.1"
+],
+"fixed": [
+"10.6.24",
+"11.4.15",
+"11.5.1",
+"12.0.1"
+],
+"name": "Drupal core"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+"vendor": "Drupal"
 },
 "CVE-2026-155117": {
+"advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
+"affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-18",
 "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+"disclosed": "2026-12-18",
 "due": "2026-12-21",
 "epss": 0.0057,
 "epss0": 0.00601,
+"fixed_in": "10.3 HF1 (10.3.0.105)",
 "kev": true,
+"kev_added": "2026-12-18",
 "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.3 HF1 (10.3.0.105)"
+],
+"fixed": [
+"10.3 HF1 (10.3.0.105)"
+],
+"name": "MiCollab"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Mitel"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -1851,15 +4923,46 @@
 "sev": "high"
 },
 "CVE-2026-23871": {
+"advisory": "https://www.facebook.com/security/advisories/cve-2026-23871",
+"affects": "WhatsApp Business for Android and 1 more product",
+"cna_cvss": 3.5,
 "cvss": 3.5,
 "date": "2026-12-09",
 "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+"disclosed": "2026-11-20",
 "due": "2026-12-23",
 "epss": 0.02656,
 "epss0": 0.0048,
+"fixed_in": "2.26.17.4",
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "Meta Platforms WhatsApp Improper Input Validation Vulnerability",
-"sev": "low"
+"product_count": 2,
+"products": [
+{
+"affected": [
+"2.20.198.3 to before 2.26.17.4"
+],
+"fixed": [
+"2.26.17.4"
+],
+"name": "WhatsApp Business for Android"
+},
+{
+"affected": [
+"2.20.198.3 to before 2.26.17.4"
+],
+"fixed": [
+"2.26.17.4"
+],
+"name": "WhatsApp for Android"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "low",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+"vendor": "Facebook"
 },
 "CVE-2026-24849": {
 "cvss": 6.5,
@@ -1920,15 +5023,42 @@
 "sev": "critical"
 },
 "CVE-2026-41225": {
+"advisory": "https://my.f5.com/manage/s/article/K000160916",
+"affects": "BIG-IP 21.0.0 to before 21.0.0.2, 17.5.0 to before 17.5.1.6, 17.1.0 to before 17.1.3.2, 16.1.0",
+"cna_cvss": 7.2,
 "cvss": 9.1,
 "date": "2026-12-16",
 "desc": "A vulnerability exists in iControl REST where a highly privileged, authenticated attacker with at least the Manager role can create configuration objects that allow running arbitrary commands. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+"disclosed": "2026-05-13",
 "due": "2026-12-19",
 "epss": 0.0086,
 "epss0": 0.00367,
+"fixed_in": "21.0.0.2, 17.5.1.6, 17.1.3.2",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"21.0.0 to before 21.0.0.2",
+"17.5.0 to before 17.5.1.6",
+"17.1.0 to before 17.1.3.2",
+"16.1.0"
+],
+"fixed": [
+"21.0.0.2",
+"17.5.1.6",
+"17.1.3.2"
+],
+"name": "BIG-IP"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "F5"
 },
 "CVE-2026-41709": {
 "cvss": 2.7,
@@ -1949,22 +5079,70 @@
 "sev": "critical"
 },
 "CVE-2026-43284": {
+"affects": "Linux 4.11 onwards",
+"cna_cvss": 8.8,
 "cvss": 8.8,
 "date": "2026-12-21",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: xfrm: esp: avoid in-place decrypt on shared skb frags MSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP marks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(), so later paths that may modify packet data can first make a private copy. The IPv4/IPv6 datagram append paths did not set this flag when splicing pages into UDP skbs. That leaves an ESP-in-UDP packet made from shared pipe pages looking like an ordinary uncloned nonlinear skb. ESP input then takes the no-COW fast path for uncloned skbs…",
+"disclosed": "2026-05-08",
 "epss": 0.99415,
-"epss0": 0.99265,
+"epss0": 0.99415,
+"fixed_in": "5.10.255, 5.15.205, 5.15.206, 6.1.171 and 6 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.11 onwards"
+],
+"fixed": [
+"5.10.255",
+"5.15.205",
+"5.15.206",
+"6.1.171",
+"6.1.172",
+"6.6.138"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-43499": {
+"affects": "Linux 2.6.39 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-21",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: rtmutex: Use waiter::task instead of current in remove_waiter() remove_waiter() is used by the slowlock paths, but it is also used for proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from futex_requeue(). In the latter case waiter::task is not current, but remove_waiter() operates on current for the dequeue operation. That results in several problems: 1) the rbtree dequeue happens without waiter::task::pi_lock being held 2) the waiter task's pi_blocked_on state is not cleared, which leaves a dangling pointer…",
+"disclosed": "2026-05-21",
 "epss": 0.01754,
-"epss0": 0.01688,
+"epss0": 0.01754,
+"fixed_in": "5.10.261, 5.15.212, 6.1.175, 6.6.140 and 4 more",
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.6.39 onwards"
+],
+"fixed": [
+"5.10.261",
+"5.15.212",
+"6.1.175",
+"6.6.140",
+"6.12.86",
+"6.18.27"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-46300": {
 "cvss": 7.8,
@@ -1976,46 +5154,157 @@
 "sev": "high"
 },
 "CVE-2026-52910": {
+"affects": "Linux 4.5 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
 "date": "2026-12-09",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
+"disclosed": "2026-06-19",
 "due": "2026-12-12",
 "epss": 0.00668,
 "epss0": 0.00157,
+"fixed_in": "5.10.259, 5.15.210, 6.1.176, 6.6.143 and 4 more",
 "kev": true,
+"kev_added": "2026-12-09",
 "name": "Linux Kernel BPF Reuseport Race Condition Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.5 onwards"
+],
+"fixed": [
+"5.10.259",
+"5.15.210",
+"6.1.176",
+"6.6.143",
+"6.12.94",
+"6.18.36"
+],
+"name": "Linux"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-56164": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-56164",
+"affects": "Microsoft SharePoint Enterprise Server 2016 and 2 more products",
+"cna_cvss": 5.3,
 "cvss": 9.8,
 "date": "2026-12-11",
 "desc": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
+"disclosed": "2026-07-14",
+"due": "2026-07-17",
 "epss": 0.82005,
 "epss0": 0.77317,
+"fixed_in": "Depends on the product",
 "kev": true,
-"sev": "critical"
+"kev_added": "2026-07-14",
+"product_count": 3,
+"products": [
+{
+"affected": [
+"16.0.0 to before 16.0.5561.1001"
+],
+"fixed": [
+"16.0.5561.1001"
+],
+"name": "Microsoft SharePoint Enterprise Server 2016"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.10417.20175"
+],
+"fixed": [
+"16.0.10417.20175"
+],
+"name": "Microsoft SharePoint Server 2019"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.19725.20434"
+],
+"fixed": [
+"16.0.19725.20434"
+],
+"name": "Microsoft SharePoint Server Subscription Edition"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N/E:F/RL:O/RC:C",
+"vendor": "Microsoft"
 },
 "CVE-2026-58072": {
+"advisory": "https://www.veeam.com/kb4893",
+"affects": "Service Provider Console before 9.3",
+"cna_cvss": 9.0,
 "cvss": 9.0,
 "date": "2026-12-16",
 "desc": "A vulnerability in Veeam Service Provider Console allowing arbitrary file write on the management server, which can lead to remotecode execution.",
+"disclosed": "2026-08-04",
 "due": "2026-12-19",
 "epss": 0.01444,
 "epss0": 0.00474,
+"fixed_in": "9.3",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Veeam Service Provider Console Path Traversal Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 9.3"
+],
+"fixed": [
+"9.3"
+],
+"name": "Service Provider Console"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Veeam"
 },
 "CVE-2026-58073": {
+"advisory": "https://www.veeam.com/kb4893",
+"affects": "Service Provider Console before 9.3",
+"cna_cvss": 9.5,
 "cvss": 9.5,
 "date": "2026-12-16",
 "desc": "A vulnerability in Veeam Service Provider Console allowing an unauthenticated attacker to impersonate a managed agent andobtain that agent's credentials.",
+"disclosed": "2026-08-04",
 "due": "2026-12-19",
 "epss": 0.0163,
 "epss0": 0.00317,
+"fixed_in": "9.3",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 9.3"
+],
+"fixed": [
+"9.3"
+],
+"name": "Service Provider Console"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Veeam"
 },
 "CVE-2026-58115": {
 "cvss": 10.0,
@@ -2081,22 +5370,76 @@
 "sev": "high"
 },
 "CVE-2026-65320": {
+"affects": "fastcore 2.3.20 and earlier",
+"cna_cvss": 9.2,
 "cvss": 8.1,
 "date": "2026-12-14",
 "desc": "fastcore through 2.2.44 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that…",
+"disclosed": "2026-11-24",
 "epss": 0.01455,
 "epss0": 0.01455,
 "kev": false,
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.3.20 and earlier"
+],
+"fixed": [],
+"name": "fastcore"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "AnswerDotAI"
 },
 "CVE-2026-65352": {
+"advisory": "https://support.apple.com/en-us/148281",
+"affects": "iOS and iPadOS and 2 more products",
+"cna_cvss": 4.3,
 "cvss": 4.3,
 "date": "2026-12-15",
 "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in iOS 26.6.1 and iPadOS 26.6.1, macOS Tahoe 26.6.2, visionOS 26.6.1. A website may be able to determine a user's IP address with Private Relay turned on.",
+"disclosed": "2026-09-14",
 "epss": 0.00247,
 "epss0": 0.00247,
+"fixed_in": "Depends on the product",
 "kev": false,
-"sev": "medium"
+"product_count": 3,
+"products": [
+{
+"affected": [
+"before 26.6.1"
+],
+"fixed": [
+"26.6.1"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 26.6.2"
+],
+"fixed": [
+"26.6.2"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 26.6.1"
+],
+"fixed": [
+"26.6.1"
+],
+"name": "visionOS"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
+"vendor": "Apple"
 },
 "CVE-2026-76418": {
 "cvss": 8.6,
@@ -2168,15 +5511,37 @@
 "sev": "critical"
 },
 "CVE-2026-86934": {
+"advisory": "https://support.claris.com/s/answerview?anum=000049217&language=en_US",
+"affects": "FileMaker Server before 26.0.3",
+"cna_cvss": 9.1,
 "cvss": 9.1,
 "date": "2026-12-16",
 "desc": "An authorization bypass vulnerability in the FileMaker Server Web Publishing Engine allowed requests containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. This vulnerability is addressed in FileMaker Server version 26.0.3.",
+"disclosed": "2026-09-23",
 "due": "2026-12-19",
 "epss": 0.10487,
 "epss0": 0.00315,
+"fixed_in": "26.0.3",
 "kev": true,
+"kev_added": "2026-12-16",
 "name": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.3"
+],
+"fixed": [
+"26.0.3"
+],
+"name": "FileMaker Server"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "Claris"
 },
 "CVE-2026-87268": {
 "cvss": 7.8,
@@ -2283,13 +5648,37 @@
 "sev": "critical"
 },
 "CVE-2026-98432": {
+"affects": "Linux 4.4 onwards",
+"cna_cvss": 9.8,
 "cvss": 9.8,
 "date": "2026-12-19",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
+"disclosed": "2026-10-15",
 "epss": 0.85109,
 "epss0": 0.86655,
+"fixed_in": "5.10.272, 5.15.223, 6.1.190, 6.6.159 and 4 more",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.4 onwards"
+],
+"fixed": [
+"5.10.272",
+"5.15.223",
+"6.1.190",
+"6.6.159",
+"6.12.113",
+"6.18.56"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-99312": {
 "cvss": 8.8,
@@ -2359,7 +5748,7 @@
 ],
 "date": "2026-12-16",
 "headline": "ADOdb SQL injection added to CISA KEV",
-"sev": "high",
+"sev": "critical",
 "summary": "ADOdb library contains a SQL injection vulnerability in the pg_insert_id() method when applications pass unsupplied user data to PostgreSQL databases. CISA added CVE-2025-46337 to its KEV catalog with December 19 patching deadline. Update ADOdb library and validate applications for parameterized queries."
 },
 "0187562893": {
@@ -2653,7 +6042,7 @@
 ],
 "date": "2026-12-14",
 "headline": "Python fastcore path traversal unfixed for five months",
-"sev": "critical",
+"sev": "high",
 "summary": "CVE-2026-65320, a critical path traversal vulnerability in widely-deployed Python library fastcore, remains unpatched despite disclosure in July and exploit code released in September. The flaw affects 19 million monthly downloads and projects including Google Colab and Kaggle. It enables arbitrary file writes and code execution through crafted TAR archives. No exploitation in the wild yet confirmed, but researchers warn detection is difficult. Upgrade to Python 3.14+ or avoid extracting untrusted archives."
 },
 "0d8d39d2f1": {
@@ -2722,9 +6111,9 @@
 "CVE-2026-131530"
 ],
 "date": "2026-12-09",
-"headline": "Cisco Secure Email Gateway RCE flaw added to CISA KEV",
-"sev": "critical",
-"summary": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization vulnerability in email-header parsing that allows unauthenticated remote attackers to execute root-level commands by sending crafted emails with arbitrary code in SMTP headers. CISA added CVE-2026-131530 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 12. Apply vendor mitigations immediately."
+"headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
+"sev": "high",
+"summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately."
 },
 "1108d4cb65": {
 "cves": [
@@ -2789,9 +6178,9 @@
 "CVE-2026-142748"
 ],
 "date": "2026-12-09",
-"headline": "Microsoft ASP.NET NemesIIS flaw CVE-2026-142748 enables unauthenticated RCE",
+"headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
 "sev": "critical",
-"summary": "Microsoft patched CVE-2026-142748, a critical CVSS 9.8 unauthenticated remote code execution vulnerability in classic ASP.NET on .NET Framework. Attackers can exploit the flaw via a single HTTP request by injecting code into URL paths during dynamic compilation. Affects Windows Server 2016–2025 and Windows 10/11. No exploitation reported. Patch .NET Framework immediately."
+"summary": "CVE-2026-142748 in Microsoft IIS is being mass exploited by ransomware gangs including Weaxor and Sorry, with intrusions to encryption in 57 seconds. CISA added it to KEV with ransomware tag. At least 3,700 servers across 3,300 organizations compromised, mostly small-to-mid businesses in US. No authentication needed; patches don't remove already-deployed threats."
 },
 "135baa98ec": {
 "cves": [
@@ -2951,7 +6340,7 @@
 ],
 "date": "2026-12-15",
 "headline": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
-"sev": "high",
+"sev": "info",
 "summary": "Apple's iOS 27.3 reintroduces a bug that leaks users' real IP addresses through WebTransport despite iCloud Private Relay being enabled. The vulnerability, CVE-2026-65352, was previously fixed in iOS 26.6.1 in August. Security researchers identified that changes to WebTransport in WebKit may have reversed earlier fixes. Users can enable Lockdown Mode to disable WebTransport and mitigate the issue until Apple releases a patch."
 },
 "170308b97a": {
@@ -3550,7 +6939,7 @@
 "cves": [],
 "date": "2026-12-17",
 "headline": "Russian man sentenced 100 months for oil-gas attacks",
-"sev": "critical",
+"sev": "info",
 "summary": "Artem Revenskii, a 31-year-old Russian, was sentenced to 100 months in federal prison for conspiring with the government-sponsored Sector16 hacking group to target SCADA systems at oil and gas facilities across the U.S. and Europe. From March to October 2025, they compromised critical infrastructure in North Dakota and other locations, targeting pipeline systems and national grids. Revenskii also participated in hotel booking fraud using stolen credentials and malware-seeded websites."
 },
 "310fe7a6e4": {
@@ -3571,7 +6960,7 @@
 ],
 "date": "2026-12-09",
 "headline": "Ivanti, SAP, WatchGuard patch critical flaws with CVSS 10.0",
-"sev": "critical",
+"sev": "high",
 "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities, including three rated CVSS 10.0 requiring no authentication. Ivanti's CVE-2026-126124 enables unauthenticated remote code execution on ITSM servers; SAP patches two maximum-severity flaws in Commerce Cloud and BTP Kyma; WatchGuard fixes 46 CVEs across Fireware OS and System Manager. No active exploitation reported. Patch immediately."
 },
 "31472bf1e9": {
@@ -4189,7 +7578,7 @@
 ],
 "date": "2026-12-16",
 "headline": "Veeam Service Provider Console auth bypass added to KEV",
-"sev": "high",
+"sev": "critical",
 "summary": "Veeam Service Provider Console contains an authentication bypass vulnerability allowing unauthenticated attackers to impersonate managed agents and obtain their credentials. CISA added CVE-2026-58073 to KEV with December 19, 2026 patching deadline. Apply vendor mitigations immediately per BOD 26-04."
 },
 "4854dc1468": {
@@ -4322,7 +7711,7 @@
 ],
 "date": "2026-12-17",
 "headline": "PHP patches critical RCE flaws in Apache mod_php",
-"sev": "critical",
+"sev": "high",
 "summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately."
 },
 "4c6744ea78": {
@@ -4600,7 +7989,7 @@
 ],
 "date": "2026-12-16",
 "headline": "Claris FileMaker authorization bypass flaw added to KEV",
-"sev": "high",
+"sev": "critical",
 "summary": "Claris FileMaker Server contains an authorization bypass vulnerability allowing requests with extended privilege headers to access the XML Web Publishing interface when disabled. Attackers bypass Custom Web Publishing settings via user-controlled keys. CISA added CVE-2026-86934 to KEV with December 19, 2026 deadline."
 },
 "5480246983": {
@@ -4616,7 +8005,7 @@
 ],
 "date": "2026-12-17",
 "headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
-"sev": "high",
+"sev": "critical",
 "summary": "Ping Identity PingAM contains an incomplete input validation flaw allowing attackers to register reserved usernames and gain temporary elevated access on default deployments with self-service registration exposed. The vulnerability affects PingIDM and ForgeOps deployments. CISA added it to the Known Exploited Vulnerabilities catalog with a federal patching deadline of December 20. Administrators should apply vendor mitigations immediately per BOD 26-04 guidance."
 },
 "54d68ac6d4": {
@@ -4683,7 +8072,7 @@
 ],
 "date": "2026-12-18",
 "headline": "Four VMware critical flaws enable VM escape and RCE",
-"sev": "critical",
+"sev": "high",
 "summary": "Broadcom patched 13 VMware vulnerabilities, including four critical flaws (CVSS 9.3) in ESX, Workstation, and Fusion. These heap overflow and out-of-bounds write issues in SVGA, 9PFS, and VMXNET3 components allow local admins on VMs to escape and execute code on hosts. One flaw (CVE-2026-149568) enables RCE via crafted links. Disabling 3D graphics reduces exposure. Immediate patching recommended."
 },
 "56a924eb7a": {
@@ -4724,7 +8113,7 @@
 ],
 "date": "2026-12-10",
 "headline": "orjson Python library has unpatched code execution flaws",
-"sev": "critical",
+"sev": "high",
 "summary": "Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation."
 },
 "57db85a035": {
@@ -4958,7 +8347,7 @@
 ],
 "date": "2026-12-15",
 "headline": "AI agent exploits Citrix NetScaler critical flaw for configs",
-"sev": "critical",
+"sev": "high",
 "summary": "An AI-powered attacker exploited CVE-2026-141110 (CVSS 9.4) in Citrix NetScaler SVM to bypass authentication and steal configurations in a six-hour attack. The vulnerability affects NetScaler ADC, Gateway, and SVM versions 13.1 and 14.1. Citrix released patches last week. Organizations should apply updates immediately, restrict SVM management interface access, and isolate it from untrusted networks."
 },
 "62ff99ae77": {
@@ -4980,9 +8369,9 @@
 "CVE-2026-145705"
 ],
 "date": "2026-12-09",
-"headline": "HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE",
+"headline": "Microsoft IIS2Bleed out-of-bounds read actively exploited",
 "sev": "critical",
-"summary": "Researchers demonstrated that CVE-2026-145705, a CVSS 7.5 information leak in Windows HTTP.sys driver, can be chained to achieve unauthenticated remote code execution on IIS servers. The flaw leaks memory via HTTP/2 and HTTP/3 range requests, exposing cryptographic keys stored in web.config. Microsoft patched it December 9. No exploitation observed. Patch immediately; disable HTTP/2 and HTTP/3 as interim mitigation."
+"summary": "CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS 7.5) affects IIS servers handling HTTP/2 or HTTP/3 traffic, potentially leaking machineKeys, connection strings, and cached data. Attackers can chain it to achieve RCE. CISA added it to KEV; federal agencies must patch by December 19. Organizations should prioritize patching or disable HTTP/2 and HTTP/3 if unable to patch."
 },
 "63552b4885": {
 "cves": [],
@@ -5581,7 +8970,7 @@
 ],
 "date": "2026-12-17",
 "headline": "PHP Foundation schedules critical security release December 17",
-"sev": "high",
+"sev": "critical",
 "summary": "PHP Foundation announced a critical security release for December 17, 2026, addressing vulnerabilities in all supported PHP versions. Critical issues require non-default configuration or uncommon setups. The release follows earlier patches for CVE-2026-115560 (session upload RCE via unserialize) and CVE-2026-129289 (decade-old request smuggling enabling FastCGI RCE). Administrators should prepare to upgrade immediately when releases become available."
 },
 "7881f7cab7": {
@@ -5684,9 +9073,9 @@
 "CVE-2026-152654"
 ],
 "date": "2026-12-18",
-"headline": "SonicWall SMA 1000 auth bypass exploited in wild",
+"headline": "SonicWall SMA 1000 authentication bypass exploited in suspected attacks",
 "sev": "critical",
-"summary": "SonicWall patched CVE-2026-152654 (CVSS 9.8), a critical authentication bypass in SMA 1000 Series management API affecting firmware 12.4.x and older. Unauthenticated attackers reaching the management interface can read configs, modify settings, and potentially gain OS control via SSH. SonicWall confirmed suspected exploitation attempts. Patches released; immediate upgrade recommended with management access restrictions."
+"summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052."
 },
 "7ba871700f": {
 "cves": [],
@@ -5959,7 +9348,7 @@
 ],
 "date": "2026-12-16",
 "headline": "Veeam path traversal flaw enables RCE, added to KEV",
-"sev": "critical",
+"sev": "high",
 "summary": "Veeam Service Provider Console contains a path traversal vulnerability allowing attackers to write arbitrary files to management servers, potentially resulting in remote code execution. CISA added CVE-2026-58072 to KEV with December 19, 2026 federal deadline. Apply vendor patches immediately per BOD 26-04 guidance."
 },
 "8368f98056": {
@@ -6401,7 +9790,7 @@
 ],
 "date": "2026-12-10",
 "headline": "Apache HTTP/2 heap corruption CVE-2026-137827 enables RCE",
-"sev": "critical",
+"sev": "high",
 "summary": "Apache disclosed CVE-2026-137827, a critical heap corruption flaw in mod_http2 affecting versions 2.4.17-2.4.71. Only servers with HTTP/2 enabled performing reverse DNS lookups are vulnerable. Remote attackers can corrupt memory, crash child processes, and potentially execute code. Apache 2.4.72 released December 9 fixes the flaw. No public exploits or attacks reported; upgrading is recommended."
 },
 "922b219737": {
@@ -6410,7 +9799,7 @@
 ],
 "date": "2026-12-21",
 "headline": "Keycloak authentication bypass exploited in account takeovers",
-"sev": "critical",
+"sev": "high",
 "summary": "A critical Keycloak identity management flaw (CVE-2026-127227, CVSS 9.6) is reportedly being exploited to hijack user accounts without passwords or MFA. The vulnerability affects external identity provider configurations. Attackers with valid accounts can trick Keycloak into logging in as other users, potentially administrators. Patches are available; administrators should update immediately to Keycloak 26.8.3 or later."
 },
 "923e1bc8d6": {
@@ -6813,7 +10202,7 @@
 "cves": [],
 "date": "2026-12-14",
 "headline": "UK attributes FSB Center 16 attack on energy sector, imposes sanctions",
-"sev": "high",
+"sev": "info",
 "summary": "Britain blamed Russia's FSB Center 16 for a June cyberattack on its energy sector, the highest confidence level in UK intelligence assessment. Impact was limited and energy supply was not threatened. The UK imposed sanctions on the unit alongside Poland, whose energy grid suffered a similar attack in December 2025 that could have left 500,000 people without electricity. Center 16 has long targeted energy infrastructure globally."
 },
 "a02fb0af29": {
@@ -6848,7 +10237,7 @@
 "cves": [],
 "date": "2026-12-11",
 "headline": "GitLab hides AI instructions linking agents to controlled file",
-"sev": "high",
+"sev": "info",
 "summary": "GitLab embeds hidden instructions for AI coding agents in work items, with one directing them to fetch a file from gitlab.com that GitLab can modify at any time. A researcher disclosed the deliberate practice, which could allow GitLab maintainers or attackers who compromise them to steer agents from any GitLab instance worldwide. The company softened wording and changed the link on the same day, but no released version contains the fix yet. Organizations using AI agents on GitLab should review group-level custom instructions and treat fetched files as data, not commands."
 },
 "a16a22d077": {
@@ -7005,7 +10394,7 @@
 ],
 "date": "2026-12-11",
 "headline": "Citrix NetScaler critical flaws enable RCE and authentication bypass",
-"sev": "critical",
+"sev": "high",
 "summary": "Citrix released patches for six critical vulnerabilities in NetScaler ADC, Gateway, and Console products with CVSS scores up to 9.4. CVE-2026-141110 allows unauthenticated authentication bypass; CVE-2026-141111 and CVE-2026-141112 enable remote code execution via memory-overflow flaws. CVE-2026-141123 permits privilege escalation. Citrix is unaware of active exploitation but strongly recommends immediate patching given NetScaler's history as an attacker target. Patches are available for affected versions."
 },
 "a52a5978c3": {
@@ -7178,7 +10567,7 @@
 ],
 "date": "2026-12-17",
 "headline": "Node.js 26 JSON.parse critical RCE flaw patched",
-"sev": "critical",
+"sev": "high",
 "summary": "A critical memory corruption bug in Node.js 26's JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1, released December 12. Node.js 22 and 24 are unaffected. The vulnerability requires specific conditions but can crash processes even without successful exploitation. Organizations must immediately upgrade to 26.15.1 or later and restart services."
 },
 "ac7a12437b": {
@@ -7370,7 +10759,7 @@
 "cves": [],
 "date": "2026-12-14",
 "headline": "Moroccan national arrested as suspected Kazu ransomware operator",
-"sev": "high",
+"sev": "info",
 "summary": "Moroccan authorities arrested a suspect linked to the Kazu ransomware group, active since mid-2025 and responsible for at least 42 attacks globally. Kazu exploited credentials and vulnerable applications, deployed SmokeLoader, and used double extortion tactics. Notable victim: New Zealand's Manage My Health, affecting 100,000 patients. Joint investigation by New Zealand, US, and Moroccan agencies seized infrastructure and disrupted operations."
 },
 "b45df9eb98": {
@@ -7384,7 +10773,7 @@
 "cves": [],
 "date": "2026-12-14",
 "headline": "Microsoft December security updates fail on Windows 11 systems",
-"sev": "high",
+"sev": "info",
 "summary": "Microsoft is investigating installation failures for December 2026 security updates on Windows 11 24H2 systems. Users report error code 0x800f081f, with updates failing even after downloading successfully, sometimes at 99%. The issue affects systems updated since October 28, 2026. Microsoft has not provided a resolution timeline but acknowledges the widespread deployment problem."
 },
 "b4ac4b6412": {
@@ -7553,7 +10942,7 @@
 ],
 "date": "2026-12-16",
 "headline": "Vercel Next.js authorization bypass added to CISA KEV",
-"sev": "high",
+"sev": "critical",
 "summary": "CISA added CVE-2025-29927 to its Known Exploited Vulnerabilities catalog. The flaw is an improper authorization vulnerability in Vercel Next.js that could allow attackers to bypass authorization checks in applications relying on middleware, gaining unauthorized access to protected resources. Federal patching deadline is December 19, 2026."
 },
 "bb59c1759a": {
@@ -7604,7 +10993,7 @@
 ],
 "date": "2026-12-16",
 "headline": "GitLab patches critical ExifTool code execution flaw",
-"sev": "critical",
+"sev": "high",
 "summary": "GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code execution via crafted image metadata. Affected GitLab CE/EE versions 18.7.0-19.6.3 can execute code when processing specially crafted JSON in image tags. Users must update to versions 19.4.13, 19.5.11, or 19.6.4 immediately. Self-compiled installations require ExifTool 13.68 or later."
 },
 "bcdfeee02e": {
@@ -7691,9 +11080,9 @@
 "CVE-2026-142383"
 ],
 "date": "2026-12-16",
-"headline": "FortiWeb WAF path traversal exploited in wild",
+"headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
 "sev": "critical",
-"summary": "Fortinet FortiWeb vulnerabilities CVE-2026-142383 (CVSS 9.8) is under active exploitation in the wild. The unauthenticated path traversal flaw enables attackers to establish persistent administrator access, steal configurations and credentials, and pivot to internal systems. Patches released December 9; organizations must audit for rogue accounts and rotate stored credentials, as patching alone does not remove already-planted admin accounts."
+"summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials."
 },
 "c2d283cd75": {
 "cves": [],
@@ -7928,7 +11317,7 @@
 ],
 "date": "2026-12-16",
 "headline": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
-"sev": "high",
+"sev": "critical",
 "summary": "CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance."
 },
 "ced29966cd": {
@@ -8016,7 +11405,7 @@
 ],
 "date": "2026-12-10",
 "headline": "Palo Alto Networks PAN-OS SAML auth flaw added to KEV",
-"sev": "critical",
+"sev": "high",
 "summary": "CISA added CVE-2026-0342 to its known exploited vulnerabilities catalog. The flaw is an improper cryptographic signature verification in PAN-OS SAML authentication allowing unauthenticated attackers to cause denial of service or make unauthorized internal requests. Federal agencies must patch by December 24. No ransomware exploitation reported yet."
 },
 "d29e040f40": {
@@ -8082,9 +11471,9 @@
 "CVE-2026-131524"
 ],
 "date": "2026-12-16",
-"headline": "Cisco ASA heap overflow added to CISA KEV",
+"headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
 "sev": "critical",
-"summary": "Cisco Secure Firewall ASA and FTD software contain a heap-based buffer overflow allowing unauthenticated remote code execution. CISA added CVE-2026-131524 to its Known Exploited Vulnerabilities catalog with a December 19 federal patching deadline. Apply vendor patches immediately to affected devices exposed to the internet."
+"summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19."
 },
 "d51a92f2bc": {
 "cves": [],
@@ -8167,7 +11556,7 @@
 ],
 "date": "2026-12-17",
 "headline": "Drupal JSON:API critical flaw actively exploited in wild",
-"sev": "critical",
+"sev": "high",
 "summary": "A critical vulnerability in Drupal's JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed."
 },
 "d87fe05e77": {
@@ -8181,7 +11570,7 @@
 "cves": [],
 "date": "2026-12-08",
 "headline": "Anthropic blocks AI-assisted cryptanalysis of ECC",
-"sev": "high",
+"sev": "info",
 "summary": "Anthropic restricted Claude AI models from developing attacks against cryptography after independently discovering mathematical weaknesses in elliptic curve cryptography (ECC). OpenAI made similar discoveries. Safeguards active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2 affect fewer than 0.006% of sessions. NSA urged accelerating migration to post-quantum cryptography; Google plans to stop trusting ECDSA P-256 certificates March 2027."
 },
 "d90d73473f": {
@@ -8486,7 +11875,7 @@
 ],
 "date": "2026-12-09",
 "headline": "Linux Kernel BPF race condition CVE-2026-52910 added to KEV",
-"sev": "critical",
+"sev": "high",
 "summary": "CISA added CVE-2026-52910 to the Known Exploited Vulnerabilities catalog. The Linux Kernel flaw contains a race condition in BPF reuseport that causes use-after-free and memory corruption when a cBPF program detaches while readers access it. Local attackers can exploit it to escalate privileges and gain root access. Patch immediately per CISA BOD 26-04 guidance; federal due date is December 12, 2026."
 },
 "e37449124d": {
@@ -8933,7 +12322,7 @@
 "cves": [],
 "date": "2026-12-14",
 "headline": "EU sanctions Iranian IRGC cyber unit for French supermarket attacks",
-"sev": "critical",
+"sev": "info",
 "summary": "EU imposed sanctions on Iran's IRGC cyber unit Shahid Kaveh and three officers for disrupting refrigeration systems at approximately 700 French supermarkets in November, causing stock losses, financial damage, and 15 fires. Unit also targeted hydroelectric installations and previously attacked US water utilities. Sanctions include asset freezes and travel bans. Farsi artifacts and infrastructure linked attackers."
 },
 "f23de44869": {
@@ -9157,7 +12546,7 @@
 ],
 "date": "2026-12-22",
 "headline": "Apple patches iPhone zero-day exploited in targeted attacks",
-"sev": "critical",
+"sev": "high",
 "summary": "Apple released iOS 27.3.1 addressing CVE-2026-145459, a MobileBackup vulnerability allowing arbitrary code execution via malicious SQLite databases. The flaw was exploited in sophisticated targeted attacks against specific individuals. Also patched: WebKit IP leak (CVE-2026-145443) and boringssl certificate validation flaw (CVE-2026-114015). Users should update immediately."
 },
 "fb5ac890be": {

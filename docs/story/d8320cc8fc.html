@@ -72,9 +72,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -95,10 +106,12 @@ footer a { margin-right: 1rem; }
 </div></header>
 <main><div class="wrap">
   <article>
-    <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-17T07:14:15Z">Dec 17, 2026</time></div>
+    <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-17T07:14:15Z">Dec 17, 2026</time></div>
     <h1>Drupal JSON:API critical flaw actively exploited in wild</h1>
-    <p class="lede">A critical vulnerability in Drupal&#x27;s JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed.</p>
+    <p class="why">Why high: exploited (CISA), CVSS 5.3, no login needed. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A critical vulnerability in Drupal&#x27;s JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed.</p>
   </article>
+<section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Drupal core</td><td>0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1</td><td>10.6.24, 11.4.15, 11.5.1, 12.0.1</td></tr></table><p style="margin-top:1rem"><a class="btn primary" href="https://www.drupal.org/sa-core-2026-020" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-17">Dec 17, 2026</time><b>CVE published</b></li><li class=hot><time datetime="2026-12-17">Dec 17, 2026</time><a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" rel="noopener">Drupal JSON:API critical flaw actively exploited in wild</a> <span class="muted">The Hacker News</span></li><li class=hot><time datetime="2026-12-17">Dec 17, 2026</time><b>CISA confirmed attacks, federal patch deadline Dec 20</b></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-154269">CVE-2026-154269</a> <span class="chip">CVSS 5.3</span> <span class="chip">EPSS 2%</span> <span class="chip kev">Exploited (CISA KEV)</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
   <section><h2>Sources</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li><li><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-154269" rel="noopener">CISA KEV</a><span class="muted">Read the original article</span></li><li><a href="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>

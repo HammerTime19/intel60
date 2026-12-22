@@ -72,9 +72,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -95,10 +106,12 @@ footer a { margin-right: 1rem; }
 </div></header>
 <main><div class="wrap">
   <article>
-    <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-14T19:32:22Z">Dec 14, 2026</time></div>
+    <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-14T19:32:22Z">Dec 14, 2026</time></div>
     <h1>Python fastcore path traversal unfixed for five months</h1>
-    <p class="lede">CVE-2026-65320, a critical path traversal vulnerability in widely-deployed Python library fastcore, remains unpatched despite disclosure in July and exploit code released in September. The flaw affects 19 million monthly downloads and projects including Google Colab and Kaggle. It enables arbitrary file writes and code execution through crafted TAR archives. No exploitation in the wild yet confirmed, but researchers warn detection is difficult. Upgrade to Python 3.14+ or avoid extracting untrusted archives.</p>
+    <p class="why">Why high: CVSS 8.1, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">CVE-2026-65320, a critical path traversal vulnerability in widely-deployed Python library fastcore, remains unpatched despite disclosure in July and exploit code released in September. The flaw affects 19 million monthly downloads and projects including Google Colab and Kaggle. It enables arbitrary file writes and code execution through crafted TAR archives. No exploitation in the wild yet confirmed, but researchers warn detection is difficult. Upgrade to Python 3.14+ or avoid extracting untrusted archives.</p>
   </article>
+<section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>fastcore</td><td>2.3.20 and earlier</td><td>Not stated</td></tr></table><p style="margin-top:0.75rem"><b>No fixed version in the official record.</b> That doesn't mean there is no fix: check the vendor.</p><p class="muted" style="margin-top:0.75rem">The official record doesn't link a vendor advisory.</p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-11-24">Nov 24, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-14">Dec 14, 2026</time><a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/" rel="noopener">Python fastcore path traversal unfixed for five months</a> <span class="muted">BleepingComputer</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-65320">CVE-2026-65320</a> <span class="chip">CVSS 8.1</span> <span class="chip">EPSS 1%</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1203/" rel="noopener">T1203 Exploitation for Client Execution</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
   <section><h2>Source</h2><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>

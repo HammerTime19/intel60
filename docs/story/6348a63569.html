@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE | Intel60</title>
-<meta name="description" content="Researchers demonstrated that CVE-2026-145705, a CVSS 7.5 information leak in Windows HTTP.sys driver, can be chained to achieve unauthenticated remote…">
+<title>Microsoft IIS2Bleed out-of-bounds read actively exploited | Intel60</title>
+<meta name="description" content="CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS…">
 <link rel="canonical" href="https://intel60.app/story/6348a63569">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE | Intel60">
-<meta property="og:description" content="Researchers demonstrated that CVE-2026-145705, a CVSS 7.5 information leak in Windows HTTP.sys driver, can be chained to achieve unauthenticated remote…">
+<meta property="og:title" content="Microsoft IIS2Bleed out-of-bounds read actively exploited | Intel60">
+<meta property="og:description" content="CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS…">
 <meta property="og:url" content="https://intel60.app/story/6348a63569">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -72,9 +72,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -86,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE", "description": "Researchers demonstrated that CVE-2026-145705, a CVSS 7.5 information leak in Windows HTTP.sys driver, can be chained to achieve unauthenticated remote code execution on IIS servers. The flaw leaks memory via HTTP/2 and HTTP/3 range requests, exposing cryptographic keys stored in web.config. Microsoft patched it December 9. No exploitation observed. Patch immediately; disable HTTP/2 and HTTP/3 as interim mitigation.", "datePublished": "2026-12-09T07:04:21Z", "dateModified": "2026-12-09T07:30:38Z", "url": "https://intel60.app/story/6348a63569", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html", "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Microsoft IIS2Bleed out-of-bounds read actively exploited", "description": "CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS 7.5) affects IIS servers handling HTTP/2 or HTTP/3 traffic, potentially leaking machineKeys, connection strings, and cached data. Attackers can chain it to achieve RCE. CISA added it to KEV; federal agencies must patch by December 19. Organizations should prioritize patching or disable HTTP/2 and HTTP/3 if unable to patch.", "datePublished": "2026-12-09T07:04:21Z", "dateModified": "2026-12-17T11:53:15Z", "url": "https://intel60.app/story/6348a63569", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/", "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/", "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -96,12 +107,14 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-09T07:04:21Z">Dec 9, 2026</time></div>
-    <h1>HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE</h1>
-    <p class="lede">Researchers demonstrated that CVE-2026-145705, a CVSS 7.5 information leak in Windows HTTP.sys driver, can be chained to achieve unauthenticated remote code execution on IIS servers. The flaw leaks memory via HTTP/2 and HTTP/3 range requests, exposing cryptographic keys stored in web.config. Microsoft patched it December 9. No exploitation observed. Patch immediately; disable HTTP/2 and HTTP/3 as interim mitigation.</p>
+    <h1>Microsoft IIS2Bleed out-of-bounds read actively exploited</h1>
+    <p class="why">Why critical: exploited (CISA), CVSS 7.5, no login needed, 81% exploit odds. <span>Rated by fixed rules, not AI.</span></p><p class="lede">CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS 7.5) affects IIS servers handling HTTP/2 or HTTP/3 traffic, potentially leaking machineKeys, connection strings, and cached data. Attackers can chain it to achieve RCE. CISA added it to KEV; federal agencies must patch by December 19. Organizations should prioritize patching or disable HTTP/2 and HTTP/3 if unable to patch.</p>
   </article>
+<section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Windows 10 Version 1809</td><td>10.0.17763.0 to before 10.0.17763.9623</td><td>10.0.17763.9623</td></tr><tr><td>Windows 10 Version 21H2</td><td>10.0.19044.0 to before 10.0.19044.7940</td><td>10.0.19044.7940</td></tr><tr><td>Windows 10 Version 22H2</td><td>10.0.19045.0 to before 10.0.19045.7940</td><td>10.0.19045.7940</td></tr><tr><td>Windows 11 Version 24H2</td><td>10.0.26100.0 to before 10.0.26100.10248</td><td>10.0.26100.10248</td></tr><tr><td>Windows 11 Version 25H2</td><td>10.0.26200.0 to before 10.0.26200.10248</td><td>10.0.26200.10248</td></tr><tr><td>Windows 11 version 26H1</td><td>10.0.28000.0 to before 10.0.28000.3779</td><td>10.0.28000.3779</td></tr></table><p class="muted" style="margin-top:0.5rem">And 6 more products. See the CVE record for the full list.</p><p style="margin-top:1rem"><a class="btn primary" href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-08">Dec 8, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-09">Dec 9, 2026</time><a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html" rel="noopener">HTTP.sys IIS2Bleed flaw CVE-2026-145705 leaks memory, enables RCE</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-11">Dec 11, 2026</time><a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html" rel="noopener">Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-13">Dec 13, 2026</time><b>Exploit odds jumped from 1% to 81%</b></li><li><time datetime="2026-12-14">Dec 14, 2026</time><a href="https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html" rel="noopener">Microsoft IIS zero-day and critical flaws exploited in wild</a> <span class="muted">The Hacker News</span></li><li class=hot><time datetime="2026-12-16">Dec 16, 2026</time><b>CISA confirmed attacks, federal patch deadline Dec 19</b></li><li class=hot><time datetime="2026-12-17">Dec 17, 2026</time><a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/" rel="noopener">Microsoft IIS2Bleed out-of-bounds read actively exploited</a> <span class="muted">SecurityWeek</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-145705">CVE-2026-145705</a> <span class="chip">CVSS 7.5</span> <span class="chip jump" title="Up from 1% when first reported">EPSS ↑ 81%</span> <span class="chip kev">Exploited (CISA KEV)</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
-  <section><h2>Sources</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>
