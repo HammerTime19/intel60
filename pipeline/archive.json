@@ -4653,6 +4653,13 @@
 "sev": "critical",
 "summary": "Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation."
 },
+"57db85a035": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "Cyberattack disrupts major Russian pharmacy chains",
+"sev": "high",
+"summary": "Four pharmacy chains owned by Erkapharm Group suspended operations following a suspected cyberattack affecting Moscow and St. Petersburg. Services including stores, websites, mobile apps and customer support went offline. The company serves seven million customers monthly across 1,100 stores. No hacking group has been identified and Erkapharm has not publicly confirmed the attack, though industry sources attribute it to a cyberattack."
+},
 "58112a1964": {
 "cves": [],
 "date": "2026-11-18",

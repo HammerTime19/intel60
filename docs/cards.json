@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T14:01:04Z",
+ "updated": "2026-12-22T14:30:43Z",
  "cards": [
+  {
+   "id": "57db85a035",
+   "headline": "Cyberattack disrupts major Russian pharmacy chains",
+   "summary": "Four pharmacy chains owned by Erkapharm Group suspended operations following a suspected cyberattack affecting Moscow and St. Petersburg. Services including stores, websites, mobile apps and customer support went offline. The company serves seven million customers monthly across 1,100 stores. No hacking group has been identified and Erkapharm has not publicly confirmed the attack, though industry sources attribute it to a cyberattack.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+   "published": "2026-12-22T14:15:00Z",
+   "added": "2026-12-22T14:30:43Z",
+   "also": []
+  },
   {
    "id": "d9ba1ab2b7",
    "headline": "Australian crime gangs behind wave of business data breaches",
@@ -7995,30 +8009,6 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
-    }
-   ]
-  },
-  {
-   "id": "626370842d",
-   "headline": "Clinique Bizet ransomware attack cancels 150 operations",
-   "summary": "A ransomware attack on Clinique Bizet, a private Paris clinic, forced cancellation of surgeries scheduled for Monday and Tuesday. The attack disrupted software and phone systems, with patients requiring urgent operations transferred to other facilities. The clinic's backup systems status remains unclear; France's cybersecurity agency ANSSI is investigating.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-   "published": "2026-12-08T14:15:00Z",
-   "added": "2026-12-08T14:30:44Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1486",
-     "name": "Data Encrypted for Impact"
-    },
-    {
-     "id": "T1490",
-     "name": "Inhibit System Recovery"
     }
    ]
   }
