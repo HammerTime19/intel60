@@ -1242,11 +1242,13 @@
 },
 "CVE-2026-138442": {
 "cvss": 9.3,
-"date": "2026-12-18",
+"date": "2026-12-22",
 "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
+"due": "2026-12-25",
 "epss": 0.01582,
 "epss0": 0.00624,
-"kev": false,
+"kev": true,
+"name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
 "sev": "critical"
 },
 "CVE-2026-139281": {
@@ -1479,9 +1481,11 @@
 "cvss": 7.0,
 "date": "2026-12-22",
 "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+"due": "2026-12-25",
 "epss": 0.00355,
 "epss0": 0.00355,
-"kev": false,
+"kev": true,
+"name": "Apple iOS and iPadOS SQL Injection Vulnerability",
 "sev": "high"
 },
 "CVE-2026-145693": {
@@ -2381,6 +2385,15 @@
 "sev": "high",
 "summary": "Three major US insurers disclosed security incidents this week. MetLife's November 18 breach exposed group benefits portal data; Athene's December 9 intrusion accessed personal information of substantial individuals; Allstate's November 18 incident, allegedly AI-driven, caused major operational outages through early December. No confirmed financial losses reported. Principal Financial Group and Liberty Mutual also recently disclosed incidents, suggesting coordinated targeting of insurance industry."
 },
+"02695a13cd": {
+"cves": [
+"CVE-2026-145459"
+],
+"date": "2026-12-22",
+"headline": "Apple iOS SQLi flaw added to CISA KEV catalog",
+"sev": "critical",
+"summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup that may lead to arbitrary code execution when processing maliciously crafted SQLite databases. CISA added CVE-2026-145459 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Apply vendor mitigations immediately following BOD 26-04 guidance."
+},
 "033b7c10af": {
 "cves": [],
 "date": "2026-11-17",
@@ -2394,6 +2407,15 @@
 "headline": "Booking.com third-party breach exposes ID verification data",
 "sev": "high",
 "summary": "Booking.com disclosed a breach at a third-party identity verification service provider that exposed personal information from identification documents and verification images. Booking.com's own systems were not compromised. The specific provider name, number of affected individuals, and breach timeline remain undisclosed. The company warns of phishing and fraud risks and recommends monitoring financial accounts, using unique passwords, and reporting suspicious activity immediately."
+},
+"03da5e1a82": {
+"cves": [
+"CVE-2026-138442"
+],
+"date": "2026-12-22",
+"headline": "ServiceNow AI Platform unsafe reflection flaw in KEV",
+"sev": "critical",
+"summary": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing unauthenticated remote code execution by bypassing script sandbox restrictions. CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Prioritize remediation immediately per BOD 26-04 guidance."
 },
 "04dad7bd60": {
 "cves": [],
@@ -3886,6 +3908,13 @@
 "headline": "GTA VI hacker sentenced to seven years, released same day",
 "sev": "info",
 "summary": "A British cybercriminal who hacked Rockstar Games and leaked Grand Theft Auto VI footage was sentenced to seven years in prison on Monday but released immediately due to time served. The attacker had previously stolen and distributed unreleased game footage, causing significant damage to the studio. This marks the resolution of a high-profile gaming industry breach case."
+},
+"3e9c6ee4d1": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "UK Labour Party confirms member data breach",
+"sev": "high",
+"summary": "Britain's governing Labour Party disclosed a data breach affecting members and supporters after taking digital campaigning and membership tools offline. The party confirmed some personal data was accessed on systems outside main membership and donation platforms. The party reported the incident to NCSC, the Information Commission and police. Full details expected in January."
 },
 "3f1b87c2ef": {
 "cves": [

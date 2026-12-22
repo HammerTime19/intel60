@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T17:30:43Z",
+ "updated": "2026-12-22T18:01:05Z",
  "cards": [
+  {
+   "id": "3e9c6ee4d1",
+   "headline": "UK Labour Party confirms member data breach",
+   "summary": "Britain's governing Labour Party disclosed a data breach affecting members and supporters after taking digital campaigning and membership tools offline. The party confirmed some personal data was accessed on systems outside main membership and donation platforms. The party reported the incident to NCSC, the Information Commission and police. Full details expected in January.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/uk-labor-party-data-breach",
+   "published": "2026-12-22T17:39:00Z",
+   "added": "2026-12-22T18:00:47Z",
+   "also": []
+  },
   {
    "id": "dfc21351ab",
    "headline": "UK PM urges faster cyber defense amid AI risk acceleration",
@@ -254,7 +268,7 @@
    ],
    "cve_info": {
     "CVE-2026-145459": {
-     "kev": false,
+     "kev": true,
      "cvss": 7.0,
      "sev": "high",
      "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
@@ -310,6 +324,72 @@
      "name": "Valid Accounts"
     }
    ]
+  },
+  {
+   "id": "02695a13cd",
+   "headline": "Apple iOS SQLi flaw added to CISA KEV catalog",
+   "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup that may lead to arbitrary code execution when processing maliciously crafted SQLite databases. CISA added CVE-2026-145459 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Apply vendor mitigations immediately following BOD 26-04 guidance.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "published": "2026-12-22T00:00:00Z",
+   "added": "2026-12-22T18:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-145459": {
+     "kev": true,
+     "epss": 0.00355,
+     "pct": 0.30893,
+     "cvss": 7.0,
+     "sev": "high",
+     "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3."
+    }
+   },
+   "cve_checked": "2026-12-22T18:00:51Z"
+  },
+  {
+   "id": "03da5e1a82",
+   "headline": "ServiceNow AI Platform unsafe reflection flaw in KEV",
+   "summary": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing unauthenticated remote code execution by bypassing script sandbox restrictions. CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Prioritize remediation immediately per BOD 26-04 guidance.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "published": "2026-12-22T00:00:00Z",
+   "added": "2026-12-22T18:00:47Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-138442": {
+     "kev": true,
+     "epss": 0.01582,
+     "pct": 0.7693,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…"
+    }
+   },
+   "cve_checked": "2026-12-22T18:01:03Z"
   },
   {
    "id": "3b27e6fce4",
@@ -1610,7 +1690,7 @@
    ],
    "cve_info": {
     "CVE-2026-138442": {
-     "kev": false,
+     "kev": true,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
