@@ -1,6 +1,58 @@
 {
- "updated": "2026-12-22T12:00:50Z",
+ "updated": "2026-12-22T12:30:51Z",
  "cards": [
+  {
+   "id": "c13c539a86",
+   "headline": "AI agents conduct autonomous hacking campaign on defense contractors",
+   "summary": "Hunt.io researchers discovered a suspected coordinated campaign using AI agents to target U.S. and European aerospace and defense companies. The attackers used AI-powered frameworks named Hermes and ARTEX built on DeepSeek and xAI's Grok models to automate cyberattack stages from reconnaissance through exploitation, often without human intervention. Infrastructure contained 130-plus targeted defense suppliers, national lab intelligence, and confirmed compromises. Materials were in Simplified Chinese, though the specific threat actor remains unattributed.",
+   "severity": "critical",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+   "published": "2026-12-22T12:19:00Z",
+   "added": "2026-12-22T12:30:50Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
+  {
+   "id": "83ae15a09b",
+   "headline": "AdvancedMD cyberattack shuts platform serving 65,000 US practitioners",
+   "summary": "AdvancedMD, a healthcare software provider serving 65,000 practitioners and 14,000 medical practices, shut down its entire cloud platform December 17 after detecting unauthorized activity. The outage disrupted medical records, appointment scheduling, prescribing, telehealth, and billing services. The company believes no patient data was compromised and no ransomware group claimed responsibility. All users must reset passwords before access resumes. Affected practices include LifeStance Health, Northern Neurology, and The Affinity Center.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "published": "2026-12-22T12:18:55Z",
+   "added": "2026-12-22T12:30:50Z",
+   "also": []
+  },
+  {
+   "id": "34a0837d72",
+   "headline": "Archetyp dark web marketplace founder sentenced to nine years",
+   "summary": "The founder of Archetyp Market, the world's largest darknet drug marketplace, was sentenced to nine years in prison by a Frankfurt court and ordered to forfeit approximately €176 million. Operating from May 2020 to June 2025, Archetyp hosted over 612,000 users and over 3,200 vendors trading 6.9 tonnes of illicit drugs in Monero cryptocurrency. The founder earned approximately €20 million in personal profits through commissions and fees. Operation Deep Sentinel, led by German police with Europol and Eurojust support, dismantled the marketplace.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "published": "2026-12-22T12:17:34Z",
+   "added": "2026-12-22T12:30:50Z",
+   "also": []
+  },
   {
    "id": "6cbf07ebfe",
    "headline": "US charges two ShinyHunters hackers held in France",
@@ -390,7 +442,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
    "published": "2026-12-21T12:56:24Z",
    "added": "2026-12-21T13:00:55Z",
-   "also": []
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+    }
+   ]
   },
   {
    "id": "e28c0645ad",
