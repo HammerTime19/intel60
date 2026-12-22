@@ -228,7 +228,7 @@
 "cvss": 5.5,
 "date": "2026-12-21",
 "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory.",
-"epss": 0.00441,
+"epss": 0.00469,
 "epss0": 0.00441,
 "kev": true,
 "sev": "medium"
@@ -526,6 +526,8 @@
 "cvss": 8.1,
 "date": "2026-12-22",
 "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
+"epss": 0.00885,
+"epss0": 0.00885,
 "kev": false,
 "sev": "high"
 },
@@ -906,7 +908,7 @@
 "cvss": 9.6,
 "date": "2026-12-21",
 "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
-"epss": 0.01479,
+"epss": 0.01485,
 "epss0": 0.01479,
 "kev": false,
 "sev": "critical"
@@ -933,8 +935,12 @@
 "cvss": 9.8,
 "date": "2026-12-16",
 "desc": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
-"epss": 0.07308,
+"epss": 0.50645,
 "epss0": 0.00923,
+"jump": {
+"at": "2026-12-22T16:01:02Z",
+"from": 0.00923
+},
 "kev": false,
 "sev": "critical"
 },
@@ -953,7 +959,7 @@
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
-"epss": 0.51133,
+"epss": 0.52915,
 "epss0": 0.51133,
 "kev": false,
 "sev": "critical"
@@ -989,7 +995,7 @@
 "cvss": 9.8,
 "date": "2026-12-10",
 "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
-"epss": 0.01548,
+"epss": 0.01509,
 "epss0": 0.01339,
 "kev": false,
 "sev": "critical"
@@ -1054,7 +1060,7 @@
 "date": "2026-12-18",
 "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
 "due": "2026-12-20",
-"epss": 0.02714,
+"epss": 0.02874,
 "epss0": 0.0085,
 "kev": true,
 "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
@@ -1435,7 +1441,7 @@
 "cvss": 9.8,
 "date": "2026-12-17",
 "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
-"epss": 0.0479,
+"epss": 0.17675,
 "epss0": 0.01224,
 "kev": false,
 "sev": "critical"
@@ -1464,6 +1470,8 @@
 "cvss": 6.5,
 "date": "2026-12-22",
 "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1 and iPadOS 27.3.1, macOS Golden Gate 27.3.1, visionOS 27.3.1. A website may be able to determine a user's IP address with Private Relay turned on.",
+"epss": 0.00732,
+"epss0": 0.00732,
 "kev": false,
 "sev": "medium"
 },
@@ -1471,6 +1479,8 @@
 "cvss": 7.0,
 "date": "2026-12-22",
 "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+"epss": 0.00355,
+"epss0": 0.00355,
 "kev": false,
 "sev": "high"
 },
@@ -1547,7 +1557,7 @@
 "date": "2026-12-18",
 "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.01649,
+"epss": 0.01488,
 "epss0": 0.01649,
 "kev": true,
 "name": "Mitel MiCollab SQL Injection Vulnerability",
@@ -1558,7 +1568,7 @@
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.03403,
+"epss": 0.03163,
 "epss0": 0.03403,
 "kev": true,
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -1569,7 +1579,7 @@
 "date": "2026-12-18",
 "desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…",
 "due": "2026-12-21",
-"epss": 0.02095,
+"epss": 0.02451,
 "epss0": 0.02095,
 "kev": true,
 "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
@@ -1580,7 +1590,7 @@
 "date": "2026-12-18",
 "desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.01572,
+"epss": 0.01376,
 "epss0": 0.01572,
 "kev": true,
 "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
@@ -1591,7 +1601,7 @@
 "date": "2026-12-18",
 "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.0408,
+"epss": 0.03843,
 "epss0": 0.03068,
 "kev": true,
 "name": "Mitel MiCollab OS Command Injection Vulnerability",
@@ -1720,7 +1730,7 @@
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
-"epss": 0.02493,
+"epss": 0.03416,
 "epss0": 0.00513,
 "kev": false,
 "sev": "critical"
@@ -1738,7 +1748,7 @@
 "cvss": 9.2,
 "date": "2026-12-17",
 "desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
-"epss": 0.02592,
+"epss": 0.0436,
 "epss0": 0.00533,
 "kev": false,
 "sev": "critical"
@@ -1759,7 +1769,7 @@
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
 "due": "2027-01-01",
-"epss": 0.01124,
+"epss": 0.01,
 "epss0": 0.0014,
 "kev": true,
 "name": "Acronis Backup Improper Authorization Vulnerability",
@@ -1770,7 +1780,7 @@
 "date": "2026-12-18",
 "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
 "due": "2027-01-01",
-"epss": 0.03502,
+"epss": 0.03462,
 "epss0": 0.00818,
 "kev": true,
 "name": "Acronis Backup OS Command Injection Vulnerability",
@@ -1801,7 +1811,7 @@
 "date": "2026-12-18",
 "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
 "due": "2026-12-21",
-"epss": 0.00642,
+"epss": 0.0057,
 "epss0": 0.00601,
 "kev": true,
 "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
@@ -1831,7 +1841,7 @@
 "cvss": 7.2,
 "date": "2026-12-08",
 "desc": "Incorrect authorization in Microsoft Entra Connect Sync allows an authorized attacker to elevate privileges over a network.",
-"epss": 0.01064,
+"epss": 0.01041,
 "epss0": 0.01036,
 "kev": false,
 "sev": "high"
@@ -4559,6 +4569,13 @@
 "sev": "high",
 "summary": "Education technology company Turnitin confirmed that threat actors gained unauthorized access to its systems between October 1 and November 23. Student data was exposed during the breach. The company has updated affected users on the incident. Turnitin users should review their account security and monitor for credential misuse or phishing attempts."
 },
+"54f4163270": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "Ivanti Cloud ITSM offline, ARTEX AI-powered attack exploits integrations",
+"sev": "critical",
+"summary": "Ivanti took all Cloud ITSM environments offline after ARTEX automated attack stole Entra ID integration credentials. Suspicious activity began December 17 in Washington data center; attackers used harvested credentials for reconnaissance and persistent access via Microsoft Graph. CISA has tracked 36 Ivanti vulnerabilities since 2021; restoration timeline remains unknown."
+},
 "54f4c34892": {
 "cves": [
 "CVE-2026-145705"
@@ -5430,6 +5447,13 @@
 "headline": "GPGME critical flaw exposes app data via malicious keys",
 "sev": "critical",
 "summary": "A critical memory bug in GPGME, GnuPG's standard library used by many applications, can be triggered by malicious OpenPGP keys with unusually long user IDs. The flaw (CVE-2026-129975) affects GPGME before version 2.3.0 and could allow attackers to steal data from affected applications. GnuPG has released patched versions. Applications using GPGME should update immediately."
+},
+"7633dadf49": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "PyMilvus supply chain attack targets AI developer credentials",
+"sev": "high",
+"summary": "Attackers compromised PyMilvus version 3.0.6 on PyPI through the project's release pipeline, injecting a credential stealer targeting cloud tokens, source control credentials, and AI developer tool authentication. The malware crashed before exfiltrating data, but remained live for 30 minutes. Organizations should remove the compromised version, pin to 3.0.5, rotate credentials, and check logs for suspicious activity."
 },
 "76496683be": {
 "cves": [],
@@ -8400,6 +8424,13 @@
 "headline": "Kazakhstan-linked hackers use AI agent spying campaign",
 "sev": "high",
 "summary": "Suspected Kazakhstan-linked threat actors deployed an AI agent to spy on Central Asian governments, steal sensitive documents, and infiltrate critical infrastructure networks, according to security research. The campaign targets government entities and critical systems in the region. Organizations should strengthen defenses against AI-enhanced reconnaissance and implement monitoring for suspicious AI activity and data exfiltration attempts."
+},
+"e492fc310c": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "USPS confirms cyberattack after Cabal data theft claims",
+"sev": "high",
+"summary": "USPS confirmed a contained cyberattack after extortion group The Cabal claimed to have stolen customer records, employee directories, and credentials. Cabal posted samples demanding payment but USPS said no indication of widespread attack exists. The incident affects the federal agency serving 525,000 employees and 6.8 billion packages annually."
 },
 "e4c28b463b": {
 "cves": [],
