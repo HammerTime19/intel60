@@ -522,6 +522,13 @@
 "kev": false,
 "sev": "low"
 },
+"CVE-2026-114015": {
+"cvss": 8.1,
+"date": "2026-12-22",
+"desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
+"kev": false,
+"sev": "high"
+},
 "CVE-2026-114713": {
 "cvss": 8.6,
 "date": "2026-11-13",
@@ -1452,6 +1459,20 @@
 "epss0": 0.00388,
 "kev": false,
 "sev": "low"
+},
+"CVE-2026-145443": {
+"cvss": 6.5,
+"date": "2026-12-22",
+"desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1 and iPadOS 27.3.1, macOS Golden Gate 27.3.1, visionOS 27.3.1. A website may be able to determine a user's IP address with Private Relay turned on.",
+"kev": false,
+"sev": "medium"
+},
+"CVE-2026-145459": {
+"cvss": 7.0,
+"date": "2026-12-22",
+"desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
+"kev": false,
+"sev": "high"
 },
 "CVE-2026-145693": {
 "cvss": 9.3,
@@ -3932,6 +3953,13 @@
 "headline": "Apple patches nine vulnerabilities across iOS, macOS, watchOS",
 "sev": "high",
 "summary": "Apple released updates fixing nine vulnerabilities across iOS 26, 27, iPadOS, macOS, watchOS, and visionOS. CVE-2026-113960 and CVE-2026-113961 enable message access in iMessage group chats. CVE-2026-113963 allows app access to sensitive user data. CVE-2026-113964 bypasses Bluetooth pairing code rate limits. Apply updates to patch privacy and authentication flaws."
+},
+"42169fa881": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "ClickDimensions platform offline, secrets abused across 18 tenants",
+"sev": "high",
+"summary": "Marketing automation platform Click took services offline after detecting unauthorized abuse of customer application secrets across 18 Microsoft 365 and Google Workspace tenants. Attackers obtained secrets to authenticate as service principals and accessed Dataverse, Azure Resource Manager, and Microsoft Graph. Customers must rotate credentials and review app sign-in activity for unrecognized accounts or permissions."
 },
 "4271579dde": {
 "cves": [],
@@ -8955,6 +8983,17 @@
 "headline": "Windows FastUnlock zero-day bypasses lock screen",
 "sev": "high",
 "summary": "A newly disclosed unpatched zero-day technique called FastUnlock allows an attacker with physical access to a locked Windows computer to execute programs without authentication. The method grants only limited user privileges, not administrator access. Researchers MSNightmare and Nightmare Eclipse disclosed the vulnerability, with ThreatLocker providing endpoint security context. Users should restrict physical access to locked devices and monitor for unauthorized program execution."
+},
+"faf1780da4": {
+"cves": [
+"CVE-2026-145459",
+"CVE-2026-145443",
+"CVE-2026-114015"
+],
+"date": "2026-12-22",
+"headline": "Apple patches iPhone zero-day exploited in targeted attacks",
+"sev": "critical",
+"summary": "Apple released iOS 27.3.1 addressing CVE-2026-145459, a MobileBackup vulnerability allowing arbitrary code execution via malicious SQLite databases. The flaw was exploited in sophisticated targeted attacks against specific individuals. Also patched: WebKit IP leak (CVE-2026-145443) and boringssl certificate validation flaw (CVE-2026-114015). Users should update immediately."
 },
 "fb5ac890be": {
 "cves": [],
