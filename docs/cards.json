@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:30:38Z",
+ "updated": "2026-12-22T21:00:44Z",
  "cards": [
   {
    "id": "01bd99f154",
@@ -7916,35 +7916,6 @@
    "published": "2026-12-08T21:30:00Z",
    "added": "2026-12-08T22:00:57Z",
    "also": []
-  },
-  {
-   "id": "2bc4ae3d49",
-   "headline": "ExtendThemes supply chain attack creates rogue WordPress admins",
-   "summary": "Eight WordPress plugins from ExtendThemes totaling 225,000 installations were poisoned via malicious notification feeds. Improper output-escaping in the notification API allowed attackers to inject unescaped JavaScript executed in admin browsers. Exploitation confirmed in Kubio; malicious code created rogue admin accounts and installed backdoor plugins. All eight plugins removed from WordPress.org; vendors released fixes on December 6. Administrators should review access logs for 404 requests and audit user accounts.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-   "published": "2026-12-08T20:55:48Z",
-   "added": "2026-12-08T21:00:42Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1055",
-     "name": "Process Injection"
-    }
-   ]
   }
  ]
 }
