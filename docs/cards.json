@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:01:05Z",
+ "updated": "2026-12-22T18:12:30Z",
  "cards": [
   {
    "id": "3e9c6ee4d1",
@@ -268,7 +268,7 @@
    ],
    "cve_info": {
     "CVE-2026-145459": {
-     "kev": true,
+     "kev": false,
      "cvss": 7.0,
      "sev": "high",
      "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
@@ -348,7 +348,7 @@
    ],
    "cve_info": {
     "CVE-2026-145459": {
-     "kev": true,
+     "kev": false,
      "epss": 0.00355,
      "pct": 0.30893,
      "cvss": 7.0,
@@ -381,7 +381,7 @@
    ],
    "cve_info": {
     "CVE-2026-138442": {
-     "kev": true,
+     "kev": false,
      "epss": 0.01582,
      "pct": 0.7693,
      "cvss": 9.3,
@@ -1690,7 +1690,7 @@
    ],
    "cve_info": {
     "CVE-2026-138442": {
-     "kev": true,
+     "kev": false,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
