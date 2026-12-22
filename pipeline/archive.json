@@ -5014,6 +5014,13 @@
 "sev": "high",
 "summary": "VulnCheck researchers disclosed 14 vulnerabilities in Dixell and Copeland refrigeration supervision systems affecting supermarkets across France and Europe. The flaws have CVSS scores between 8 and 9.8, with at least two actively exploited in the wild. They grant root access to attackers. Companies running affected units are recovering from recent hacking incidents. Organizations should prioritize patching and network segmentation for internet-connected refrigeration devices."
 },
+"6897a54dd1": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "OpenWrt patches 13-year-old unauthenticated root access flaw",
+"sev": "critical",
+"summary": "OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since 2013. CVSS 9.8 vulnerability allows unauthenticated attackers on the local network to execute commands as root by exploiting improper buffer handling. No CVE assigned yet or public exploitation reported. Users should update immediately; workarounds include restricting web interface access to trusted networks or disabling the service."
+},
 "69958fa42a": {
 "cves": [],
 "date": "2026-11-18",

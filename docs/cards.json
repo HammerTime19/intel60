@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T09:30:45Z",
+ "updated": "2026-12-22T10:00:49Z",
  "cards": [
+  {
+   "id": "6897a54dd1",
+   "headline": "OpenWrt patches 13-year-old unauthenticated root access flaw",
+   "summary": "OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since 2013. CVSS 9.8 vulnerability allows unauthenticated attackers on the local network to execute commands as root by exploiting improper buffer handling. No CVE assigned yet or public exploitation reported. Users should update immediately; workarounds include restricting web interface access to trusted networks or disabling the service.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "published": "2026-12-22T08:51:20Z",
+   "added": "2026-12-22T10:00:48Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ]
+  },
   {
    "id": "faf1780da4",
    "headline": "Apple patches iPhone zero-day exploited in targeted attacks",
@@ -160,7 +180,12 @@
    "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
    "published": "2026-12-21T18:53:31Z",
    "added": "2026-12-21T19:01:15Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    }
+   ],
    "attack": [
     {
      "id": "T1078",
@@ -8025,29 +8050,6 @@
     {
      "source": "CyberScoop",
      "url": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/"
-    }
-   ]
-  },
-  {
-   "id": "1163ce3ad3",
-   "headline": "Australia Post breached, 5 million customers affected",
-   "summary": "Australia Post disclosed a cyberattack exposing personal information of 5 million customers and 335,000 employees. Customer data includes names, addresses, and emails; employee data also includes phone numbers, dates of birth, and employment information. No financial data, identity documents, or sensitive IDs were compromised. The breach is contained with no operational impact. Affected individuals are being notified.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "published": "2026-12-08T09:57:06Z",
-   "added": "2026-12-08T10:00:41Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
     }
    ]
   }
