@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:30:51Z",
+ "updated": "2026-12-22T13:00:40Z",
  "cards": [
   {
    "id": "c13c539a86",
@@ -8007,22 +8007,6 @@
      "name": "Inhibit System Recovery"
     }
    ]
-  },
-  {
-   "id": "a4097a3143",
-   "headline": "Latitude cloud provider shuts VMs, urges credential rotation",
-   "summary": "Cloud infrastructure provider Latitude.sh suspended customer virtual machine access and took management services offline following a security incident. The company told all customers to immediately change root passwords, review SSH keys, rotate secrets, and monitor for suspicious activity. Parent company Megaport halted trading on the Australian Securities Exchange pending announcement. No details on what was compromised or when access would be restored.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "published": "2026-12-08T12:50:20Z",
-   "added": "2026-12-08T19:00:46Z",
-   "also": []
   }
  ]
 }
