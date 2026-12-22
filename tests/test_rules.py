@@ -79,6 +79,10 @@ class Records(unittest.TestCase):
             {"version": "4.4", "status": "affected"}, {"version": "6.6.159", "status": "unaffected"}]}])
         self.assertEqual((r["affects"], r["fixed_in"]), ("Linux 4.4 onwards", "6.6.159"))
 
+    def test_long_product_names_are_kept_whole(self):
+        name = "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software"
+        self.assertEqual(self.parse([{"vendor": "Cisco", "product": name}])["affects"], name)
+
     def test_different_fixes_per_product(self):
         v = lambda n, f: {"vendor": "V", "product": n, "versions": [{"version": "1", "lessThan": f, "status": "affected"}]}
         self.assertEqual(self.parse([v("P", "2"), v("Q", "3")])["fixed_in"], "Depends on the product")

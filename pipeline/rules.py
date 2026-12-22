@@ -109,9 +109,11 @@ def attack_state(text):
 NO_VERSION = {"", "*", "-", "n/a", "unspecified", "unknown", "0", "none"}
 
 
-def _ver(v):
+def _ver(v, limit=60):
     v = " ".join(str(v or "").split())
-    return "" if v.lower() in NO_VERSION else v[:60]
+    if len(v) > limit:  # cut at a word, and show that it was cut
+        v = v[:limit].rsplit(" ", 1)[0] + "…"
+    return "" if v.lower() in NO_VERSION else v
 
 
 def _versions(entry):
@@ -181,7 +183,7 @@ def parse_record(record):
 
     products, vendors = {}, []
     for e in cna.get("affected") or []:
-        vendor, name = _ver(e.get("vendor")), _ver(e.get("product")) or _ver(e.get("packageName"))
+        vendor, name = _ver(e.get("vendor")), _ver(e.get("product"), 120) or _ver(e.get("packageName"))
         if vendor:
             vendors.append(vendor)
         affected, fixed = _versions(e)

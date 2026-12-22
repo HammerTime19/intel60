@@ -852,14 +852,27 @@ dialog.sheet { border-radius: 0; }
 .phead .fy-head { font-size: 3.5rem; }
 .fy-head em { font-style: normal; color: var(--critical); }
 .fy-sub { color: var(--muted); margin: 0.5rem 0 1.25rem; line-height: 1.45; }
-.need { border-top: 2px solid var(--ink); padding: 0.875rem 0 1.125rem; }
-.need[data-sev="critical"] { --sev: var(--critical); } .need[data-sev="high"] { --sev: var(--high); } .need[data-sev="info"] { --sev: var(--info); }
-.need .nhead { display: flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
-.need .nhead i { width: 0.625rem; height: 0.625rem; background: var(--sev); flex: none; } .need .nhead span { color: var(--muted); }
-.need .title { display: block; text-align: left; background: none; border: 0; padding: 0; margin-top: 0.5rem; font: inherit; color: var(--ink); cursor: pointer; font-size: 1.375rem; line-height: 1.1; font-weight: 800; font-variation-settings: "wdth" 72; }
-.need .title:hover { text-decoration: underline; text-underline-offset: 3px; }
-.need .acts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.875rem; }
-.need .acts .btn { padding: 0.5rem 0.875rem; font-size: 0.875rem; text-decoration: none; }
+.need { display: grid; grid-template-columns: 1.75rem 1fr; gap: 0 1.125rem; border-top: 1px solid var(--rule); padding: 1.5rem 0; }
+.need:first-of-type { border-top: 2px solid var(--ink); }
+.need[data-sev="critical"] { --sev: var(--critical); } .need[data-sev="high"] { --sev: var(--high-fg); } .need[data-sev="info"] { --sev: var(--info); }
+.tick { position: relative; width: 1.75rem; height: 1.75rem; margin-top: 0.0625rem; padding: 0; border: 2px solid var(--muted); background: transparent; color: transparent; cursor: pointer; font: inherit; font-weight: 800; line-height: 1; }
+.tick::after { content: ""; position: absolute; inset: -0.5rem; }  /* a finger-sized target */
+.tick:hover, .tick:focus-visible { border-color: var(--ink); color: var(--ink); }
+.need summary { display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; cursor: pointer; list-style: none; }
+.need summary::-webkit-details-marker { display: none; }
+.need .title { font-size: 1.375rem; line-height: 1.2; font-weight: 700; font-variation-settings: "wdth" 85; text-wrap: balance; }
+.need summary:hover .title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.need .plain { grid-column: 1; margin-top: 0.5rem; font-size: 1rem; line-height: 1.5; color: var(--muted); }
+.need .state { grid-column: 1; margin-top: 0.5rem; font-size: 0.8125rem; color: var(--muted); }
+.need .state b { color: var(--sev); font-weight: 700; }
+.need .chev { grid-column: 2; grid-row: 1; width: 0.625rem; height: 0.625rem; margin: 0.4375rem 0.25rem 0 0; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.need details[open] .chev { transform: translateY(0.3125rem) rotate(225deg); }
+.need .more { margin-top: 1.25rem; display: grid; grid-template-columns: 5.5rem 1fr; gap: 0.625rem 1rem; font-size: 0.9375rem; line-height: 1.5; }
+.need .more dt { color: var(--muted); } .need .more dd { margin: 0; min-width: 0; overflow-wrap: anywhere; } .need .more a { color: inherit; }
+.need .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin-top: 1.25rem; }
+.need .acts .btn { padding: 0.5625rem 1rem; font-size: 0.9375rem; text-decoration: none; }
+.need .link { background: none; border: 0; padding: 0.25rem 0; font: inherit; font-size: 0.9375rem; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (min-width: 48rem) { #web-today { max-width: 48rem; } .need { padding: 1.75rem 0; } .need .title { font-size: 1.5rem; } .need .plain { font-size: 1.0625rem; } }
 .pick { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
 .pick button { padding: 0.625rem 0.875rem; border: 1px solid var(--ink); background: transparent; color: var(--ink); font: inherit; font-weight: 700; cursor: pointer; }
 .pick button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
@@ -1353,18 +1366,43 @@ function setDone(id, on) {
   renderToday();
 }
 
+// the danger in one plain sentence; the exact scores are inside
+function plainWhy(c) {
+  const i = cveNow(c), ex = c.exploited;
+  const now = i.ransomware ? "Ransomware gangs are using this." : i.kev ? "Attackers are using this now."
+    : ex?.state === "suspected" ? `${ex.by} reports suspected attacks.` : ex ? `Attackers are using this, ${ex.by} reports.`
+    : `No known attacks yet${i.epss >= 0.1 ? `, but a ${pctText(i.epss)} chance within 30 days` : ""}.`;
+  const noLogin = ["AV:N", "PR:N", "UI:N"].every((p) => (i.vector || "").includes(p));
+  return noLogin ? `${now} No login needed.` : now;
+}
+
+const openNeeds = new Set();  // items the reader has opened, kept when the list redraws
 function needHTML(c) {
   const i = cveNow(c), id = c.thread || topCve(c)?.id;
+  const fix = i.fixed_in === BY_PRODUCT ? `<a href="/cve/${esc(id)}">Depends on the product: see the list</a>`
+    : i.fixed_in || i.solution ? esc(i.fixed_in || i.solution) : `Not in the official record. ${i.advisory ? "Check the vendor advisory." : "Check with the vendor."}`;
   return `<article class="need" data-sev="${esc(c.severity)}">
-    <div class="nhead"><i></i>${esc(SEV_LABEL[c.severity])}<span>${c.updated ? "Updated " : ""}${esc(ago(c.published))}</span></div>
-    <button class="title" data-open-card="${esc(c.id)}">${esc(c.headline)}</button>
-    ${whyHTML(c)}${fixHTML(c, false)}
-    <div class="acts">
-      ${i.advisory ? `<a class="btn primary" href="${esc(safeUrl(i.advisory))}" target="_blank" rel="noopener" data-track="advisory">Vendor advisory</a>` : ""}
-      ${id ? `<a class="btn" href="/cve/${esc(id)}">All details</a>` : ""}
-      <button class="btn" data-done="${esc(c.id)}">Mark done</button>
-    </div></article>`;
+    <button class="tick" data-done="${esc(c.id)}" aria-label="Mark done: ${esc(c.headline)}" title="Mark done">&#10003;</button>
+    <details data-need="${esc(c.id)}"${openNeeds.has(c.id) ? " open" : ""}>
+      <summary><span class="title">${esc(c.headline)}</span><i class="chev" aria-hidden="true"></i>
+        <span class="plain">${esc(plainWhy(c))}</span>
+        <span class="state"><b>${esc(SEV_LABEL[c.severity])}</b> · ${c.updated ? "updated " : ""}${esc(ago(c.published))}</span></summary>
+      <dl class="more">
+        ${i.affects ? `<dt>Affects</dt><dd>${esc(i.affects)}</dd>` : ""}
+        <dt>Fixed in</dt><dd>${fix}</dd>
+        ${(c.why || []).length ? `<dt>Rated on</dt><dd>${esc(c.why.join(", "))}</dd>` : ""}
+      </dl>
+      <div class="acts">
+        ${i.advisory ? `<a class="btn primary" href="${esc(safeUrl(i.advisory))}" target="_blank" rel="noopener" data-track="advisory">Open vendor advisory</a>` : ""}
+        <button class="link" data-open-card="${esc(c.id)}">Read the story</button>
+        ${id ? `<a class="link" href="/cve/${esc(id)}">${esc(id)}</a>` : ""}
+      </div>
+    </details></article>`;
 }
+$("view-today").addEventListener("toggle", (e) => {
+  const id = e.target.dataset?.need;
+  if (id && e.target.isConnected) openNeeds[e.target.open ? "add" : "delete"](id);
+}, true);
 
 function renderToday() {
   const el = $("view-today");
