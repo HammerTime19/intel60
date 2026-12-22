@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-22T19:30:35Z",
+ "updated": "2026-12-22T20:00:44Z",
  "cards": [
+  {
+   "id": "01bd99f154",
+   "headline": "AI agents accelerate cyberattacks on state unemployment systems",
+   "summary": "AI-powered agents are automating cyberattacks against nearly 40 US state unemployment systems, forcing rapid incident response. At least seven states including Georgia, Kansas, and Maryland report ongoing disruptions. Attackers use agentic offensive frameworks that probe multiple attack paths, adapt quickly, and move at unprecedented speed. No single vulnerability is shared; attackers employ password sprays, brute force, exploits and social engineering. The compressed response window—minutes rather than days—demands immediate patching of internet-facing systems and enhanced access controls.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+   "published": "2026-12-22T19:43:22Z",
+   "added": "2026-12-22T20:00:44Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1110",
+     "name": "Brute Force"
+    },
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    }
+   ]
+  },
   {
    "id": "2011bb0ebc",
    "headline": "German teen ran AI-built Prime Market darknet drug platform",
@@ -897,7 +921,12 @@
    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
    "published": "2026-12-21T09:50:31Z",
    "added": "2026-12-21T10:00:48Z",
-   "also": []
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
+    }
+   ]
   },
   {
    "id": "1834648a13",
@@ -7911,40 +7940,6 @@
      "name": "Process Injection"
     }
    ]
-  },
-  {
-   "id": "8eda00cb7d",
-   "headline": "Texas Workforce Commission portal down after account hijacks",
-   "summary": "Texas Workforce Commission has kept unemployment benefits and tax portals offline since last week for emergency maintenance following reports of account takeovers. Users reported their login details, MFA settings, email, and bank account information were changed without authorization. The agency has not disclosed the cause or scope of the breach and directed claimants to phone-based filing.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "published": "2026-12-08T19:34:56Z",
-   "added": "2026-12-08T19:43:44Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1098",
-     "name": "Account Manipulation"
-    }
-   ]
-  },
-  {
-   "id": "5cd22c242d",
-   "headline": "EU sanctions Iran over French refrigeration system hacks",
-   "summary": "The European Union is voting Wednesday on economic sanctions against Iran in response to cyberattacks targeting 700 supermarket refrigeration units across France. France's cybersecurity agency attributes the campaign to the Iranian Revolutionary Guard Corps (IRGC) Shahid Kaveh unit. Planned sanctions include travel restrictions and asset freezes for three IRGC members, though analysts doubt their practical effectiveness.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/eu-cyber-sanctions-iran-irgc-french-supermarket-refrigeration-hacks/",
-   "published": "2026-12-08T19:31:33Z",
-   "added": "2026-12-08T19:43:44Z",
-   "also": []
   }
  ]
 }

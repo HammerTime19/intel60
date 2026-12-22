@@ -2371,6 +2371,13 @@
 "sev": "critical",
 "summary": "CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS 7.5) affects IIS servers handling HTTP/2 or HTTP/3 traffic, potentially leaking machineKeys, connection strings, and cached data. Attackers can chain it to achieve RCE. CISA added it to KEV; federal agencies must patch by December 19. Organizations should prioritize patching or disable HTTP/2 and HTTP/3 if unable to patch."
 },
+"01bd99f154": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "AI agents accelerate cyberattacks on state unemployment systems",
+"sev": "critical",
+"summary": "AI-powered agents are automating cyberattacks against nearly 40 US state unemployment systems, forcing rapid incident response. At least seven states including Georgia, Kansas, and Maryland report ongoing disruptions. Attackers use agentic offensive frameworks that probe multiple attack paths, adapt quickly, and move at unprecedented speed. No single vulnerability is shared; attackers employ password sprays, brute force, exploits and social engineering. The compressed response window—minutes rather than days—demands immediate patching of internet-facing systems and enhanced access controls."
+},
 "022dcbb719": {
 "cves": [],
 "date": "2026-12-09",
