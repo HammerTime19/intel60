@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-22T21:00:44Z",
+ "updated": "2026-12-22T21:30:43Z",
  "cards": [
+  {
+   "id": "084bd07464",
+   "headline": "Dicker Data breach compromises 62 Microsoft Cloud tenancies",
+   "summary": "Australian tech distributor Dicker Data suffered a breach exposing 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners. Attackers stole credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No data theft confirmed yet, but persistent access may persist. Affected customers should audit Microsoft tenants for unauthorized accounts.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Entra",
+    "Cisco"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "published": "2026-12-22T21:25:12Z",
+   "added": "2026-12-22T21:30:43Z",
+   "also": [],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1111",
+     "name": "Multi-Factor Authentication Interception"
+    }
+   ]
+  },
   {
    "id": "01bd99f154",
    "headline": "AI agents accelerate cyberattacks on state unemployment systems",
@@ -7902,20 +7930,6 @@
      "name": "Exploit Public-Facing Application"
     }
    ]
-  },
-  {
-   "id": "4fa53557e6",
-   "headline": "UK bans children under 16 from social media starting May 2027",
-   "summary": "The UK government introduced regulations requiring social media platforms to implement age verification systems, banning users under 16 from May 26, 2027. Affected platforms include TikTok, Instagram, Facebook, Snapchat, X, Reddit, Threads, YouTube, Discord, and Pinterest. Ofcom will enforce compliance with fines up to £18 million or 10% of worldwide revenue, with £20 million allocated for enforcement.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media",
-   "published": "2026-12-08T21:30:00Z",
-   "added": "2026-12-08T22:00:57Z",
-   "also": []
   }
  ]
 }

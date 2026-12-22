@@ -2540,6 +2540,13 @@
 "sev": "high",
 "summary": "Apache Tomcat contains an improper input validation flaw in HTTP trailer header parsing that enables HTTP request smuggling when deployed behind a reverse proxy. CISA added CVE-2023-45648 to its KEV catalog with December 19 patching deadline. Apply vendor patches to Tomcat instances, especially those behind proxies."
 },
+"084bd07464": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "Dicker Data breach compromises 62 Microsoft Cloud tenancies",
+"sev": "high",
+"summary": "Australian tech distributor Dicker Data suffered a breach exposing 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners. Attackers stole credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No data theft confirmed yet, but persistent access may persist. Affected customers should audit Microsoft tenants for unauthorized accounts."
+},
 "0946092397": {
 "cves": [],
 "date": "2026-11-09",
