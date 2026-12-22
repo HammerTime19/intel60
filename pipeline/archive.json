@@ -1247,7 +1247,7 @@
 "due": "2026-12-25",
 "epss": 0.01582,
 "epss0": 0.00624,
-"kev": false,
+"kev": true,
 "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
 "sev": "critical"
 },
@@ -1484,7 +1484,7 @@
 "due": "2026-12-25",
 "epss": 0.00355,
 "epss0": 0.00355,
-"kev": false,
+"kev": true,
 "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
 "sev": "high"
 },
@@ -3156,6 +3156,13 @@
 "headline": "Spyware attacks increasingly target ordinary citizens, not just high-value targets",
 "sev": "high",
 "summary": "Spyware campaigns are becoming more indiscriminate, affecting everyday people rather than traditionally high-value targets. The AdFection spyware demonstrated this by infecting anyone visiting websites with advertising. Apple Threat Notifications analyzed by iVerify reveal cases like a bus driver's children and a stay-at-home mom in Ottawa, and a limousine driver in Australia—people with no obvious reason to be targeted. This trend suggests enterprise employees now face elevated spyware risk regardless of job sensitivity or public profile."
+},
+"2011bb0ebc": {
+"cves": [],
+"date": "2026-12-22",
+"headline": "German teen ran AI-built Prime Market darknet drug platform",
+"sev": "info",
+"summary": "German authorities identified a teenager operating Prime Market, an AI-generated darknet drug marketplace active since March 2025. The platform had 500 vendors, 11,000 customers, and generated €600,000 in sales. The suspect used AI agents to build and maintain the codebase and infrastructure. In September 2026, the operator conducted an exit scam and deleted servers. Investigators raided properties in December, seizing devices and cryptocurrency."
 },
 "20121af2d2": {
 "cves": [],
