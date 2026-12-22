@@ -141,7 +141,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
       <p>New stories go to Claude Haiku (Anthropic) in batches of up to 8. For each story it returns:</p>
       <div class="chips">
         <span class="chip">Headline (≤10 words)</span><span class="chip">60-word summary</span>
-        <span class="chip">Severity: critical / high / info</span><span class="chip">Category</span>
+        <span class="chip">Severity (stories without a CVE)</span><span class="chip">Category</span>
         <span class="chip">CVE IDs</span><span class="chip">MITRE ATT&amp;CK techniques</span><span class="chip">Duplicate check</span>
       </div>
       <div class="note">When several outlets cover the same incident, they're <b>merged into one card</b>. Once <b>3 or more</b> outlets cover it, the story is marked 🔥 <b>trending</b>. Each story is summarized <b>once for everyone</b>, so more readers don't cost more.</div>
@@ -165,7 +165,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
     <div class="rail"><div class="num">7</div><div class="line"></div></div>
     <div class="card">
       <h2>📄 Build a page for every story and CVE <span class="pill free">FREE</span></h2>
-      <p>Each story gets its own page, and each CVE gets a page combining its description, scores, exploitation status and every story that mentions it. The <b>Patch first</b> page ranks this week's vulnerabilities: exploited first, then by exploit chance, then by severity. A sitemap tells Google about all of them.</p>
+      <p>Each story gets its own page, and each CVE gets a page combining its description, scores, exploitation status and every story that mentions it. The <b>Patch first</b> page ranks what's new or newly dangerous this week: exploited first, then by exploit chance, then by severity. A sitemap tells Google about all of them.</p>
       <div class="chips">
         <span class="chip"><a href="patch">intel60.app/patch</a></span><span class="chip"><a href="cve/">intel60.app/cve/</a></span><span class="chip">intel60.app/story/…</span><span class="chip">sitemap.xml</span>
       </div>
@@ -207,7 +207,7 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
       <ul>
         <li><b>Choose what you want:</b> critical stories, newly exploited vulnerabilities, trending stories (3+ outlets) or stories about your watchlist vendors</li>
         <li><b>Choose when:</b> as they happen, or one summary each morning around 7 AM Eastern</li>
-        <li>Several matches at once arrive as <b>one bundled notification</b>, and the same story never alerts you twice</li>
+        <li>Several matches at once arrive as <b>one bundled notification</b>, and a story alerts you again only if it gets worse, such as CISA confirming attacks</li>
         <li>Delivered by your browser's own push service (Apple, Google or Mozilla): <b>no email, phone number or account</b></li>
         <li>Only an anonymous code for your device and your choices are stored, on a small Cloudflare Worker. Turning alerts off deletes them</li>
         <li>On iPhone, add Intel60 to your Home Screen first, then turn alerts on from there</li>

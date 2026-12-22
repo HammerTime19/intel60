@@ -11,7 +11,7 @@ import html
 import json
 from pathlib import Path
 
-import config
+import rules
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -126,9 +126,20 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 .rank li:nth-child(-n+3)::before { background: var(--critical); border-color: var(--critical); color: var(--on-sev); }
 .rank .head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.375rem 0.75rem; }
 .rank .head a { font-weight: 700; }
-.rank .why { display: block; margin-top: 0.25rem; color: var(--muted); font-size: 0.9375rem; }
+.rank .why { display: block; margin: 0.25rem 0 0; font-weight: 400; color: var(--muted); font-size: 0.9375rem; }
+.rank .fix { display: block; margin-top: 0.25rem; font-size: 0.9375rem; overflow-wrap: anywhere; }
+.rank.plain li { padding-left: 0; } .rank.plain li::before { content: none; }
 .steps { padding-left: 1.25rem; } .steps li { margin: 0.25rem 0; }
 .muted { color: var(--muted); }
+.why { font-weight: 700; margin: 0 0 1.25rem; } .why span { color: var(--muted); font-weight: 400; }
+.fixes { width: 100%; border-collapse: collapse; border-top: 2px solid var(--ink); }
+.fixes th, .fixes td { text-align: left; vertical-align: top; padding: 0.75rem 0.75rem 0.75rem 0; border-bottom: 1px solid var(--rule); overflow-wrap: anywhere; }
+.fixes th { font-size: 0.8125rem; color: var(--muted); } .fixes td:first-child { font-weight: 700; }
+.tl { list-style: none; padding: 0 0 0 1.25rem; border-left: 2px solid var(--ink); }
+.tl li { position: relative; padding: 0 0 1rem; } .tl li:last-child { padding-bottom: 0; }
+.tl li::before { content: ""; position: absolute; left: calc(-1.25rem - 6px); top: 0.4rem; width: 10px; height: 10px; background: var(--ink); }
+.tl li.hot::before { background: var(--critical); } .tl li.hot b { color: var(--critical); }
+.tl time { display: block; font-size: 0.875rem; color: var(--muted); }
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: 1.5rem; border-top: 2px solid var(--ink); }
 .tile { padding: 0.875rem 0 0; }
 .tile[data-sev="critical"] b { color: var(--critical); }
@@ -192,8 +203,8 @@ def page(title, description, path, body, og_type="article", ld=None):
 
 def cve_chips(info):
     chips = []
-    if info.get("cvss") is not None:
-        chips.append(f'<span class="chip">CVSS {info["cvss"]:.1f}</span>')
+    if rules.score(info) is not None:
+        chips.append(f'<span class="chip">CVSS {rules.score(info):.1f}</span>')
     if info.get("epss") is not None and info.get("jump"):
         chips.append(f'<span class="chip jump" title="Up from {epss_text(info["jump"]["from"])} when first reported">EPSS ↑ {epss_text(info["epss"])}</span>')
     elif info.get("epss") is not None:
@@ -201,6 +212,43 @@ def cve_chips(info):
     if info.get("kev"):
         chips.append('<span class="chip kev">Exploited (CISA KEV)</span>')
     return " ".join(chips)
+
+
+def why_html(sev, why, by_rules):
+    if not why:
+        return ""
+    how = "Rated by fixed rules, not AI." if by_rules else "Rated by AI from the story."
+    return f'<p class="why">Why {esc(SEV_LABEL.get(sev, "Info").lower())}: {esc(", ".join(why))}. <span>{how}</span></p>'
+
+
+def fix_html(info):
+    """Affected and fixed versions exactly as the official record states them, or a plain statement that it doesn't."""
+    if not info.get("rec_at"):
+        return ""
+    products = info.get("products") or []
+    rows = "".join(f'<tr><td>{esc(p["name"])}</td><td>{esc(", ".join(p["affected"])) or "Not stated"}</td><td>{esc(", ".join(p["fixed"])) or "Not stated"}</td></tr>' for p in products)
+    out = f'<table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr>{rows}</table>' if rows else ""
+    more = (info.get("product_count") or 0) - len(products)
+    if more > 0:
+        out += f'<p class="muted" style="margin-top:0.5rem">And {more} more product{"s" if more > 1 else ""}. See the CVE record for the full list.</p>'
+    if info.get("solution"):
+        out += f'<p style="margin-top:0.75rem"><b>The vendor says:</b> {esc(info["solution"])}</p>'
+    elif not any(p["fixed"] for p in products):
+        out += '<p style="margin-top:0.75rem"><b>No fixed version in the official record.</b> That doesn\'t mean there is no fix: check the vendor.</p>'
+    out += (f'<p style="margin-top:1rem"><a class="btn primary" href="{esc(info["advisory"])}" rel="noopener">Open the vendor advisory</a></p>' if info.get("advisory")
+            else '<p class="muted" style="margin-top:0.75rem">The official record doesn\'t link a vendor advisory.</p>')
+    return (f'<section><h2>Does this affect me?</h2>{out}'
+            f'<p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>')
+
+
+def timeline_html(events):
+    if len(events or []) < 2:
+        return ""
+    rows = "".join(
+        f'<li{" class=hot" if e["type"] in ("kev", "exploited", "ransomware") else ""}><time datetime="{esc(e["at"])}">{nice_date(e["at"])}</time>'
+        + (f'<a href="{esc(e["url"])}" rel="noopener">{esc(e["text"])}</a> <span class="muted">{esc(e["source"])}</span>' if e.get("url") else f'<b>{esc(e["text"])}</b>')
+        + "</li>" for e in events)
+    return f'<section><h2>How it unfolded</h2><ol class="tl">{rows}</ol></section>'
 
 
 def story_page(c, cves):
@@ -211,8 +259,10 @@ def story_page(c, cves):
     body = [f"""  <article>
     <div class="meta"><span class="sev" data-sev="{esc(sev)}">{esc(SEV_LABEL.get(sev, "Info"))}</span><span>{esc(c.get("category"))}</span><time datetime="{esc(c["published"])}">{nice_date(c["published"])}</time></div>
     <h1>{esc(c["headline"])}</h1>
-    <p class="lede">{esc(c["summary"])}</p>
+    {why_html(sev, c.get("why"), c.get("rated_by") == "rules")}<p class="lede">{esc(c["summary"])}</p>
   </article>"""]
+    if c.get("thread"):
+        body += [fix_html(cves.get(c["thread"], {})), timeline_html(c.get("timeline"))]
     if c.get("cves"):
         rows = "".join(f'<li><a href="/cve/{esc(v)}">{esc(v)}</a> {cve_chips(cves.get(v, {}))}</li>' for v in c["cves"])
         body.append(f'  <section><h2>Vulnerabilities</h2><ul class="list">{rows}</ul></section>')
@@ -226,7 +276,7 @@ def story_page(c, cves):
     ld = {
         "@context": "https://schema.org", "@type": "NewsArticle",
         "headline": c["headline"], "description": c["summary"],
-        "datePublished": c["published"], "dateModified": c.get("added") or c["published"],
+        "datePublished": c["published"], "dateModified": c.get("updated") or c.get("added") or c["published"],
         "url": f"{SITE}/story/{c['id']}", "image": f"{SITE}/og-image.png?v=2",
         "isBasedOn": [s["url"] for s in sources],
         "publisher": {"@type": "Organization", "name": "Intel60", "url": SITE},
@@ -234,10 +284,11 @@ def story_page(c, cves):
     return page(title, description, f"/story/{c['id']}", "\n".join(body), ld=ld)
 
 
-def cve_page(cve, info, stories):
+def cve_page(cve, info, stories, card=None):
     facts = []
-    if info.get("cvss") is not None:
-        facts.append(f"CVSS {info['cvss']:.1f}" + (f" ({info['sev']})" if info.get("sev") else ""))
+    cvss = rules.score(info)
+    if cvss is not None:
+        facts.append(f"CVSS {cvss:.1f}" + (f" ({info['sev']})" if info.get("sev") else ""))
     if info.get("epss") is not None:
         facts.append(f"EPSS {epss_text(info['epss'])} chance of exploitation in the next 30 days")
     if info.get("kev"):
@@ -248,8 +299,8 @@ def cve_page(cve, info, stories):
                            + (info.get("desc") or stories[0][1].get("summary") or ""))
 
     tiles = []
-    if info.get("cvss") is not None:
-        tiles.append(f'<div class="tile" data-sev="{esc(info.get("sev") or "")}"><b>{info["cvss"]:.1f}</b><span>CVSS base score{" · " + esc(info["sev"]) if info.get("sev") else ""} (NVD)</span></div>')
+    if cvss is not None:
+        tiles.append(f'<div class="tile" data-sev="{esc(info.get("sev") or "")}"><b>{cvss:.1f}</b><span>CVSS base score{" · " + esc(info["sev"]) if info.get("sev") else ""} ({"NVD" if info.get("cvss") is not None else "from the CVE record; NVD has not scored it yet"})</span></div>')
     if info.get("epss") is not None:
         jump = info.get("jump")
         note = (f'<span class="up">↑ Up from {epss_text(jump["from"])} when first reported (jumped {nice_date(jump["at"])})</span>' if jump else "")
@@ -278,6 +329,8 @@ def cve_page(cve, info, stories):
   <h1>{esc(cve)}</h1>
   {f'<p class="lede">{esc(name)}</p>' if name else ""}
   <section><div class="tiles">{"".join(tiles)}</div></section>
+  {fix_html(info)}
+  {timeline_html((card or {}).get("timeline"))}
   {about}
   <section><h2>Intel60 briefs</h2><ul class="list">{rows}</ul></section>
   <section><h2>Official records</h2><ul class="list">
@@ -306,47 +359,41 @@ def cve_index(archive, by_cve):
     return page("Every CVE in the news: scores and exploitation status | Intel60", description, "/cve/", body, og_type="website")
 
 
-def patch_order(cves, names):
-    """Patch first: exploited (CISA KEV) before everything else, then by chance of exploitation
-    (EPSS), then by severity (CVSS). The app's Deadlines tab uses the same order."""
-    return sorted(names, key=lambda v: (not cves[v].get("kev"), -(cves[v].get("epss") or 0), -(cves[v].get("cvss") or 0)))
+def patch_row(cve, info, title, card):
+    ex = (card or {}).get("exploited") or {}
+    sev, why = rules.rate_cve(info, ex.get("by"), ex.get("state") == "suspected")
+    fix = "The fixed version depends on the product" if info.get("fixed_in") == "Depends on the product" else f'Fixed in {info["fixed_in"]}' if info.get("fixed_in") else info.get("solution") or "No fixed version in the official record"
+    due = f", federal deadline {nice_date(info['due'])}" if info.get("kev") and info.get("due") else ""
+    advisory = f' · <a href="{esc(info["advisory"])}" rel="noopener">Vendor advisory</a>' if info.get("advisory") else ""
+    return (f'<li><div class="head"><a href="/cve/{esc(cve)}">{esc(cve)}</a><span class="sev" data-sev="{sev}" style="font-size:0.75rem">{SEV_LABEL[sev]}</span></div>'
+            f'<span>{esc(title)}</span><span class="why">{esc(", ".join(why) + due)}</span>'
+            f'<span class="fix">{esc(describe(fix, 160))}{advisory}</span></li>')
 
 
-def patch_reasons(info):
-    why = []
-    if info.get("kev"):
-        why.append("Attacks confirmed by CISA" + (f", federal patch deadline {nice_date(info['due'])}" if info.get("due") else ""))
-    if info.get("epss") is not None:
-        why.append(f"{epss_text(info['epss'])} chance of exploitation in the next 30 days"
-                   + (f" (up from {epss_text(info['jump']['from'])})" if info.get("jump") else ""))
-    if info.get("cvss") is not None:
-        why.append(f"CVSS {info['cvss']:.1f}" + (f" {info['sev']}" if info.get("sev") else ""))
-    return " · ".join(why) or "Not scored yet"
-
-
-def patch_page(archive, by_cve, days):
-    """The /patch page: this week's vulnerabilities in the order to patch them."""
+def patch_page(archive, by_cve, patch, own_card):
+    """The /patch page: what's new or newly dangerous this week, in the order to patch it (rules.patch_first)."""
     cves = archive["cves"]
-    since = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=days)).strftime("%Y-%m-%d")
-    week = patch_order(cves, [v for v in by_cve if cves.get(v, {}).get("date", "") >= since])
-    kev_chip = ' <span class="chip kev">Exploited</span>'
-    rows = "".join(
-        f'<li><div class="head"><a href="/cve/{esc(v)}">{esc(v)}</a>{kev_chip if cves[v].get("kev") else ""}</div>'
-        f'<span>{esc(cves[v].get("name") or by_cve[v][0][1]["headline"])}</span>'
-        f'<span class="why">{esc(patch_reasons(cves[v]))}</span></li>'
-        for v in week)
-    exploited = sum(1 for v in week if cves[v].get("kev"))
-    body = f"""  <div class="meta"><span>Vulnerabilities</span><span>Last {days} days</span></div>
+
+    def rows(names):
+        return "".join(patch_row(v, cves[v], cves[v].get("name") or (own_card.get(v) or by_cve[v][0][1])["headline"], own_card.get(v))
+                       for v in names if v in cves and v in by_cve)
+
+    ranked, older = patch.get("ranked") or [], patch.get("older") or []
+    exploited = sum(1 for v in ranked if cves.get(v, {}).get("kev"))
+    old = f"""
+  <section><h2>Old bugs back in the news</h2><p class="muted" style="margin-bottom:0.75rem">Fixed long ago, but mentioned in this week's stories. If you never patched them, do.</p><ul class="rank plain">{rows(older)}</ul></section>""" if older else ""
+    body = f"""  <div class="meta"><span>Vulnerabilities</span><span>Last 7 days</span></div>
   <h1>Patch first</h1>
-  <p class="lede">{len(week)} vulnerabilities were in the security news this week. Here they are in the order to fix them{f", starting with the {exploited} attackers are already exploiting" if exploited else ""}.</p>
-  <section><ol class="rank">{rows or '<li>No vulnerabilities in the news this week.</li>'}</ol></section>
+  <p class="lede">{len(ranked)} vulnerabilities are new or newly dangerous this week. Here they are in the order to fix them{f", starting with the {exploited} attackers are already exploiting" if exploited else ""}.</p>
+  <section><ol class="rank">{rows(ranked) or '<li>Nothing new to patch this week.</li>'}</ol></section>{old}
   <section><h2>How the order works</h2><ol class="steps">
+    <li><b>Only what's new.</b> Disclosed in the last 90 days, or added to CISA's exploited list or jumped in exploit odds this week.</li>
     <li><b>Exploited first.</b> Anything in CISA's Known Exploited Vulnerabilities catalog is under attack now.</li>
-    <li><b>Then by exploit chance.</b> FIRST's EPSS score: the probability of exploitation in the next 30 days.</li>
-    <li><b>Then by severity.</b> The CVSS base score from NVD.</li>
+    <li><b>Then by rating.</b> Fixed rules combine exploitation, CVSS, whether a login is needed, and exploit odds.</li>
+    <li><b>Then by exploit odds.</b> FIRST's EPSS score: the probability of exploitation in the next 30 days.</li>
   </ol><p class="muted" style="margin-top:0.75rem">A guide, not a substitute for knowing your own systems: a medium bug on your internet-facing server can matter more than a critical one you don't run. Updated every 30 minutes.</p></section>"""
-    description = (f"This week's {len(week)} vulnerabilities in the news, ranked by what to patch first: "
-                   "exploited (CISA KEV) first, then by EPSS exploit probability and CVSS severity.")
+    description = (f"{len(ranked)} vulnerabilities that are new or newly dangerous this week, ranked by what to patch first, "
+                   "with the fixed version and vendor advisory for each.")
     return page("Patch first: this week's vulnerabilities ranked | Intel60", description, "/patch", body, og_type="website")
 
 
@@ -363,19 +410,22 @@ def sitemap(archive):
 # ---------- main ----------
 
 def main():
-    cards = load_json(CARDS_PATH, {}).get("cards", [])
+    data = load_json(CARDS_PATH, {})
+    cards = data.get("cards", [])
+    own_card = {c["thread"]: c for c in cards if c.get("thread")}
     kev = {i["cve"]: i for i in load_json(DEADLINES_PATH, {}).get("items", [])}
     archive = load_json(ARCHIVE_PATH, {"stories": {}, "cves": {}})
 
     # remember every story and the latest facts about every CVE
-    for c in cards:
+    for c in reversed(cards):  # oldest first, so the newest facts win
         archive["stories"][c["id"]] = {"headline": c["headline"], "summary": c["summary"], "sev": c.get("severity") or "info",
                                        "date": c["published"][:10], "cves": c.get("cves") or []}
         for cve in c.get("cves") or []:
             info = archive["cves"].setdefault(cve, {})
             info.update({k: v for k, v in (c.get("cve_info") or {}).get(cve, {}).items() if v is not None and k != "pct"})
+            info["rec_at"] = bool(info.get("rec_at"))  # only whether the record was read: the time would change this file every day
             if cve in kev:
-                info.update({"kev": True, "due": kev[cve]["due"], "name": kev[cve]["name"]})
+                info.update({"kev": True, "due": kev[cve]["due"], "name": kev[cve]["name"], "kev_added": kev[cve]["added"]})
             info["date"] = max(info.get("date", ""), c["published"][:10])
 
     by_cve = {}
@@ -388,9 +438,9 @@ def main():
         written += write_if_changed(DOCS / "story" / f"{c['id']}.html", story_page(c, archive["cves"]))
     for cve, stories in by_cve.items():
         stories.sort(key=lambda kv: kv[1]["date"], reverse=True)
-        written += write_if_changed(DOCS / "cve" / f"{cve}.html", cve_page(cve, archive["cves"].get(cve, {}), stories))
+        written += write_if_changed(DOCS / "cve" / f"{cve}.html", cve_page(cve, archive["cves"].get(cve, {}), stories, own_card.get(cve)))
     write_if_changed(DOCS / "cve" / "index.html", cve_index(archive, by_cve))
-    write_if_changed(DOCS / "patch.html", patch_page(archive, by_cve, config.PATCH_FIRST_DAYS))
+    write_if_changed(DOCS / "patch.html", patch_page(archive, by_cve, data.get("patch") or {}, own_card))
     write_if_changed(DOCS / "sitemap.xml", sitemap(archive))
     write_if_changed(DOCS / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     ARCHIVE_PATH.write_text(json.dumps(archive, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")

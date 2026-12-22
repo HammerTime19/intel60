@@ -2,7 +2,7 @@
 
 Runs after the site is deployed, so a tapped notification always opens a live story.
 Reads the new card ids (PUSH_IDS), stories that just became trending (PUSH_TRENDING), CVEs whose exploit chance just
-jumped (PUSH_EPSS) and, once a day, the morning-summary window (PUSH_DIGEST_SINCE)
+jumped (PUSH_EPSS), cards that just got worse (PUSH_UPDATES) and, once a day, the morning-summary window (PUSH_DIGEST_SINCE)
 from the update job, matches them against each subscriber's choices, and sends notifications.
 Subscribers whose browser has dropped the subscription are removed.
 """
@@ -47,7 +47,8 @@ def outlets(card):
 
 def reason(card, sub, trending=False):
     """Why this story should alert this subscriber ("Critical", "Exploited", "Watchlist", "Trending"), or None."""
-    text = f"{card['headline']} {card['summary']}"
+    makers = [f"{i.get('vendor', '')} {' '.join(p['name'] for p in i.get('products') or [])}" for i in (card.get("cve_info") or {}).values()]
+    text = " ".join([card["headline"], card["summary"], *makers])
     if "critical" in sub["t"] and card["severity"] == "critical":
         return "Critical"
     if "exploited" in sub["t"] and exploited(card):
@@ -135,10 +136,11 @@ def send_test():
 def main():
     ids = {i for i in os.environ.get("PUSH_IDS", "").split(",") if i}
     trending_ids = {i for i in os.environ.get("PUSH_TRENDING", "").split(",") if i}
+    updates = dict(u.split(":", 1) for u in os.environ.get("PUSH_UPDATES", "").split(",") if ":" in u)  # card id -> what changed
     epss_ids = {i for i in os.environ.get("PUSH_EPSS", "").split(",") if i}
     digest_since = os.environ.get("PUSH_DIGEST_SINCE", "")
     test = os.environ.get("PUSH_TEST") == "true"
-    if not (ids or trending_ids or epss_ids or digest_since or test):
+    if not (ids or trending_ids or epss_ids or updates or digest_since or test):
         return log("push: nothing to send")
     if not (PUSH_API and os.environ.get("PUSH_ADMIN_TOKEN") and os.environ.get("VAPID_PRIVATE_KEY")):
         return log("push: not configured (PUSH_API, PUSH_ADMIN_TOKEN, VAPID_PRIVATE_KEY)")
@@ -147,8 +149,9 @@ def main():
         return send_test()
     cards = json.loads(CARDS_PATH.read_text(encoding="utf-8"))["cards"]
     new = [c for c in cards if c["id"] in ids]
-    newly_trending = [c for c in cards if c["id"] in trending_ids and c["id"] not in ids]
-    recent = [c for c in cards if digest_since and c["added"] > digest_since]
+    newly_trending = [c for c in cards if c["id"] in trending_ids and c["id"] not in ids and c["id"] not in updates]
+    worse = [c for c in cards if c["id"] in updates and c["id"] not in ids]
+    recent = [c for c in cards if digest_since and max(c["added"], c.get("updated") or "") > digest_since]
     jumps_now = epss_jumps(cards, cves=epss_ids) if epss_ids else []
     jumps_recent = epss_jumps(cards, since=digest_since) if digest_since else []
     subs = admin("GET", "/list")["subscriptions"]
@@ -165,6 +168,13 @@ def main():
                 batch += epss_messages(jumps_recent, digest=True)
         else:
             mine = [(c, r) for c in new if (r := reason(c, sub, trending=c["id"] in trending_ids))]
+            # a card readers already had that just got worse: only for people who asked for that kind of news, or that vendor
+            for c in worse:
+                r = reason(c, sub)
+                if updates[c["id"]] == "exploited" and r == "Critical":  # it was already critical: they've had that alert
+                    r = "Exploited" if "exploited" in sub["t"] else None
+                if r:
+                    mine.append((c, r))
             # an older story that just became trending; skip it if it already alerted as critical, exploited or watchlist
             mine += [(c, "Trending") for c in newly_trending if reason(c, sub, trending=True) == "Trending"]
             batch = messages(mine) if mine else []
