@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:30:40Z",
+ "updated": "2026-12-22T23:00:46Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -79,6 +79,28 @@
   ]
  },
  "cards": [
+  {
+   "id": "51f151ad4a",
+   "headline": "Sompo Japan breach exposes 27.6 million insurance records",
+   "summary": "Japanese insurance giant Sompo disclosed a December 4 breach via third-party provider Scala Communications affecting up to 27.57 million records. Exposed data includes policyholder names, contact information, dates of birth, policy numbers, and health information from surveys. No financial data or identification numbers were leaked. Investigation ongoing, no known misuse.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "published": "2026-12-22T22:32:06Z",
+   "added": "2026-12-22T23:00:45Z",
+   "also": [],
+   "reason": "27.6 million insurance, health, and personal records",
+   "roundup": true,
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "27.6 million insurance, health, and personal records"
+   ],
+   "timeline": []
+  },
   {
    "id": "084bd07464",
    "headline": "Dicker Data breach compromises 62 Microsoft Cloud tenancies",
@@ -464,7 +486,12 @@
    "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
    "published": "2026-12-22T11:52:33Z",
    "added": "2026-12-22T12:00:49Z",
-   "also": [],
+   "also": [
+    {
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+    }
+   ],
    "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
@@ -14009,24 +14036,6 @@
      "text": "CISA confirmed attacks, federal patch deadline Dec 23"
     }
    ]
-  },
-  {
-   "id": "d889040e26",
-   "headline": "Anthropic blocks AI-assisted cryptanalysis of ECC",
-   "summary": "Anthropic restricted Claude AI models from developing attacks against cryptography after independently discovering mathematical weaknesses in elliptic curve cryptography (ECC). OpenAI made similar discoveries. Safeguards active in Claude Opus 5.5, Fable 5.2, and Mythos 5.2 affect fewer than 0.006% of sessions. NSA urged accelerating migration to post-quantum cryptography; Google plans to stop trusting ECDSA P-256 certificates March 2027.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
-   "published": "2026-12-08T22:56:57Z",
-   "added": "2026-12-08T23:00:49Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
