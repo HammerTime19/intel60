@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:30:39Z",
+ "updated": "2026-12-22T11:00:47Z",
  "cards": [
   {
    "id": "6897a54dd1",
@@ -7996,40 +7996,6 @@
     }
    },
    "cve_checked": "2026-12-08T13:00:42Z"
-  },
-  {
-   "id": "ef86579085",
-   "headline": "Android 18 adds NFC relay attack protections, granular permissions",
-   "summary": "Google unveiled Android 18 Beta 1 with enhanced NFC security against relay attacks used to steal contactless payment data. New granular permissions separate financial transaction access into dedicated permission types for HCE payment services and reader-mode applications. Additional changes include WebView default disabling of content provider access and replacing the C++ libpng library with a Rust implementation to reduce memory-corruption vulnerabilities. Android developer verification rolls out globally January 2027.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "published": "2026-12-08T10:49:13Z",
-   "added": "2026-12-08T13:00:42Z",
-   "also": []
-  },
-  {
-   "id": "d17ec65392",
-   "headline": "Google awards $75,000 bug bounty for Formbox server-side template injection",
-   "summary": "Researcher Simon Koeck discovered a critical server-side template injection (SSTI) vulnerability in Google's Formbox service on google.com that allowed unauthenticated remote code execution. The flaw enabled reading files, accessing production credentials, and potentially calling internal Google services. The vulnerability chain involved template compilation, exposed objects in context, and eval() execution. Google patched the issue in November after Koeck's August 31 report.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
-   "published": "2026-12-08T10:40:24Z",
-   "added": "2026-12-08T11:00:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ]
   }
  ]
 }
