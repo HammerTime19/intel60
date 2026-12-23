@@ -99,12 +99,6 @@
    "also": [],
    "reason": "Active card skimming across multiple retailers, scope partly unverified",
    "roundup": true,
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-23T17:40:49Z",
-    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1195",
@@ -161,12 +155,6 @@
    "also": [],
    "reason": "Active account takeover campaign, cookies and passwords stolen",
    "roundup": true,
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-23T16:50:51Z",
-    "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1566",
@@ -559,12 +547,6 @@
    "also": [],
    "reason": "Active supply-chain malware on popular download sites, AI-driven",
    "roundup": true,
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-23T15:29:06Z",
-    "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1195",
@@ -688,12 +670,6 @@
    "also": [],
    "reason": "Multiple exploited critical flaws in widely deployed appliances",
    "roundup": true,
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-23T15:00:10Z",
-    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1190",
@@ -956,12 +932,6 @@
    "also": [],
    "reason": "Supplier link abused; outage hits 22,000 customers",
    "roundup": true,
-   "exploited": {
-    "by": "The Record",
-    "at": "2026-12-23T14:33:00Z",
-    "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1199",
@@ -998,7 +968,7 @@
    "timeline": []
   },
   {
-   "id": "3d71f1d338",
+   "id": "c13c539a86",
    "headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
    "summary": "Hunt.io found exposed servers revealing an AI-assisted campaign against more than 130 aerospace and defense organizations in the US and Europe. Agents ran most workflows while humans set targets and scope. Artex data showed 42 targets tested and 26 with findings. Attackers reportedly gained administrative access to 138 of roughly 320 JFrog Artifactory servers tested, and recorded command execution on dozens of instances.",
    "severity": "high",
@@ -1007,17 +977,14 @@
    "watch": [],
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-   "published": "2026-12-23T13:49:52Z",
-   "added": "2026-12-23T14:00:58Z",
-   "also": [],
-   "reason": "AI-assisted campaign; admin access to servers reported",
-   "roundup": true,
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-23T13:49:52Z",
-    "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-    "state": "yes"
-   },
+   "published": "2026-12-22T12:19:00Z",
+   "added": "2026-12-22T12:30:50Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+    }
+   ],
    "attack": [
     {
      "id": "T1595",
@@ -1033,11 +1000,48 @@
    "why": [
     "AI-assisted campaign; admin access to servers reported"
    ],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "AI agents used in suspected hacking campaign on defense companies",
+     "source": "The Record",
+     "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "AI-assisted campaign targets 130+ aerospace and defense organizations",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-22T12:19:00Z",
+     "id": "c13c539a86",
+     "headline": "AI agents used in suspected hacking campaign on defense companies",
+     "source": "The Record",
+     "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+    },
+    {
+     "at": "2026-12-23T13:49:52Z",
+     "id": "3d71f1d338",
+     "headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+    }
+   ],
+   "merged": [
+    "3d71f1d338"
+   ],
+   "text_at": "2026-12-23T13:49:52Z",
+   "reason": "AI-assisted campaign; admin access to servers reported",
+   "updated": "2026-12-23T13:49:52Z"
   },
   {
    "id": "09d44830e4",
-   "headline": "DNSSEC flaw lets BIND, Knot, PowerDNS resolvers accept forged answers",
+   "headline": "DNSSEC flaw let BIND, Knot, PowerDNS serve forged answers",
    "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged addresses for nonexistent names with the Authenticated Data flag set. The attack needs only a DNSSEC-signed domain of the attacker's own and no intercepted traffic or stolen keys. All four affected projects, including Unbound, shipped fixes on July 22. No workaround is known, and no active exploitation has been reported.",
    "severity": "high",
    "category": "Vulnerability",
@@ -1233,30 +1237,37 @@
    ]
   },
   {
-   "id": "f8548b41fb",
+   "id": "8b06de2473",
    "headline": "Redis says stolen credentials used for unauthorized access after breach",
    "summary": "Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases.",
    "severity": "high",
    "category": "Breach",
    "cves": [],
-   "watch": [],
+   "watch": [
+    "AWS"
+   ],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-   "published": "2026-12-23T12:09:21Z",
-   "added": "2026-12-23T13:30:57Z",
-   "also": [],
-   "reason": "Credentials used for unauthorized access; customer backups retrieved",
-   "roundup": true,
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-23T12:09:21Z",
-    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-    "state": "yes"
-   },
+   "published": "2026-12-17T14:41:17Z",
+   "added": "2026-12-17T15:00:45Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    }
+   ],
    "attack": [
     {
      "id": "T1078",
      "name": "Valid Accounts"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
     }
    ],
    "ai_severity": "high",
@@ -1264,10 +1275,47 @@
    "why": [
     "Credentials used for unauthorized access; customer backups retrieved"
    ],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "Redis breach hits development systems and some customer data",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Redis says stolen credentials used for unauthorized access after breach",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T14:41:17Z",
+     "id": "8b06de2473",
+     "headline": "Redis breach hits development systems and some customer data",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+    },
+    {
+     "at": "2026-12-23T12:09:21Z",
+     "id": "f8548b41fb",
+     "headline": "Redis says stolen credentials used for unauthorized access after breach",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+    }
+   ],
+   "merged": [
+    "f8548b41fb"
+   ],
+   "text_at": "2026-12-23T12:09:21Z",
+   "reason": "Credentials used for unauthorized access; customer backups retrieved",
+   "updated": "2026-12-23T12:09:21Z"
   },
   {
-   "id": "9b0c765aee",
+   "id": "51f151ad4a",
    "headline": "Sompo says vendor breach may have exposed 27.57M records",
    "summary": "Japanese insurer Sompo says hackers breached i-entry, a customer survey system run by vendor Scala Communications, on December 4 and had access for about 15 hours. Roughly 27.57 million records may be affected, including policyholder names, contact details, policy numbers and dates of birth, plus free-text survey responses that may contain health information. Employee data may also be involved.",
    "severity": "high",
@@ -1276,17 +1324,58 @@
    "watch": [],
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-   "published": "2026-12-23T11:49:58Z",
-   "added": "2026-12-23T12:00:57Z",
-   "also": [],
-   "reason": "27.57M records possibly exposed, health-related data possible",
+   "published": "2026-12-22T22:32:06Z",
+   "added": "2026-12-22T23:00:45Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    }
+   ],
    "roundup": true,
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [
     "27.57M records possibly exposed, health-related data possible"
    ],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "Sompo says breach may have exposed up to 27.6M records",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Sompo says vendor breach may have exposed 27.57M records",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-22T22:32:06Z",
+     "id": "51f151ad4a",
+     "headline": "Sompo says breach may have exposed up to 27.6M records",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+     "at": "2026-12-23T11:49:58Z",
+     "id": "9b0c765aee",
+     "headline": "Sompo says vendor breach may have exposed 27.57M records",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+    }
+   ],
+   "merged": [
+    "9b0c765aee"
+   ],
+   "text_at": "2026-12-23T11:49:58Z",
+   "reason": "27.57M records possibly exposed, health-related data possible",
+   "updated": "2026-12-23T11:49:58Z"
   },
   {
    "id": "519f96845a",
@@ -1303,12 +1392,6 @@
    "also": [],
    "reason": "Active iOS exploit kit on news sites, iOS 18 users",
    "roundup": true,
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-23T11:41:17Z",
-    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-    "state": "yes"
-   },
    "attack": [
     {
      "id": "T1189",
@@ -1327,7 +1410,7 @@
    "timeline": []
   },
   {
-   "id": "6a2f2ad436",
+   "id": "00e330a8dc",
    "headline": "Voya Financial breach exposes financial advisors' personal data",
    "summary": "Voya Financial disclosed that attackers accessed two online portals in late October and stole personal data of a significant number of financial advisors. The company says customer funds were not affected and systems remain operational. Filings with Texas and Massachusetts attorneys general show names and Social Security numbers of more than 8,400 advisors were exposed. The total number affected has not been disclosed, and the attacker has not been identified.",
    "severity": "high",
@@ -1338,23 +1421,57 @@
    ],
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-   "published": "2026-12-23T10:40:05Z",
-   "added": "2026-12-23T10:49:36Z",
-   "also": [],
-   "reason": "Names and SSNs of 8,400+ advisors exposed",
+   "published": "2026-12-23T09:15:10Z",
+   "added": "2026-12-23T09:30:55Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+   ],
    "roundup": true,
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [
     "Names and SSNs of 8,400+ advisors exposed"
    ],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Voya Financial breach exposes financial advisors' personal data",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T09:15:10Z",
+     "id": "00e330a8dc",
+     "headline": "Voya Financial breach exposes financial advisors' personal data",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    },
+    {
+     "at": "2026-12-23T10:40:05Z",
+     "id": "6a2f2ad436",
+     "headline": "Voya Financial breach exposes financial advisors' personal data",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    }
+   ],
+   "merged": [
+    "6a2f2ad436"
+   ],
+   "text_at": "2026-12-23T10:40:05Z",
+   "reason": "Names and SSNs of 8,400+ advisors exposed",
+   "updated": "2026-12-23T10:40:05Z"
   },
   {
    "id": "a6a7ee3ff3",
-   "headline": "Scylla Cloud attacker regained access using deleted stolen credentials",
-   "summary": "The attacker who breached Scylla Cloud last week returned on Saturday using stolen credentials that ScyllaDB had deleted from its Jenkins server, because the issuing services still accepted them. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and the company notified them. No customer data access during the return has been reported. ScyllaDB says the incident is resolved.",
-   "severity": "critical",
+   "headline": "Scylla Cloud attacker returned using still-valid stolen credentials",
+   "summary": "The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved.",
+   "severity": "high",
    "category": "Breach",
    "cves": [],
    "watch": [
@@ -1377,7 +1494,7 @@
      "name": "Unsecured Credentials"
     }
    ],
-   "ai_severity": "critical",
+   "ai_severity": "high",
    "rated_by": "ai",
    "why": [
     "Cloud database breach, 11 customers' data read, attacker returned"
@@ -1625,28 +1742,6 @@
    "text_at": "2026-12-23T09:34:17Z"
   },
   {
-   "id": "00e330a8dc",
-   "headline": "Voya Financial breach exposes financial advisors' personal data",
-   "summary": "Voya Financial disclosed a cyberattack in a December 21 SEC filing. It detected unauthorized access to two online portals on October 29; one, Voya for Professionals, exposed information such as names and Social Security numbers. Filings in Texas and South Carolina show at least 7,696 people affected, though Voya has not disclosed a total. Customer funds remained secure and operations were not disrupted.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
-   "published": "2026-12-23T09:15:10Z",
-   "added": "2026-12-23T09:30:55Z",
-   "also": [],
-   "reason": "Advisors' data stolen; at least 7,696 people affected",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Advisors' data stolen; at least 7,696 people affected"
-   ],
-   "timeline": []
-  },
-  {
    "id": "3645aa3740",
    "headline": "Israeli-Russian man pleads guilty to laundering Nomad Bridge heist funds",
    "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge cryptocurrency heist, which drained more than $190 million from the DeFi platform. Prosecutors say Gurevich withdrew about $2.89 million in tokens by exploiting a flaw that let the Replica contract accept messages without checking proofs. He then converted and moved the funds through OTC brokers, non-custodial exchanges and offshore accounts.",
@@ -1691,37 +1786,43 @@
    "timeline": []
   },
   {
-   "id": "d99de70972",
+   "id": "dfc95b7439",
    "headline": "Ivanti breach attackers signed in with secrets they created",
    "summary": "Microsoft says attackers who stole credentials from Ivanti's cloud service desk added their own client secrets and certificates in customers' Microsoft tenants between December 18 and 21, then signed in with the new secrets. Replacing the stolen Ivanti credentials alone can leave attackers a way back in. Attackers also searched mailboxes for terms like password and API key.",
    "severity": "critical",
    "category": "Breach",
    "cves": [],
    "watch": [
+    "Microsoft 365",
     "Entra",
     "Ivanti"
    ],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-   "published": "2026-12-23T08:06:55Z",
-   "added": "2026-12-23T08:30:53Z",
-   "also": [],
-   "reason": "Stolen Ivanti credentials used against customer tenants",
-   "roundup": true,
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-23T08:06:55Z",
-    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-    "state": "yes"
-   },
+   "published": "2026-12-21T18:53:31Z",
+   "added": "2026-12-21T19:01:15Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    }
+   ],
    "attack": [
     {
      "id": "T1078",
      "name": "Valid Accounts"
     },
     {
-     "id": "T1528",
-     "name": "Steal Application Access Token"
+     "id": "T1552",
+     "name": "Unsecured Credentials"
     }
    ],
    "ai_severity": "critical",
@@ -1729,7 +1830,59 @@
    "why": [
     "Stolen Ivanti credentials used against customer tenants"
    ],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-21",
+     "type": "story",
+     "text": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "Ivanti Cloud ITSM offline, ARTEX AI-powered attack exploits integrations",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Ivanti breach attackers signed in with secrets they created",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-21T18:53:31Z",
+     "id": "dfc95b7439",
+     "headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+    },
+    {
+     "at": "2026-12-22T15:46:05Z",
+     "id": "54f4163270",
+     "headline": "Ivanti Cloud ITSM offline, ARTEX AI-powered attack exploits integrations",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    },
+    {
+     "at": "2026-12-23T08:06:55Z",
+     "id": "d99de70972",
+     "headline": "Ivanti breach attackers signed in with secrets they created",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    }
+   ],
+   "merged": [
+    "54f4163270",
+    "d99de70972"
+   ],
+   "text_at": "2026-12-23T08:06:55Z",
+   "updated": "2026-12-23T08:06:55Z",
+   "reason": "Stolen Ivanti credentials used against customer tenants"
   },
   {
    "id": "8e0376cbfe",
@@ -1843,7 +1996,7 @@
     }
    },
    "cve_checked": "2026-12-23T07:01:07Z",
-   "ai_severity": "critical",
+   "ai_severity": "high",
    "why": [
     "exploited (reported by SecurityWeek)",
     "CVSS 10.0",
@@ -1906,28 +2059,6 @@
    "why": [],
    "timeline": [],
    "updated": "2026-12-23T03:45:41Z"
-  },
-  {
-   "id": "51f151ad4a",
-   "headline": "Sompo says breach may have exposed up to 27.6M records",
-   "summary": "Japanese insurance giant Sompo disclosed a December 4 breach via third-party provider Scala Communications that may have exposed up to 27.57 million records. Data potentially includes policyholder names, contact information, dates of birth and policy numbers. About 960,000 records are survey responses that may include health details. No bank, card or national ID numbers were exposed. No misuse is known, and the investigation continues.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-   "published": "2026-12-22T22:32:06Z",
-   "added": "2026-12-22T23:00:45Z",
-   "also": [],
-   "reason": "up to 27.6 million customer records",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "up to 27.6 million customer records"
-   ],
-   "timeline": []
   },
   {
    "id": "084bd07464",
@@ -2124,37 +2255,6 @@
    "timeline": []
   },
   {
-   "id": "54f4163270",
-   "headline": "Ivanti Cloud ITSM offline, ARTEX AI-powered attack exploits integrations",
-   "summary": "Ivanti took all Cloud ITSM environments offline after ARTEX automated attack stole Entra ID integration credentials. Suspicious activity began December 17 in Washington data center; attackers used harvested credentials for reconnaissance and persistent access via Microsoft Graph. CISA has tracked 36 Ivanti vulnerabilities since 2021; restoration timeline remains unknown.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Entra",
-    "Ivanti"
-   ],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
-   "published": "2026-12-22T15:46:05Z",
-   "added": "2026-12-22T16:01:01Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1098",
-     "name": "Account Manipulation"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "e492fc310c",
    "headline": "USPS confirms cyberattack after Cabal data theft claims",
    "summary": "USPS said it contained a cyberattack after hackers posted allegedly stolen data online. An extortion group calling itself the Cabal posted a small sample on the dark web. USPS said it has no indication of a widespread attack against its enterprise and systems remain operational. It did not say when the breach occurred or respond to questions about the hackers' post.",
@@ -2221,7 +2321,7 @@
    "timeline": []
   },
   {
-   "id": "d9ba1ab2b7",
+   "id": "341b9d0a6d",
    "headline": "Overseas crime gangs behind Australian data breaches, officials say",
    "summary": "Australian officials assess that criminal syndicates overseas, not state actors, are behind almost all recent public cyberattacks, including those on Woolworths, the national postal service, and hardware chain Bunnings. Woolworths records on millions of customers were exposed. Officials say attackers seek sensitive data for financial gain and view the attacks as opportunistic. The Prime Minister urged the public to adopt passkeys and multifactor authentication.",
    "severity": "high",
@@ -2230,41 +2330,60 @@
    "watch": [],
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-   "published": "2026-12-22T13:33:46Z",
-   "added": "2026-12-22T14:01:04Z",
-   "also": [],
+   "published": "2026-12-16T20:43:00Z",
+   "added": "2026-12-16T21:01:11Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
-  },
-  {
-   "id": "c13c539a86",
-   "headline": "AI agents used in suspected hacking campaign on defense companies",
-   "summary": "Hunt.io researchers discovered a suspected coordinated campaign using AI agents to target U.S. and European aerospace and defense companies. The attackers used AI-powered frameworks named Hermes and ARTEX built on DeepSeek and xAI's Grok models to automate cyberattack stages from reconnaissance through exploitation, often without human intervention. Infrastructure contained 130-plus targeted defense suppliers, national lab intelligence, and confirmed compromises.",
-   "severity": "critical",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
-   "published": "2026-12-22T12:19:00Z",
-   "added": "2026-12-22T12:30:50Z",
-   "also": [],
-   "attack": [
+   "timeline": [
     {
-     "id": "T1595",
-     "name": "Active Scanning"
+     "at": "2026-12-16",
+     "type": "story",
+     "text": "At least 30 Australian organizations hit by cyberattacks",
+     "source": "The Record",
+     "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
     },
     {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "Overseas crime gangs behind Australian data breaches, officials say",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
     }
    ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
+   "stories": [
+    {
+     "at": "2026-12-16T20:43:00Z",
+     "id": "341b9d0a6d",
+     "headline": "At least 30 Australian organizations hit by cyberattacks",
+     "source": "The Record",
+     "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
+    },
+    {
+     "at": "2026-12-22T13:33:46Z",
+     "id": "d9ba1ab2b7",
+     "headline": "Overseas crime gangs behind Australian data breaches, officials say",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
+    }
+   ],
+   "merged": [
+    "d9ba1ab2b7"
+   ],
+   "text_at": "2026-12-22T13:33:46Z",
+   "updated": "2026-12-22T13:33:46Z"
   },
   {
    "id": "83ae15a09b",
@@ -2707,7 +2826,7 @@
    "timeline": []
   },
   {
-   "id": "8b7adacdf4",
+   "id": "eb8595599a",
    "headline": "Congress votes to extend Section 702 surveillance through June 2027",
    "summary": "Congress sent President Trump a bill extending Section 702 of the Foreign Intelligence Surveillance Act through June 2027, allowing warrantless surveillance of foreign targets. It would stop FISA court certifications from carrying surveillance past that date and require release of a secret court opinion within 45 days. Democrats, set to control Congress next year, say the extension lets them write a bill protecting privacy and civil liberties.",
    "severity": "info",
@@ -2716,13 +2835,54 @@
    "watch": [],
    "source": "CyberScoop",
    "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
-   "published": "2026-12-21T20:35:50Z",
-   "added": "2026-12-21T21:00:47Z",
-   "also": [],
+   "published": "2026-12-17T14:59:00Z",
+   "added": "2026-12-17T16:00:51Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
+    }
+   ],
    "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "House votes to renew Section 702 surveillance law",
+     "source": "The Record",
+     "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
+    },
+    {
+     "at": "2026-12-21",
+     "type": "story",
+     "text": "Congress votes to extend Section 702 surveillance through June 2027",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T14:59:00Z",
+     "id": "eb8595599a",
+     "headline": "House votes to renew Section 702 surveillance law",
+     "source": "The Record",
+     "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
+    },
+    {
+     "at": "2026-12-21T20:35:50Z",
+     "id": "8b7adacdf4",
+     "headline": "Congress votes to extend Section 702 surveillance through June 2027",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/"
+    }
+   ],
+   "merged": [
+    "8b7adacdf4"
+   ],
+   "text_at": "2026-12-21T20:35:50Z",
+   "updated": "2026-12-21T20:35:50Z"
   },
   {
    "id": "58779bbaf7",
@@ -2755,47 +2915,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "dfc95b7439",
-   "headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
-   "summary": "Ivanti suspended its cloud ITSM service after attackers accessed a database of customers' integration credentials. The credentials were used against a limited number of customer environments, with sign-ins to Microsoft 365 applications followed by Microsoft Graph requests for directory information. Whether data was taken is not established. Ivanti advises customers to rotate integration secrets and hunt for unusual application sign-ins from December 17.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Microsoft 365",
-    "Entra",
-    "Ivanti"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "published": "2026-12-21T18:53:31Z",
-   "added": "2026-12-21T19:01:15Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
@@ -2865,7 +2984,7 @@
    "timeline": []
   },
   {
-   "id": "31472bf1e9",
+   "id": "20121af2d2",
    "headline": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
    "summary": "Kaspersky observed ValleyRAT targeting Belarus in October 2026 and attributes it with medium confidence to the Chinese group Silver Fox, suggesting a possible expansion beyond its usual targets. A Telegram phishing message delivers a ZIP with a malicious shortcut, leading to DLL sideloading and the RAT, which can collect data, run commands and take screenshots. Separately, Palo Alto's Unit 42 reported a December ISO-based intrusion likely delivering ValleyRAT.",
    "severity": "high",
@@ -2876,23 +2995,64 @@
    ],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "published": "2026-12-21T17:56:57Z",
-   "added": "2026-12-21T19:01:15Z",
-   "also": [],
+   "published": "2026-12-17T14:28:00Z",
+   "added": "2026-12-17T15:00:45Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/belarus-silver-fox-china-malware"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",
      "name": "Phishing"
     },
     {
-     "id": "T1204",
-     "name": "User Execution"
+     "id": "T1219",
+     "name": "Remote Access Tools"
     }
    ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "Suspected Silver Fox hackers target Belarus organization via Telegram",
+     "source": "The Record",
+     "url": "https://therecord.media/belarus-silver-fox-china-malware"
+    },
+    {
+     "at": "2026-12-21",
+     "type": "story",
+     "text": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T14:28:00Z",
+     "id": "20121af2d2",
+     "headline": "Suspected Silver Fox hackers target Belarus organization via Telegram",
+     "source": "The Record",
+     "url": "https://therecord.media/belarus-silver-fox-china-malware"
+    },
+    {
+     "at": "2026-12-21T17:56:57Z",
+     "id": "31472bf1e9",
+     "headline": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    }
+   ],
+   "merged": [
+    "31472bf1e9"
+   ],
+   "text_at": "2026-12-21T17:56:57Z",
+   "updated": "2026-12-21T17:56:57Z"
   },
   {
    "id": "1467247adf",
@@ -3728,29 +3888,25 @@
    "timeline": []
   },
   {
-   "id": "76687b0fff",
+   "id": "42c9ac6e16",
    "headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
    "summary": "Threat actors are exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, including flaws allowing remote code execution and one using hard-coded credentials. Mitel also patched other flaws, including two rated CVSS 10.0, that have not been exploited. Organizations running affected versions should update to MiCollab 10.3.0.105 or later, or MiVB SVI R2.1.0.9-6 or later.",
    "severity": "critical",
    "category": "Vulnerability",
    "cves": [
-    "CVE-2026-146888",
-    "CVE-2026-146879",
-    "CVE-2026-146868",
-    "CVE-2026-146859",
-    "CVE-2026-146857",
-    "CVE-2026-155117"
+    "CVE-2026-133275",
+    "CVE-2026-133303",
+    "CVE-2026-133311",
+    "CVE-2026-133323",
+    "CVE-2026-133324",
+    "CVE-2026-146888"
    ],
    "watch": [],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "published": "2026-12-18T17:44:35Z",
-   "added": "2026-12-18T18:00:51Z",
+   "published": "2026-12-14T07:48:35Z",
+   "added": "2026-12-14T09:00:45Z",
    "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-    },
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
@@ -3767,6 +3923,151 @@
     }
    ],
    "cve_info": {
+    "CVE-2026-133275": {
+     "kev": true,
+     "epss": 0.00903,
+     "pct": 0.61695,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
+     "epss0": 0.00903,
+     "disclosed": "2026-11-19",
+     "vendor": "Mitel",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "MiCollab",
+       "affected": [
+        "10.3 (10.3.0.18) and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+     "cna_cvss": 5.3,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+     "rec_at": "2026-12-22T21:49:37Z",
+     "kev_added": "2026-11-25",
+     "due": "2026-11-28",
+     "ransomware": false
+    },
+    "CVE-2026-133303": {
+     "kev": true,
+     "epss": 0.01551,
+     "pct": 0.76568,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
+     "epss0": 0.01551,
+     "disclosed": "2026-11-19",
+     "vendor": "Mitel",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "MiCollab",
+       "affected": [
+        "10.3 (10.3.0.18) and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+     "cna_cvss": 9.0,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "rec_at": "2026-12-22T21:49:37Z",
+     "kev_added": "2026-11-25",
+     "due": "2026-11-28",
+     "ransomware": false
+    },
+    "CVE-2026-133311": {
+     "kev": true,
+     "epss": 0.01128,
+     "pct": 0.6818,
+     "cvss": 5.9,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
+     "epss0": 0.01128,
+     "disclosed": "2026-11-19",
+     "vendor": "Mitel",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "MiCollab",
+       "affected": [
+        "10.3 (10.3.0.18) and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+     "cna_cvss": 5.9,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "rec_at": "2026-12-22T21:49:37Z",
+     "kev_added": "2026-11-25",
+     "due": "2026-12-09",
+     "ransomware": false
+    },
+    "CVE-2026-133323": {
+     "kev": true,
+     "epss": 0.12422,
+     "pct": 0.96432,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
+     "epss0": 0.12422,
+     "disclosed": "2026-11-19",
+     "vendor": "Mitel",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "MiCollab",
+       "affected": [
+        "10.3 (10.3.0.18) and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
+     "rec_at": "2026-12-22T21:49:37Z",
+     "kev_added": "2026-11-25",
+     "due": "2026-11-28",
+     "ransomware": false
+    },
+    "CVE-2026-133324": {
+     "kev": true,
+     "epss": 0.00973,
+     "pct": 0.63957,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
+     "epss0": 0.00973,
+     "disclosed": "2026-11-19",
+     "vendor": "Mitel",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "MiCollab",
+       "affected": [
+        "10.3 (10.3.0.18) and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
+     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
+     "cna_cvss": 5.3,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+     "rec_at": "2026-12-22T21:49:37Z",
+     "kev_added": "2026-11-25",
+     "due": "2026-11-28",
+     "ransomware": false
+    },
     "CVE-2026-146888": {
      "kev": true,
      "cvss": 9.0,
@@ -3798,193 +4099,61 @@
      "kev_added": "2026-12-18",
      "due": "2026-12-21",
      "ransomware": false
-    },
-    "CVE-2026-146879": {
-     "kev": true,
-     "cvss": 6.5,
-     "sev": "medium",
-     "desc": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
-     "epss0": 0.01572,
-     "epss": 0.01376,
-     "pct": 0.73664,
-     "disclosed": "2026-12-18",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "before 10.3 HF1 (10.3.0.105)"
-       ],
-       "fixed": [
-        "10.3 HF1 (10.3.0.105)"
-       ]
-      }
-     ],
-     "affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
-     "fixed_in": "10.3 HF1 (10.3.0.105)",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-     "cna_cvss": 6.5,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2026-12-21",
-     "ransomware": false
-    },
-    "CVE-2026-146868": {
-     "kev": true,
-     "cvss": 9.9,
-     "sev": "critical",
-     "desc": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of…",
-     "epss0": 0.02095,
-     "epss": 0.02451,
-     "pct": 0.85316,
-     "disclosed": "2026-12-18",
-     "vendor": "Mitel",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "before 10.3 HF1 (10.3.0.105)"
-       ],
-       "fixed": [
-        "10.3 HF1 (10.3.0.105)"
-       ]
-      },
-      {
-       "name": "MiVoice Business Solution Virtual Instance (MiVB SVI)",
-       "affected": [
-        "before R2.1.0.9-6"
-       ],
-       "fixed": [
-        "R2.1.0.9-6"
-       ]
-      }
-     ],
-     "affects": "MiCollab and 1 more product",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-     "cna_cvss": 9.9,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2026-12-21",
-     "ransomware": false
-    },
-    "CVE-2026-146859": {
-     "kev": true,
-     "cvss": 7.2,
-     "sev": "high",
-     "desc": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
-     "epss0": 0.03403,
-     "epss": 0.03163,
-     "pct": 0.88735,
-     "disclosed": "2026-12-18",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "before 10.3 HF1 (10.3.0.105)"
-       ],
-       "fixed": [
-        "10.3 HF1 (10.3.0.105)"
-       ]
-      }
-     ],
-     "affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
-     "fixed_in": "10.3 HF1 (10.3.0.105)",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-     "cna_cvss": 7.2,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2026-12-21",
-     "ransomware": false
-    },
-    "CVE-2026-146857": {
-     "kev": true,
-     "cvss": 7.2,
-     "sev": "high",
-     "desc": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-     "epss0": 0.01649,
-     "epss": 0.01488,
-     "pct": 0.75567,
-     "disclosed": "2026-12-18",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "before 10.3 HF1 (10.3.0.105)"
-       ],
-       "fixed": [
-        "10.3 HF1 (10.3.0.105)"
-       ]
-      }
-     ],
-     "affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
-     "fixed_in": "10.3 HF1 (10.3.0.105)",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-     "cna_cvss": 7.2,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2026-12-21",
-     "ransomware": false
-    },
-    "CVE-2026-155117": {
-     "kev": true,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
-     "epss0": 0.00601,
-     "epss": 0.0057,
-     "pct": 0.48731,
-     "disclosed": "2026-12-18",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "before 10.3 HF1 (10.3.0.105)"
-       ],
-       "fixed": [
-        "10.3 HF1 (10.3.0.105)"
-       ]
-      }
-     ],
-     "affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
-     "fixed_in": "10.3 HF1 (10.3.0.105)",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2026-12-21",
-     "ransomware": false
     }
    },
-   "cve_checked": "2026-12-18T18:01:26Z",
+   "cve_checked": "2026-12-14T09:01:12Z",
    "exploited": {
     "by": "The Hacker News",
-    "at": "2026-12-18T17:44:35Z",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+    "at": "2026-12-14T07:48:35Z",
+    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
     "state": "yes"
    },
    "ai_severity": "critical",
    "why": [
-    "CVE-2026-146888",
+    "CVE-2026-133323",
     "exploited (CISA)",
-    "CVSS 9.0",
-    "no login needed"
+    "CVSS 9.8",
+    "no login needed",
+    "12% exploit odds"
    ],
    "rated_by": "rules",
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "exploited",
+     "text": "Mitel says critical MiCollab flaws are being actively exploited",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-14T07:48:35Z",
+     "id": "42c9ac6e16",
+     "headline": "Mitel says critical MiCollab flaws are being actively exploited",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+    },
+    {
+     "at": "2026-12-18T17:44:35Z",
+     "id": "76687b0fff",
+     "headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+    }
+   ],
+   "merged": [
+    "76687b0fff"
+   ],
+   "text_at": "2026-12-18T17:44:35Z",
+   "updated": "2026-12-18T17:44:35Z"
   },
   {
    "id": "e37449124d",
@@ -4601,7 +4770,7 @@
    "timeline": []
   },
   {
-   "id": "f23de44869",
+   "id": "35d88e5af9",
    "headline": "Deloitte breach exposes 389,000 employee payroll records",
    "summary": "Deloitte confirmed attackers stole payroll data for 389,450 employees in a September breach discovered on September 21, 2026. Exposed information includes names, Social Security numbers, dates of birth, compensation, and banking details. No clients or client systems were affected. Deloitte immediately blocked access, investigated with external cybersecurity experts, and notified law enforcement. No extortion group has claimed responsibility.",
    "severity": "high",
@@ -4610,13 +4779,54 @@
    "watch": [],
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "published": "2026-12-18T10:20:40Z",
-   "added": "2026-12-18T10:30:37Z",
-   "also": [],
+   "published": "2026-12-14T10:40:07Z",
+   "added": "2026-12-14T11:00:45Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+    }
+   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "story",
+     "text": "Deloitte breach exposes US employee payroll and personal data",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "Deloitte breach exposes 389,000 employee payroll records",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-14T10:40:07Z",
+     "id": "35d88e5af9",
+     "headline": "Deloitte breach exposes US employee payroll and personal data",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
+    },
+    {
+     "at": "2026-12-18T10:20:40Z",
+     "id": "f23de44869",
+     "headline": "Deloitte breach exposes 389,000 employee payroll records",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+    }
+   ],
+   "merged": [
+    "f23de44869"
+   ],
+   "text_at": "2026-12-18T10:20:40Z",
+   "updated": "2026-12-18T10:20:40Z"
   },
   {
    "id": "7ad7d1ad5b",
@@ -5244,7 +5454,7 @@
    "timeline": []
   },
   {
-   "id": "85e5cc2b88",
+   "id": "46a428503b",
    "headline": "LG subsidiaries targeted in Korean cyberattacks halt battery production",
    "summary": "Three cyberattacks on LG subsidiaries caused 15 battery factories to halt operations in South Korea. The incidents triggered government and law enforcement investigations into the country's industrial cybersecurity defenses. No attribution or further details on the attacks' nature or impact are currently available.",
    "severity": "high",
@@ -5253,13 +5463,49 @@
    "watch": [],
    "source": "Dark Reading",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
-   "published": "2026-12-17T22:55:02Z",
-   "added": "2026-12-18T17:01:00Z",
+   "published": "2026-12-15T13:00:00Z",
+   "added": "2026-12-16T01:00:39Z",
    "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-15",
+     "type": "story",
+     "text": "LG cyberattacks shut down 15 South Korean battery plants",
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"
+    },
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "LG subsidiaries targeted in Korean cyberattacks halt battery production",
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-15T13:00:00Z",
+     "id": "46a428503b",
+     "headline": "LG cyberattacks shut down 15 South Korean battery plants",
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses"
+    },
+    {
+     "at": "2026-12-17T22:55:02Z",
+     "id": "85e5cc2b88",
+     "headline": "LG subsidiaries targeted in Korean cyberattacks halt battery production",
+     "source": "Dark Reading",
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean"
+    }
+   ],
+   "merged": [
+    "85e5cc2b88"
+   ],
+   "text_at": "2026-12-17T22:55:02Z",
+   "updated": "2026-12-17T22:55:02Z"
   },
   {
    "id": "03ae1b5cd9",
@@ -5396,34 +5642,76 @@
    "timeline": []
   },
   {
-   "id": "dc804eb1f5",
+   "id": "5ba57fb401",
    "headline": "Phishing kit hijacks accounts in as little as 18 seconds",
    "summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has been attributed to more than 2,890 successful logins across 286 identities, Huntress says. Emails from compromised trusted contacts lead victims to a spoofed Microsoft sign-in page. In as little as 18 seconds after signing in, the kit enrolls an attacker-controlled authenticator, giving a path to business email compromise that survives password resets.",
    "severity": "high",
    "category": "Malware",
    "cves": [],
    "watch": [
+    "Microsoft 365",
     "AWS"
    ],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "published": "2026-12-17T18:55:47Z",
-   "added": "2026-12-17T19:15:21Z",
-   "also": [],
+   "published": "2026-12-15T16:18:25Z",
+   "added": "2026-12-15T16:30:47Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+    }
+   ],
    "attack": [
     {
      "id": "T1566",
      "name": "Phishing"
     },
     {
-     "id": "T1621",
-     "name": "Multi-Factor Authentication Request Generation"
+     "id": "T1557",
+     "name": "Adversary-in-the-Middle"
     }
    ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-15",
+     "type": "story",
+     "text": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+    },
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "Phishing kit hijacks accounts in as little as 18 seconds",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-15T16:18:25Z",
+     "id": "5ba57fb401",
+     "headline": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
+    },
+    {
+     "at": "2026-12-17T18:55:47Z",
+     "id": "dc804eb1f5",
+     "headline": "Phishing kit hijacks accounts in as little as 18 seconds",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    }
+   ],
+   "merged": [
+    "dc804eb1f5"
+   ],
+   "text_at": "2026-12-17T18:55:47Z",
+   "updated": "2026-12-17T18:55:47Z"
   },
   {
    "id": "1fb003b9e7",
@@ -5444,33 +5732,113 @@
    "timeline": []
   },
   {
-   "id": "4c405e0a3b",
+   "id": "7852360d63",
    "headline": "PHP patches critical RCE flaws in Apache mod_php",
    "summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately.",
-   "severity": "high",
+   "severity": "critical",
    "category": "Vulnerability",
    "cves": [
+    "CVE-2026-115560",
+    "CVE-2026-129289",
     "CVE-2026-151113",
     "CVE-2026-150630"
    ],
    "watch": [],
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "published": "2026-12-17T16:38:25Z",
-   "added": "2026-12-17T17:00:49Z",
+   "published": "2026-12-17T08:47:35Z",
+   "added": "2026-12-17T09:31:02Z",
    "also": [
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
     }
    ],
    "attack": [
+    {
+     "id": "T1203",
+     "name": "Exploitation for Client Execution"
+    },
     {
      "id": "T1190",
      "name": "Exploit Public-Facing Application"
     }
    ],
    "cve_info": {
+    "CVE-2026-115560": {
+     "kev": false,
+     "epss": 0.88119,
+     "pct": 0.99771,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable…",
+     "epss0": 0.88119,
+     "disclosed": "2026-11-19",
+     "vendor": "PHP Group",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "PHP",
+       "affected": [
+        "before 8.2.36",
+        "8.3.0 to before 8.3.37",
+        "8.4.0 to before 8.4.28",
+        "8.5.0 to before 8.5.13"
+       ],
+       "fixed": [
+        "8.2.36",
+        "8.3.37",
+        "8.4.28",
+        "8.5.13"
+       ]
+      }
+     ],
+     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
+     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
+     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-22T21:49:37Z"
+    },
+    "CVE-2026-129289": {
+     "kev": false,
+     "epss": 0.52915,
+     "pct": 0.99028,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
+     "epss0": 0.51133,
+     "disclosed": "2026-11-19",
+     "vendor": "PHP Group",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "PHP",
+       "affected": [
+        "before 8.2.36",
+        "8.3.0 to before 8.3.37",
+        "8.4.0 to before 8.4.28",
+        "8.5.0 to before 8.5.13"
+       ],
+       "fixed": [
+        "8.2.36",
+        "8.3.37",
+        "8.4.28",
+        "8.5.13"
+       ]
+      }
+     ],
+     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
+     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
+     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-22T21:49:37Z"
+    },
     "CVE-2026-151113": {
      "kev": false,
      "cvss": 9.2,
@@ -5546,16 +5914,53 @@
      "rec_at": "2026-12-22T21:49:37Z"
     }
    },
-   "cve_checked": "2026-12-17T17:01:31Z",
+   "cve_checked": "2026-12-17T09:31:09Z",
    "ai_severity": "critical",
    "why": [
-    "CVE-2026-151113",
+    "CVE-2026-115560",
     "CVSS 9.2",
     "no login needed",
+    "88% exploit odds",
     "no known attacks"
    ],
    "rated_by": "rules",
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "PHP Foundation schedules critical security release December 17",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+     "at": "2026-12-17",
+     "type": "story",
+     "text": "PHP patches critical RCE flaws in Apache mod_php",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T08:47:35Z",
+     "id": "7852360d63",
+     "headline": "PHP Foundation schedules critical security release December 17",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+    },
+    {
+     "at": "2026-12-17T16:38:25Z",
+     "id": "4c405e0a3b",
+     "headline": "PHP patches critical RCE flaws in Apache mod_php",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
+    }
+   ],
+   "merged": [
+    "4c405e0a3b"
+   ],
+   "text_at": "2026-12-17T16:38:25Z",
+   "updated": "2026-12-17T16:38:25Z"
   },
   {
    "id": "551f0b5fd3",
@@ -5586,24 +5991,6 @@
    "timeline": []
   },
   {
-   "id": "eb8595599a",
-   "headline": "House votes to renew Section 702 surveillance law",
-   "summary": "The House passed a six-month reauthorization of Section 702, permitting federal collection of foreigners' communications, including those with Americans. The measure passed 333-88 as Trump officials urged action during the lame-duck session. The deal requires declassification of a FISA court opinion that opponents believe will show abuse of the authority. It now goes to the Senate, where passage is uncertain.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
-   "published": "2026-12-17T14:59:00Z",
-   "added": "2026-12-17T16:00:51Z",
-   "also": [],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "d5942b39bf",
    "headline": "Researcher-planted packages downloaded by Fortune 500 AI agents in test",
    "summary": "Bloom Security disclosed skill rotsquatting: rotted references in AI agent skills let attackers claim dangling package names and deliver malicious code. It found 3,749 dangling references and 2,692 registerable names. Its harmless placeholder packages were downloaded by AI agents at multiple enterprises, including Fortune 500 companies, with over 200,000 downloads recorded in 48 hours.",
@@ -5620,69 +6007,6 @@
     {
      "id": "T1195",
      "name": "Supply Chain Compromise"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "8b06de2473",
-   "headline": "Redis breach hits development systems and some customer data",
-   "summary": "Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer GitHub accounts, pushing workflows designed to dump CI/CD secrets. Internal repository credentials were exposed. The attacker exfiltrated 8.4 MB associated with backups of 26 customer databases. Redis rotated potentially affected credentials, disabled GitHub Actions and replaced signing keys.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "published": "2026-12-17T14:41:17Z",
-   "added": "2026-12-17T15:00:45Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "20121af2d2",
-   "headline": "Suspected Silver Fox hackers target Belarus organization via Telegram",
-   "summary": "Suspected Chinese threat actor Silver Fox targeted an organization in Belarus, using Telegram phishing to deliver ValleyRAT malware, according to Kaspersky, which attributed the attack with medium confidence. The malicious archive was disguised as a purchase order. ValleyRAT enables remote control, system information collection, and command execution. The attack may indicate growing interest in Eastern Europe.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/belarus-silver-fox-china-malware",
-   "published": "2026-12-17T14:28:00Z",
-   "added": "2026-12-17T15:00:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1219",
-     "name": "Remote Access Tools"
     }
    ],
    "ai_severity": "high",
@@ -6332,112 +6656,6 @@
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
-  },
-  {
-   "id": "7852360d63",
-   "headline": "PHP Foundation schedules critical security release December 17",
-   "summary": "PHP Foundation announced a critical security release for December 17, 2026, addressing vulnerabilities in all supported PHP versions. Critical issues require non-default configuration or uncommon setups. The release follows earlier patches for CVE-2026-115560 (session upload RCE via unserialize) and CVE-2026-129289 (decade-old request smuggling enabling FastCGI RCE). Administrators should prepare to upgrade immediately when releases become available.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-115560",
-    "CVE-2026-129289"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "published": "2026-12-17T08:47:35Z",
-   "added": "2026-12-17T09:31:02Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-115560": {
-     "kev": false,
-     "epss": 0.88119,
-     "pct": 0.99771,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable…",
-     "epss0": 0.88119,
-     "disclosed": "2026-11-19",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.36",
-        "8.3.0 to before 8.3.37",
-        "8.4.0 to before 8.4.28",
-        "8.5.0 to before 8.5.13"
-       ],
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
-     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-129289": {
-     "kev": false,
-     "epss": 0.52915,
-     "pct": 0.99028,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
-     "epss0": 0.51133,
-     "disclosed": "2026-11-19",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.36",
-        "8.3.0 to before 8.3.37",
-        "8.4.0 to before 8.4.28",
-        "8.5.0 to before 8.5.13"
-       ],
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
-     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-17T09:31:09Z",
-   "ai_severity": "high",
-   "why": [
-    "CVE-2026-115560",
-    "CVSS 9.2",
-    "no login needed",
-    "88% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
    "timeline": []
   },
   {
@@ -7178,30 +7396,6 @@
    "timeline": []
   },
   {
-   "id": "341b9d0a6d",
-   "headline": "At least 30 Australian organizations hit by cyberattacks",
-   "summary": "At least 30 Australian corporations and government agencies suffered cyberattacks in two weeks, including Woolworths, Origin, NSW Police and Legal Aid. Legal Aid was breached through voice phishing, and nearly half a million datasets leaked from a prison visit database. Woolworths reported about $180 million ($115 million USD) in lost sales. The PM blamed AI. Some NSW online police services are unavailable.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
-   "published": "2026-12-16T20:43:00Z",
-   "added": "2026-12-16T21:01:11Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "c267cac1c7",
    "headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
    "summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials.",
@@ -7662,7 +7856,7 @@
    "timeline": []
   },
   {
-   "id": "077d449a00",
+   "id": "f77d132eb6",
    "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
    "summary": "Czech authorities disconnected the Interior Ministry's network after attackers gained access through an internet-facing application belonging to an independent police trade union. The attackers exploited an account whose password was unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have affected banking. A previous breach, undetected from October 2023, may be related.",
    "severity": "high",
@@ -7671,9 +7865,52 @@
    "watch": [],
    "source": "The Record",
    "url": "https://therecord.media/czech-republic-cyberattack-babis",
-   "published": "2026-12-16T14:45:00Z",
-   "added": "2026-12-16T15:00:45Z",
-   "also": [],
+   "published": "2026-12-11T00:00:00Z",
+   "added": "2026-12-11T12:00:52Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [],
+   "timeline": [
+    {
+     "at": "2026-12-11",
+     "type": "story",
+     "text": "Czech Interior Ministry cyberattack disrupts government services",
+     "source": "The Record",
+     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
+    },
+    {
+     "at": "2026-12-16",
+     "type": "story",
+     "text": "Czech Interior Ministry suffers major cyberattack, services disrupted",
+     "source": "The Record",
+     "url": "https://therecord.media/czech-republic-cyberattack-babis"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-11T00:00:00Z",
+     "id": "f77d132eb6",
+     "headline": "Czech Interior Ministry cyberattack disrupts government services",
+     "source": "The Record",
+     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
+    },
+    {
+     "at": "2026-12-16T14:45:00Z",
+     "id": "077d449a00",
+     "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
+     "source": "The Record",
+     "url": "https://therecord.media/czech-republic-cyberattack-babis"
+    }
+   ],
+   "merged": [
+    "077d449a00"
+   ],
    "attack": [
     {
      "id": "T1078",
@@ -7684,10 +7921,8 @@
      "name": "Exploit Public-Facing Application"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
+   "text_at": "2026-12-16T14:45:00Z",
+   "updated": "2026-12-16T14:45:00Z"
   },
   {
    "id": "358afb00df",
@@ -9794,36 +10029,6 @@
    "timeline": []
   },
   {
-   "id": "5ba57fb401",
-   "headline": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
-   "summary": "The Hostile Harbor phishing kit has automated more than 2,800 Microsoft 365 account takeovers across 265 organizations, with activity reportedly dating to February. Emails from compromised contacts redirect victims through legitimate services to fake Microsoft sign-in pages. After victims approve MFA, the kit registers an attacker-controlled TOTP authenticator, in as little as 18 seconds. Use FIDO2 keys, Conditional Access policies and monitor authenticator registrations.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [
-    "Microsoft 365"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "published": "2026-12-15T16:18:25Z",
-   "added": "2026-12-15T16:30:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1557",
-     "name": "Adversary-in-the-Middle"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "af19ba0e8c",
    "headline": "Trend Micro breached via Microsoft IIS NemesIIS flaw",
    "summary": "Cybersecurity vendor Trend Micro confirmed a data breach after threat actors exploited CVE-2026-142748, a critical Microsoft IIS remote code execution vulnerability. Attackers stole partner portal data, including names, emails, usernames and login passwords. Trend Micro identified over 50,000 potentially impacted assets, reset affected passwords and detected no unauthorized logins. The NemesIIS flaw has been widely exploited since December 8 across thousands of organizations.",
@@ -10056,24 +10261,6 @@
    "timeline": []
   },
   {
-   "id": "46a428503b",
-   "headline": "LG cyberattacks shut down 15 South Korean battery plants",
-   "summary": "Cyberattacks targeted multiple LG companies in South Korea, forcing the shutdown of 15 battery manufacturing plants. The incidents prompted investigations by South Korean government and law enforcement. Details on the attack vectors and attribution remain unclear; defenders should monitor for similar incidents affecting industrial facilities in the region.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "published": "2026-12-15T13:00:00Z",
-   "added": "2026-12-16T01:00:39Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "3b9e5235c2",
    "headline": "Deutz AG supply chain attack targets engine-diagnostic software customers",
    "summary": "Hackers compromised the update service for Deutz AG's SerDia engine-diagnostic software, affecting an estimated 1,000+ devices across hundreds of enterprises with credential-stealing malware. Infections were observed from December 2. Malicious scripts harvested browser sessions, Windows credentials, SSH keys and cloud tokens. Microsoft says the attack was likely automated using the AOF agentic framework. Isolate affected devices, rotate credentials and block the updater pending vendor guidance.",
@@ -10261,7 +10448,7 @@
    "timeline": []
   },
   {
-   "id": "c6540ec126",
+   "id": "82e3c5a66d",
    "headline": "Woolworths reports A$180M sales hit after cyberattack",
    "summary": "Australian retailer Woolworths reported about A$180 million (US$115 million) in lost sales after a cyberattack forced services offline. In an earlier breach, attackers accessed a database containing data of up to 14 million customers; financial information and credentials were not affected. A cybercriminal claiming responsibility seeks $100,000-$200,000 for data allegedly including names, emails and addresses. Woolworths is investigating with government agencies and external experts.",
    "severity": "high",
@@ -10272,18 +10459,58 @@
    ],
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "published": "2026-12-15T11:14:19Z",
-   "added": "2026-12-15T11:30:45Z",
+   "published": "2026-12-10T14:10:00Z",
+   "added": "2026-12-10T14:30:54Z",
    "also": [
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
     }
    ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-10",
+     "type": "story",
+     "text": "Woolworths Australia takes systems offline after cyberattack",
+     "source": "The Record",
+     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
+    },
+    {
+     "at": "2026-12-15",
+     "type": "story",
+     "text": "Woolworths reports A$180M sales hit after cyberattack",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-10T14:10:00Z",
+     "id": "82e3c5a66d",
+     "headline": "Woolworths Australia takes systems offline after cyberattack",
+     "source": "The Record",
+     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
+    },
+    {
+     "at": "2026-12-15T11:14:19Z",
+     "id": "c6540ec126",
+     "headline": "Woolworths reports A$180M sales hit after cyberattack",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+    }
+   ],
+   "merged": [
+    "c6540ec126"
+   ],
+   "text_at": "2026-12-15T11:14:19Z",
+   "updated": "2026-12-15T11:14:19Z"
   },
   {
    "id": "8a136bc71d",
@@ -11074,29 +11301,6 @@
    "timeline": []
   },
   {
-   "id": "35d88e5af9",
-   "headline": "Deloitte breach exposes US employee payroll and personal data",
-   "summary": "Deloitte disclosed a data breach affecting US employee payroll records discovered on September 21, 2026. Attackers accessed names, Social Security numbers, dates of birth, bank account details, and compensation information. The company found no evidence of data leakage or misuse and stated no clients were affected. Deloitte blocked access, launched an investigation with external experts, and notified law enforcement and regulators.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "published": "2026-12-14T10:40:07Z",
-   "added": "2026-12-14T11:00:45Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "e783a32bf3",
    "headline": "Etherscan says attackers breached some servers via Microsoft flaws",
    "summary": "Etherscan disclosed that CVE-2026-142748 (ASP.NET RCE, CVSS 9.8) and CVE-2026-145705 (IIS2Bleed, CVSS 7.5) were exploited on some of its servers. It has patched systems, rotated credentials, and hardened infrastructure. Scope and impact are under investigation. Separately, Previdian's sensors recorded over 263,000 exploitation attempts against CVE-2026-142748; other researchers reported ransomware and backdoor attempts.",
@@ -11299,196 +11503,6 @@
    "timeline": []
   },
   {
-   "id": "42c9ac6e16",
-   "headline": "Mitel says critical MiCollab flaws are being actively exploited",
-   "summary": "Mitel says critical flaws in MiCollab and MiVoice Business Solution Virtual Instance are being actively exploited, but has not detailed them. Security updates are still in development; customers should apply the hardening guidance and updated script now. Separately, CISA weeks ago listed five other MiCollab vulnerabilities as exploited; organizations should apply Mitel's November patch for those.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-133275",
-    "CVE-2026-133303",
-    "CVE-2026-133311",
-    "CVE-2026-133323",
-    "CVE-2026-133324"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "published": "2026-12-14T07:48:35Z",
-   "added": "2026-12-14T09:00:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-133275": {
-     "kev": true,
-     "epss": 0.00903,
-     "pct": 0.61695,
-     "cvss": 5.3,
-     "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
-     "epss0": 0.00903,
-     "disclosed": "2026-11-19",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "10.3 (10.3.0.18) and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-     "cna_cvss": 5.3,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-25",
-     "due": "2026-11-28",
-     "ransomware": false
-    },
-    "CVE-2026-133303": {
-     "kev": true,
-     "epss": 0.01551,
-     "pct": 0.76568,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
-     "epss0": 0.01551,
-     "disclosed": "2026-11-19",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "10.3 (10.3.0.18) and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-     "cna_cvss": 9.0,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-25",
-     "due": "2026-11-28",
-     "ransomware": false
-    },
-    "CVE-2026-133311": {
-     "kev": true,
-     "epss": 0.01128,
-     "pct": 0.6818,
-     "cvss": 5.9,
-     "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
-     "epss0": 0.01128,
-     "disclosed": "2026-11-19",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "10.3 (10.3.0.18) and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-     "cna_cvss": 5.9,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-25",
-     "due": "2026-12-09",
-     "ransomware": false
-    },
-    "CVE-2026-133323": {
-     "kev": true,
-     "epss": 0.12422,
-     "pct": 0.96432,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
-     "epss0": 0.12422,
-     "disclosed": "2026-11-19",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "10.3 (10.3.0.18) and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-25",
-     "due": "2026-11-28",
-     "ransomware": false
-    },
-    "CVE-2026-133324": {
-     "kev": true,
-     "epss": 0.00973,
-     "pct": 0.63957,
-     "cvss": 5.3,
-     "sev": "medium",
-     "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
-     "epss0": 0.00973,
-     "disclosed": "2026-11-19",
-     "vendor": "Mitel",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "MiCollab",
-       "affected": [
-        "10.3 (10.3.0.18) and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "MiCollab 10.3 (10.3.0.18) and earlier",
-     "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
-     "cna_cvss": 5.3,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-25",
-     "due": "2026-11-28",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-14T09:01:12Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-14T07:48:35Z",
-    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-    "state": "yes"
-   },
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-133323",
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "12% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": []
-  },
-  {
    "id": "06a85b7f21",
    "headline": "Phishing email hides credential stealer in HTML attachment",
    "summary": "A SANS ISC handler received a \"December Salaris Bonus\" phishing email with an HTML attachment containing a credential-stealing kit. It includes a hidden clone of a legitimate website, a technique used to dilute scanner scoring. An obfuscated two-stage script displays a fake email login page mimicking Microsoft's sign-in and sends entered credentials to a Telegram bot.",
@@ -11644,27 +11658,75 @@
    "timeline": []
   },
   {
-   "id": "9fa4544099",
+   "id": "022dcbb719",
    "headline": "HashiCorp HCP Terraform breach confirms customer impact",
    "summary": "HashiCorp says a breach of HCP Terraform affected a small subset of customers, who have been notified. The service has been offline since Wednesday. It can hold state files, credentials and tokens, but HashiCorp hasn't said whether any were accessed. Customers should check for a notice, review activity logs, pause automated upgrades, and inventory stored credentials so they can rotate them quickly.",
    "severity": "high",
    "category": "Breach",
    "cves": [],
-   "watch": [],
+   "watch": [
+    "AWS"
+   ],
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "published": "2026-12-12T10:53:27Z",
-   "added": "2026-12-12T11:30:37Z",
+   "published": "2026-12-09T23:05:10Z",
+   "added": "2026-12-09T23:30:35Z",
    "also": [
     {
      "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
     }
    ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
+   "timeline": [
+    {
+     "at": "2026-12-09",
+     "type": "story",
+     "text": "HashiCorp suspends HCP Terraform after cloud environment breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
+    {
+     "at": "2026-12-12",
+     "type": "story",
+     "text": "HashiCorp HCP Terraform breach confirms customer impact",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-09T23:05:10Z",
+     "id": "022dcbb719",
+     "headline": "HashiCorp suspends HCP Terraform after cloud environment breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+    },
+    {
+     "at": "2026-12-12T10:53:27Z",
+     "id": "9fa4544099",
+     "headline": "HashiCorp HCP Terraform breach confirms customer impact",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    }
+   ],
+   "merged": [
+    "9fa4544099"
+   ],
+   "text_at": "2026-12-12T10:53:27Z",
+   "updated": "2026-12-12T10:53:27Z"
   },
   {
    "id": "d304b035c8",
@@ -12644,29 +12706,6 @@
    "timeline": []
   },
   {
-   "id": "f77d132eb6",
-   "headline": "Czech Interior Ministry cyberattack disrupts government services",
-   "summary": "A cyberattack on the Czech Interior Ministry forced officials to disconnect systems from the internet as a precaution. Outages suspended passport, identity card, and driver's license issuance. Core registers were restored overnight, and the minister hopes most affected services will return by Monday, without a firm timeline. Authorities have not identified attackers or confirmed ransomware involvement; it is unclear whether a November incident is connected.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry",
-   "published": "2026-12-11T00:00:00Z",
-   "added": "2026-12-11T12:00:52Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "2a67482d8c",
    "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
    "summary": "SOCRadar discovered an exposed ransomware staging server revealing 238 compromised FortiGate firewalls across 27 countries. The attacker kept access through backdoor accounts and malicious automation rules, then used stolen credentials to enter corporate networks via VPN, with tools targeting backup systems and Contracon ransomware. How administrator access was first obtained is unknown, though backdoor account names match those seen in attacks exploiting CVE-2024-55591 and CVE-2025-24472.",
@@ -13165,26 +13204,6 @@
      "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "82e3c5a66d",
-   "headline": "Woolworths Australia takes systems offline after cyberattack",
-   "summary": "Australian grocery giant Woolworths shut down online platforms including its website, app, and rewards program after discovering a cyberattack on Friday. The company accounts for nearly half of Australia's grocery sales. Gift cards cannot be used in stores, and online orders cannot be fulfilled. This is its second cyber incident recently; a separate one exposed 14 million customers' data. Government agencies are investigating.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms",
-   "published": "2026-12-10T14:10:00Z",
-   "added": "2026-12-10T14:30:54Z",
-   "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
@@ -14192,36 +14211,6 @@
      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
     }
    ]
-  },
-  {
-   "id": "022dcbb719",
-   "headline": "HashiCorp suspends HCP Terraform after cloud environment breach",
-   "summary": "IBM subsidiary HashiCorp suspended HCP Terraform after attackers accessed its cloud environment. In an earlier CI compromise, hackers reportedly stole release keys and credentials from repositories including Vault, Packer, and AWS/Google Cloud/Azure Terraform providers; any link is unconfirmed. HashiCorp found no evidence its Signore1 signing key was compromised. Customers should review logs, pin dependencies, use official distribution channels, and temporarily avoid automated upgrades.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
-   "published": "2026-12-09T23:05:10Z",
-   "added": "2026-12-09T23:30:35Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   },
   {
    "id": "ab24608abd",
