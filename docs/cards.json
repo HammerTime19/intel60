@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:30:34Z",
+ "updated": "2026-12-23T15:00:58Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -76,6 +76,40 @@
   ]
  },
  "cards": [
+  {
+   "id": "8601db45fc",
+   "headline": "Cegid cyberattack leads to bank account testing attempts at Qonto",
+   "summary": "French accounting software provider Cegid shut down two platforms linking customers to their banks after a cyberattack, which it detected on December 20. Qonto, an online bank, reported low-value testing attempts on a very limited number of customer accounts made through the Cegid connection. About 22,000 Qonto small-business customers, roughly 3%, cannot sync transactions or make payments through the link, with no restoration date given.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+   "published": "2026-12-23T14:33:00Z",
+   "added": "2026-12-23T15:00:57Z",
+   "also": [],
+   "reason": "Supplier link abused; outage hits 22,000 customers",
+   "roundup": true,
+   "exploited": {
+    "by": "The Record",
+    "at": "2026-12-23T14:33:00Z",
+    "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1199",
+     "name": "Trusted Relationship"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Supplier link abused; outage hits 22,000 customers"
+   ],
+   "timeline": []
+  },
   {
    "id": "b818d4dd14",
    "headline": "itch.io discloses breach of pre-2015 accounts and source code",
@@ -13532,159 +13566,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "948d6f5b32",
-   "headline": "26-year-old glibc flaw could allow local privilege escalation",
-   "summary": "A flaw in glibc since November 2000 could allow local attackers to escalate privileges via setuid programs using the OUTPUT_CHARSET environment variable. CVE-2026-136270 (CVSS 7.8) affects glibc 2.2 through 2.44. Fixed packages are out for Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS and Debian 13 and 12. No public exploitation reported; rebooting is advised after patching.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-136270",
-    "CVE-2026-146837",
-    "CVE-2026-146838",
-    "CVE-2026-145112"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "published": "2026-12-09T14:54:01Z",
-   "added": "2026-12-09T16:30:42Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1548",
-     "name": "Abuse Elevation Control Mechanism"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-136270": {
-     "kev": false,
-     "epss": 0.00238,
-     "pct": 0.15389,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
-     "epss0": 0.00144,
-     "disclosed": "2026-12-08",
-     "vendor": "The GNU C Library",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "glibc",
-       "affected": [
-        "2.2 to 2.44"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "glibc 2.2 to 2.44",
-     "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-146837": {
-     "kev": false,
-     "epss": 0.00357,
-     "pct": 0.31077,
-     "cvss": 7.0,
-     "sev": "high",
-     "desc": "The catopen function in the GNU C Library version 2.0 and later accept LANG environment variable entries that contain '/' or that are equal to \"..\", unless the program is setuid or setgid (AT_SECURE). An attacker who can set LANG in the environment of a program that uses catopen can make it load a message catalog (.mo file) from an arbitrary location in the file system. A crafted .mo file can crash the program through out-of-range offsets, or supply translations whose format directives do not match the arguments passed by the program. That causes undefined behaviour in the printf family of…",
-     "epss0": 0.00357,
-     "disclosed": "2026-12-08",
-     "vendor": "The GNU C Library",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "glibc",
-       "affected": [
-        "2.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "glibc 2.0",
-     "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0035;hb=HEAD",
-     "cna_cvss": 7.0,
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-146838": {
-     "kev": false,
-     "epss": 0.00205,
-     "pct": 0.10702,
-     "cvss": 7.4,
-     "sev": "high",
-     "desc": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX. This character set is only used by the yi_US locale. The CP1258 character set also has the same issue, but is not supported by any locale.",
-     "epss0": 0.00198,
-     "disclosed": "2026-12-08",
-     "vendor": "The GNU C Library",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "glibc",
-       "affected": [
-        "2.0 to 2.44"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "glibc 2.0 to 2.44",
-     "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0036;hb=HEAD",
-     "cna_cvss": 7.4,
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-145112": {
-     "kev": false,
-     "epss": 0.00388,
-     "pct": 0.34804,
-     "cvss": 3.7,
-     "sev": "low",
-     "desc": "The regcomp and regexec functions in the GNU C Library version 2.3 onwards may read freed memory and free the same heap block twice when a memory allocation fails while a regular expression is compiled or matched. This is similar in impact to CVE-2026-100290 but in a different internal function.",
-     "epss0": 0.00388,
-     "disclosed": "2026-12-08",
-     "vendor": "The GNU C Library",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "glibc",
-       "affected": [
-        "2.3"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "glibc 2.3",
-     "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
-     "cna_cvss": 3.7,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-09T16:31:02Z",
-   "thread": "CVE-2026-136270",
-   "ai_severity": "high",
-   "why": [
-    "CVSS 7.8",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-08",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "story",
-     "text": "26-year-old glibc flaw could allow local privilege escalation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
-    }
-   ]
   }
  ]
 }
