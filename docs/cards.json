@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:31:10Z",
+ "updated": "2026-12-23T10:00:42Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -2732,7 +2732,7 @@
      "affects": "WebLogic Server 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0, 12.2.1.2.0",
      "cna_cvss": 7.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": true
@@ -2772,7 +2772,7 @@
      "affects": "WebCenter Portal and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2021-11-03",
      "due": "2022-05-03",
      "ransomware": false
@@ -3173,7 +3173,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     },
     "CVE-2026-150543": {
      "kev": false,
@@ -3199,7 +3199,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     },
     "CVE-2026-150536": {
      "kev": false,
@@ -3227,7 +3227,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 9.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     },
     "CVE-2026-150582": {
      "kev": false,
@@ -3255,7 +3255,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 8.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     }
    },
    "cve_checked": "2026-12-18T11:31:09Z",
@@ -3344,7 +3344,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     }
    },
    "cve_checked": "2026-12-20T21:30:48Z",
@@ -4808,7 +4808,7 @@
      "product_count": 2,
      "products": [
       {
-       "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Soft",
+       "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
        "affected": [
         "9.16.1",
         "9.16.1.28",
@@ -4832,11 +4832,11 @@
        "fixed": []
       }
      ],
-     "affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Soft and 1 more product",
+     "affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and 1 more product",
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -5472,7 +5472,7 @@
      "advisory": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
      "cna_cvss": 9.5,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2026-12-17",
      "due": "2026-12-20",
      "ransomware": false
@@ -6284,7 +6284,7 @@
      "advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
      "cna_cvss": 6.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:A",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2026-10-14",
      "due": "2026-10-17",
      "ransomware": false
@@ -6318,7 +6318,7 @@
      "advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2026-10-14",
      "due": "2026-10-17",
      "ransomware": false
@@ -6468,7 +6468,7 @@
      "advisory": "https://www.oracle.com/security-alerts/cspudec2026.html",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     }
    },
    "cve_checked": "2026-12-16T13:30:48Z",
@@ -6624,7 +6624,7 @@
      "product_count": 1,
      "products": [
       {
-       "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provi",
+       "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
        "affected": [
         "SAP_BASIS 702",
         "SAP_BASIS 731",
@@ -6636,10 +6636,10 @@
        "fixed": []
       }
      ],
-     "affects": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provi SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750 and 12 more",
+     "affects": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750 and 12 more",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T10:00:42Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -6880,7 +6880,7 @@
      "advisory": "https://www.oracle.com/security-alerts/cspudec2026.html",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T10:00:42Z"
     }
    },
    "cve_checked": "2026-12-16T07:30:47Z",
