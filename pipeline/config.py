@@ -35,10 +35,16 @@ AI_PROVIDER = "github"
 MODELS = {
     "github": "openai/gpt-4o-mini",          # GitHub Models, uses the Actions token
     "gemini": "gemini-2.5-flash-lite",       # needs GEMINI_API_KEY secret
-    "anthropic": "claude-haiku-4-5-20251001",  # needs ANTHROPIC_API_KEY secret
+    "anthropic": "claude-haiku-5-5",         # needs ANTHROPIC_API_KEY secret
 }
 # USD per million tokens (input, output), used for the cost shown in the app
-PRICES = {"github": (0, 0), "gemini": (0, 0), "anthropic": (1.00, 5.00)}
+PRICES = {"openai/gpt-4o-mini": (0, 0), "gemini-2.5-flash-lite": (0, 0),
+          "claude-haiku-5-5": (0.10, 0.50), "claude-sonnet-5-6": (2.00, 10.00)}
+# Fact check (anthropic only): a second model compares every new card with its article before it is published.
+# Once the month's spend passes FACT_CHECK_SWITCH_USD, the cheaper model checks for the rest of the month.
+FACT_CHECK_MODEL = "claude-sonnet-5-6"
+FACT_CHECK_CHEAP_MODEL = "claude-haiku-5-5"
+FACT_CHECK_SWITCH_USD = 6.50
 CALL_DELAY_SECONDS = 5    # pause between AI calls to stay under free-tier per-minute limits
 BATCH_SIZE = 8            # stories per API call
 MAX_TEXT_CHARS = 1200     # article text sent per story
@@ -82,7 +88,7 @@ FEED_DOWN_AFTER_RUNS = 6  # alert when a feed has failed this many runs in a row
 # Spending reports to the owner (admin topic). Readers never see costs.
 COST_REPORT_WEEKDAY = 0   # weekly month-to-date report: 0 = Monday; None to disable
 COST_REPORT_HOUR = 9      # local hour for the weekly report
-BUDGET_ALERT_USD = 8.00   # alert once a month when estimated AI spend passes this; None to disable
+BUDGET_ALERT_USD = 7.00   # alert once a month when estimated AI spend passes this; None to disable
 
 # Renewal reminders (admin channel): (what, expiry date YYYY-MM-DD, how to renew).
 # When you renew something, update its date here so the reminders move with it.

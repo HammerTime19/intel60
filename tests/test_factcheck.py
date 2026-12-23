@@ -1,0 +1,56 @@
+"""The fact check's own logic. The AI is replaced, so nothing is sent or spent."""
+
+import json
+import sys
+import unittest
+from pathlib import Path
+from unittest import mock
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+try:
+    import brief
+except ImportError:  # run without the pipeline's packages
+    brief = None
+import config
+
+OK = {"i": 0, "ok": True, "problem": "", "headline": "", "summary": "", "reason": "", "severity": "high", "exploited": "no"}
+
+
+@unittest.skipIf(brief is None, "pipeline packages not installed")
+class FactCheck(unittest.TestCase):
+    def run_check(self, reply, spent=0.0, fail=()):
+        draft = {"i": 0, "headline": "Gang dismantled", "summary": "S", "reason": "R", "severity": "high", "exploited": "yes"}
+        used = []
+
+        def model(name, system, user, max_tokens, model=None, schema=None):
+            used.append(model)
+            if model in fail:
+                raise RuntimeError("down")
+            return json.dumps({"checks": reply}), 1000, 100
+        usage = {"input": 0, "output": 0, "calls": 0, "cost": spent}
+        with mock.patch.object(brief, "call_model", model), mock.patch.object(brief, "log", lambda m: None):
+            brief.fact_check("anthropic", [{"source": "The Record", "title": "T", "published": "", "text": "x"}], [draft], usage)
+        return draft, used, usage
+
+    def test_right_card_is_untouched(self):
+        self.assertEqual(self.run_check([OK])[0]["headline"], "Gang dismantled")
+
+    def test_correction_is_applied_and_paid_for(self):
+        draft, _, usage = self.run_check([dict(OK, ok=False, headline="Gang's servers seized", severity="info", exploited="suspected")])
+        self.assertEqual((draft["headline"], draft["summary"], draft["severity"], draft["exploited"]), ("Gang's servers seized", "S", "info", "suspected"))
+        self.assertAlmostEqual(usage["cost"], 0.003)
+
+    def test_severity_is_never_raised(self):
+        self.assertEqual(self.run_check([dict(OK, ok=False, severity="critical")])[0]["severity"], "high")
+
+    def test_cheaper_model_takes_over_when_the_budget_is_used_or_the_first_fails(self):
+        self.assertEqual(self.run_check([OK], spent=config.FACT_CHECK_SWITCH_USD)[1], [config.FACT_CHECK_CHEAP_MODEL])
+        self.assertEqual(self.run_check([OK], fail=[config.FACT_CHECK_MODEL])[1], [config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL])
+
+    def test_unchecked_cards_are_held_back(self):
+        with self.assertRaises(Exception):
+            self.run_check([])
+
+
+if __name__ == "__main__":
+    unittest.main()
