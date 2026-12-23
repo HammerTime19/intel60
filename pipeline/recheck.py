@@ -3,6 +3,7 @@ compare.json for review. Changes nothing itself. Run it from the "Test card accu
 
 import copy
 import json
+import os
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -19,7 +20,15 @@ def article(card):
 
 def main():
     ai = brief.provider()
-    cards = [c for c in brief.load_json(brief.CARDS_PATH, {})["cards"] if c["source"] != "CISA KEV"]
+    everything = brief.load_json(brief.CARDS_PATH, {})["cards"]
+    joins, join_usage = [], {"input": 0, "output": 0, "calls": 0, "cost": 0.0}
+    try:
+        joins = brief.same_incidents(ai, everything, everything, join_usage)
+    except Exception as e:
+        print(f"same-incident check failed: {e}")
+    print(f"{len(joins)} pairs about the same incident, ${join_usage['cost']:.3f}")
+    since = os.environ.get("SINCE") or ""
+    cards = [c for c in everything if c["source"] != "CISA KEV" and c["added"] >= since]
     slow = [c for c in cards if c["source"] == "BleepingComputer"]
     fast = [c for c in cards if c["source"] != "BleepingComputer"]
     with ThreadPoolExecutor(1) as one, ThreadPoolExecutor(6) as six:
@@ -49,7 +58,7 @@ def main():
         done = list(pool.map(check, parts))
     rows = [dict(r, problem=problems.get(r["before"]["id"], "")) for part, _ in done for r in part]
     cost = sum(u["cost"] for _, u in done)
-    Path("compare.json").write_text(json.dumps({"rows": rows, "unread": unread, "cost": cost, "input": sum(u["input"] for _, u in done),
+    Path("compare.json").write_text(json.dumps({"rows": rows, "joins": joins, "join_cost": join_usage["cost"], "unread": unread, "cost": cost, "input": sum(u["input"] for _, u in done),
                                                 "output": sum(u["output"] for _, u in done), "calls": sum(u["calls"] for _, u in done)}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(rows)} cards checked, {sum(r['before'] != r['after'] for r in rows)} corrected, {len(unread)} not readable, ${cost:.2f}")
 

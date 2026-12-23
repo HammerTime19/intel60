@@ -1,0 +1,77 @@
+"""Checks made by code, not by AI, on every card before it is published."""
+
+import re
+
+import threads
+
+NUMBER_WORDS = {w: str(n) for n, w in enumerate(
+    "one two three four five six seven eight nine ten eleven twelve".split(), 1)}
+CVE = re.compile(r"CVE-\d{4}-\d{4,}")
+# capitalized words that say nothing about which incident a story is about
+COMMON = set("""the a an and or but in on at to of for from with by as is are was were it its this that these those they he she his her
+after before while when users user customers customer company companies attackers attacker hackers hacker data breach security
+says said no not all some more most over about up may could microsoft google windows linux apple github cloud us uk u.s u.k
+united states american european federal cisa fbi monday tuesday wednesday thursday friday saturday sunday january february march
+april june july august september october november december ai api cve cvss kev researchers names social administrators
+organizations defenders affected attack attacks critical patch update""".split())
+
+
+def unsupported(card_text, article):
+    """Numbers and CVE IDs in a card that its article doesn't contain. Years are left out: articles often imply them."""
+    plain = article.replace(",", "")
+    have = set(re.findall(r"\d+(?:\.\d+)*", plain))
+    low = plain.lower()
+    have |= {n for w, n in NUMBER_WORDS.items() if re.search(rf"\b{w}\b", low)}
+    out = [v for v in dict.fromkeys(CVE.findall(card_text)) if v not in article]
+    for n in dict.fromkeys(re.findall(r"(?<![\w.])\d[\d,]*(?:\.\d+)*", CVE.sub("", card_text))):
+        bare = n.replace(",", "")
+        if re.fullmatch(r"20\d\d", bare) or bare in have or any(h.startswith(bare + ".") for h in have):
+            continue
+        out.append(n)
+    return out
+
+
+def names(card):
+    """The distinctive names in a card: companies, products, groups and people."""
+    text = f"{card['headline']}. {card['summary']}"
+    return {w.lower().strip(".'") for w in re.findall(r"\b[A-Z][\w.&'-]{2,}|\b[a-z]+[A-Z]\w+|\b[a-z]+\.(?:io|com|net|org)\b", text)
+            if w.lower().strip(".'") not in COMMON and not w.startswith("CVE-")}
+
+
+def same_incident_candidates(card, cards, days=10, most=6):
+    """Earlier cards that might be about the same incident: they share a name that few other cards use."""
+    if threads.thread_key(card):  # stories about one CVE are joined by that CVE
+        return []
+    all_names = {c["id"]: names(c) for c in cards}
+    mine = names(card)
+    used = {}
+    for found in all_names.values():
+        for n in found:
+            used[n] = used.get(n, 0) + 1
+    scored = []
+    for c in cards:
+        if c["id"] == card["id"] or threads.thread_key(c) or c["source"] == "CISA KEV":
+            continue
+        if threads.days_apart(card, c) > days:
+            continue
+        shared = [n for n in mine & all_names[c["id"]] if used[n] <= 12]
+        score = sum(1 / used[n] for n in shared)
+        if shared and score >= 0.12:
+            scored.append((score, c))
+    return [c for _, c in sorted(scored, key=lambda s: -s[0])[:most]]
+
+
+def problems(cards):
+    """What a reader would notice in the finished list. Returns [(card id, what is wrong)]."""
+    out, heads = [], {}
+    for c in cards:
+        key = re.sub(r"\W+", " ", c["headline"].lower()).strip()
+        if key in heads:
+            out.append((c["id"], f"same headline as {heads[key]}"))
+        heads.setdefault(key, c["id"])
+        if not c["summary"].rstrip().endswith((".", "!", "?", '"', "”", ")")):
+            out.append((c["id"], "summary stops mid-sentence"))
+        if c.get("rated_by") == "rules" and "no known attacks" in (c.get("why") or []) and re.search(
+                r"actively exploited|exploited in (?:the wild|attacks)|zero-day exploited", c["headline"], re.I):
+            out.append((c["id"], "headline says exploited, rating says no known attacks"))
+    return out

@@ -3,7 +3,8 @@
 A vulnerability story belongs to the thread of its main CVE. The first story creates the card and
 later ones update it, so its link never changes. A story about several CVEs that all have cards
 already is added to each of them. Other round-ups, and breaches or malware that merely use a flaw,
-stay separate cards.
+stay separate cards. A breach or campaign without a main CVE gets one living card too, once
+brief.join_incidents has confirmed that two stories are about the same incident.
 """
 
 import datetime as dt
@@ -88,6 +89,23 @@ def merge(old, new):
                     old["also"].append(first)
 
 
+def days_apart(a, b):
+    day = lambda c: dt.date.fromisoformat(c["published"][:10])
+    return abs((day(a) - day(b)).days)
+
+
+def merge_incident(old, new):
+    """Folds a newer story about the same breach or campaign into the first card. The newest report also decides the rating."""
+    newest = new["published"] >= (old.get("text_at") or old["published"])
+    merge(old, new)
+    if newest:
+        old["ai_severity"] = new.get("ai_severity") or new["severity"]
+        old["category"] = new["category"]
+        old.pop("reason", None)
+        if new.get("reason"):
+            old["reason"] = new["reason"]
+
+
 def merge_all(cards):
     """Joins cards about the same CVE. The card readers already have stays, so its link keeps working.
     Safe to run every time: joined cards stay joined."""
@@ -132,7 +150,7 @@ def _day(iso):
 def timeline(card):
     """Dated events for the card's CVE, oldest first. Every entry comes from an official record or a linked story."""
     key = card.get("thread")
-    if not key:
+    if not key and len(card.get("stories") or []) < 2:
         return []
     info = (card.get("cve_info") or {}).get(key, {})
     events = []

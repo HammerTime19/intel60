@@ -74,6 +74,8 @@ def rate_card(card):
     """Sets card["severity"] and card["why"]. Vulnerability stories with a CVE are rated by the rules above.
     Everything else keeps the AI's rating (card["ai_severity"]), with two limits."""
     ai = card.setdefault("ai_severity", card.get("severity", "info"))
+    if card.get("category") != "Vulnerability":  # only a vulnerability can be exploited; a breach or malware story has no such tag
+        card.pop("exploited", None)
     cves, infos = card.get("cves") or [], card.get("cve_info") or {}
     if card.get("category") == "Vulnerability" and cves:
         lead = card.get("thread") or max(cves, key=lambda v: (score(infos.get(v, {})) or 0))

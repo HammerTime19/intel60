@@ -13,13 +13,14 @@ except ImportError:  # run without the pipeline's packages
     brief = None
 import config
 
-OK = {"i": 0, "ok": True, "problem": "", "headline": "", "summary": "", "reason": "", "severity": "high", "exploited": "no"}
+OK = {"i": 0, "ok": True, "problem": "", "headline": "", "summary": "", "reason": "", "severity": "high", "exploited": "no",
+      "critical_ground": "none"}
 
 
 @unittest.skipIf(brief is None, "pipeline packages not installed")
 class FactCheck(unittest.TestCase):
-    def run_check(self, reply, spent=0.0, fail=()):
-        draft = {"i": 0, "headline": "Gang dismantled", "summary": "S", "reason": "R", "severity": "high", "exploited": "yes"}
+    def run_check(self, reply, spent=0.0, fail=(), severity="high"):
+        draft = {"i": 0, "headline": "Gang dismantled", "summary": "S", "reason": "R", "severity": severity, "exploited": "yes"}
         used = []
 
         def model(name, system, user, max_tokens, model=None, schema=None):
@@ -46,6 +47,17 @@ class FactCheck(unittest.TestCase):
     def test_cheaper_model_takes_over_when_the_budget_is_used_or_the_first_fails(self):
         self.assertEqual(self.run_check([OK], spent=config.FACT_CHECK_SWITCH_USD)[1], [config.FACT_CHECK_CHEAP_MODEL])
         self.assertEqual(self.run_check([OK], fail=[config.FACT_CHECK_MODEL])[1], [config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL])
+
+    def test_critical_needs_a_ground(self):
+        self.assertEqual(self.run_check([OK | {"severity": "critical"}], severity="critical")[0]["severity"], "high")
+        self.assertEqual(self.run_check([OK | {"severity": "critical", "critical_ground": "essential_services"}], severity="critical")[0]["severity"], "critical")
+
+    def test_wrong_exploited_tag_is_removed(self):
+        self.assertEqual(self.run_check([OK])[0]["exploited"], "no")
+
+    def test_card_with_an_invented_number_is_checked_again_then_held(self):
+        draft, used, _ = self.run_check([dict(OK, ok=False, summary="It hit 4,300 people.")])
+        self.assertEqual((len(used), draft.get("hold")), (2, True))
 
     def test_unchecked_cards_are_held_back(self):
         with self.assertRaises(Exception):
