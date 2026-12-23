@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OpenWrt patches 13-year-old unauthenticated root access flaw | Intel60</title>
-<meta name="description" content="OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since…">
+<meta name="description" content="OpenWrt 25.12.7 fixes a critical flaw (CVSS 9.8) in the uhttpd web server that lets attackers able to reach the web interface, by default from the local…">
 <link rel="canonical" href="https://intel60.app/story/6897a54dd1">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="OpenWrt patches 13-year-old unauthenticated root access flaw | Intel60">
-<meta property="og:description" content="OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since…">
+<meta property="og:description" content="OpenWrt 25.12.7 fixes a critical flaw (CVSS 9.8) in the uhttpd web server that lets attackers able to reach the web interface, by default from the local…">
 <meta property="og:url" content="https://intel60.app/story/6897a54dd1">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenWrt patches 13-year-old unauthenticated root access flaw", "description": "OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since 2013. CVSS 9.8 vulnerability allows unauthenticated attackers on the local network to execute commands as root by exploiting improper buffer handling. No CVE assigned yet or public exploitation reported. Users should update immediately; workarounds include restricting web interface access to trusted networks or disabling the service.", "datePublished": "2026-12-22T08:51:20Z", "dateModified": "2026-12-22T10:00:48Z", "url": "https://intel60.app/story/6897a54dd1", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "OpenWrt patches 13-year-old unauthenticated root access flaw", "description": "OpenWrt 25.12.7 fixes a critical flaw (CVSS 9.8) in the uhttpd web server that lets attackers able to reach the web interface, by default from the local network, run commands as root without logging in. It affects all releases shipping uhttpd-mod-ubus, with code dating to 2013. No CVE is assigned and no attacks are publicly reported. Update, or restrict web interface access or disable uhttpd.", "datePublished": "2026-12-22T08:51:20Z", "dateModified": "2026-12-22T10:00:48Z", "url": "https://intel60.app/story/6897a54dd1", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-22T08:51:20Z">Dec 22, 2026</time></div>
     <h1>OpenWrt patches 13-year-old unauthenticated root access flaw</h1>
-    <p class="lede">OpenWrt released version 25.12.7 fixing a critical unauthenticated remote code execution flaw in uhttpd web server affecting all OpenWrt releases since 2013. CVSS 9.8 vulnerability allows unauthenticated attackers on the local network to execute commands as root by exploiting improper buffer handling. No CVE assigned yet or public exploitation reported. Users should update immediately; workarounds include restricting web interface access to trusted networks or disabling the service.</p>
+    <p class="lede">OpenWrt 25.12.7 fixes a critical flaw (CVSS 9.8) in the uhttpd web server that lets attackers able to reach the web interface, by default from the local network, run commands as root without logging in. It affects all releases shipping uhttpd-mod-ubus, with code dating to 2013. No CVE is assigned and no attacks are publicly reported. Update, or restrict web interface access or disable uhttpd.</p>
   </article>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
   <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>

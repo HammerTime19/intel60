@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GitLab patches critical ExifTool code execution flaw | Intel60</title>
-<meta name="description" content="GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code…">
+<meta name="description" content="GitLab released patches for CVE-2026-151084, a critical flaw in ExifTool versions 13.20 before 13.68 that can evaluate Perl code from crafted image…">
 <link rel="canonical" href="https://intel60.app/story/bcce8936e7">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="GitLab patches critical ExifTool code execution flaw | Intel60">
-<meta property="og:description" content="GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code…">
+<meta property="og:description" content="GitLab released patches for CVE-2026-151084, a critical flaw in ExifTool versions 13.20 before 13.68 that can evaluate Perl code from crafted image…">
 <meta property="og:url" content="https://intel60.app/story/bcce8936e7">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GitLab patches critical ExifTool code execution flaw", "description": "GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code execution via crafted image metadata. Affected GitLab CE/EE versions 18.7.0-19.6.3 can execute code when processing specially crafted JSON in image tags. Users must update to versions 19.4.13, 19.5.11, or 19.6.4 immediately. Self-compiled installations require ExifTool 13.68 or later.", "datePublished": "2026-12-16T11:24:34Z", "dateModified": "2026-12-16T12:00:48Z", "url": "https://intel60.app/story/bcce8936e7", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GitLab patches critical ExifTool code execution flaw", "description": "GitLab released patches for CVE-2026-151084, a critical flaw in ExifTool versions 13.20 before 13.68 that can evaluate Perl code from crafted image metadata. In GitLab CE/EE 18.7.0 through 19.6.3, this could under certain conditions result in code execution. Update to 19.4.13, 19.5.11 or 19.6.4 as soon as possible. Self-compiled installations also need ExifTool 13.68 or later.", "datePublished": "2026-12-16T11:24:34Z", "dateModified": "2026-12-16T12:00:48Z", "url": "https://intel60.app/story/bcce8936e7", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-16T11:24:34Z">Dec 16, 2026</time></div>
     <h1>GitLab patches critical ExifTool code execution flaw</h1>
-    <p class="why">Why high: CVSS 9.8, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">GitLab released patches addressing CVE-2026-151084, a critical vulnerability in bundled ExifTool versions 13.20-13.67 that allows arbitrary Perl code execution via crafted image metadata. Affected GitLab CE/EE versions 18.7.0-19.6.3 can execute code when processing specially crafted JSON in image tags. Users must update to versions 19.4.13, 19.5.11, or 19.6.4 immediately. Self-compiled installations require ExifTool 13.68 or later.</p>
+    <p class="why">Why high: CVSS 9.8, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">GitLab released patches for CVE-2026-151084, a critical flaw in ExifTool versions 13.20 before 13.68 that can evaluate Perl code from crafted image metadata. In GitLab CE/EE 18.7.0 through 19.6.3, this could under certain conditions result in code execution. Update to 19.4.13, 19.5.11 or 19.6.4 as soon as possible. Self-compiled installations also need ExifTool 13.68 or later.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Image-ExifTool</td><td>13.20 to before 13.68</td><td>13.68</td></tr></table><p style="margin-top:0.75rem"><b>The vendor says:</b> Upgrade to Image-ExifTool 13.68 or later.</p><p class="muted" style="margin-top:0.75rem">The official record doesn't link a vendor advisory.</p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
 <section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-13">Dec 13, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-16">Dec 16, 2026</time><a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" rel="noopener">GitLab patches critical ExifTool code execution flaw</a> <span class="muted">The Hacker News</span></li></ol></section>

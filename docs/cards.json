@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:19:32Z",
+ "updated": "2026-12-23T04:28:09Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -3140,152 +3140,6 @@
    ]
   },
   {
-   "id": "73d77e45cf",
-   "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-   "summary": "CISA added three actively exploited flaws to its Known Exploited Vulnerabilities catalog: CVE-2026-133146 in Ping Identity PingAM (CVSS 9.5), CVE-2026-151754 in Barracuda ESG (CVSS 9.2), and CVE-2026-154269 in Drupal JSON:API (CVSS 5.3). Federal agencies are recommended to patch by December 20, 2026. CISA also removed two PingIDM flaws from the catalog, citing insufficient evidence.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-133146",
-    "CVE-2026-151754",
-    "CVE-2026-154269"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-   "published": "2026-12-18T08:56:08Z",
-   "added": "2026-12-18T09:30:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-133146": {
-     "kev": true,
-     "cvss": 9.5,
-     "sev": "critical",
-     "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-     "epss0": 0.0085,
-     "epss": 0.02874,
-     "pct": 0.87582,
-     "disclosed": "2026-12-17",
-     "vendor": "Ping Identity",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PingAM",
-       "affected": [
-        "8.1.0 to 8.1.1",
-        "8.0.0 to 8.0.2",
-        "7.5.0 to 7.5.3",
-        "7.4.0 to 7.4.2",
-        "7.3.0 to 7.3.3",
-        "7.2.0 to 7.2.2"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "PingAM 8.1.0 to 8.1.1, 8.0.0 to 8.0.2, 7.5.0 to 7.5.3, 7.4.0 to 7.4.2 and 4 more",
-     "advisory": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
-     "cna_cvss": 9.5,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false
-    },
-    "CVE-2026-151754": {
-     "kev": true,
-     "epss": 0.02784,
-     "pct": 0.87174,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
-     "epss0": 0.01145,
-     "disclosed": "2026-12-16",
-     "vendor": "Barracuda Networks",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Email Security Gateway (ESG)",
-       "affected": [
-        "before 9.4.0.033"
-       ],
-       "fixed": [
-        "9.4.0.033"
-       ]
-      }
-     ],
-     "affects": "Email Security Gateway (ESG) before 9.4.0.033",
-     "fixed_in": "9.4.0.033",
-     "advisory": "https://trust.barracuda.com/security/cve-2026-151754",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false
-    },
-    "CVE-2026-154269": {
-     "kev": true,
-     "cvss": 5.3,
-     "sev": "medium",
-     "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
-     "epss0": 0.00604,
-     "epss": 0.01687,
-     "pct": 0.78331,
-     "disclosed": "2026-12-17",
-     "vendor": "Drupal",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Drupal core",
-       "affected": [
-        "0.0.0 to before 10.6.24",
-        "11.0.0 to before 11.4.15",
-        "11.5.0 to before 11.5.1",
-        "12.0.0 to before 12.0.1"
-       ],
-       "fixed": [
-        "10.6.24",
-        "11.4.15",
-        "11.5.1",
-        "12.0.1"
-       ]
-      }
-     ],
-     "affects": "Drupal core 0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1",
-     "fixed_in": "10.6.24, 11.4.15, 11.5.1, 12.0.1",
-     "advisory": "https://www.drupal.org/sa-core-2026-020",
-     "cna_cvss": 5.3,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-18T09:31:05Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-18T08:56:08Z",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-    "state": "yes"
-   },
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-133146",
-    "exploited (CISA)",
-    "CVSS 9.5",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": []
-  },
-  {
    "id": "1cd8a463c6",
    "headline": "1Password attacker stole customer account data via fake job interview",
    "summary": "An attacker used a fake job interview coding exercise to compromise a 1Password developer's personal computer and, the investigation indicates, took a GitHub token from the developer's work device. Unreviewed malicious code then exported customer account records including names, emails, and authentication metadata. The company found no evidence that encrypted vaults or their keys were accessed. It has notified affected customers and set out pipeline fixes.",
@@ -5089,7 +4943,33 @@
      "at": "2026-12-17",
      "type": "kev",
      "text": "CISA confirmed attacks, federal patch deadline Dec 20"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T08:36:28Z",
+     "id": "7829509fb2",
+     "headline": "Critical Barracuda ESG flaw exploited to gain root access",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+    },
+    {
+     "at": "2026-12-18T08:56:08Z",
+     "id": "73d77e45cf",
+     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    }
+   ],
+   "merged": [
+    "73d77e45cf"
    ]
   },
   {
@@ -5194,7 +5074,33 @@
      "at": "2026-12-17",
      "type": "kev",
      "text": "CISA confirmed attacks, federal patch deadline Dec 20"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T07:14:15Z",
+     "id": "d8320cc8fc",
+     "headline": "Drupal JSON:API critical flaw actively exploited in wild",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    },
+    {
+     "at": "2026-12-18T08:56:08Z",
+     "id": "73d77e45cf",
+     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    }
+   ],
+   "merged": [
+    "73d77e45cf"
    ]
   },
   {
@@ -5325,7 +5231,33 @@
      "at": "2026-12-17",
      "type": "kev",
      "text": "CISA confirmed attacks, federal patch deadline Dec 20"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
     }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-17T00:00:00Z",
+     "id": "549ea2e5d4",
+     "headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
+    },
+    {
+     "at": "2026-12-18T08:56:08Z",
+     "id": "73d77e45cf",
+     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    }
+   ],
+   "merged": [
+    "73d77e45cf"
    ]
   },
   {

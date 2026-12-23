@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Linux kernel TCP flaw triggered without Multipath TCP | Intel60</title>
-<meta name="description" content="Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without…">
+<meta name="description" content="A Google researcher triggered a critical Linux kernel flaw (CVE-2026-98432, CVSS 9.8) over ordinary TCP without Multipath TCP, in a lab test on a modified…">
 <link rel="canonical" href="https://intel60.app/story/a325a7c33d">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="Linux kernel TCP flaw triggered without Multipath TCP | Intel60">
-<meta property="og:description" content="Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without…">
+<meta property="og:description" content="A Google researcher triggered a critical Linux kernel flaw (CVE-2026-98432, CVSS 9.8) over ordinary TCP without Multipath TCP, in a lab test on a modified…">
 <meta property="og:url" content="https://intel60.app/story/a325a7c33d">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Linux kernel TCP flaw triggered without Multipath TCP", "description": "Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without Multipath TCP enabled, contrary to earlier assumptions. The use-after-free flaw in IPv4 TCP connection setup affects kernels 4.4 and later. Patches available since October in versions 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10. Administrators must reboot into patched kernels; MPTCP disablement alone provides incomplete protection.", "datePublished": "2026-12-19T07:23:54Z", "dateModified": "2026-12-19T08:29:18Z", "url": "https://intel60.app/story/a325a7c33d", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Linux kernel TCP flaw triggered without Multipath TCP", "description": "A Google researcher triggered a critical Linux kernel flaw (CVE-2026-98432, CVSS 9.8) over ordinary TCP without Multipath TCP, in a lab test on a modified kernel; no code execution was claimed. The use-after-free affects unpatched kernels from 4.4. Fixes are in 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56 and 7.2.10. Reboot into a patched kernel; disabling MPTCP is incomplete protection.", "datePublished": "2026-12-19T07:23:54Z", "dateModified": "2026-12-19T08:29:18Z", "url": "https://intel60.app/story/a325a7c33d", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Vulnerability</span><time datetime="2026-12-19T07:23:54Z">Dec 19, 2026</time></div>
     <h1>Linux kernel TCP flaw triggered without Multipath TCP</h1>
-    <p class="why">Why critical: CVSS 9.8, no login needed, 85% exploit odds, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without Multipath TCP enabled, contrary to earlier assumptions. The use-after-free flaw in IPv4 TCP connection setup affects kernels 4.4 and later. Patches available since October in versions 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10. Administrators must reboot into patched kernels; MPTCP disablement alone provides incomplete protection.</p>
+    <p class="why">Why critical: CVSS 9.8, no login needed, 85% exploit odds, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A Google researcher triggered a critical Linux kernel flaw (CVE-2026-98432, CVSS 9.8) over ordinary TCP without Multipath TCP, in a lab test on a modified kernel; no code execution was claimed. The use-after-free affects unpatched kernels from 4.4. Fixes are in 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56 and 7.2.10. Reboot into a patched kernel; disabling MPTCP is incomplete protection.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Linux</td><td>4.4 onwards</td><td>5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56</td></tr></table><p class="muted" style="margin-top:0.75rem">The official record doesn't link a vendor advisory.</p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
 <section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-10-15">Oct 15, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-19">Dec 19, 2026</time><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" rel="noopener">Linux kernel TCP flaw triggered without Multipath TCP</a> <span class="muted">The Hacker News</span></li></ol></section>

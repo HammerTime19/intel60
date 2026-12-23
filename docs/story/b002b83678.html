@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Intel Etherscape VM escape via network card driver flaws | Intel60</title>
-<meta name="description" content="Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through…">
+<meta name="description" content="Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through…">
 <link rel="canonical" href="https://intel60.app/story/b002b83678">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="Intel Etherscape VM escape via network card driver flaws | Intel60">
-<meta property="og:description" content="Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through…">
+<meta property="og:description" content="Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through…">
 <meta property="og:url" content="https://intel60.app/story/b002b83678">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Intel Etherscape VM escape via network card driver flaws", "description": "Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through vulnerabilities in network card drivers used for hardware acceleration. Attackers exploit SR-IOV technology by sending crafted commands to gain host kernel privileges and access other customers' data. Intel identified 25+ additional similar flaws across vendor hardware and released open source fuzzing tools for detection.", "datePublished": "2026-12-11T09:33:14Z", "dateModified": "2026-12-11T10:00:49Z", "url": "https://intel60.app/story/b002b83678", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Intel Etherscape VM escape via network card driver flaws", "description": "Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through network card driver flaws. In demonstrations, crafted commands sent through SR-IOV virtual interfaces could gain host kernel privileges, potentially exposing other customers' data. A further search found over 25 high or critical flaws. Intel is releasing an open source fuzzing tool.", "datePublished": "2026-12-11T09:33:14Z", "dateModified": "2026-12-11T10:00:49Z", "url": "https://intel60.app/story/b002b83678", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-11T09:33:14Z">Dec 11, 2026</time></div>
     <h1>Intel Etherscape VM escape via network card driver flaws</h1>
-    <p class="why">Why high: CVSS 8.8, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">Intel researchers discovered Etherscape, an attack method allowing malicious cloud tenants to escape VMs and compromise physical servers through vulnerabilities in network card drivers used for hardware acceleration. Attackers exploit SR-IOV technology by sending crafted commands to gain host kernel privileges and access other customers&#x27; data. Intel identified 25+ additional similar flaws across vendor hardware and released open source fuzzing tools for detection.</p>
+    <p class="why">Why high: CVSS 8.8, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through network card driver flaws. In demonstrations, crafted commands sent through SR-IOV virtual interfaces could gain host kernel privileges, potentially exposing other customers&#x27; data. A further search found over 25 high or critical flaws. Intel is releasing an open source fuzzing tool.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Intel(R) Ethernet Network Controllers and Adapters</td><td>before version 28.3</td><td>Not stated</td></tr></table><p style="margin-top:0.75rem"><b>No fixed version in the official record.</b> That doesn't mean there is no fix: check the vendor.</p><p class="muted" style="margin-top:0.75rem">The official record doesn't link a vendor advisory.</p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
 <section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2024-08-14">Aug 14, 2024</time><b>CVE published</b></li><li><time datetime="2026-12-11">Dec 11, 2026</time><a href="https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/" rel="noopener">Intel Etherscape VM escape via network card driver flaws</a> <span class="muted">SecurityWeek</span></li></ol></section>

@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NemesiIIS malware targets Microsoft IIS via URL path traversal | Intel60</title>
-<meta name="description" content="Attackers exploited a URL path traversal vulnerability in Microsoft IIS to upload NemesiIIS malware designed to download and execute a secondary payload…">
+<title>Honeypot catches malware upload attack after Microsoft emergency patch | Intel60</title>
+<meta name="description" content="A honeypot received a malicious request carrying code to download VMware.exe from 64.204.80.111, save it as v.exe and run it. The source host first sent a…">
 <link rel="canonical" href="https://intel60.app/story/509bdddb69">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="NemesiIIS malware targets Microsoft IIS via URL path traversal | Intel60">
-<meta property="og:description" content="Attackers exploited a URL path traversal vulnerability in Microsoft IIS to upload NemesiIIS malware designed to download and execute a secondary payload…">
+<meta property="og:title" content="Honeypot catches malware upload attack after Microsoft emergency patch | Intel60">
+<meta property="og:description" content="A honeypot received a malicious request carrying code to download VMware.exe from 64.204.80.111, save it as v.exe and run it. The source host first sent a…">
 <meta property="og:url" content="https://intel60.app/story/509bdddb69">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "NemesiIIS malware targets Microsoft IIS via URL path traversal", "description": "Attackers exploited a URL path traversal vulnerability in Microsoft IIS to upload NemesiIIS malware designed to download and execute a secondary payload. The attack chain involved reconnaissance with 'whoami' commands, malware upload, and execution verification. The malware includes VMware detection and communicates with 64.204.80.111 to fetch additional executables. Patch IIS and monitor for suspicious path traversal attempts.", "datePublished": "2026-12-11T00:04:25Z", "dateModified": "2026-12-11T00:30:47Z", "url": "https://intel60.app/story/509bdddb69", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://isc.sans.edu/diary/rss/33602"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Honeypot catches malware upload attack after Microsoft emergency patch", "description": "A honeypot received a malicious request carrying code to download VMware.exe from 64.204.80.111, save it as v.exe and run it. The source host first sent a 'whoami' query, then the upload, then checked whether it succeeded. The malware used VMware detection and did not appear to execute in a quick initial test. An earlier diary links to Microsoft's new emergency patch.", "datePublished": "2026-12-11T00:04:25Z", "dateModified": "2026-12-11T00:30:47Z", "url": "https://intel60.app/story/509bdddb69", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://isc.sans.edu/diary/rss/33602"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,8 +107,8 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Malware</span><time datetime="2026-12-11T00:04:25Z">Dec 11, 2026</time></div>
-    <h1>NemesiIIS malware targets Microsoft IIS via URL path traversal</h1>
-    <p class="lede">Attackers exploited a URL path traversal vulnerability in Microsoft IIS to upload NemesiIIS malware designed to download and execute a secondary payload. The attack chain involved reconnaissance with &#x27;whoami&#x27; commands, malware upload, and execution verification. The malware includes VMware detection and communicates with 64.204.80.111 to fetch additional executables. Patch IIS and monitor for suspicious path traversal attempts.</p>
+    <h1>Honeypot catches malware upload attack after Microsoft emergency patch</h1>
+    <p class="lede">A honeypot received a malicious request carrying code to download VMware.exe from 64.204.80.111, save it as v.exe and run it. The source host first sent a &#x27;whoami&#x27; query, then the upload, then checked whether it succeeded. The malware used VMware detection and did not appear to execute in a quick initial test. An earlier diary links to Microsoft&#x27;s new emergency patch.</p>
   </article>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li><li><a href="https://attack.mitre.org/techniques/T1105/" rel="noopener">T1105 Ingress Tool Transfer</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
   <section><h2>Source</h2><ul class="list"><li><a href="https://isc.sans.edu/diary/rss/33602" rel="noopener">SANS ISC</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>

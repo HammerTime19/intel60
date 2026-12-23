@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exposed ransomware server reveals 238 compromised FortiGate firewalls | Intel60</title>
-<meta name="description" content="SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen…">
+<meta name="description" content="SOCRadar discovered an exposed ransomware staging server revealing 238 compromised FortiGate firewalls across 27 countries. The attacker kept access…">
 <link rel="canonical" href="https://intel60.app/story/2a67482d8c">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="Exposed ransomware server reveals 238 compromised FortiGate firewalls | Intel60">
-<meta property="og:description" content="SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen…">
+<meta property="og:description" content="SOCRadar discovered an exposed ransomware staging server revealing 238 compromised FortiGate firewalls across 27 countries. The attacker kept access…">
 <meta property="og:url" content="https://intel60.app/story/2a67482d8c">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls", "description": "SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen administrator sessions and exported configurations to maintain persistence via backdoor accounts and malicious automation rules, then infiltrated corporate networks via VPN to target backup systems and deploy Contracon ransomware. Initial access likely via known CVE-2024-55591 or CVE-2025-24472 authentication bypass flaws.", "datePublished": "2026-12-10T23:15:51Z", "dateModified": "2026-12-10T23:30:46Z", "url": "https://intel60.app/story/2a67482d8c", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Exposed ransomware server reveals 238 compromised FortiGate firewalls", "description": "SOCRadar discovered an exposed ransomware staging server revealing 238 compromised FortiGate firewalls across 27 countries. The attacker kept access through backdoor accounts and malicious automation rules, then used stolen credentials to enter corporate networks via VPN, with tools targeting backup systems and Contracon ransomware. How administrator access was first obtained is unknown, though backdoor account names match those seen in attacks exploiting CVE-2024-55591 and CVE-2025-24472.", "datePublished": "2026-12-10T23:15:51Z", "dateModified": "2026-12-10T23:30:46Z", "url": "https://intel60.app/story/2a67482d8c", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="critical">Critical</span><span>Ransomware</span><time datetime="2026-12-10T23:15:51Z">Dec 10, 2026</time></div>
     <h1>Exposed ransomware server reveals 238 compromised FortiGate firewalls</h1>
-    <p class="lede">SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen administrator sessions and exported configurations to maintain persistence via backdoor accounts and malicious automation rules, then infiltrated corporate networks via VPN to target backup systems and deploy Contracon ransomware. Initial access likely via known CVE-2024-55591 or CVE-2025-24472 authentication bypass flaws.</p>
+    <p class="lede">SOCRadar discovered an exposed ransomware staging server revealing 238 compromised FortiGate firewalls across 27 countries. The attacker kept access through backdoor accounts and malicious automation rules, then used stolen credentials to enter corporate networks via VPN, with tools targeting backup systems and Contracon ransomware. How administrator access was first obtained is unknown, though backdoor account names match those seen in attacks exploiting CVE-2024-55591 and CVE-2025-24472.</p>
   </article>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2024-55591">CVE-2024-55591</a> <span class="chip">CVSS 9.8</span> <span class="chip">EPSS 96%</span> <span class="chip kev">Exploited (CISA KEV)</span></li><li><a href="/cve/CVE-2025-24472">CVE-2025-24472</a> <span class="chip">CVSS 8.1</span> <span class="chip">EPSS 7%</span> <span class="chip kev">Exploited (CISA KEV)</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1078/" rel="noopener">T1078 Valid Accounts</a></li><li><a href="https://attack.mitre.org/techniques/T1098/" rel="noopener">T1098 Account Manipulation</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>

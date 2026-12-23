@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Apache Traffic Server patches 39 flaws including two CVSS 10.0 | Intel60</title>
-<meta name="description" content="Apache Software Foundation released fixes for 39 vulnerabilities in Apache Traffic Server, an open-source caching proxy. Two flaws score CVSS 10.0…">
+<meta name="description" content="Apache fixed 39 flaws in Apache Traffic Server, an open-source caching proxy. CVE-2026-150577 (request smuggling) and CVE-2026-150543 (skipped IP-based…">
 <link rel="canonical" href="https://intel60.app/story/e1dc9bae81">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="Apache Traffic Server patches 39 flaws including two CVSS 10.0 | Intel60">
-<meta property="og:description" content="Apache Software Foundation released fixes for 39 vulnerabilities in Apache Traffic Server, an open-source caching proxy. Two flaws score CVSS 10.0…">
+<meta property="og:description" content="Apache fixed 39 flaws in Apache Traffic Server, an open-source caching proxy. CVE-2026-150577 (request smuggling) and CVE-2026-150543 (skipped IP-based…">
 <meta property="og:url" content="https://intel60.app/story/e1dc9bae81">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Apache Traffic Server patches 39 flaws including two CVSS 10.0", "description": "Apache Software Foundation released fixes for 39 vulnerabilities in Apache Traffic Server, an open-source caching proxy. Two flaws score CVSS 10.0 (CVE-2026-150577 and CVE-2026-150543): one enables request smuggling to bypass inspection, the other causes the proxy to skip IP-based access rules. A third critical flaw (CVE-2026-150536) affects all versions through 10.2.1. Versions 9.2.17 and 10.2.2 patch all issues. No active exploitation reported; updates recommended immediately.", "datePublished": "2026-12-18T11:13:35Z", "dateModified": "2026-12-18T11:30:49Z", "url": "https://intel60.app/story/e1dc9bae81", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html", "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Apache Traffic Server patches 39 flaws including two CVSS 10.0", "description": "Apache fixed 39 flaws in Apache Traffic Server, an open-source caching proxy. CVE-2026-150577 (request smuggling) and CVE-2026-150543 (skipped IP-based access rules in some 10.2.x configurations) score 10.0 under CVSS 3.1, 7.8 under CVSS 4.0. Another smuggling flaw, CVE-2026-150536 (9.3), affects all 9.x and 10.x releases through 10.2.1. Versions 9.2.17 and 10.2.2 contain the fixes. No exploitation has been reported.", "datePublished": "2026-12-18T11:13:35Z", "dateModified": "2026-12-18T11:30:49Z", "url": "https://intel60.app/story/e1dc9bae81", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html", "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-18T11:13:35Z">Dec 18, 2026</time></div>
     <h1>Apache Traffic Server patches 39 flaws including two CVSS 10.0</h1>
-    <p class="why">Why high: CVE-2026-150543, CVSS 10.0, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">Apache Software Foundation released fixes for 39 vulnerabilities in Apache Traffic Server, an open-source caching proxy. Two flaws score CVSS 10.0 (CVE-2026-150577 and CVE-2026-150543): one enables request smuggling to bypass inspection, the other causes the proxy to skip IP-based access rules. A third critical flaw (CVE-2026-150536) affects all versions through 10.2.1. Versions 9.2.17 and 10.2.2 patch all issues. No active exploitation reported; updates recommended immediately.</p>
+    <p class="why">Why high: CVE-2026-150543, CVSS 10.0, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">Apache fixed 39 flaws in Apache Traffic Server, an open-source caching proxy. CVE-2026-150577 (request smuggling) and CVE-2026-150543 (skipped IP-based access rules in some 10.2.x configurations) score 10.0 under CVSS 3.1, 7.8 under CVSS 4.0. Another smuggling flaw, CVE-2026-150536 (9.3), affects all 9.x and 10.x releases through 10.2.1. Versions 9.2.17 and 10.2.2 contain the fixes. No exploitation has been reported.</p>
   </article>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-150577">CVE-2026-150577</a> <span class="chip">CVSS 10.0</span> <span class="chip">EPSS 0.7%</span></li><li><a href="/cve/CVE-2026-150543">CVE-2026-150543</a> <span class="chip">CVSS 10.0</span> <span class="chip">EPSS 0.8%</span></li><li><a href="/cve/CVE-2026-150536">CVE-2026-150536</a> <span class="chip">CVSS 9.3</span> <span class="chip">EPSS 0.7%</span></li><li><a href="/cve/CVE-2026-150582">CVE-2026-150582</a> <span class="chip">CVSS 8.6</span> <span class="chip">EPSS 0.7%</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>

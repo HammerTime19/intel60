@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Critical Node.js 26 JSON.parse flaw could allow remote code execution | Intel60</title>
-<meta name="description" content="A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON…">
+<meta name="description" content="A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() lets unauthenticated remote attackers crash applications using malformed nested JSON; one…">
 <link rel="canonical" href="https://intel60.app/story/abc6c2fe5d">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
 <meta property="og:title" content="Critical Node.js 26 JSON.parse flaw could allow remote code execution | Intel60">
-<meta property="og:description" content="A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON…">
+<meta property="og:description" content="A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() lets unauthenticated remote attackers crash applications using malformed nested JSON; one…">
 <meta property="og:url" content="https://intel60.app/story/abc6c2fe5d">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Critical Node.js 26 JSON.parse flaw could allow remote code execution", "description": "A critical memory corruption bug in Node.js 26's JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1, released December 12. Node.js 22 and 24 are unaffected. The vulnerability requires specific conditions but can crash processes even without successful exploitation. Organizations must immediately upgrade to 26.15.1 or later and restart services.", "datePublished": "2026-12-17T19:48:21Z", "dateModified": "2026-12-17T21:00:39Z", "url": "https://intel60.app/story/abc6c2fe5d", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Critical Node.js 26 JSON.parse flaw could allow remote code execution", "description": "A critical memory corruption bug in Node.js 26's JSON.parse() lets unauthenticated remote attackers crash applications using malformed nested JSON; one reported exploit also ran code under specific conditions. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1. Node.js 22 and 24 are unaffected. Organizations should immediately upgrade to 26.15.1 or later and restart services.", "datePublished": "2026-12-17T19:48:21Z", "dateModified": "2026-12-17T21:00:39Z", "url": "https://intel60.app/story/abc6c2fe5d", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -108,7 +108,7 @@ footer a { margin-right: 1rem; }
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-17T19:48:21Z">Dec 17, 2026</time></div>
     <h1>Critical Node.js 26 JSON.parse flaw could allow remote code execution</h1>
-    <p class="why">Why high: CVSS 9.8, no login needed, 18% exploit odds, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() function allows unauthenticated remote code execution when processing malformed nested JSON. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1, released December 12. Node.js 22 and 24 are unaffected. The vulnerability requires specific conditions but can crash processes even without successful exploitation. Organizations must immediately upgrade to 26.15.1 or later and restart services.</p>
+    <p class="why">Why high: CVSS 9.8, no login needed, 18% exploit odds, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A critical memory corruption bug in Node.js 26&#x27;s JSON.parse() lets unauthenticated remote attackers crash applications using malformed nested JSON; one reported exploit also ran code under specific conditions. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1. Node.js 22 and 24 are unaffected. Organizations should immediately upgrade to 26.15.1 or later and restart services.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>node</td><td>26.0.0 to before 26.15.1</td><td>26.15.1</td></tr></table><p style="margin-top:1rem"><a class="btn primary" href="https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
 <section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-17">Dec 17, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-17">Dec 17, 2026</time><a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html" rel="noopener">Critical Node.js 26 JSON.parse flaw could allow remote code execution</a> <span class="muted">The Hacker News</span></li></ol></section>
