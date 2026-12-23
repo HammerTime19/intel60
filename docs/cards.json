@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:01:09Z",
+ "updated": "2026-12-23T17:30:36Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -14289,74 +14289,6 @@
     {
      "id": "T1204",
      "name": "User Execution"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "ccc788a835",
-   "headline": "International Bancshares Corporation breach steals customer data",
-   "summary": "International Bank of Commerce parent company International Bancshares Corporation disclosed a data breach discovered November 26. Attackers used social engineering to impersonate bank personnel and accessed an offsite cloud account, stealing names, account numbers, addresses, Social Security numbers, and government IDs. Customer funds were not compromised. The company believes the attacker no longer has access and has notified law enforcement.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/texas-bank-cyberattack-ransomware",
-   "published": "2026-12-09T17:30:00Z",
-   "added": "2026-12-09T18:00:37Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "9bb4bb039a",
-   "headline": "Russia-linked Caspian Raven targets 36 entities in espionage",
-   "summary": "Check Point disclosed a suspected Russian state-aligned espionage campaign targeting energy, defense, government, and aviation organizations in Central Asia and the Caucasus, with targeting extending to South Asia and Ukraine. Caspian Raven uses password spraying, spear-phishing, and legitimate tunneling tools, and targets FortiGate firewalls and email servers. Data exfiltration was confirmed in two cases in Kazakhstan. Operators route connections through VPS addresses, sometimes Starlink.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [
-    "Microsoft 365",
-    "Exchange",
-    "Fortinet",
-    "FortiGate"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
-   "published": "2026-12-09T17:28:54Z",
-   "added": "2026-12-09T18:48:27Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    },
-    {
-     "id": "T1110",
-     "name": "Brute Force"
     }
    ],
    "ai_severity": "high",
