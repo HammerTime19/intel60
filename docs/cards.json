@@ -76,9 +76,9 @@
  "cards": [
   {
    "id": "51f151ad4a",
-   "headline": "Sompo Japan breach exposes 27.6 million insurance records",
-   "summary": "Japanese insurance giant Sompo disclosed a December 4 breach via third-party provider Scala Communications affecting up to 27.57 million records. Exposed data includes policyholder names, contact information, dates of birth, policy numbers, and health information from surveys. No financial data or identification numbers were leaked. Investigation ongoing, no known misuse.",
-   "severity": "critical",
+   "headline": "Sompo warns breach may have exposed 27.6 million records",
+   "summary": "Japanese insurance giant Sompo disclosed a December 4 breach via third-party provider Scala Communications that may have exposed up to 27.57 million records. Data potentially includes policyholder names, contact information, dates of birth and policy numbers. About 960,000 records are survey responses that may include health details. No bank, card or national ID numbers were exposed. No misuse is known, and the investigation continues.",
+   "severity": "high",
    "category": "Breach",
    "cves": [],
    "watch": [],
@@ -87,19 +87,19 @@
    "published": "2026-12-22T22:32:06Z",
    "added": "2026-12-22T23:00:45Z",
    "also": [],
-   "reason": "27.6 million insurance, health, and personal records",
+   "reason": "up to 27.6 million customer records",
    "roundup": true,
-   "ai_severity": "critical",
+   "ai_severity": "high",
    "rated_by": "ai",
    "why": [
-    "27.6 million insurance, health, and personal records"
+    "up to 27.6 million customer records"
    ],
    "timeline": []
   },
   {
    "id": "084bd07464",
-   "headline": "Dicker Data breach compromises 62 Microsoft Cloud tenancies",
-   "summary": "Australian tech distributor Dicker Data suffered a breach exposing 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners. Attackers stole credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No data theft confirmed yet, but persistent access may persist. Affected customers should audit Microsoft tenants for unauthorized accounts.",
+   "headline": "Hackers breach Dicker Data, access several Microsoft Cloud tenancies",
+   "summary": "Australian tech distributor Dicker Data suffered a breach targeting 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners; attackers accessed several. Attackers stole credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No data theft confirmed yet, but persistent access may persist. Affected customers should audit Microsoft tenants for unauthorized accounts.",
    "severity": "high",
    "category": "Breach",
    "cves": [],
@@ -158,7 +158,7 @@
   },
   {
    "id": "2011bb0ebc",
-   "headline": "German teen ran AI-built Prime Market darknet drug platform",
+   "headline": "German teen suspected of running AI-built Prime Market drug platform",
    "summary": "German authorities identified a teenager operating Prime Market, an AI-generated darknet drug marketplace active since March 2025. The platform had 500 vendors, 11,000 customers, and generated €600,000 in sales. The suspect used AI agents to build and maintain the codebase and infrastructure. In September 2026, the operator conducted an exit scam and deleted servers. Investigators raided properties in December, seizing devices and cryptocurrency.",
    "severity": "info",
    "category": "Threat actor",
@@ -371,7 +371,7 @@
   },
   {
    "id": "57db85a035",
-   "headline": "Cyberattack disrupts major Russian pharmacy chains",
+   "headline": "Suspected cyberattack disrupts major Russian pharmacy chains",
    "summary": "Four pharmacy chains owned by Erkapharm Group suspended operations following a suspected cyberattack affecting Moscow and St. Petersburg. Services including stores, websites, mobile apps and customer support went offline. The company serves seven million customers monthly across 1,100 stores. No hacking group has been identified and Erkapharm has not publicly confirmed the attack, though industry sources attribute it to a cyberattack.",
    "severity": "high",
    "category": "Breach",
@@ -389,7 +389,7 @@
   },
   {
    "id": "d9ba1ab2b7",
-   "headline": "Australian crime gangs behind wave of business data breaches",
+   "headline": "Overseas crime gangs behind Australian data breaches, officials say",
    "summary": "Criminal syndicates operating overseas, not state actors, orchestrated recent cyberattacks on Australian businesses including Woolworths, Australia Post, and hardware chain Bunnings. Attackers exposed millions of customer records to leverage sensitive data for financial gain. Officials characterize the breaches as opportunistic rather than deliberate targeting of Australia. Prime Minister urged public to adopt security practices including multifactor authentication and password managers.",
    "severity": "high",
    "category": "Breach",
@@ -407,7 +407,7 @@
   },
   {
    "id": "c13c539a86",
-   "headline": "AI agents conduct autonomous hacking campaign on defense contractors",
+   "headline": "AI agents used in suspected hacking campaign on defense companies",
    "summary": "Hunt.io researchers discovered a suspected coordinated campaign using AI agents to target U.S. and European aerospace and defense companies. The attackers used AI-powered frameworks named Hermes and ARTEX built on DeepSeek and xAI's Grok models to automate cyberattack stages from reconnaissance through exploitation, often without human intervention. Infrastructure contained 130-plus targeted defense suppliers, national lab intelligence, and confirmed compromises. Materials were in Simplified Chinese, though the specific threat actor remains unattributed.",
    "severity": "critical",
    "category": "Threat actor",
@@ -471,7 +471,7 @@
   },
   {
    "id": "6cbf07ebfe",
-   "headline": "US charges two ShinyHunters hackers held in France",
+   "headline": "US charges two suspected ShinyHunters hackers held in France",
    "summary": "French nationals Adel Zohair El Mainy and Rafael Lenoir, arrested in 2025, face US charges for ShinyHunters extortion operations targeting over 60 companies and founding BreachForums v2 hacking forum. El Mainy allegedly extorted at least 30 victims, demanding over $30 million and receiving $6.9 million between 2023 and 2025. The indictment includes charges of conspiracy, wire fraud, and aggravated identity theft with penalties up to 27 years.",
    "severity": "info",
    "category": "Threat actor",
@@ -1069,8 +1069,8 @@
   },
   {
    "id": "8b7adacdf4",
-   "headline": "Congress extends Section 702 surveillance powers through June 2026",
-   "summary": "Congress reauthorized Section 702 of the Foreign Intelligence Surveillance Act for six months through June 2026, allowing warrantless government surveillance of foreign targets' bulk communications. The extension restricts the FISA court's ability to unilaterally extend the program beyond June and requires declassification of a secret court opinion within 45 days. Democrats plan reforms in 2026 addressing surveillance of Americans' communications without additional judicial oversight.",
+   "headline": "Congress votes to extend Section 702 surveillance through June 2027",
+   "summary": "Congress sent President Trump a bill extending Section 702 of the Foreign Intelligence Surveillance Act through June 2027, allowing warrantless government surveillance of foreign targets' bulk communications. The extension restricts the FISA court's ability to unilaterally extend the program beyond June and requires declassification of a secret court opinion within 45 days. Democrats plan reforms in 2027 addressing surveillance of Americans' communications without additional judicial oversight.",
    "severity": "info",
    "category": "Policy",
    "cves": [],
@@ -1163,8 +1163,8 @@
   },
   {
    "id": "9adcd35687",
-   "headline": "ShinyHunters hacker charged with plotting murders of researcher, member",
-   "summary": "Dutch prosecutors charged 24-year-old Pepijn van der Stap with arranging murders of Google threat intelligence specialist Austin Larsen and a former ShinyHunters member. Van der Stap, linked to major breaches at Odido, Pornhub, and Ticketmaster, allegedly played a leadership role in the group since March 2025 while in custody. Police seized 2 million euros in cryptocurrency; the investigation continues.",
+   "headline": "ShinyHunters suspect accused of plotting two murders",
+   "summary": "Dutch prosecutors accused 24-year-old Pepijn van der Stap of trying to arrange the murders of Google threat intelligence specialist Austin Larsen and a former ShinyHunters member. Van der Stap, linked to major breaches at Odido, Pornhub, and Ticketmaster, allegedly played a leadership role in the group since March 2025 while in custody. Police seized 2 million euros in cryptocurrency; he denies the allegations.",
    "severity": "info",
    "category": "Threat actor",
    "cves": [],
@@ -1227,7 +1227,7 @@
   },
   {
    "id": "31472bf1e9",
-   "headline": "Silver Fox deploys ValleyRAT via Telegram phishing in Belarus",
+   "headline": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
    "summary": "Chinese threat actor Silver Fox expanded from Asian and Russian targets to Belarus, distributing ValleyRAT malware via Telegram phishing messages containing malicious shortcuts. The multi-stage attack leverages legitimate binary sideloading to deliver the RAT, which steals data, executes commands, and captures screenshots. Kaspersky and Palo Alto Networks observed similar infection chains in December 2026, suggesting widespread deployment across regions.",
    "severity": "high",
    "category": "Malware",
@@ -1329,7 +1329,7 @@
   },
   {
    "id": "fc6d92de1d",
-   "headline": "Nestlé breach exposes 1 million employee accounts via Microsoft Entra ID",
+   "headline": "Nestlé data breach exposes information of 1 million accounts",
    "summary": "Two cybercrime groups, Emperador and The Cabal, breached Nestlé's network and stole corporate data including Microsoft Entra ID records, employee information, payment logs, and customer data. The Cabal released 987,400 records; HIBP confirmed over 1 million unique email addresses with names, job titles, and phone numbers were exposed. Nestlé confirmed unauthorized access, notified authorities and affected individuals, and said operations were unaffected. The incident exposes the company's identity management system to credential harvesting risks.",
    "severity": "high",
    "category": "Breach",
@@ -1354,8 +1354,8 @@
   },
   {
    "id": "e28c0645ad",
-   "headline": "Nearly 5000 fake AI agent skills deploy Windows infostealer",
-   "summary": "Approximately 4,980 malicious skills flooded skills.sh and GitHub repositories to distribute a Windows infostealer that steals passwords, cookies, wallet data, and screenshots. Fake installs artificially inflated rankings. The infostealer uses Ethereum smart contracts to locate command servers. No confirmed victims reported yet, but affected developers should check for dxgibudget.exe.",
+   "headline": "Over 9,000 fake AI agent skills spread Windows infostealer",
+   "summary": "About 9,100 malicious skills flooded skills.sh and GitHub repositories to distribute a Windows infostealer that steals passwords, cookies, wallet data, and screenshots. Fake installs artificially inflated rankings. The infostealer uses Ethereum smart contracts to locate command servers. No confirmed victims reported yet, but affected developers should check for dxgibudget.exe.",
    "severity": "high",
    "category": "Malware",
    "cves": [],
@@ -1640,8 +1640,8 @@
   },
   {
    "id": "87a8c49ee2",
-   "headline": "Guitar Center breach exposes 4.4M payment card records",
-   "summary": "US music retailer Guitar Center disclosed a data breach affecting nearly 4.4 million individuals, detected November 27 and reported December 16. Compromised data includes payment card numbers and financial account codes across multiple states. The breach's cause, duration, and whether it affected online or in-store transactions remain unclear. No cybercriminal group has claimed responsibility. Affected customers should monitor accounts for fraudulent charges.",
+   "headline": "Guitar Center data breach may affect 4.4 million people",
+   "summary": "US music retailer Guitar Center disclosed a data breach that may affect nearly 4.4 million individuals, detected November 27 and reported December 16. Compromised data includes payment card numbers and financial account codes across multiple states. The breach's cause, duration, and whether it affected online or in-store transactions remain unclear. No cybercriminal group has claimed responsibility. Affected customers should monitor accounts for fraudulent charges.",
    "severity": "high",
    "category": "Breach",
    "cves": [],
