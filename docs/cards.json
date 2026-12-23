@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:00:53Z",
+ "updated": "2026-12-23T13:31:19Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -63,7 +63,8 @@
    "CVE-2026-149556",
    "CVE-2026-149558",
    "CVE-2026-149557",
-   "CVE-2026-149559"
+   "CVE-2026-149559",
+   "CVE-2026-146388"
   ],
   "older": [
    "CVE-2017-10271",
@@ -75,6 +76,225 @@
   ]
  },
  "cards": [
+  {
+   "id": "09d44830e4",
+   "headline": "DNSSEC flaw lets BIND, Knot, PowerDNS resolvers accept forged answers",
+   "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged addresses for nonexistent names with the Authenticated Data flag set. The attack needs only a DNSSEC-signed domain of the attacker's own and no intercepted traffic or stolen keys. All four affected projects, including Unbound, shipped fixes on July 22. No workaround is known, and no active exploitation has been reported.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "published": "2026-12-23T12:56:04Z",
+   "added": "2026-12-23T13:30:57Z",
+   "also": [],
+   "reason": "Forged DNSSEC answers; fixes out, no attacks reported",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Forged DNSSEC answers; fixes out, no attacks reported"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "56c3806de4",
+   "headline": "Linux kernel TUN flaw lets local users read kernel memory",
+   "summary": "The Linux kernel project assigned 548 CVEs in one day, including CVE-2026-146388, a 14-year-old TUN driver flaw. A local user in a user and network namespace can read arbitrary kernel memory, depending on system setup. The fix is in recent stable kernels but not yet in Debian security kernels. A second flaw, CVE-2026-157425, lets an unauthenticated client crash iSCSI target servers. The notices report no attacks.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-146388",
+    "CVE-2026-146391",
+    "CVE-2026-157425",
+    "CVE-2026-157519"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "published": "2026-12-23T12:16:48Z",
+   "added": "2026-12-23T13:30:57Z",
+   "also": [],
+   "reason": "Local kernel memory read; no attacks reported",
+   "thread": "CVE-2026-146388",
+   "cve_info": {
+    "CVE-2026-146388": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tun: clear the socket file pointer on release to fix a struct file UAF tun_chr_open() stores the file in the socket embedded in the tun_file, and nothing clears it when the file is released. A packet written to the fd is charged to that socket and keeps it alive, so the socket can outlive the file. For a packet that is still in the stack after close(), sk->sk_socket->file points to a freed struct file. xt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and cls_flow follow that pointer to read file->f_cred, a…",
+     "disclosed": "2026-12-22",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "3.4.9 to before 3.5",
+        "3.5.2 to before 3.6",
+        "3.6 onwards"
+       ],
+       "fixed": [
+        "3.5",
+        "3.6",
+        "6.1.196",
+        "6.6.166",
+        "6.12.123",
+        "6.18.69"
+       ]
+      }
+     ],
+     "affects": "Linux 3.4.9 to before 3.5, 3.5.2 to before 3.6, 3.6 onwards",
+     "fixed_in": "3.5, 3.6, 6.1.196, 6.6.166 and 4 more",
+     "rec_at": "2026-12-23T13:31:17Z"
+    },
+    "CVE-2026-146391": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tap: clear the socket file pointer on release to fix a struct file UAF tap_open() stores the file in the socket embedded in the tap_queue, and nothing has ever cleared it when the file is released. As in tun, a frame written to the fd keeps the socket alive after close(), and sk->sk_socket->file then points to a freed struct file. A frame written to a macvtap device on top of a bridge reaches nfnetlink_queue with the tap socket attached, and NFQA_CFG_F_UID_GID makes it read file->f_cred through that pointer, a use-after-free…",
+     "disclosed": "2026-12-22",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "2.6.34 onwards"
+       ],
+       "fixed": [
+        "6.1.196",
+        "6.6.166",
+        "6.12.123",
+        "6.18.69",
+        "7.3.10",
+        "7.4"
+       ]
+      }
+     ],
+     "affects": "Linux 2.6.34 onwards",
+     "fixed_in": "6.1.196, 6.6.166, 6.12.123, 6.18.69 and 2 more",
+     "rec_at": "2026-12-23T13:31:17Z"
+    },
+    "CVE-2026-157425": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Queue login_work under sk_callback_lock iscsi_target_sk_state_change() drops sk_callback_lock before queueing conn->login_work: write_unlock_bh(&sk->sk_callback_lock); orig_state_change(sk); if (!state) schedule_delayed_work(&conn->login_work, 0); Racing this, iscsi_target_do_login_rx() can take its err: path, which restores the socket callbacks, calls cancel_delayed_work() and then frees conn. The cancel does not help: the callback read conn from sk->sk_user_data before the unlock, so clearing it changes…",
+     "disclosed": "2026-12-22",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "3.16.48 to before 3.17",
+        "3.18.64 to before 3.19",
+        "4.1.41 to before 4.2",
+        "4.4.81 to before 4.5",
+        "4.9.42 to before 4.10",
+        "4.11.4 to before 4.12"
+       ],
+       "fixed": [
+        "3.17",
+        "3.19",
+        "4.2",
+        "4.5",
+        "4.10",
+        "4.12"
+       ]
+      }
+     ],
+     "affects": "Linux 3.16.48 to before 3.17, 3.18.64 to before 3.19, 4.1.41 to before 4.2, 4.4.81 to before 4.5 and 3 more",
+     "fixed_in": "3.17, 3.19, 4.2, 4.5 and 8 more",
+     "rec_at": "2026-12-23T13:31:17Z"
+    },
+    "CVE-2026-157519": {
+     "kev": false,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: tracing: Restrict perf filters that read kernel strings A task-bound, counting-only syscall tracepoint can be opened without permission to read raw kernel tracepoint data. Setting exclude_kernel does not prevent its filter from running: perf_syscall_enter() submits the saved user-mode registers. Pointer-string filters use FILTER_PRED_FN_PCHAR by default, which reads through strncpy_from_kernel_nofault(). For sys_enter_openat, for example, the filename field comes directly from a syscall argument. An unprivileged caller can…",
+     "disclosed": "2026-12-22",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "5.3 onwards"
+       ],
+       "fixed": [
+        "6.12.123",
+        "6.18.69",
+        "7.3.10",
+        "7.4"
+       ]
+      }
+     ],
+     "affects": "Linux 5.3 onwards",
+     "fixed_in": "6.12.123, 6.18.69, 7.3.10, 7.4",
+     "rec_at": "2026-12-23T13:31:17Z"
+    }
+   },
+   "cve_checked": "2026-12-23T13:31:17Z",
+   "ai_severity": "high",
+   "why": [
+    "no known attacks",
+    "not scored yet"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Linux kernel TUN flaw lets local users read kernel memory",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    }
+   ]
+  },
+  {
+   "id": "f8548b41fb",
+   "headline": "Redis says stolen credentials used for unauthorized access after breach",
+   "summary": "Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "published": "2026-12-23T12:09:21Z",
+   "added": "2026-12-23T13:30:57Z",
+   "also": [],
+   "reason": "Credentials used for unauthorized access; customer backups retrieved",
+   "roundup": true,
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-23T12:09:21Z",
+    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Credentials used for unauthorized access; customer backups retrieved"
+   ],
+   "timeline": []
+  },
   {
    "id": "9b0c765aee",
    "headline": "Sompo says vendor breach may have exposed 27.57M records",
