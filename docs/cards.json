@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:30:54Z",
+ "updated": "2026-12-23T09:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -75,6 +75,28 @@
   ]
  },
  "cards": [
+  {
+   "id": "3645aa3740",
+   "headline": "Israeli-Russian man pleads guilty to laundering Nomad Bridge heist funds",
+   "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge cryptocurrency heist, which drained more than $190 million from the DeFi platform. Prosecutors say Gurevich withdrew about $2.89 million in tokens by exploiting a flaw that let the Replica contract accept messages without checking proofs. He then converted and moved the funds through OTC brokers, non-custodial exchanges and offshore accounts.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "published": "2026-12-23T08:30:49Z",
+   "added": "2026-12-23T09:00:53Z",
+   "also": [],
+   "reason": "Guilty plea in past DeFi heist; no new attack",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Guilty plea in past DeFi heist; no new attack"
+   ],
+   "timeline": []
+  },
   {
    "id": "e5428efaa3",
    "headline": "WhatsApp begins rolling out hybrid post-quantum encryption for chats",
