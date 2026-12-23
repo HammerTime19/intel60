@@ -1,16 +1,14 @@
 {
- "updated": "2026-12-22T23:30:39Z",
+ "updated": "2026-12-23T00:00:45Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
    "CVE-2026-142748",
    "CVE-2025-29927",
    "CVE-2026-105134",
-   "CVE-2026-123903",
    "CVE-2026-105133",
    "CVE-2026-145705",
    "CVE-2026-142383",
-   "CVE-2026-142119",
    "CVE-2026-86934",
    "CVE-2026-131524",
    "CVE-2026-146888",
@@ -25,7 +23,6 @@
    "CVE-2025-54249",
    "CVE-2024-37152",
    "CVE-2025-4388",
-   "CVE-2026-125350",
    "CVE-2024-38474",
    "CVE-2025-4576",
    "CVE-2026-152079",
@@ -55,7 +52,6 @@
    "CVE-2026-127227",
    "CVE-2026-151084",
    "CVE-2026-149568",
-   "CVE-2026-141110",
    "CVE-2026-126533",
    "CVE-2026-149565",
    "CVE-2026-150543",
@@ -74,8 +70,7 @@
    "CVE-2023-20867",
    "CVE-2025-43520",
    "CVE-2026-43284",
-   "CVE-2026-43499",
-   "CVE-2026-65352"
+   "CVE-2026-43499"
   ]
  },
  "cards": [
@@ -13652,390 +13647,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "daf1d7ce4e",
-   "headline": "UK National Cyber Action Plan: mandates basic security measures",
-   "summary": "The UK government launched its National Cyber Action Plan, calling for organizations to adopt basic cybersecurity measures including board-level cyber risk oversight, Cyber Essentials certification, incident response planning, and cyber insurance. The plan bans ransomware payments by public sector and critical infrastructure; commits £2.5 billion to offensive cyber operations; and warns of government intervention if resilience falls short. AI is exposing chronic vulnerabilities.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/uk-national-cyber-action-plan",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T09:30:39Z",
-   "also": [],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d79d9076e6",
-   "headline": "F5 AI Guardrails SSRF flaw added to CISA KEV",
-   "summary": "F5 AI Guardrails and F5 AI Red Team contain a server-side request forgery vulnerability exploitable by authenticated administrators with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled. The flaw allows attackers to send HTTP requests to local network services. CISA added CVE-2026-144435 to KEV with a December 23 federal patching deadline.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-144435"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T17:30:40Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-144435": {
-     "kev": true,
-     "cvss": 6.5,
-     "sev": "medium",
-     "desc": "Description: When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set to the non-default value of True, an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface may be able to send HTTP requests to services on the local network. Important: We have learned that this vulnerability has been exploited. Impact: This vulnerability may allow an authenticated attacker with high-level administrative access to the AI Guardrails and Red Team web interface to access HTTP services on the local network.",
-     "epss0": 0.0249,
-     "epss": 0.05105,
-     "pct": 0.92791,
-     "disclosed": "2026-12-09",
-     "vendor": "F5",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "F5 AI Guardrails and Red Team",
-       "affected": [
-        "10.102.0.7 to before 10.160.5.1"
-       ],
-       "fixed": [
-        "10.160.5.1"
-       ]
-      }
-     ],
-     "affects": "F5 AI Guardrails and Red Team 10.102.0.7 to before 10.160.5.1",
-     "fixed_in": "10.160.5.1",
-     "advisory": "https://my.f5.com/manage/s/article/K000163962",
-     "cna_cvss": 6.5,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-23",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T00:00:58Z",
-   "thread": "CVE-2026-144435",
-   "stories": [
-    {
-     "at": "2026-12-09T00:00:00Z",
-     "id": "d79d9076e6",
-     "headline": "F5 AI Guardrails SSRF flaw added to CISA KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435"
-    },
-    {
-     "at": "2026-12-10T06:25:53Z",
-     "id": "d9556e3858",
-     "headline": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    }
-   ],
-   "merged": [
-    "d9556e3858"
-   ],
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 6.5"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 23"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "story",
-     "text": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    }
-   ]
-  },
-  {
-   "id": "871b42cefa",
-   "headline": "F5 BIG-IP APM unauthenticated RCE added to CISA KEV",
-   "summary": "F5 BIG-IP Access Policy Manager contains an improper neutralization vulnerability in its Traffic Management Microkernel when APM is provisioned with a Virtual Desktop Infrastructure profile configured. Unauthenticated remote attackers can send crafted requests to execute arbitrary code. CISA added CVE-2026-145717 to KEV with a December 12 federal patching deadline.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-145717"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T17:30:40Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-145717": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-     "epss0": 0.04357,
-     "epss": 0.13865,
-     "pct": 0.96717,
-     "disclosed": "2026-12-09",
-     "vendor": "F5",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "BIG-IP",
-       "affected": [
-        "21.1.0 to before 21.1.0.4.0.48.3-EHF",
-        "17.5.0",
-        "17.1.0"
-       ],
-       "fixed": [
-        "21.1.0.4.0.48.3-EHF"
-       ]
-      }
-     ],
-     "affects": "BIG-IP 21.1.0 to before 21.1.0.4.0.48.3-EHF, 17.5.0, 17.1.0",
-     "fixed_in": "21.1.0.4.0.48.3-EHF",
-     "advisory": "https://my.f5.com/manage/s/article/K000163963",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T00:01:05Z",
-   "thread": "CVE-2026-145717",
-   "stories": [
-    {
-     "at": "2026-12-09T00:00:00Z",
-     "id": "871b42cefa",
-     "headline": "F5 BIG-IP APM unauthenticated RCE added to CISA KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717"
-    },
-    {
-     "at": "2026-12-10T06:25:53Z",
-     "id": "d9556e3858",
-     "headline": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    }
-   ],
-   "merged": [
-    "d9556e3858"
-   ],
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "14% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 12"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "story",
-     "text": "F5 BIG-IP, AI Guardrails RCE flaws under active exploitation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
-    }
-   ]
-  },
-  {
-   "id": "e332fd43c5",
-   "headline": "Linux Kernel BPF race condition CVE-2026-52910 added to KEV",
-   "summary": "CISA added CVE-2026-52910 to the Known Exploited Vulnerabilities catalog. The Linux Kernel flaw contains a race condition in BPF reuseport that causes use-after-free and memory corruption when a cBPF program detaches while readers access it. Local attackers can exploit it to escalate privileges and gain root access. Patch immediately per CISA BOD 26-04 guidance; federal due date is December 12, 2026.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-52910"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T20:30:39Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1068",
-     "name": "Exploitation for Privilege Escalation"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-52910": {
-     "kev": true,
-     "epss": 0.00668,
-     "pct": 0.53583,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: bpf: Free reuseport cBPF prog after RCU grace period. Eulgyu Kim reported the splat below with a repro. [0] The repro sets up a UDP reuseport group with a cBPF prog and replaces it with a new one while another thread is sending a UDP packet to the group. The reuseport prog is freed by sk_reuseport_prog_free(). bpf_prog_put() is called for \"e\"BPF prog to destruct through multiple stages while cBPF prog is freed immediately by bpf_release_orig_filter() and bpf_prog_free(). If a reuseport prog is detached from the setsockopt()…",
-     "epss0": 0.00157,
-     "disclosed": "2026-06-19",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "4.5 onwards"
-       ],
-       "fixed": [
-        "5.10.259",
-        "5.15.210",
-        "6.1.176",
-        "6.6.143",
-        "6.12.94",
-        "6.18.36"
-       ]
-      }
-     ],
-     "affects": "Linux 4.5 onwards",
-     "fixed_in": "5.10.259, 5.15.210, 6.1.176, 6.6.143 and 4 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-09T20:30:40Z",
-   "thread": "CVE-2026-52910",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 7.8"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-06-19",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 12"
-    }
-   ]
-  },
-  {
-   "id": "88edd26217",
-   "headline": "WhatsApp input validation flaw CVE-2026-23871 added to KEV",
-   "summary": "CISA added CVE-2026-23871 to the Known Exploited Vulnerabilities catalog. Meta Platforms WhatsApp contains improper input validation allowing attackers to leak a target's IP address via crafted Click to WhatsApp ad-reply messages containing media from attacker-controlled URLs. Apply vendor mitigations per CISA BOD 26-04 guidance; federal due date is December 23, 2026. No active exploitation reported.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-23871"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T20:30:39Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-23871": {
-     "kev": true,
-     "epss": 0.02656,
-     "pct": 0.86531,
-     "cvss": 3.5,
-     "sev": "low",
-     "desc": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
-     "epss0": 0.0048,
-     "disclosed": "2026-11-20",
-     "vendor": "Facebook",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "WhatsApp Business for Android",
-       "affected": [
-        "2.20.198.3 to before 2.26.17.4"
-       ],
-       "fixed": [
-        "2.26.17.4"
-       ]
-      },
-      {
-       "name": "WhatsApp for Android",
-       "affected": [
-        "2.20.198.3 to before 2.26.17.4"
-       ],
-       "fixed": [
-        "2.26.17.4"
-       ]
-      }
-     ],
-     "affects": "WhatsApp Business for Android and 1 more product",
-     "fixed_in": "2.26.17.4",
-     "advisory": "https://www.facebook.com/security/advisories/cve-2026-23871",
-     "cna_cvss": 3.5,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-23",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-09T20:30:46Z",
-   "thread": "CVE-2026-23871",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 3.5"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-11-20",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 23"
-    }
-   ]
   }
  ]
 }
