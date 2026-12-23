@@ -7668,6 +7668,13 @@
 "sev": "high",
 "summary": "Attackers deployed over 5,000 malicious fake game-cheat pages on Hugging Face Spaces and GitHub, luring users to download password-stealing malware. The recovered Windows payload targets browser passwords, cookies, and gaming session data. JFrog identified 3,501 compromised Hugging Face Spaces linked to 1,559 repositories. Users should avoid downloading cheats from untrusted sources and monitor for credential compromise."
 },
+"32a3269859": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Australian agencies take online services offline over holidays as precaution",
+"sev": "info",
+"summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a precaution. The move follows an Australian Signals Directorate advisory urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems and adopting an \"assume breach\" approach. ASD received 1,089 cyber incident reports between July 1 and December 21, up 70% from the same period in 2025."
+},
 "32c90d2f09": {
 "cves": [
 "CVE-2026-58868"
@@ -12234,9 +12241,9 @@
 "d98356197d": {
 "cves": [],
 "date": "2026-12-16",
-"headline": "Cyberattack closes Omaha city and county government offices",
+"headline": "Omaha confirms ransomware attack; data stolen, services still limited",
 "sev": "high",
-"summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with some manual processes; jurors were told not to report Wednesday. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are involved."
+"summary": "The City of Omaha, Nebraska, confirmed it is being extorted by a ransomware gang after an attack that emerged on December 13 and took down government internet and phone networks and police systems. Officials confirmed data related to the city's nearly 500,000 residents was stolen, but have not said what data. The INC gang claimed the attack and threatened to leak data unless a ransom is paid within six days."
 },
 "d9a0f8bfa3": {
 "cves": [],

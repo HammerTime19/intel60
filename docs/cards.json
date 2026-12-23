@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:00:39Z",
+ "updated": "2026-12-23T20:30:55Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -88,6 +88,91 @@
   ]
  },
  "cards": [
+  {
+   "id": "32a3269859",
+   "headline": "Australian agencies take online services offline over holidays as precaution",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a precaution. The move follows an Australian Signals Directorate advisory urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems and adopting an \"assume breach\" approach. ASD received 1,089 cyber incident reports between July 1 and December 21, up 70% from the same period in 2025.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "published": "2026-12-23T20:19:22Z",
+   "added": "2026-12-23T20:30:51Z",
+   "also": [],
+   "reason": "Precautionary outages; no incidents reported",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Precautionary outages; no incidents reported"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "d98356197d",
+   "headline": "Omaha confirms ransomware attack; data stolen, services still limited",
+   "summary": "The City of Omaha, Nebraska, confirmed it is being extorted by a ransomware gang after an attack that emerged on December 13 and took down government internet and phone networks and police systems. Officials confirmed data related to the city's nearly 500,000 residents was stolen, but have not said what data. The INC gang claimed the attack and threatened to leak data unless a ransom is paid within six days.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+   "published": "2026-12-16T17:24:00Z",
+   "added": "2026-12-16T17:30:44Z",
+   "also": [],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Government services disrupted, data stolen, ransom extortion"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-16",
+     "type": "story",
+     "text": "Cyberattack closes Omaha city and county government offices",
+     "source": "The Record",
+     "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Omaha confirms ransomware attack; data stolen, services still limited",
+     "source": "The Record",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-16T17:24:00Z",
+     "id": "d98356197d",
+     "headline": "Cyberattack closes Omaha city and county government offices",
+     "source": "The Record",
+     "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+    },
+    {
+     "at": "2026-12-23T20:00:00Z",
+     "id": "0754c25319",
+     "headline": "Omaha confirms ransomware attack; data stolen, services still limited",
+     "source": "The Record",
+     "url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+   ],
+   "merged": [
+    "0754c25319"
+   ],
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ],
+   "text_at": "2026-12-23T20:00:00Z",
+   "reason": "Government services disrupted, data stolen, ransom extortion",
+   "updated": "2026-12-23T20:00:00Z"
+  },
   {
    "id": "b0131a4859",
    "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
@@ -8089,24 +8174,6 @@
    ]
   },
   {
-   "id": "d98356197d",
-   "headline": "Cyberattack closes Omaha city and county government offices",
-   "summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with some manual processes; jurors were told not to report Wednesday. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are involved.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
-   "published": "2026-12-16T17:24:00Z",
-   "added": "2026-12-16T17:30:44Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
    "id": "9aeecdebea",
    "headline": "Germany uses Keenadu backdoor to warn owners of infected devices",
    "summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Kaspersky reported finding it on over 220,000 devices. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware.",
@@ -14748,39 +14815,6 @@
    "published": "2026-12-09T20:57:15Z",
    "added": "2026-12-09T21:00:43Z",
    "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "ec4d3306f1",
-   "headline": "ClickFix malware abuses OpenCode AI agent to steal data",
-   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode AI agent on Windows. Fake CAPTCHAs trick victims into running PowerShell commands that install a malicious browser extension and OpenCode, which attackers instruct via natural-language prompts, including to collect cookie databases. Prompts for stealing passwords and crypto wallets were found but not seen used. A scheduled task restores the tools hourly; delete it first.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
-   "published": "2026-12-09T20:11:08Z",
-   "added": "2026-12-09T20:30:39Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
-    }
-   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
