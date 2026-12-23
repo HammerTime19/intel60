@@ -18,7 +18,8 @@
   body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.5 "Archivo", system-ui, sans-serif; }
   main { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
   h1 { font-size: 2rem; font-weight: 800; font-stretch: 64%; margin: 0; line-height: 1; }
-  h1 span { color: var(--critical); }
+  h1 .logo { text-transform: uppercase; letter-spacing: 0.02em; }
+  h1 .logo i { font-style: normal; color: var(--critical); }
   p { color: var(--muted); margin: 0.5rem 0 1.25rem; }
   .bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 1.25rem; }
   button, select { font: inherit; font-weight: 700; padding: 0.625rem 1rem; border: 1px solid var(--rule); background: var(--card); color: var(--ink); cursor: pointer; border-radius: 0; }
@@ -32,7 +33,7 @@
 </head>
 <body>
 <main>
-  <h1>Intel<span>60</span> · Instagram slides</h1>
+  <h1><span class="logo">Intel<i>60</i></span> · Instagram slides</h1>
   <p>Today's top stories as a carousel. On your phone, tap <b>Share</b> and pick Instagram, then paste the caption.</p>
   <div class="bar">
     <button class="primary" id="share" disabled>Share</button>
