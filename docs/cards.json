@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:30:36Z",
+ "updated": "2026-12-23T17:51:05Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -84,6 +84,44 @@
   ]
  },
  "cards": [
+  {
+   "id": "eddce57f8f",
+   "headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
+   "summary": "Hackers tracked as QuickFetch compromised third-party scripts used by DigiCert, Barnes & Noble and others to plant payment card skimmers. A skimmer injected via TransPerfect's OneLink service on DigiCert's cart stole card numbers, CVVs and contact details, which were encrypted and sent out via WebRTC. Sansec links the campaign to earlier targets including Fandango, Gap, Lowe's and Spectrum, though only Fandango has confirmed a skimmer.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "published": "2026-12-23T17:40:49Z",
+   "added": "2026-12-23T17:51:04Z",
+   "also": [],
+   "reason": "Active card skimming across multiple retailers, scope partly unverified",
+   "roundup": true,
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-23T17:40:49Z",
+    "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active card skimming across multiple retailers, scope partly unverified"
+   ],
+   "timeline": []
+  },
   {
    "id": "98d411f550",
    "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",

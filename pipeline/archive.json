@@ -12831,6 +12831,13 @@
 "sev": "critical",
 "summary": "Hackers exploited a third-party software flaw to breach Frontline Education, a widely used school district platform. The attack exposed personal information of over 1.3 million school staff and students, including names, contact details, and potentially social security numbers. No ransomware demand reported yet. Districts should audit access logs, reset credentials, and monitor accounts for suspicious activity."
 },
+"eddce57f8f": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
+"sev": "high",
+"summary": "Hackers tracked as QuickFetch compromised third-party scripts used by DigiCert, Barnes & Noble and others to plant payment card skimmers. A skimmer injected via TransPerfect's OneLink service on DigiCert's cart stole card numbers, CVVs and contact details, which were encrypted and sent out via WebRTC. Sansec links the campaign to earlier targets including Fandango, Gap, Lowe's and Spectrum, though only Fandango has confirmed a skimmer."
+},
 "ede0adf4c5": {
 "cves": [],
 "date": "2026-11-18",
