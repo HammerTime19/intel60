@@ -8643,6 +8643,13 @@
 "sev": "high",
 "summary": "F5 BIG-IP iControl REST contains an incorrect use of privileged APIs vulnerability allowing highly privileged authenticated attackers with Manager role to create configuration objects executing arbitrary commands. CISA added CVE-2026-41225 to KEV with December 19, 2026 federal deadline. Requires Manager-level access; patch per BOD 26-04."
 },
+"6a2f2ad436": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Voya Financial breach exposes financial advisors' personal data",
+"sev": "high",
+"summary": "Voya Financial disclosed that attackers accessed two online portals in late October and stole personal data of a significant number of financial advisors. The company says customer funds were not affected and systems remain operational. Filings with Texas and Massachusetts attorneys general show names and Social Security numbers of more than 8,400 advisors were exposed. The total number affected has not been disclosed, and the attacker has not been identified."
+},
 "6a57f5edfd": {
 "cves": [],
 "date": "2026-11-23",
@@ -10530,6 +10537,13 @@
 "sev": "high",
 "summary": "A campaign involving 319 Chrome extensions with 13.4 million combined installations redirected user searches through tracking servers to generate ad revenue from Bing and Yahoo. The hijacking campaign exploited browser search functionality to monetize traffic. Users should audit installed extensions, remove suspicious ones, and consider restricting extension permissions to prevent similar attacks."
 },
+"a6a7ee3ff3": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Scylla Cloud attacker regained access using deleted stolen credentials",
+"sev": "critical",
+"summary": "The attacker who breached Scylla Cloud last week returned on Saturday using stolen credentials that ScyllaDB had deleted from its Jenkins server, because the issuing services still accepted them. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and the company notified them. No customer data access during the return has been reported. ScyllaDB says the incident is resolved."
+},
 "a6d0e88b74": {
 "cves": [],
 "date": "2026-10-29",
@@ -11956,7 +11970,7 @@
 "date": "2026-12-18",
 "headline": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
 "sev": "critical",
-"summary": "CISA added CVE-2026-138442, a CVSS 9.3 sandbox escape in the ServiceNow AI Platform, to its KEV catalog and told federal agencies to patch by December 25. The unauthenticated flaw lets remote attackers bypass script sandbox restrictions and run arbitrary code. ServiceNow said it detected limited exploitation before remediation and notified affected customers. Fixes cover Zurich, Australia and Brazil releases, with Yokohama also covered per the CVE record. Hosted instances were patched; self-hosted customers should apply updates or upgrade now. A high-severity XSS flaw and a medium access control flaw were also fixed."
+"summary": "ServiceNow warned customers to patch CVE-2026-138442, a critical sandbox escape in its AI Platform that attackers exploited before the fix. The flaw could let unauthenticated attackers bypass script sandbox restrictions and run arbitrary code on unpatched instances. The update was deployed to hosted instances and shared with partners and self-hosted customers. CISA added the flaw to its exploited vulnerabilities catalog and ordered federal agencies to secure systems by Friday."
 },
 "e23f07d99f": {
 "cves": [],
