@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:00:56Z",
+ "updated": "2026-12-23T19:30:52Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -211,6 +211,38 @@
    "rated_by": "ai",
    "why": [
     "Active card skimming across multiple retailers, scope partly unverified"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "e6213f2039",
+   "headline": "SyncPress campaign combines malware, ClickFix and skimming on WordPress sites",
+   "summary": "A single campaign called SyncPress uses credential-stealing malware, ClickFix social engineering and payment skimming to profit from compromised WordPress sites. It targets site administrators, visitors and shoppers alike, turning one compromise into several revenue streams.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "published": "2026-12-23T17:05:31Z",
+   "added": "2026-12-23T19:30:49Z",
+   "also": [],
+   "reason": "Active campaign skimming shoppers, stealing admin credentials",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active campaign skimming shoppers, stealing admin credentials"
    ],
    "timeline": []
   },
@@ -2037,7 +2069,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-23T07:01:08Z",
+     "rec_at": "2026-12-23T19:30:49Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -2063,7 +2095,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-23T07:01:08Z",
+     "rec_at": "2026-12-23T19:30:49Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -2089,7 +2121,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-23T07:01:08Z",
+     "rec_at": "2026-12-23T19:30:49Z",
      "epss0": 0.00699
     }
    },
