@@ -1,0 +1,632 @@
+[
+ {
+  "wrong": true,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+  "published": "2026-12-11T11:54:55Z",
+  "card": {
+   "headline": "Avant data breach exposes personal data of 11 million people",
+   "summary": "Online lender Avant disclosed a breach affecting nearly 11 million individuals after attackers accessed systems via compromised third-party credentials starting April 8. Exposed data included names, Social Security numbers, addresses, government IDs, and bank account details. The N0n extortion group claimed responsibility on December 2 after Avant refused ransom. This ranks among 2026's largest breaches.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Avant data breach exposes personal data of nearly 11 million"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "published": "2026-12-12T09:44:28Z",
+  "card": {
+   "headline": "Microsoft details ShadowWraith Windows backdoor by Turla",
+   "summary": "Microsoft revealed ShadowWraith, a Windows backdoor attributed to Russia's Turla group, which compiles and executes C# code in memory sent by operators. The backdoor supports both single-use code execution and persistent modules, communicates via encrypted channels with RSA-wrapped AES keys, and mainly targets foreign ministries, embassies, defense departments, and companies in Asia, Middle East, and Ukraine. No patching required; detection via Microsoft Defender is available.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Microsoft details ShadowWraith backdoor used by suspected Turla hackers"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+  "published": "2026-12-22T14:15:00Z",
+  "card": {
+   "headline": "Cyberattack disrupts major Russian pharmacy chains",
+   "summary": "Four pharmacy chains owned by Erkapharm Group suspended operations following a suspected cyberattack affecting Moscow and St. Petersburg. Services including stores, websites, mobile apps and customer support went offline. The company serves seven million customers monthly across 1,100 stores. No hacking group has been identified and Erkapharm has not publicly confirmed the attack, though industry sources attribute it to a cyberattack.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Suspected cyberattack disrupts major Russian pharmacy chains"
+ },
+ {
+  "wrong": true,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+  "published": "2026-12-18T14:36:17Z",
+  "card": {
+   "headline": "Multiple vendors: CISA KEV adds 22 flaws from Italian AI-assisted attacks",
+   "summary": "CISA added 22 vulnerabilities to its Known Exploited Vulnerabilities catalog on December 16, with 15 drawn from an Italian CSIRT November alert about AI agents compromising systems rapidly. Affected products include F5 BIG-IP, Veeam Service Provider Console, Grafana, Next.js, and Apache Tomcat; some patches are years old. The specific exploitation methods remain undisclosed. Defenders should prioritize patching these widely-targeted flaws.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "CISA adds 22 flaws, 15 from Italian AI hacking alert"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+  "published": "2026-12-11T16:28:00Z",
+  "card": {
+   "headline": "Immigration systems in six countries leak millions of passports",
+   "summary": "Security researcher disclosed critical vulnerabilities in internet-exposed immigration portals for Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Flaws allowed unauthenticated access to millions of passport applications, visa data and border management systems. Nigeria's system exposed 830,000 international and 2.47 million domestic passport applications. Researcher alerted governments; most vulnerabilities are now fixed. Defenders should audit internet-facing admin portals.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Flaws in six countries' immigration systems exposed passport data"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+  "published": "2026-12-21T17:56:57Z",
+  "card": {
+   "headline": "Silver Fox deploys ValleyRAT via Telegram phishing in Belarus",
+   "summary": "Chinese threat actor Silver Fox expanded from Asian and Russian targets to Belarus, distributing ValleyRAT malware via Telegram phishing messages containing malicious shortcuts. The multi-stage attack leverages legitimate binary sideloading to deliver the RAT, which steals data, executes commands, and captures screenshots. Kaspersky and Palo Alto Networks observed similar infection chains in December 2026, suggesting widespread deployment across regions.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Suspected Silver Fox hackers target Belarus with ValleyRAT"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "published": "2026-12-18T15:21:00Z",
+  "card": {
+   "headline": "Polish energy giants Orlen, Tauron hit by ransomware attacks",
+   "summary": "Two major Polish energy companies suffered cyberattacks: Orlen's ransomware incident disrupted fuel retail operations across Poland, Lithuania, Slovakia, and Czech Republic, forcing gas station closures and affecting Europe's largest oil refineries' production. Tauron's breach potentially exposed customer personal data. Neither disrupted energy production. Polish officials suspect Russian involvement, with Orlen suspected as the source.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Polish energy giants Orlen, Tauron hit by cyberattacks"
+ },
+ {
+  "wrong": true,
+  "source": "CyberScoop",
+  "url": "https://cyberscoop.com/citizen-lab-candiru-vibecoding-ai-wechat-zero-click-exploit/",
+  "published": "2026-12-17T12:00:00Z",
+  "card": {
+   "headline": "Candiru exploits WeChat with AI-assisted zero-click RCE",
+   "summary": "Citizen Lab researchers discovered that mercenary spyware firm Candiru developed a zero-click remote code execution exploit against WeChat using AI assistance. The exploit chained multiple simple vulnerabilities into a formidable attack. WeChat was notified in October and mitigated the issue. The firm's exposed server logs showed exploit attempts targeting users in China, Finland, Israel, and Yemen. Researchers warn AI will lower barriers to entry for exploit development across messaging apps.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Candiru built AI-assisted zero-click WeChat exploit, researchers say"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "published": "2026-12-18T00:00:00Z",
+  "card": {
+   "headline": "22 UK retailers breached via shared suppliers in 10 days",
+   "summary": "At least 22 British brands including Sainsbury's, Boots, and Travelodge notified customers of cyber incidents in December, with hackers accessing personal data, home addresses, and medical prescriptions through compromised third-party service providers. Major breaches involved marketing platform Yotpo and payment processor Apexx, affecting airlines including Ryanair and Virgin Atlantic. The UK's NCSC reported a surge in AI-assisted cyberattacks since September. No evidence suggests the incidents are part of a coordinated campaign.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "At least 22 UK brands report breaches in 10 days"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+  "published": "2026-12-11T09:19:37Z",
+  "card": {
+   "headline": "China-linked Plume Castle exploits SharePoint zero-day for espionage",
+   "summary": "Plume Castle, a suspected China-nexus cyber espionage group, exploited a Microsoft SharePoint Server zero-day (CVE-2026-56164) two months before Microsoft patched it. The threat actor deployed a firmware-resistant bootkit (FLASHHILL) on Citrix NetScaler gateways and custom malware (COLDSTART) framework in IIS to evade detection and maintain persistence across reboots and patches. Targeted telecommunications, aerospace, and organizations in North America and Europe for intellectual property theft.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Suspected China-linked Plume Castle exploited SharePoint zero-day for espionage"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+  "published": "2026-12-17T11:30:39Z",
+  "card": {
+   "headline": "Google pays $1 billion FTC fine for Gemini child privacy violations",
+   "summary": "Google agreed to a $1 billion settlement with the FTC, the largest penalty for violating children's privacy rules, over Gemini's default deployment to users under 13 without parental consent. The company failed to clearly disclose that AI features would be enabled by default and did not obtain parental approval. Google must now provide child-safe search without AI and delete collected personal data unless retention is permitted.",
+   "reason": "",
+   "severity": "info",
+   "exploited": "no"
+  },
+  "corrected": "Google to pay $1 billion FTC settlement over child privacy"
+ },
+ {
+  "wrong": true,
+  "source": "CyberScoop",
+  "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
+  "published": "2026-12-17T19:41:41Z",
+  "card": {
+   "headline": "Iranian hackers target US think tank experts with RandApp",
+   "summary": "Iranian government-linked hackers impersonated CBS News and Atlantic Council to lure US officials and academics into installing DotNetAgent backdoor. The campaign, dubbed RandApp, ran from July through late July with fake guest-registration forms. Infrastructure activity correlated with US-Israel military actions against Iran. Organizations should distrust meeting links requesting terminal commands.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Suspected Iranian hackers target US think tank experts"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "published": "2026-12-17T14:49:19Z",
+  "card": {
+   "headline": "Skill rotsquatting attacks Fortune 500 AI agents",
+   "summary": "Bloom Security disclosed skill rotsquatting: rotted references in AI agent skills allow attackers to claim dangling package names and inject malicious code. Researchers found 3,749 dangling references and 2,692 registerable names across public marketplaces. Fortune 500 companies downloaded researcher-planted packages over 200,000 times in 48 hours.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Researcher-planted packages downloaded by Fortune 500 AI agents in test"
+ },
+ {
+  "wrong": true,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+  "published": "2026-12-21T09:50:31Z",
+  "card": {
+   "headline": "Guitar Center breach exposes 4.4M payment card records",
+   "summary": "US music retailer Guitar Center disclosed a data breach affecting nearly 4.4 million individuals, detected November 27 and reported December 16. Compromised data includes payment card numbers and financial account codes across multiple states. The breach's cause, duration, and whether it affected online or in-store transactions remain unclear. No cybercriminal group has claimed responsibility. Affected customers should monitor accounts for fraudulent charges.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Guitar Center data breach may affect 4.4 million people"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+  "published": "2026-12-22T12:19:00Z",
+  "card": {
+   "headline": "AI agents conduct autonomous hacking campaign on defense contractors",
+   "summary": "Hunt.io researchers discovered a suspected coordinated campaign using AI agents to target U.S. and European aerospace and defense companies. The attackers used AI-powered frameworks named Hermes and ARTEX built on DeepSeek and xAI's Grok models to automate cyberattack stages from reconnaissance through exploitation, often without human intervention. Infrastructure contained 130-plus targeted defense suppliers, national lab intelligence, and confirmed compromises. Materials were in Simplified Chinese, though the specific threat actor remains unattributed.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "AI agents used in suspected hacking campaign on defense companies"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "published": "2026-12-18T00:00:00Z",
+  "card": {
+   "headline": "North Korea stole record $10 billion cryptocurrency in 2026",
+   "summary": "Cryptocurrency theft reached $10 billion in 2026, with North Korea's TraderTraitor group responsible for most losses. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers used social engineering and malware, moving stolen funds within minutes to evade freezing. Authorities recovered over $2.7 billion from Binance theft.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Crypto thefts hit record $10 billion, North Korea behind most"
+ },
+ {
+  "wrong": true,
+  "source": "CyberScoop",
+  "url": "https://cyberscoop.com/senate-adjourns-without-vote-kirsten-davies-national-cyber-director/",
+  "published": "2026-12-20T20:52:37Z",
+  "card": {
+   "headline": "Senate blocks Kirsten Davies National Cyber Director nomination",
+   "summary": "The Senate adjourned without voting on Kirsten Davies for National Cyber Director, leaving the role unfilled during critical cybersecurity challenges. Democrats blocked her nomination following controversial social media posts supporting QAnon conspiracy theories and doubts about the 2020 election and January 6. Davies, former DoD CIO, had backing from industry and cybersecurity officials but faced opposition from senators who said her answers disqualified her. The Trump administration may seek new nominees for this and other unfilled security positions.",
+   "reason": "",
+   "severity": "info",
+   "exploited": "no"
+  },
+  "corrected": "Senate adjourns without vote on Davies as cyber director"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/germany-ransomware-blacksuit-chaos",
+  "published": "2026-12-10T13:30:00Z",
+  "card": {
+   "headline": "German police dismantle Chaos ransomware gang, arrest four",
+   "summary": "German authorities dismantled the infrastructure of Chaos ransomware gang and arrested four suspects aged 24–34 in Ukraine. The group, previously known as BlackSuit and Royal, targeted over 670 victims worldwide with ransom demands exceeding $500 million. Law enforcement shut down dark web extortion sites, with investigators identifying three additional suspects at large. The operation follows a 2025 takedown that seized servers and confiscated $900,000.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Chaos ransomware network dismantled, four suspects arrested in Ukraine"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/canada-alberta-cyberattack-data",
+  "published": "2026-12-17T17:45:00Z",
+  "card": {
+   "headline": "Alberta cyberattack exposes 5.3 million residents' data",
+   "summary": "Canada's Alberta province confirmed a cyberattack exposing personal information of over 5.3 million residents. The hacking group Azur claimed it stole 523 gigabytes including employee data and wildfire response records. This follows a similar incident in New Brunswick and reflects Canada's escalating cyber threats targeting critical government services.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Alberta cyberattack exposes data of more than 5 million residents"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
+  "published": "2026-12-17T14:15:00Z",
+  "card": {
+   "headline": "Emperador ransomware targets Italian luxury fashion houses",
+   "summary": "Ransomware group Emperador claimed to have stolen data from Italian luxury brands Brunello Cucinelli, Loro Piana, Gucci, and Prada Group, demanding $1.55 million combined. Brunello Cucinelli confirmed a cyberattack on its investor relations server; Loro Piana found no sensitive data compromised. Alleged stolen data includes employee records, payment card information, and store details. Emperador, active since August, operates a ransomware-as-a-service model affecting over 70 victims.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Emperador ransomware group claims attacks on Italian fashion houses"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+  "published": "2026-12-14T13:16:33Z",
+  "card": {
+   "headline": "Kryptos Logic supplied zero-days to Intellexa Predator spyware",
+   "summary": "Investigation confirms Kryptos Logic, a U.S. security company, supplied iOS and Android zero-day exploits to Intellexa's Predator spyware from at least 2021 to 2024. Company says it stopped after Treasury sanctions in March 2024. Exploits targeted real victims including journalists and opposition politicians. Supply continued after July 2023 Commerce Department Entity List designation. Coruna kit also traced to same exploit sources.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Kryptos Logic supplied zero-days for Predator spyware, investigation finds"
+ },
+ {
+  "wrong": true,
+  "source": "The Record",
+  "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
+  "published": "2026-12-17T00:00:00Z",
+  "card": {
+   "headline": "Switzerland reports surge in AI-driven critical infrastructure attacks",
+   "summary": "Switzerland's cybersecurity agency reported 101 cyberattacks on critical infrastructure in the first two weeks of December, up from 82 in November. The NCSC attributed the surge partly to AI agents using free tools like Artex and CyberStrikeAI to exploit known vulnerabilities at scale. Organizations are urged to take systems offline as a precaution. The agency identified over 1,000 AI-enabled incidents globally.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Switzerland reports surge in cyberattacks on critical infrastructure"
+ },
+ {
+  "wrong": true,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "published": "2026-12-18T05:18:19Z",
+  "card": {
+   "headline": "Four VMware critical flaws enable VM escape and RCE",
+   "summary": "Broadcom patched 13 VMware vulnerabilities, including four critical flaws (CVSS 9.3) in ESX, Workstation, and Fusion. These heap overflow and out-of-bounds write issues in SVGA, 9PFS, and VMXNET3 components allow local admins on VMs to escape and execute code on hosts. One flaw (CVE-2026-149568) enables RCE via crafted links. Disabling 3D graphics reduces exposure. Immediate patching recommended.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Critical VMware flaws could enable VM escape, code execution"
+ },
+ {
+  "wrong": true,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+  "published": "2026-12-17T10:54:33Z",
+  "card": {
+   "headline": "Abbott Cancer Diagnostics breach impacts 14.5 million people",
+   "summary": "Abbott disclosed that a July cyberattack on its Cancer Diagnostics business affected approximately 14.5 million individuals. Hackers gained access on June 19 using voice phishing and stole names, Social Security numbers, dates of birth, financial information, and medical records. The ShinyHunters extortion group claimed responsibility and leaked data. Abbott's other businesses were unaffected.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Abbott data breach reportedly impacts 14.5 million people"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+  "published": "2026-12-21T12:56:24Z",
+  "card": {
+   "headline": "Nestlé breach exposes 1 million employee accounts via Microsoft Entra ID",
+   "summary": "Two cybercrime groups, Emperador and The Cabal, breached Nestlé's network and stole corporate data including Microsoft Entra ID records, employee information, payment logs, and customer data. The Cabal released 987,400 records; HIBP confirmed over 1 million unique email addresses with names, job titles, and phone numbers were exposed. Nestlé confirmed unauthorized access, notified authorities and affected individuals, and said operations were unaffected. The incident exposes the company's identity management system to credential harvesting risks.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Nestlé data breach exposes information of 1 million accounts"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+  "published": "2026-12-09T23:05:10Z",
+  "card": {
+   "headline": "HashiCorp HCP Terraform cloud breach compromises infrastructure",
+   "summary": "IBM subsidiary HashiCorp discovered attackers accessed its HCP Terraform cloud environment and suspended services. Prior compromise of CI systems stolen production release keys and credentials for Vault, Packer, and AWS/Google Cloud/Azure providers. No evidence of signing key compromise or unauthorized release signing detected. Customers should review logs, pin dependencies, use official distribution channels, and avoid automated upgrades pending investigation.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "HashiCorp suspends HCP Terraform after cloud environment breach"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+  "published": "2026-12-16T09:34:00Z",
+  "card": {
+   "headline": "Allstate hit by AI-driven cyberattacks, prolonged outage",
+   "summary": "Allstate Corporation disclosed suspicious activity detected November 18, attributed to AI-driven cyberattacks. The Fortune 500 insurer took systems offline, disrupting customer service and agent support through early December. No data breach or attacker access confirmed. Allstate engaged forensic experts, notified law enforcement, and committed to covering customer losses. Some systems remain offline.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Allstate blames prolonged outage on AI-driven cyberattacks"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "published": "2026-12-15T09:54:27Z",
+  "card": {
+   "headline": "Microsoft: November updates cause freezes on systems without TPM",
+   "summary": "Microsoft warned that Windows 11 devices lacking Trusted Platform Module 2.0 experience high CPU usage, startup delays, and app freezes after November 2026 security updates. Affected systems show svchost.exe consuming resources and KeyPreGenTask failures. Microsoft recommends enabling TPM 2.0 or using Known Issue Rollback as temporary mitigation. December update failures are also under investigation.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": "Microsoft: November updates may cause freezes without TPM 2.0"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
+  "published": "2026-12-10T23:15:51Z",
+  "card": {
+   "headline": "238 Fortinet FortiGate firewalls compromised, used for ransomware staging",
+   "summary": "SOCRadar discovered an exposed ransomware server revealing 238 FortiGate firewalls compromised across 27 countries. Threat actors used stolen administrator sessions and exported configurations to maintain persistence via backdoor accounts and malicious automation rules, then infiltrated corporate networks via VPN to target backup systems and deploy Contracon ransomware. Initial access likely via known CVE-2024-55591 or CVE-2025-24472 authentication bypass flaws.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
+ },
+ {
+  "wrong": true,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+  "published": "2026-12-14T11:46:23Z",
+  "card": {
+   "headline": "Microsoft December security updates fail on Windows 11 systems",
+   "summary": "Microsoft is investigating installation failures for December 2026 security updates on Windows 11 24H2 systems. Users report error code 0x800f081f, with updates failing even after downloading successfully, sometimes at 99%. The issue affects systems updated since October 28, 2026. Microsoft has not provided a resolution timeline but acknowledges the widespread deployment problem.",
+   "reason": "",
+   "severity": "info",
+   "exploited": "no"
+  },
+  "corrected": "Microsoft: December security updates may fail on some PCs"
+ },
+ {
+  "wrong": false,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+  "published": "2026-12-22T02:26:28Z",
+  "card": {
+   "headline": "ClickDimensions platform offline, secrets abused across 18 tenants",
+   "summary": "Marketing automation platform Click took services offline after detecting unauthorized abuse of customer application secrets across 18 Microsoft 365 and Google Workspace tenants. Attackers obtained secrets to authenticate as service principals and accessed Dataverse, Azure Resource Manager, and Microsoft Graph. Customers must rotate credentials and review app sign-in activity for unrecognized accounts or permissions.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Record",
+  "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "published": "2026-12-16T20:43:00Z",
+  "card": {
+   "headline": "Australia hit by 30 cyberattacks in two weeks amid AI surge",
+   "summary": "At least 30 Australian corporations and government agencies suffered breaches since early December, including Woolworths, Origin Energy, NSW Police, Legal Aid and corrections systems. Attackers used voice phishing, exposed millions of records, and caused $180 million in lost sales. PM cited AI-enabled attacks. Services including police portal and vocational school networks remain offline.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "CyberScoop",
+  "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
+  "published": "2026-12-15T17:51:08Z",
+  "card": {
+   "headline": "DOJ and Treasury target Southeast Asia scam compound enablers",
+   "summary": "US Department of Justice and Treasury announced joint enforcement actions against individuals and companies accused of enabling Asian scam compounds that defraud Americans. DOJ unsealed charges against Wu Huagang for managing Laos Mobile, which allegedly provided connectivity and proxy services to Myanmar scammers. Treasury sanctioned five Cambodian security companies and two individuals. The action targets infrastructure supporting fraud operations.",
+   "reason": "",
+   "severity": "info",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+  "published": "2026-12-16T19:26:51Z",
+  "card": {
+   "headline": "Linux Dirty Wrap privilege escalation impacts major distributions",
+   "summary": "CVE-2026-145930, a kernel flaw in kTLS since December 2018, allows unprivileged local users to gain root on affected systems. The flaw also enables container escape under certain conditions. Public exploits are available. Ubuntu, Debian, RHEL, and Fedora are affected. No attacks reported. Workaround involves disabling kTLS; patching via stable kernel updates is recommended.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "published": "2026-12-22T17:31:20Z",
+  "card": {
+   "headline": "Demon Cookies phishing kit steals M365 accounts bypassing MFA",
+   "summary": "Researchers disclosed an adversary-in-the-middle phishing kit called Demon Cookies that harvests Microsoft 365 credentials despite multi-factor authentication. The attack uses fake Adobe Sign requests to redirect victims to credential-stealing pages, then to lookalike M365 login portals. Admin panels operate in France, Turkey, Germany, Netherlands, Romania, Spain, and Singapore. Related phishing-as-a-service platforms target banking and AI services.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Record",
+  "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
+  "published": "2026-12-14T00:00:00Z",
+  "card": {
+   "headline": "UK attributes FSB Center 16 attack on energy sector, imposes sanctions",
+   "summary": "Britain blamed Russia's FSB Center 16 for a June cyberattack on its energy sector, the highest confidence level in UK intelligence assessment. Impact was limited and energy supply was not threatened. The UK imposed sanctions on the unit alongside Poland, whose energy grid suffered a similar attack in December 2025 that could have left 500,000 people without electricity. Center 16 has long targeted energy infrastructure globally.",
+   "reason": "",
+   "severity": "info",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Hacker News",
+  "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "published": "2026-12-19T07:23:54Z",
+  "card": {
+   "headline": "Linux kernel TCP flaw triggered without Multipath TCP",
+   "summary": "Google researcher demonstrated a critical Linux kernel race condition (CVE-2026-98432, CVSS 9.8) can be exploited over ordinary TCP connections without Multipath TCP enabled, contrary to earlier assumptions. The use-after-free flaw in IPv4 TCP connection setup affects kernels 4.4 and later. Patches available since October in versions 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56, and 7.2.10. Administrators must reboot into patched kernels; MPTCP disablement alone provides incomplete protection.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Record",
+  "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+  "published": "2026-12-16T17:24:00Z",
+  "card": {
+   "headline": "Cyberattack closes Omaha city and county government offices",
+   "summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with manual processes; court operations suspended. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are investigating.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "The Record",
+  "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+  "published": "2026-12-18T14:20:00Z",
+  "card": {
+   "headline": "FBI warns of fake CITA Lab North Korean crypto front",
+   "summary": "The FBI identified CITA Lab as a fake blockchain infrastructure company used by North Korean hacking group TraderTraitor to target cryptocurrency and DevOps employees since July 2026. Victims were lured through fraudulent job interviews and code review tests that installed malware, enabling credential theft and cryptocurrency theft. The campaign compromised employees at multiple crypto firms with access to critical systems. Infrastructure was taken offline in October; organizations should report any contact with CITA Lab to the FBI.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
+  "published": "2026-12-09T09:11:10Z",
+  "card": {
+   "headline": "December Patch Tuesday: Adobe, Arista, Fortra, Ivanti, Nvidia, WatchGuard",
+   "summary": "Adobe patched 116 vulnerabilities across 10 products including critical XXE in ColdFusion enabling code execution. Ivanti released fixes for critical unauthenticated RCE in IT Service Management and admin-access flaws in Virtual Traffic Manager. WatchGuard patched six critical issues in Fireware OS. Nvidia, Fortra, and Arista also released patches for critical flaws. No active exploitation reported at disclosure.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "SANS ISC",
+  "url": "https://isc.sans.edu/diary/rss/33622",
+  "published": "2026-12-14T06:30:32Z",
+  "card": {
+   "headline": "Phishing emails hide credential harvesting in HTML files",
+   "summary": "A phishing campaign using \"December Salary Bonus\" lures distributes HTML files containing credential-stealing kits. The HTML clones legitimate websites to evade security scanners, with malicious content hidden in invisible div elements. A two-stage JavaScript loader uses Base64 encoding to obscure URLs. Organizations should warn employees about HTML attachments and train them to verify sender authenticity before submitting credentials.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "SecurityWeek",
+  "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
+  "published": "2026-12-15T12:28:46Z",
+  "card": {
+   "headline": "Apple patches 347 vulnerabilities including exploited libxslt flaw",
+   "summary": "Apple released 10 security advisories fixing 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, Safari and other products. CVE-2026-125350 in libxslt was previously exploited against Chrome users by Google in November. Apple patched the flaw but found no evidence of exploitation against Apple users. Two critical macOS flaws in OpenSSH and CUPS could enable remote code execution. Users should update immediately.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+  "published": "2026-12-09T20:11:08Z",
+  "card": {
+   "headline": "ClickFix malware abuses OpenCode AI agent to steal data",
+   "summary": "ClickFix campaigns targeting cryptocurrency users exploit the legitimate OpenCode AI coding agent to deliver malicious instructions on compromised Windows systems. Attackers use fake CAPTCHA challenges to trigger PowerShell commands that install malicious browser extensions and OpenCode, then remotely instruct the AI agent via natural-language prompts to steal cookies, passwords, cryptocurrency wallets, and credentials. A scheduled task restores tools hourly. Delete the task and restrict PowerShell execution.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "no"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+  "published": "2026-12-16T08:29:14Z",
+  "card": {
+   "headline": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
+   "summary": "CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 but previously linked to Chinese espionage operations, the flaw allows attackers to compromise guest VMs on already-breached ESXi hosts. CISA added the flaw to KEV as exploited in ransomware campaigns, recommending immediate mitigation or discontinuation of affected products per vendor guidance.",
+   "reason": "",
+   "severity": "critical",
+   "exploited": "yes"
+  },
+  "corrected": ""
+ },
+ {
+  "wrong": false,
+  "source": "BleepingComputer",
+  "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+  "published": "2026-12-09T00:00:00Z",
+  "card": {
+   "headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
+   "summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately.",
+   "reason": "",
+   "severity": "high",
+   "exploited": "yes"
+  },
+  "corrected": ""
+ }
+]

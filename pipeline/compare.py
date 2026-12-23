@@ -1,63 +1,88 @@
-"""Before/after test for full-article summaries.
+"""Exam for the fact check. Changes nothing on the site: no cards, state or site files are written.
 
-Takes the newest stories from each feed and has the AI write each one twice: from the short RSS
-excerpt (before) and from the full article text (after). Writes both to compare.json and a table
-to the GitHub run summary. It changes nothing: no cards, state or site files are written.
-Run it from the "Compare article summaries" workflow.
+1. Cards from tests/factcheck_cases.json, wrong ones that were later corrected by hand mixed with right ones,
+   are checked against their articles by both fact-check models.
+2. The newest stories go through the whole process: article, draft card, fact check.
+Writes compare.json. Run it from the "Compare article summaries" workflow; one run costs about $0.50.
 """
 
+import copy
 import json
-import os
+import time
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import brief
 import config
 
+CASES = Path(__file__).resolve().parent.parent / "tests" / "factcheck_cases.json"
 PER_FEED = 2
 
 
-def summarize_all(ai, items):
-    """{story index: card} for every story, in batches like the pipeline."""
-    out = {}
-    for start in range(0, len(items), config.BATCH_SIZE):
-        cards, _, _ = brief.summarize(ai, items[start:start + config.BATCH_SIZE], [])
-        for r in cards:
-            try:
-                out[start + int(r["i"])] = r
-            except (KeyError, TypeError, ValueError):
-                pass
-    return out
+def new_usage():
+    return {"input": 0, "output": 0, "calls": 0, "cost": 0.0}
+
+
+def exam(ai, cases, model):
+    """Runs the live fact_check with one model. Returns the checked drafts and what it cost."""
+    keep = config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL
+    config.FACT_CHECK_MODEL = config.FACT_CHECK_CHEAP_MODEL = model
+    checked, usage, problems = [], new_usage(), {}
+    apply = brief.apply_check
+    brief.apply_check = lambda r, c: (problems.__setitem__(id(r), c), apply(r, c))
+    for start in range(0, len(cases), config.BATCH_SIZE):
+        part = cases[start:start + config.BATCH_SIZE]
+        drafts = [dict(copy.deepcopy(c["card"]), i=n) for n, c in enumerate(part)]
+        try:
+            brief.fact_check(ai, part, drafts, usage)
+        except Exception as e:
+            print(f"batch {start} failed: {e}")
+        checked += [dict(d, check=problems.get(id(d))) for d in drafts]
+    brief.apply_check = apply
+    config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL = keep
+    return checked, usage
 
 
 def main():
     ai = brief.provider()
+    cases = json.loads(CASES.read_text(encoding="utf-8"))
+    order = sorted(range(len(cases)), key=lambda k: cases[k]["url"][::-1])  # mixes right and wrong cards
+    cases = [cases[k] for k in order]
+    for c in cases:
+        text = brief.article_text(c["url"])
+        c["title"], c["text"] = "", text
+        if c["source"] == "BleepingComputer":
+            time.sleep(3)
+    cases = [c for c in cases if len(c["text"].split()) > 60]
+    out = {"exam": {}, "cases": cases}
+    with ThreadPoolExecutor(1) as pool:  # one at a time: exam() swaps the configured model
+        for model in (config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL):
+            checked, usage = pool.submit(exam, ai, cases, model).result()
+            done = [(c, d) for c, d in zip(cases, checked) if d["check"]]
+            wrong = [d for c, d in done if c["wrong"]]
+            right = [d for c, d in done if not c["wrong"]]
+            print(f"{model}: caught {sum(not d['check']['ok'] for d in wrong)} of {len(wrong)} wrong cards, "
+                  f"flagged {sum(not d['check']['ok'] for d in right)} of {len(right)} right ones, ${usage['cost']:.3f}")
+            out["exam"][model] = {"checked": checked, "usage": usage}
+
     stories = [it for name, url in config.FEEDS for it in brief.fetch_rss(name, url)[:PER_FEED]]
-    full = [dict(it) for it in stories]
-    for it in full:
+    for it in stories:
         text = brief.article_text(it["url"])
         if len(text.split()) > len(it["text"].split()) + 20:
             it["text"] = text
-
-    before, after = summarize_all(ai, stories), summarize_all(ai, full)
-    rows = []
-    for k, it in enumerate(stories):
-        b, a = before.get(k, {}), after.get(k, {})
-        rows.append({
-            "source": it["source"], "title": it["title"], "url": it["url"],
-            "input_words": {"before": len(it["text"].split()), "after": len(full[k]["text"].split())},
-            "before": {f: b.get(f) for f in ("skip", "headline", "summary", "severity", "cves", "attack")},
-            "after": {f: a.get(f) for f in ("skip", "headline", "summary", "severity", "cves", "attack")},
-        })
-    Path("compare.json").write_text(json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
-
-    words = lambda r, side: len((r[side]["summary"] or "").split())
-    lines = ["| Outlet | Story | Input words (before / after) | Card words (before / after) |", "|---|---|---|---|"]
-    for r in rows:
-        lines.append(f"| {r['source']} | {r['title'][:70]} | {r['input_words']['before']} / {r['input_words']['after']} | {words(r, 'before')} / {words(r, 'after')} |")
-    summary = os.environ.get("GITHUB_STEP_SUMMARY")
-    if summary:
-        Path(summary).write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print("\n".join(lines))
+    usage, fresh = new_usage(), []
+    write_cost = 0
+    for start in range(0, len(stories), config.BATCH_SIZE):
+        batch = stories[start:start + config.BATCH_SIZE]
+        results, tin, tout = brief.summarize(ai, batch, [])
+        brief.add_usage(usage, config.MODELS[ai], tin, tout)
+        write_cost = usage["cost"] if not start else write_cost
+        drafts = copy.deepcopy(results)
+        brief.fact_check(ai, batch, results, usage)
+        fresh += [{"title": batch[d["i"]]["title"], "url": batch[d["i"]]["url"], "text": batch[d["i"]]["text"], "draft": d, "final": r} for d, r in zip(drafts, results)]
+    out["fresh"], out["fresh_usage"] = fresh, usage
+    print(f"{len(fresh)} new stories: ${usage['cost']:.3f} (first batch written for ${write_cost:.4f})")
+    Path("compare.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 if __name__ == "__main__":
