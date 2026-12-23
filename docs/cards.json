@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:30:41Z",
+ "updated": "2026-12-23T19:00:56Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -88,6 +88,78 @@
   ]
  },
  "cards": [
+  {
+   "id": "b0131a4859",
+   "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+   "summary": "The World Wide Web Consortium disclosed a breach in which an attacker exploited a critical remote code execution flaw in the Nu HTML Checker between December 19 and 20. The intruder used compromised SSH keys and passwords to move laterally, potentially accessing password hashes, member databases, staff emails, internal documents and source code. W3C says published specifications were not modified.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "published": "2026-12-22T17:42:41Z",
+   "added": "2026-12-22T18:30:47Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Standards body breach, exposed credentials and source code"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "W3C breached via critical validator flaw, password hashes copied",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-22T17:42:41Z",
+     "id": "b0131a4859",
+     "headline": "W3C breached via critical validator flaw, password hashes copied",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "at": "2026-12-23T18:33:14Z",
+     "id": "c14f20ea46",
+     "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    }
+   ],
+   "merged": [
+    "c14f20ea46"
+   ],
+   "text_at": "2026-12-23T18:33:14Z",
+   "reason": "Standards body breach, exposed credentials and source code",
+   "updated": "2026-12-23T18:33:14Z"
+  },
   {
    "id": "00371fc741",
    "headline": "US lawmakers urge financial sector to accelerate post-quantum encryption",
@@ -2541,36 +2613,6 @@
    "added": "2026-12-22T18:30:47Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "b0131a4859",
-   "headline": "W3C breached via critical validator flaw, password hashes copied",
-   "summary": "An attacker exploited a critical flaw (CVSS 9.8) in W3C's Nu HTML Checker, copying hashed account passwords and reading or copying several staff and board mailboxes during 32 hours inside. Member records and source code were within reach. The flaw allows unauthenticated command execution in certain builds. W3C reset all passwords; maintainers released version 26.12.22 and urge self-hosted operators to upgrade.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-   "published": "2026-12-22T17:42:41Z",
-   "added": "2026-12-22T18:30:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-22T17:42:41Z",
-    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
-    "state": "yes"
-   },
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []

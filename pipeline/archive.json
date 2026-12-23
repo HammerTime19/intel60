@@ -11335,9 +11335,9 @@
 "b0131a4859": {
 "cves": [],
 "date": "2026-12-22",
-"headline": "W3C breached via critical validator flaw, password hashes copied",
-"sev": "critical",
-"summary": "An attacker exploited a critical flaw (CVSS 9.8) in W3C's Nu HTML Checker, copying hashed account passwords and reading or copying several staff and board mailboxes during 32 hours inside. Member records and source code were within reach. The flaw allows unauthenticated command execution in certain builds. W3C reset all passwords; maintainers released version 26.12.22 and urge self-hosted operators to upgrade."
+"headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+"sev": "high",
+"summary": "The World Wide Web Consortium disclosed a breach in which an attacker exploited a critical remote code execution flaw in the Nu HTML Checker between December 19 and 20. The intruder used compromised SSH keys and passwords to move laterally, potentially accessing password hashes, member databases, staff emails, internal documents and source code. W3C says published specifications were not modified."
 },
 "b05bf7cff1": {
 "cves": [],
