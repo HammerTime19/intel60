@@ -293,7 +293,7 @@ CARDS_TOOL = {
 }
 
 
-def call_model(name, system, user, max_tokens, tool=None, model=None, schema=None):
+def call_model(name, system, user, max_tokens, tool=None, model=None, schema=None, think=True):
     """Returns (text, input_tokens, output_tokens). With tool (Anthropic only), text is the
     tool call's input as JSON. With schema (Anthropic only), text is JSON in that shape."""
     model = model or config.MODELS[name]
@@ -302,6 +302,8 @@ def call_model(name, system, user, max_tokens, tool=None, model=None, schema=Non
         extra = {"tools": [tool], "tool_choice": {"type": "tool", "name": tool["name"]}} if tool else {}
         if schema:
             extra["extra_body"] = {"output_config": {"effort": "low", "format": {"type": "json_schema", "schema": schema}}}
+            if not think:
+                extra["extra_body"]["thinking"] = {"type": "disabled"}
         try:
             msg = anthropic.Anthropic(max_retries=3).messages.create(
                 model=model, max_tokens=max_tokens, system=system,
@@ -373,22 +375,35 @@ def words(text):
     return len((text or "").split())
 
 
+def trim(text):
+    """The leading whole sentences that fit in MAX_WORDS, for a summary that couldn't be shortened."""
+    kept = ""
+    for s in re.split(r"(?<=[a-z0-9)\"][.!?]) +(?=[A-Z0-9])", text):
+        if kept and words(kept) + words(s) > MAX_WORDS:
+            break
+        kept = f"{kept} {s}".strip()
+    return kept
+
+
 def shorten(name, results, usage):
-    """Has the writer cut summaries that run over MAX_WORDS, in place. Two tries; what is still long stays as it is."""
-    for _ in range(2):
+    """Has the writer cut summaries that run over MAX_WORDS, in place. Two tries, then the last sentences go."""
+    for attempt in range(3):
         long = {n: r for n, r in enumerate(results) if not r.get("skip") and not r.get("duplicate_of") and words(r.get("summary")) > MAX_WORDS}
         if name != "anthropic" or not long:
             return
+        if attempt == 2:
+            for r in long.values():
+                r["summary"] = trim(r["summary"])
+            return
         try:
             text, tin, tout = call_model(name, SHORTEN_PROMPT, json.dumps([{"i": n, "summary": r["summary"]} for n, r in long.items()], ensure_ascii=False),
-                                         8000, schema=SHORTEN_SCHEMA)
+                                         4000, schema=SHORTEN_SCHEMA, think=False)
             add_usage(usage, config.MODELS[name], tin, tout)
             for x in json.loads(text)["items"]:
                 if x["i"] in long and 30 <= words(x["summary"]) < words(long[x["i"]]["summary"]):
                     long[x["i"]]["summary"] = x["summary"].strip()
         except Exception as e:
             log(f"  ! shortening failed: {e}")
-            return
 
 
 # ---------- fact check ----------
