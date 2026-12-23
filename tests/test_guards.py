@@ -54,7 +54,7 @@ class Incidents(unittest.TestCase):
         for second, left in ((True, 2), (False, 3)):
             self.setUp()
             answers = iter([True, second])
-            reply = lambda *a, **k: (json.dumps({"answers": [{"new": "b", "earlier": "a", "why": "", "same": next(answers)}]}), 1, 1)
+            reply = lambda *a, **k: (json.dumps({"answers": [{"n": 1, "why": "", "same": next(answers)}]}), 1, 1)
             with mock.patch.object(brief, "call_model", reply), mock.patch.object(brief, "log", lambda m: None):
                 out = brief.join_incidents("anthropic", [self.b, self.c], [self.a, self.b, self.c], {"input": 0, "output": 0, "calls": 0, "cost": 0.0})
             self.assertEqual(len(out), left)
