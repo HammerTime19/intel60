@@ -9,6 +9,10 @@ on:
         description: "Run the exam too"
         type: boolean
         default: true
+      recheck:
+        description: "Instead, recheck the cards on the site (about $1.80)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -16,7 +20,7 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065  # v5
@@ -26,7 +30,7 @@ jobs:
           cache-dependency-path: pipeline/requirements.txt
       - run: pip install -r pipeline/requirements.txt
       - name: Test the fact check
-        run: python pipeline/compare.py
+        run: python pipeline/${{ inputs.recheck && 'recheck' || 'compare' }}.py
         env:
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
           EXAM: ${{ inputs.exam }}

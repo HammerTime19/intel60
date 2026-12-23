@@ -15,7 +15,7 @@
 ## What it does
 
 - **Reads the security press for you.** Every 30 minutes it checks 8 sources (BleepingComputer, The Hacker News, SecurityWeek, Krebs on Security, Dark Reading, The Record, CyberScoop, SANS ISC) plus CISA's Known Exploited Vulnerabilities catalog.
-- **Writes a 60-word card per story.** An LLM (Claude Haiku) writes the headline and summary, assigns a category, and merges duplicate coverage when several outlets report the same incident.
+- **Writes a 60-word card per story.** An LLM (Claude Haiku 5.5) writes the headline and summary, assigns a category, and merges duplicate coverage when several outlets report the same incident.
 - **Ratings you can check.** Vulnerabilities are rated by fixed rules in `pipeline/rules.py` (CISA KEV, CVSS, EPSS, whether a login is needed), not by the AI, and every card says why. Stories without a CVE are rated by the AI and labelled as such.
 - **One living card per vulnerability.** New reports about a bug update its card and timeline (published, exploit odds jumped, CISA confirmed attacks) instead of adding another card.
 - **Does it affect me?** Affected versions, fixed versions and the vendor advisory come from the official CVE.org record, never from the AI. When the record doesn't state a fix, the app says so.
@@ -41,7 +41,7 @@ flowchart TD
     T[cron-job.org timer<br/>every 30 min] --> A[GitHub Actions run]
     A --> F[Fetch 8 RSS feeds<br/>+ CISA KEV]
     F --> X[Filter: seen before, older than 48h,<br/>ads and webinars]
-    X --> L[Claude Haiku: headline, 60-word summary,<br/>severity, category, duplicate check]
+    X --> L[Claude Haiku: headline, 60-word summary,<br/>severity, category, duplicate check;<br/>Claude Sonnet: fact check]
     L --> E[Enrich CVEs: NVD description and CVSS,<br/>FIRST EPSS, CISA KEV]
     E --> J[(docs/cards.json)]
     J --> S[Story and CVE pages<br/>+ sitemap]
@@ -67,7 +67,7 @@ Problems I hit while running Intel60, and how I handled them:
 
 ## Tech stack
 
-Python (requests, feedparser, pywebpush) · GitHub Actions · GitHub Pages · Cloudflare Workers + KV · Web Push (VAPID) · Anthropic API (Claude Haiku 4.5) · NVD API · FIRST EPSS API · CISA KEV · ntfy (owner alerts) · vanilla HTML/CSS/JS progressive web app with a service worker for offline use
+Python (requests, feedparser, pywebpush) · GitHub Actions · GitHub Pages · Cloudflare Workers + KV · Web Push (VAPID) · Anthropic API (Claude Haiku 5.5 and Sonnet 5.6) · NVD API · FIRST EPSS API · CISA KEV · ntfy (owner alerts) · vanilla HTML/CSS/JS progressive web app with a service worker for offline use
 
 ## Project structure
 
@@ -109,7 +109,7 @@ Everything else, including feeds, watchlist, quiet hours, morning brief time, al
 
 | Part | Cost |
 |---|---|
-| Claude Haiku summaries (about $0.001 per story) | about $3–5/month |
+| Claude Haiku 5.5 writes the cards, Claude Sonnet 5.6 checks each one against its article | about $5–6/month |
 | GitHub Actions and Pages (public repo) | Free |
 | ntfy.sh, cron-job.org, NVD, EPSS, CISA KEV, RSS feeds | Free |
 
