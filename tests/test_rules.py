@@ -153,5 +153,16 @@ class PatchFirst(unittest.TestCase):
         self.assertEqual((ranked, older), (["CVE-2022-1", B, A], ["CVE-2017-1"]))
 
 
+class CourtStories(unittest.TestCase):
+    def test_court_stories_are_never_urgent_however_they_are_worded(self):
+        for h in ("Russian man sentenced to 100 months", "Russian man gets 100 months for oil, gas hacking", "Hacker gets nine years in prison", "Hacker jailed over bank theft"):
+            card = {"headline": h, "category": "Threat actor", "severity": "critical", "cves": []}
+            rules.rate_card(card)
+            self.assertEqual(card["severity"], "info", h)
+        card = {"headline": "Gang hits 40 hospitals", "category": "Ransomware", "severity": "critical", "cves": []}
+        rules.rate_card(card)
+        self.assertEqual(card["severity"], "critical")
+
+
 if __name__ == "__main__":
     unittest.main()

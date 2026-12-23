@@ -65,6 +65,11 @@ def rate_cve(info, reported_by=None, suspected=False):
     return sev, why
 
 
+# court cases, arrests and sanctions are news to read, never something to act on today
+COURT = re.compile(r"\b(sentenced|jailed|imprisoned|in prison|pleads? guilty|convicted|indicted|extradited|arrested|sanctions?|"
+                   r"(?:gets?|given|faces?) (?:up to )?\w+ (?:months|years))\b", re.I)
+
+
 def rate_card(card):
     """Sets card["severity"] and card["why"]. Vulnerability stories with a CVE are rated by the rules above.
     Everything else keeps the AI's rating (card["ai_severity"]), with two limits."""
@@ -81,7 +86,7 @@ def rate_card(card):
         card["severity"], card["why"], card["rated_by"] = sev, ([v] if len(rated) > 1 else []) + why, "rules"
         return
     sev = ai
-    if card.get("category") in ("Policy", "Research") or re.search(r"\b(sentenced|pleads? guilty|indicted|extradited|arrested|sanctions?)\b", card.get("headline", ""), re.I):
+    if card.get("category") in ("Policy", "Research") or COURT.search(card.get("headline", "")):
         sev = "info"
     card["severity"], card["rated_by"] = sev, "ai"
     card["why"] = [card["reason"]] if card.get("reason") and sev == ai else []
