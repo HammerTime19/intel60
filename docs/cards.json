@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:30:46Z",
+ "updated": "2026-12-23T13:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -13626,48 +13626,6 @@
    "added": "2026-12-09T14:00:47Z",
    "also": [],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "73e090e83b",
-   "headline": "Kimi K3.1 Pro matches Anthropic's Mythos on hacking tests",
-   "summary": "UK's AI Security Institute tested Chinese open-weight AI model Kimi K3.1 Pro against Anthropic's closed Claude Mythos 5 on simulated corporate networks. Kimi matched or exceeded Mythos performance without refusing requests or requiring jailbreaking, with each successful attack costing about $42. Unlike Mythos, Kimi's weights are publicly available for download and modification, raising security concerns about unrestricted access to AI hacking capabilities.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/china-anthropic-mythos-kimi",
-   "published": "2026-12-09T13:00:00Z",
-   "added": "2026-12-09T13:30:40Z",
-   "also": [],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "5c89b66aa0",
-   "headline": "Four gVisor flaws enable container escape to host root",
-   "summary": "Google's gVisor sandbox has four chained vulnerabilities (CVE not yet assigned) allowing container breakout and root access on the host in default configuration. Affects releases October 22 to November 11, 2026. Patch available in release-20261130.0 and later; no workaround provided. Researchers report a potential bypass of one fix already under review. No active exploitation confirmed.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "published": "2026-12-09T12:40:00Z",
-   "added": "2026-12-09T13:00:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1548",
-     "name": "Abuse Elevation Control Mechanism"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
