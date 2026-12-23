@@ -21,9 +21,10 @@ def article(card):
 def main():
     ai = brief.provider()
     everything = brief.load_json(brief.CARDS_PATH, {})["cards"]
+    notes = []
     joins, join_usage = [], {"input": 0, "output": 0, "calls": 0, "cost": 0.0}
     try:
-        joins = brief.same_incidents(ai, everything, everything, join_usage)
+        joins = brief.same_incidents(ai, everything, everything, join_usage, notes)
     except Exception as e:
         print(f"same-incident check failed: {e}")
     print(f"{len(joins)} pairs about the same incident, ${join_usage['cost']:.3f}")
@@ -58,7 +59,7 @@ def main():
         done = list(pool.map(check, parts))
     rows = [dict(r, problem=problems.get(r["before"]["id"], "")) for part, _ in done for r in part]
     cost = sum(u["cost"] for _, u in done)
-    Path("compare.json").write_text(json.dumps({"rows": rows, "joins": joins, "join_cost": join_usage["cost"], "unread": unread, "cost": cost, "input": sum(u["input"] for _, u in done),
+    Path("compare.json").write_text(json.dumps({"rows": rows, "joins": joins, "notes": notes, "join_cost": join_usage["cost"], "unread": unread, "cost": cost, "input": sum(u["input"] for _, u in done),
                                                 "output": sum(u["output"] for _, u in done), "calls": sum(u["calls"] for _, u in done)}, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(rows)} cards checked, {sum(r['before'] != r['after'] for r in rows)} corrected, {len(unread)} not readable, ${cost:.2f}")
 
