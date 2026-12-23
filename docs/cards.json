@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:00:59Z",
+ "updated": "2026-12-23T12:30:46Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -94,6 +94,44 @@
    "rated_by": "ai",
    "why": [
     "27.57M records possibly exposed, health-related data possible"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "519f96845a",
+   "headline": "DarkSword and Coruna iOS exploit kits hit news sites",
+   "summary": "Nine news sites in the UAE, Turkey, Argentina, Venezuela, Nigeria and Georgia, including Khaleej Times, were found serving iOS exploit chains Coruna and DarkSword; school network SABIS's homepage was also targeted. DarkSword, served to iOS 18.1.1, 18.4.0–18.6.2 and 18.7.0–18.7.2, steals iCloud Keychain, messages, notes and crypto wallet data. iOS 26 and later are served nothing.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "published": "2026-12-23T11:41:17Z",
+   "added": "2026-12-23T12:30:46Z",
+   "also": [],
+   "reason": "Active iOS exploit kit on news sites, iOS 18 users",
+   "roundup": true,
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-23T11:41:17Z",
+    "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active iOS exploit kit on news sites, iOS 18 users"
    ],
    "timeline": []
   },
