@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:30:55Z",
+ "updated": "2026-12-23T21:01:07Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -89,6 +89,28 @@
  },
  "cards": [
   {
+   "id": "213f4ab6d7",
+   "headline": "Casio says Yotpo breach potentially exposed 1.35 million customer records",
+   "summary": "Casio says a breach at third-party e-commerce marketing provider Yotpo potentially exposed 1,350,867 customer records from its online stores in Japan, the US and the UK. Exposed data includes full names, email addresses and phone numbers; Casio says credit card data was not affected. Casio's own systems were not compromised.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "published": "2026-12-23T20:56:29Z",
+   "added": "2026-12-23T21:01:01Z",
+   "also": [],
+   "reason": "1.35 million contact records potentially exposed via vendor",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "1.35 million contact records potentially exposed via vendor"
+   ],
+   "timeline": []
+  },
+  {
    "id": "32a3269859",
    "headline": "Australian agencies take online services offline over holidays as precaution",
    "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a precaution. The move follows an Australian Signals Directorate advisory urging critical infrastructure operators to consider disconnecting non-essential internet-facing systems and adopting an \"assume breach\" approach. ASD received 1,089 cyber incident reports between July 1 and December 21, up 70% from the same period in 2025.",
@@ -107,6 +129,28 @@
    "rated_by": "ai",
    "why": [
     "Precautionary outages; no incidents reported"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "5e71ec4805",
+   "headline": "Carnegie Mellon and Duke face AI-assisted cyberattacks",
+   "summary": "Carnegie Mellon University and Duke University faced AI-assisted cyberattack campaigns that prompted significant cyber defense overhauls to both institutions' default security postures. The changes signal broader shifts to come across higher education. The brief source text gives no details on attack methods, affected data or attribution.",
+   "severity": "info",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "published": "2026-12-23T20:00:16Z",
+   "added": "2026-12-23T21:01:01Z",
+   "also": [],
+   "reason": "Limited details; no confirmed data loss stated",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Limited details; no confirmed data loss stated"
    ],
    "timeline": []
   },
@@ -172,6 +216,28 @@
    "text_at": "2026-12-23T20:00:00Z",
    "reason": "Government services disrupted, data stolen, ransom extortion",
    "updated": "2026-12-23T20:00:00Z"
+  },
+  {
+   "id": "81ab2af210",
+   "headline": "Anthropic says maintainers patched 21,337 flaws found by its AI scanner",
+   "summary": "Anthropic says open-source maintainers have fixed 21,337 vulnerabilities reported through its opt-in OSS Scanner since October 2026, out of an estimated 85,077 reports sent. Median fix time was 6.6 days overall and 4.7 days for high- and critical-severity findings. Anthropic also updated the scanner, which it says now finds almost twice as many issues on the same test codebases.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "published": "2026-12-23T19:36:16Z",
+   "added": "2026-12-23T21:01:01Z",
+   "also": [],
+   "reason": "Industry research on AI-found vulnerability patching",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Industry research on AI-found vulnerability patching"
+   ],
+   "timeline": []
   },
   {
    "id": "b0131a4859",
@@ -14797,24 +14863,6 @@
      "name": "Obtain Capabilities"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "c85185f570",
-   "headline": "Latitude.sh breach led to unauthorized access on 20 servers",
-   "summary": "Cloud infrastructure provider Latitude.sh suffered a breach in which an attacker accessed a back-office database with customer data. Of about 13,000 examined servers, 20 had unauthorized access, five of them compromised; analysis of 3,000 more is pending. Latitude advised customers to change root passwords, review SSH keys for rogue additions, rotate secrets, and monitor for suspicious activity. No threat actor has claimed responsibility.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
-   "published": "2026-12-09T20:57:15Z",
-   "added": "2026-12-09T21:00:43Z",
-   "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
