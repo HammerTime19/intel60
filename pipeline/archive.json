@@ -142,6 +142,7 @@
 "desc": "The Page View Count WordPress plugin before 2.4.15 does not sanitise and escape the post_ids parameter before using it in a SQL statement via a REST endpoint, available to both unauthenticated and authenticated users. As a result, unauthenticated attackers could perform SQL injection attacks",
 "disclosed": "2022-03-07",
 "epss": 0.14783,
+"epss0": 0.14783,
 "fixed_in": "2.4.15",
 "kev": false,
 "product_count": 1,
@@ -1214,6 +1215,7 @@
 "desc": "A user with the Viewer role can make Grafana allocate an unbounded amount of memory, and crash it, with a single SQL Expression query that casts a value to a very large BINARY length (memory allocation with excessive size value).",
 "disclosed": "2026-11-11",
 "epss": 0.00413,
+"epss0": 0.00413,
 "kev": false,
 "product_count": 2,
 "products": [
@@ -1281,6 +1283,7 @@
 "desc": "Grafana OSS and Grafana Enterprise include the full download URL of each plugin configured for installation at startup (through [plugins] preinstall, preinstall_sync or the GF_INSTALL_PLUGINS environment variable) in the frontend settings served to unauthenticated visitors. Anyone who can reach the server can therefore read any credential or token embedded in such a URL, such as basic-auth credentials for a private plugin repository (exposure of sensitive information to an unauthorized actor).",
 "disclosed": "2026-12-09",
 "epss": 0.00623,
+"epss0": 0.00623,
 "fixed_in": "12.4.17, 13.0.15, 13.1.12, 13.2.8 and 1 more",
 "kev": false,
 "product_count": 2,
@@ -2098,7 +2101,7 @@
 "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
 "disclosed": "2026-11-25",
 "epss": 0.47223,
-"epss0": 0.01307,
+"epss0": 0.47223,
 "fixed_in": "3.24.2",
 "jump": {
 "at": "2026-12-08T18:30:39Z",
@@ -2506,6 +2509,7 @@
 "desc": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
 "disclosed": "2026-12-22",
 "epss": 0.00278,
+"epss0": 0.00278,
 "kev": false,
 "product_count": 2,
 "products": [
@@ -2548,6 +2552,7 @@
 "desc": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
 "disclosed": "2026-12-22",
 "epss": 0.00309,
+"epss0": 0.00309,
 "kev": false,
 "product_count": 2,
 "products": [
@@ -2617,7 +2622,7 @@
 "disclosed": "2026-12-16",
 "due": "2026-12-19",
 "epss": 0.09849,
-"epss0": 0.09441,
+"epss0": 0.09849,
 "kev": true,
 "kev_added": "2026-12-16",
 "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
@@ -2664,7 +2669,7 @@
 "disclosed": "2026-12-09",
 "due": "2026-12-12",
 "epss": 0.10178,
-"epss0": 0.02379,
+"epss0": 0.10178,
 "kev": true,
 "kev_added": "2026-12-09",
 "name": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
@@ -3147,7 +3152,7 @@
 "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
 "disclosed": "2026-12-17",
 "due": "2026-12-25",
-"epss": 0.01582,
+"epss": 0.02836,
 "epss0": 0.00624,
 "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Zurich Patch 12, Zurich Patch 12a and 8 more",
 "kev": true,
@@ -3254,7 +3259,7 @@
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
 "disclosed": "2026-12-10",
 "epss": 0.00979,
-"epss0": 0.00781,
+"epss0": 0.00979,
 "fixed_in": "14.1-73.64, 13.1-64.43",
 "kev": false,
 "product_count": 1,
@@ -3547,7 +3552,7 @@
 "disclosed": "2026-12-09",
 "due": "2026-12-19",
 "epss": 0.75921,
-"epss0": 0.02469,
+"epss0": 0.75921,
 "jump": {
 "at": "2026-12-18T18:30:43Z",
 "from": 0.02469
@@ -3641,6 +3646,7 @@
 "desc": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions…",
 "disclosed": "2026-12-22",
 "epss": 0.0041,
+"epss0": 0.0041,
 "kev": false,
 "product_count": 2,
 "products": [
@@ -3991,7 +3997,7 @@
 "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
 "disclosed": "2026-12-21",
 "due": "2026-12-25",
-"epss": 0.00355,
+"epss": 0.00574,
 "epss0": 0.00355,
 "fixed_in": "27.3.1",
 "kev": true,
@@ -4122,7 +4128,7 @@
 "disclosed": "2026-12-09",
 "due": "2026-12-12",
 "epss": 0.13865,
-"epss0": 0.04357,
+"epss0": 0.13865,
 "fixed_in": "21.1.0.4.0.48.3-EHF",
 "kev": true,
 "kev_added": "2026-12-09",
@@ -4185,6 +4191,8 @@
 "date": "2026-12-23",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tun: clear the socket file pointer on release to fix a struct file UAF tun_chr_open() stores the file in the socket embedded in the tun_file, and nothing clears it when the file is released. A packet written to the fd is charged to that socket and keeps it alive, so the socket can outlive the file. For a packet that is still in the stack after close(), sk->sk_socket->file points to a freed struct file. xt_owner, nft_meta, nfnetlink_log, nfnetlink_queue, nf_log_syslog and cls_flow follow that pointer to read file->f_cred, a…",
 "disclosed": "2026-12-22",
+"epss": 0.00215,
+"epss0": 0.00215,
 "fixed_in": "3.5, 3.6, 6.1.196, 6.6.166 and 4 more",
 "kev": false,
 "product_count": 1,
@@ -4214,6 +4222,8 @@
 "date": "2026-12-23",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tap: clear the socket file pointer on release to fix a struct file UAF tap_open() stores the file in the socket embedded in the tap_queue, and nothing has ever cleared it when the file is released. As in tun, a frame written to the fd keeps the socket alive after close(), and sk->sk_socket->file then points to a freed struct file. A frame written to a macvtap device on top of a bridge reaches nfnetlink_queue with the tap socket attached, and NFQA_CFG_F_UID_GID makes it read file->f_cred through that pointer, a use-after-free…",
 "disclosed": "2026-12-22",
+"epss": 0.00215,
+"epss0": 0.00215,
 "fixed_in": "6.1.196, 6.6.166, 6.12.123, 6.18.69 and 2 more",
 "kev": false,
 "product_count": 1,
@@ -4472,7 +4482,7 @@
 "disclosed": "2026-12-09",
 "due": "2026-12-13",
 "epss": 0.10608,
-"epss0": 0.00991,
+"epss0": 0.10608,
 "kev": true,
 "kev_added": "2026-12-10",
 "name": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
@@ -5253,6 +5263,33 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
 "vendor": "Drupal"
 },
+"CVE-2026-155101": {
+"advisory": "https://jira.mongodb.org/browse/CLOUDP-483114",
+"affects": "Ops Manager 9.0.0 to 9.0.3, 8.0.0 to 8.0.29",
+"cna_cvss": 9.3,
+"cvss": 9.8,
+"date": "2026-12-23",
+"desc": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
+"disclosed": "2026-12-22",
+"epss": 0.00496,
+"epss0": 0.00496,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"9.0.0 to 9.0.3",
+"8.0.0 to 8.0.29"
+],
+"fixed": [],
+"name": "Ops Manager"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "MongoDB"
+},
 "CVE-2026-155117": {
 "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0015",
 "affects": "MiCollab before 10.3 HF1 (10.3.0.105)",
@@ -5291,6 +5328,8 @@
 "date": "2026-12-23",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: scsi: target: iscsi: Queue login_work under sk_callback_lock iscsi_target_sk_state_change() drops sk_callback_lock before queueing conn->login_work: write_unlock_bh(&sk->sk_callback_lock); orig_state_change(sk); if (!state) schedule_delayed_work(&conn->login_work, 0); Racing this, iscsi_target_do_login_rx() can take its err: path, which restores the socket callbacks, calls cancel_delayed_work() and then frees conn. The cancel does not help: the callback read conn from sk->sk_user_data before the unlock, so clearing it changes…",
 "disclosed": "2026-12-22",
+"epss": 0.00215,
+"epss0": 0.00215,
 "fixed_in": "3.17, 3.19, 4.2, 4.5 and 8 more",
 "kev": false,
 "product_count": 1,
@@ -5323,6 +5362,8 @@
 "date": "2026-12-23",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tracing: Restrict perf filters that read kernel strings A task-bound, counting-only syscall tracepoint can be opened without permission to read raw kernel tracepoint data. Setting exclude_kernel does not prevent its filter from running: perf_syscall_enter() submits the saved user-mode registers. Pointer-string filters use FILTER_PRED_FN_PCHAR by default, which reads through strncpy_from_kernel_nofault(). For sys_enter_openat, for example, the filename field comes directly from a syscall argument. An unprivileged caller can…",
 "disclosed": "2026-12-22",
+"epss": 0.00219,
+"epss0": 0.00219,
 "fixed_in": "6.12.123, 6.18.69, 7.3.10, 7.4",
 "kev": false,
 "product_count": 1,
@@ -7239,6 +7280,15 @@
 "headline": "Iranian state groups hand network access for destructive attacks",
 "sev": "high",
 "summary": "AttackIQ research analyzed 20 Iranian state-sponsored threat groups revealing how they coordinate across espionage, ransomware, and hacktivism operations. The groups use initial network access obtained through espionage to enable ransomware and other destructive attacks. This demonstrates the intersection of different attack types within Iranian state cyber campaigns and illustrates operational handoff tactics used by nation-state actors."
+},
+"280c9be813": {
+"cves": [
+"CVE-2026-155101"
+],
+"date": "2026-12-23",
+"headline": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
+"sev": "high",
+"summary": "MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console accounts, including the Global Owner. It affects installations that allow self-registration, the default setting. Both stable builds, 8.0.29 and 9.0.3, fall within the affected ranges, and no fixed version is named yet. CISA recorded no known exploitation but judged automation possible."
 },
 "29001f8b8f": {
 "cves": [],
@@ -10182,6 +10232,13 @@
 "sev": "high",
 "summary": "BilimClass, a widely used Kazakh education software platform, was breached over the weekend in a second attack, prompting a temporary shutdown. The incident affected students. No details on exposed data or attacker identity have been disclosed. Schools should ensure they have backup access methods and monitor for credential compromise."
 },
+"8c199f247f": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "WA Sync and WA Extractor malware hijack WhatsApp Web sessions in Asia-Pacific",
+"sev": "high",
+"summary": "Acronis researchers describe a campaign targeting small and medium businesses in Asia-Pacific, mainly Southeast Asia, that uses fake business documents sent over WhatsApp to install a rogue ManageEngine Endpoint Central agent. The attackers then steal WhatsApp Web sessions with the WA Extractor and WA Sync tools, letting them take over accounts without passwords or QR codes. WA Sync also copies browser cookies and saved passwords."
+},
 "8c37ef3c27": {
 "cves": [],
 "date": "2026-11-16",
@@ -10548,6 +10605,13 @@
 "headline": "Ransomware groups use AI to craft phishing, find data",
 "sev": "high",
 "summary": "Ransomware attacks are increasingly leveraging large language models and other AI systems to generate convincing phishing emails and rapidly identify sensitive data targets. While attacks rise in volume, ransom payments decline. Organizations should enhance email security defenses, implement data discovery tools, and train staff on AI-generated phishing tactics to counter this evolving threat landscape."
+},
+"98d411f550": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
+"sev": "info",
+"summary": "Palo Alto Networks said it intends to acquire Terra Security, an agentic offensive security platform that uses AI agent swarms to probe applications, APIs, cloud and identity systems and chain weaknesses into attack paths. Calcalist reported a $550 million price, which the companies did not confirm. Terra is already offered through Unit 42 and will be built into the Cortex platform."
 },
 "98eb0ea8b2": {
 "cves": [
@@ -12629,6 +12693,13 @@
 "headline": "React2Keys AI-powered campaign steals 50000 credentials",
 "sev": "high",
 "summary": "An automated AI-powered credential theft campaign called React2Keys has stolen over 50,000 credentials from 19,000 hosts across 400 organizations globally. The campaign appears to be actively targeting enterprise environments. Organizations should immediately audit credential usage, reset exposed passwords, and implement enhanced credential monitoring. Review access logs for suspicious activity from compromised credentials and strengthen multi-factor authentication deployment."
+},
+"e893e1ee60": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Fidelity International reports breach of UK personal investing customers",
+"sev": "high",
+"summary": "Fidelity International warned customers of its British personal investing business that hackers obtained names, email addresses, dates of birth and postcodes through an unidentified platform used to email customers. The company has not said how the unauthorised third party gained access, or whether the system was internal or vendor-run. Fidelity says investments and money remain separate from the affected system. The UK business has over 1.7 million customers."
 },
 "e89c57c6d5": {
 "cves": [],
