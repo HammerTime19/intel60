@@ -2393,7 +2393,7 @@
 "affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and 1 more product",
 "cna_cvss": 10.0,
 "cvss": 10.0,
-"date": "2026-12-17",
+"date": "2026-12-23",
 "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
 "disclosed": "2026-12-16",
 "due": "2026-12-19",
@@ -2440,7 +2440,7 @@
 "affects": "Cisco Secure Email 14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620 and 21 more",
 "cna_cvss": 6.5,
 "cvss": 6.5,
-"date": "2026-12-10",
+"date": "2026-12-23",
 "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
 "disclosed": "2026-12-09",
 "due": "2026-12-12",
@@ -3031,7 +3031,7 @@
 "affects": "NetScaler SVM before 14.1-73.64, before 13.1-64.43",
 "cna_cvss": 9.4,
 "cvss": 9.4,
-"date": "2026-12-15",
+"date": "2026-12-23",
 "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
 "disclosed": "2026-12-10",
 "epss": 0.00979,
@@ -3323,7 +3323,7 @@
 "affects": "FortiWeb 8.0.2 to 8.0.5, 7.6.5 to 7.6.9, 7.4.10 to 7.4.13, 7.2.12",
 "cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-12-16",
+"date": "2026-12-23",
 "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
 "disclosed": "2026-12-09",
 "due": "2026-12-19",
@@ -3858,8 +3858,8 @@
 "affects": "BIG-IP 21.1.0 to before 21.1.0.4.0.48.3-EHF, 17.5.0, 17.1.0",
 "cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-12-10",
-"desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+"date": "2026-12-23",
+"desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
 "disclosed": "2026-12-09",
 "due": "2026-12-12",
 "epss": 0.13865,
@@ -4208,7 +4208,7 @@
 "affects": "FortiAnalyzer and 3 more products",
 "cna_cvss": 9.6,
 "cvss": 9.8,
-"date": "2026-12-10",
+"date": "2026-12-23",
 "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
 "disclosed": "2026-12-09",
 "due": "2026-12-13",
@@ -10079,6 +10079,13 @@
 "sev": "critical",
 "summary": "Russian cyberespionage group Turla has deployed a new modular toolset called 'Cereal' to target government Exchange servers in Kazakhstan and Romania. The malware exploits legitimate Microsoft Exchange, Windows, and .NET functions to silently pilfer emails. Notably, it repurposes compromised Exchange servers as command-and-control infrastructure, avoiding external C&C detection. Organizations running Exchange servers should review access logs and implement email security monitoring."
 },
+"924d711ef7": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "US extradites alleged Southeast Asia scam compound boss from Japan",
+"sev": "info",
+"summary": "The U.S. extradited Chinese national Su Yuanmiao, 37, from Japan, the first alleged leader of Southeast Asian scam compounds brought to the U.S. to face charges. He is accused of overseeing cryptocurrency investment scams from the Shunda Park compound in Myanmar, including forced labor and torture of workers. Co-defendants Huang Xingshan and Jiang Wen Jie are in Thai custody."
+},
 "92642746f4": {
 "cves": [
 "CVE-2017-10271",
@@ -12032,6 +12039,20 @@
 "headline": "SBC Medical Group breach exposes 1.6 million people",
 "sev": "high",
 "summary": "SBC Medical Group disclosed two cybersecurity incidents that exposed sensitive customer and employee information affecting 1.6 million people. The company filed notice with the U.S. Securities and Exchange Commission. No details were provided on the nature of the incidents, attackers' identities, or what specific data was compromised. Healthcare organizations should review access logs and monitor for identity theft or fraud among affected individuals."
+},
+"df3144809d": {
+"cves": [
+"CVE-2026-147577",
+"CVE-2026-145717",
+"CVE-2026-131530",
+"CVE-2026-142383",
+"CVE-2026-131524",
+"CVE-2026-141110"
+],
+"date": "2026-12-23",
+"headline": "InfraTrust flags exploited Fortinet, F5, Cisco, Palo Alto flaws",
+"sev": "info",
+"summary": "Eclypsium's December InfraTrust report warns of attacks on Fortinet, F5, Cisco and Palo Alto Networks appliances as threat actors increasingly use AI agents to exploit vulnerabilities. It tracked 141 advisories covering 4,499 vulnerabilities; 49 advisories were rated critical. Exploited flaws include Fortinet FortiManager CVE-2026-147577, Cisco ASA CVE-2026-131524 and Cisco Secure Email Gateway CVE-2026-131530."
 },
 "df5a560c1b": {
 "cves": [],

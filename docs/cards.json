@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:00:58Z",
+ "updated": "2026-12-23T15:31:28Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -9,6 +9,8 @@
    "CVE-2026-105133",
    "CVE-2026-145705",
    "CVE-2026-142383",
+   "CVE-2026-145717",
+   "CVE-2026-147577",
    "CVE-2026-86934",
    "CVE-2026-131524",
    "CVE-2026-146888",
@@ -23,6 +25,7 @@
    "CVE-2025-54249",
    "CVE-2024-37152",
    "CVE-2025-4388",
+   "CVE-2026-131530",
    "CVE-2024-38474",
    "CVE-2025-4576",
    "CVE-2026-152079",
@@ -52,6 +55,7 @@
    "CVE-2026-127227",
    "CVE-2026-151084",
    "CVE-2026-149568",
+   "CVE-2026-141110",
    "CVE-2026-126533",
    "CVE-2026-149565",
    "CVE-2026-150543",
@@ -76,6 +80,302 @@
   ]
  },
  "cards": [
+  {
+   "id": "924d711ef7",
+   "headline": "US extradites alleged Southeast Asia scam compound boss from Japan",
+   "summary": "The U.S. extradited Chinese national Su Yuanmiao, 37, from Japan, the first alleged leader of Southeast Asian scam compounds brought to the U.S. to face charges. He is accused of overseeing cryptocurrency investment scams from the Shunda Park compound in Myanmar, including forced labor and torture of workers. Co-defendants Huang Xingshan and Jiang Wen Jie are in Thai custody.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+   "published": "2026-12-23T15:20:00Z",
+   "added": "2026-12-23T15:30:54Z",
+   "also": [],
+   "reason": "Arrest and extradition, no new attack activity",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Arrest and extradition, no new attack activity"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "df3144809d",
+   "headline": "InfraTrust flags exploited Fortinet, F5, Cisco, Palo Alto flaws",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks on Fortinet, F5, Cisco and Palo Alto Networks appliances as threat actors increasingly use AI agents to exploit vulnerabilities. It tracked 141 advisories covering 4,499 vulnerabilities; 49 advisories were rated critical. Exploited flaws include Fortinet FortiManager CVE-2026-147577, Cisco ASA CVE-2026-131524 and Cisco Secure Email Gateway CVE-2026-131530.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [
+    "CVE-2026-147577",
+    "CVE-2026-145717",
+    "CVE-2026-131530",
+    "CVE-2026-142383",
+    "CVE-2026-131524",
+    "CVE-2026-141110"
+   ],
+   "watch": [
+    "Fortinet",
+    "Palo Alto",
+    "Cisco",
+    "Citrix"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "published": "2026-12-23T15:00:10Z",
+   "added": "2026-12-23T15:30:54Z",
+   "also": [],
+   "reason": "Multiple exploited critical flaws in widely deployed appliances",
+   "roundup": true,
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-23T15:00:10Z",
+    "url": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-147577": {
+     "kev": true,
+     "epss": 0.10608,
+     "pct": 0.96023,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
+     "disclosed": "2026-12-09",
+     "vendor": "Fortinet",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "FortiAnalyzer",
+       "affected": [
+        "8.0.1 to 8.0.2",
+        "7.6.8"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "FortiAnalyzer Cloud",
+       "affected": [
+        "8.0.1 to 8.0.2",
+        "7.6.8"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "FortiManager",
+       "affected": [
+        "8.0.1 to 8.0.2",
+        "7.6.8"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "FortiManager Cloud",
+       "affected": [
+        "8.0.1 to 8.0.2",
+        "7.6.8"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "FortiAnalyzer and 3 more products",
+     "solution": "Upgrade to FortiAnalyzer version 8.0.3 or above; Upgrade to FortiAnalyzer version 7.6.9 or above; Upgrade to FortiAnalyzer Cloud version 8.0.3 or above; Upgrade to FortiAnalyzer Cloud version 7.6.9 or above; Upgrade to FortiManager version 8.0.3 or above; Upgrade to FortiManager version 7.6.9 or…",
+     "advisory": "https://fortiguard.fortinet.com/psirt/#9222",
+     "cna_cvss": 9.6,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
+     "rec_at": "2026-12-23T15:31:28Z",
+     "kev_added": "2026-12-10",
+     "due": "2026-12-13",
+     "ransomware": false
+    },
+    "CVE-2026-145717": {
+     "kev": true,
+     "epss": 0.13865,
+     "pct": 0.96717,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+     "disclosed": "2026-12-09",
+     "vendor": "F5",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "BIG-IP",
+       "affected": [
+        "21.1.0 to before 21.1.0.4.0.48.3-EHF",
+        "17.5.0",
+        "17.1.0"
+       ],
+       "fixed": [
+        "21.1.0.4.0.48.3-EHF"
+       ]
+      }
+     ],
+     "affects": "BIG-IP 21.1.0 to before 21.1.0.4.0.48.3-EHF, 17.5.0, 17.1.0",
+     "fixed_in": "21.1.0.4.0.48.3-EHF",
+     "advisory": "https://my.f5.com/manage/s/article/K000163963",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-23T15:31:28Z",
+     "kev_added": "2026-12-09",
+     "due": "2026-12-12",
+     "ransomware": false
+    },
+    "CVE-2026-131530": {
+     "kev": true,
+     "epss": 0.10178,
+     "pct": 0.959,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
+     "disclosed": "2026-12-09",
+     "vendor": "Cisco",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Cisco Secure Email",
+       "affected": [
+        "14.0.0-698",
+        "13.5.1-277",
+        "13.0.0-392",
+        "14.2.0-620",
+        "13.0.5-007",
+        "13.5.4-038"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Cisco Secure Email 14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620 and 21 more",
+     "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+     "cna_cvss": 6.5,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+     "rec_at": "2026-12-23T15:31:28Z",
+     "kev_added": "2026-12-09",
+     "due": "2026-12-12",
+     "ransomware": false
+    },
+    "CVE-2026-142383": {
+     "kev": true,
+     "epss": 0.75921,
+     "pct": 0.99543,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
+     "disclosed": "2026-12-09",
+     "vendor": "Fortinet",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "FortiWeb",
+       "affected": [
+        "8.0.2 to 8.0.5",
+        "7.6.5 to 7.6.9",
+        "7.4.10 to 7.4.13",
+        "7.2.12"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "FortiWeb 8.0.2 to 8.0.5, 7.6.5 to 7.6.9, 7.4.10 to 7.4.13, 7.2.12",
+     "solution": "Upgrade to FortiWeb version 8.0.6 or above; Upgrade to FortiWeb version 7.6.10 or above; Upgrade to FortiWeb version 7.4.14 or above; Upgrade to FortiWeb version 7.2.13 or above",
+     "advisory": "https://fortiguard.fortinet.com/psirt/#7607",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
+     "rec_at": "2026-12-23T15:31:28Z",
+     "kev_added": "2026-12-16",
+     "due": "2026-12-19",
+     "ransomware": false
+    },
+    "CVE-2026-131524": {
+     "kev": true,
+     "epss": 0.09849,
+     "pct": 0.95796,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
+     "disclosed": "2026-12-16",
+     "vendor": "Cisco",
+     "product_count": 2,
+     "products": [
+      {
+       "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
+       "affected": [
+        "9.16.1",
+        "9.16.1.28",
+        "9.16.2",
+        "9.16.2.3",
+        "9.16.2.7",
+        "9.16.2.11"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
+       "affected": [
+        "7.0.0",
+        "7.0.0.1",
+        "7.0.1",
+        "7.0.1.1",
+        "7.0.2",
+        "7.2.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and 1 more product",
+     "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "rec_at": "2026-12-23T15:31:28Z",
+     "kev_added": "2026-12-16",
+     "due": "2026-12-19",
+     "ransomware": false
+    },
+    "CVE-2026-141110": {
+     "kev": false,
+     "epss": 0.00979,
+     "pct": 0.6402,
+     "cvss": 9.4,
+     "sev": "critical",
+     "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+     "disclosed": "2026-12-10",
+     "vendor": "Citrix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NetScaler SVM",
+       "affected": [
+        "before 14.1-73.64",
+        "before 13.1-64.43"
+       ],
+       "fixed": [
+        "14.1-73.64",
+        "13.1-64.43"
+       ]
+      }
+     ],
+     "affects": "NetScaler SVM before 14.1-73.64, before 13.1-64.43",
+     "fixed_in": "14.1-73.64, 13.1-64.43",
+     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
+     "cna_cvss": 9.4,
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-23T15:31:28Z"
+    }
+   },
+   "cve_checked": "2026-12-23T15:31:27Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [],
+   "timeline": []
+  },
   {
    "id": "8601db45fc",
    "headline": "Cegid cyberattack leads to bank account testing attempts at Qonto",
@@ -5290,7 +5590,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-23T10:00:42Z",
+     "rec_at": "2026-12-23T15:31:28Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -6398,7 +6698,7 @@
      "advisory": "https://fortiguard.fortinet.com/psirt/#7607",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T15:31:28Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -9288,7 +9588,7 @@
      "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
      "cna_cvss": 9.4,
      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T15:31:28Z"
     }
    },
    "cve_checked": "2026-12-15T13:30:46Z",
@@ -11477,7 +11777,7 @@
      "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
      "cna_cvss": 9.4,
      "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-23T15:31:28Z"
     },
     "CVE-2026-141111": {
      "kev": false,
@@ -12510,7 +12810,7 @@
      "advisory": "https://fortiguard.fortinet.com/psirt/#9222",
      "cna_cvss": 9.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T15:31:28Z",
      "kev_added": "2026-12-10",
      "due": "2026-12-13",
      "ransomware": false
@@ -12607,7 +12907,7 @@
      "advisory": "https://fortiguard.fortinet.com/psirt/#7607",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T15:31:28Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -12757,7 +13057,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T15:31:28Z",
      "kev_added": "2026-12-09",
      "due": "2026-12-12",
      "ransomware": false
