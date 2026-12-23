@@ -168,6 +168,8 @@ def timeline(card):
     for s in card.get("stories") or [_story(card)]:
         if s["source"] == "CISA KEV":
             continue
+        if not key and any(e["text"] == s["headline"] for e in events):  # another outlet, nothing new
+            continue
         e = {"at": s["at"][:10], "type": "story", "text": re.sub(r"\s+", " ", s["headline"]), "source": s["source"], "url": s["url"]}
         if ex and ex.get("url") == s["url"]:
             e["type"] = "exploited"

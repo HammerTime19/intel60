@@ -251,6 +251,14 @@ def timeline_html(events):
     return f'<section><h2>How it unfolded</h2><ol class="tl">{rows}</ol></section>'
 
 
+def moved_page(c):
+    """For the old link of a story that was folded into another card: goes to that card, so no outdated text stays online."""
+    url = f"/story/{esc(c['id'])}"
+    return (f'<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8"><title>{esc(c["headline"])} | Intel60</title>\n'
+            f'<meta http-equiv="refresh" content="0; url={url}"><link rel="canonical" href="{SITE}{url}"><meta name="robots" content="noindex"></head>\n'
+            f'<body><p>This story is now part of <a href="{url}">{esc(c["headline"])}</a>.</p></body></html>\n')
+
+
 def story_page(c, cves):
     sev = c.get("severity") or "info"
     title = f"{c['headline']} | Intel60"
@@ -262,7 +270,9 @@ def story_page(c, cves):
     {why_html(sev, c.get("why"), c.get("rated_by") == "rules")}<p class="lede">{esc(c["summary"])}</p>
   </article>"""]
     if c.get("thread"):
-        body += [fix_html(cves.get(c["thread"], {})), timeline_html(c.get("timeline"))]
+        body.append(fix_html(cves.get(c["thread"], {})))
+    if c.get("thread") or len(c.get("timeline") or []) > 1:
+        body.append(timeline_html(c.get("timeline")))
     if c.get("cves"):
         rows = "".join(f'<li><a href="/cve/{esc(v)}">{esc(v)}</a> {cve_chips(cves.get(v, {}))}</li>' for v in c["cves"])
         body.append(f'  <section><h2>Vulnerabilities</h2><ul class="list">{rows}</ul></section>')
@@ -428,6 +438,11 @@ def main():
                 info.update({"kev": True, "due": kev[cve]["due"], "name": kev[cve]["name"], "kev_added": kev[cve]["added"]})
             info["date"] = max(info.get("date", ""), c["published"][:10])
 
+    live = {c["id"] for c in cards}
+    moved = {old: c for c in cards for old in c.get("merged") or [] if old not in live}
+    for old in moved:
+        archive["stories"].pop(old, None)
+
     by_cve = {}
     for sid, s in archive["stories"].items():
         for cve in s["cves"]:
@@ -436,6 +451,9 @@ def main():
     written = 0
     for c in cards:
         written += write_if_changed(DOCS / "story" / f"{c['id']}.html", story_page(c, archive["cves"]))
+    for old, c in moved.items():
+        if (DOCS / "story" / f"{old}.html").exists():
+            written += write_if_changed(DOCS / "story" / f"{old}.html", moved_page(c))
     for cve, stories in by_cve.items():
         stories.sort(key=lambda kv: kv[1]["date"], reverse=True)
         written += write_if_changed(DOCS / "cve" / f"{cve}.html", cve_page(cve, archive["cves"].get(cve, {}), stories, own_card.get(cve)))
