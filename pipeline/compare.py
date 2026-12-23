@@ -8,6 +8,7 @@ Writes compare.json. Run it from the "Compare article summaries" workflow; one r
 
 import copy
 import json
+import os
 import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -16,7 +17,7 @@ import brief
 import config
 
 CASES = Path(__file__).resolve().parent.parent / "tests" / "factcheck_cases.json"
-PER_FEED = 2
+PER_FEED = 3
 
 
 def new_usage():
@@ -45,7 +46,7 @@ def exam(ai, cases, model):
 
 def main():
     ai = brief.provider()
-    cases = json.loads(CASES.read_text(encoding="utf-8"))
+    cases = json.loads(CASES.read_text(encoding="utf-8")) if os.environ.get("EXAM") != "false" else []
     order = sorted(range(len(cases)), key=lambda k: cases[k]["url"][::-1])  # mixes right and wrong cards
     cases = [cases[k] for k in order]
     for c in cases:
@@ -56,7 +57,7 @@ def main():
     cases = [c for c in cases if len(c["text"].split()) > 60]
     out = {"exam": {}, "cases": cases}
     with ThreadPoolExecutor(1) as pool:  # one at a time: exam() swaps the configured model
-        for model in (config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL):
+        for model in (config.FACT_CHECK_MODEL, config.FACT_CHECK_CHEAP_MODEL) if cases else ():
             checked, usage = pool.submit(exam, ai, cases, model).result()
             done = [(c, d) for c, d in zip(cases, checked) if d["check"]]
             wrong = [d for c, d in done if c["wrong"]]
@@ -78,7 +79,9 @@ def main():
         brief.add_usage(usage, config.MODELS[ai], tin, tout)
         write_cost = usage["cost"] if not start else write_cost
         drafts = copy.deepcopy(results)
+        brief.shorten(ai, results, usage)
         brief.fact_check(ai, batch, results, usage)
+        brief.shorten(ai, results, usage)
         fresh += [{"title": batch[d["i"]]["title"], "url": batch[d["i"]]["url"], "text": batch[d["i"]]["text"], "draft": d, "final": r} for d, r in zip(drafts, results)]
     out["fresh"], out["fresh_usage"] = fresh, usage
     print(f"{len(fresh)} new stories: ${usage['cost']:.3f} (first batch written for ${write_cost:.4f})")
