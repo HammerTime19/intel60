@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:30:56Z",
+ "updated": "2026-12-23T12:00:59Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -75,6 +75,28 @@
   ]
  },
  "cards": [
+  {
+   "id": "9b0c765aee",
+   "headline": "Sompo says vendor breach may have exposed 27.57M records",
+   "summary": "Japanese insurer Sompo says hackers breached i-entry, a customer survey system run by vendor Scala Communications, on December 4 and had access for about 15 hours. Roughly 27.57 million records may be affected, including policyholder names, contact details, policy numbers and dates of birth, plus free-text survey responses that may contain health information. Employee data may also be involved.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "published": "2026-12-23T11:49:58Z",
+   "added": "2026-12-23T12:00:57Z",
+   "also": [],
+   "reason": "27.57M records possibly exposed, health-related data possible",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "27.57M records possibly exposed, health-related data possible"
+   ],
+   "timeline": []
+  },
   {
    "id": "6a2f2ad436",
    "headline": "Voya Financial breach exposes financial advisors' personal data",
@@ -13608,24 +13630,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "5f31af369b",
-   "headline": "Microsoft fixes SQL Server performance issues post-Windows update",
-   "summary": "Microsoft resolved a known issue affecting SQL Server performance after October 2026 Windows updates. The problem caused linked server connections using OLE DB providers to remain open after queries completed, gradually degrading performance. Fixes are available via December 2026 cumulative updates. Administrators unable to deploy immediately can restart SQL services as a temporary workaround, though this kills active queries and may not fully resolve the issue long-term.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
-   "published": "2026-12-09T11:56:28Z",
-   "added": "2026-12-09T12:30:36Z",
-   "also": [],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
