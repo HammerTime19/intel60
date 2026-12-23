@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:00:42Z",
+ "updated": "2026-12-23T08:30:54Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -75,6 +75,69 @@
   ]
  },
  "cards": [
+  {
+   "id": "e5428efaa3",
+   "headline": "WhatsApp begins rolling out hybrid post-quantum encryption for chats",
+   "summary": "Meta says WhatsApp has begun rolling out hybrid post-quantum protection for end-to-end encryption of one-on-one chats on mobile and web. The design layers a quantum-resistant algorithm over existing encryption, so an attacker would need to break both. Meta did not say how many chats are covered, and users cannot check coverage or need to take action.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "published": "2026-12-23T08:21:46Z",
+   "added": "2026-12-23T08:30:53Z",
+   "also": [],
+   "reason": "Defensive upgrade, no attack or user action",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Defensive upgrade, no attack or user action"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "d99de70972",
+   "headline": "Ivanti breach attackers signed in with secrets they created",
+   "summary": "Microsoft says attackers who stole credentials from Ivanti's cloud service desk added their own client secrets and certificates in customers' Microsoft tenants between December 18 and 21, then signed in with the new secrets. Replacing the stolen Ivanti credentials alone can leave attackers a way back in. Attackers also searched mailboxes for terms like password and API key.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Entra",
+    "Ivanti"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "published": "2026-12-23T08:06:55Z",
+   "added": "2026-12-23T08:30:53Z",
+   "also": [],
+   "reason": "Stolen Ivanti credentials used against customer tenants",
+   "roundup": true,
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-23T08:06:55Z",
+    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1528",
+     "name": "Steal Application Access Token"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Stolen Ivanti credentials used against customer tenants"
+   ],
+   "timeline": []
+  },
   {
    "id": "8e0376cbfe",
    "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",

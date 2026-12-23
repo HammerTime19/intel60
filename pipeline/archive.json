@@ -11696,6 +11696,13 @@
 "sev": "high",
 "summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with some manual processes; jurors were told not to report Wednesday. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are involved."
 },
+"d99de70972": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Ivanti breach attackers signed in with secrets they created",
+"sev": "critical",
+"summary": "Microsoft says attackers who stole credentials from Ivanti's cloud service desk added their own client secrets and certificates in customers' Microsoft tenants between December 18 and 21, then signed in with the new secrets. Replacing the stolen Ivanti credentials alone can leave attackers a way back in. Attackers also searched mailboxes for terms like password and API key."
+},
 "d9a0f8bfa3": {
 "cves": [],
 "date": "2026-11-06",
@@ -12019,6 +12026,13 @@
 "headline": "US seizes $1.2B from Binance theft, shuts FaceStealer",
 "sev": "high",
 "summary": "The Department of Justice and FBI announced coordinated actions against North Korea-linked cryptocurrency theft operations. Federal authorities seized $1.2 billion in stolen cryptocurrency from a Binance breach and dismantled FaceStealer tools used by attackers. The operations target cryptocurrency exchanges and related infrastructure. Defenders should review cryptocurrency security policies and monitor for tool variants."
+},
+"e5428efaa3": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "WhatsApp begins rolling out hybrid post-quantum encryption for chats",
+"sev": "info",
+"summary": "Meta says WhatsApp has begun rolling out hybrid post-quantum protection for end-to-end encryption of one-on-one chats on mobile and web. The design layers a quantum-resistant algorithm over existing encryption, so an attacker would need to break both. Meta did not say how many chats are covered, and users cannot check coverage or need to take action."
 },
 "e5f38235f3": {
 "cves": [],
