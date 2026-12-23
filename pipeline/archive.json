@@ -5810,6 +5810,13 @@
 "sev": "high",
 "summary": "Refrigeration systems across European supermarkets and grocery stores were compromised in a second coordinated attack within recent weeks. Attackers manipulated temperature controls to spoil food inventory. The incidents suggest organized targeting of retail infrastructure. Affected retailers should audit IoT device access controls, change default credentials, and implement network segmentation for critical systems."
 },
+"00e330a8dc": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Voya Financial breach exposes financial advisors' personal data",
+"sev": "high",
+"summary": "Voya Financial disclosed a cyberattack in a December 21 SEC filing. It detected unauthorized access to two online portals on October 29; one, Voya for Professionals, exposed information such as names and Social Security numbers. Filings in Texas and South Carolina show at least 7,696 people affected, though Voya has not disclosed a total. Customer funds remained secure and operations were not disrupted."
+},
 "00f16364ac": {
 "cves": [],
 "date": "2026-11-25",
@@ -11944,9 +11951,9 @@
 "CVE-2026-129922"
 ],
 "date": "2026-12-18",
-"headline": "ServiceNow AI Platform sandbox escape exploited",
+"headline": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
 "sev": "critical",
-"summary": "ServiceNow patched CVE-2026-138442 (CVSS 9.3), a critical sandbox escape in ServiceNow AI Platform that could let unauthenticated users execute arbitrary code. ServiceNow detected limited exploitation before remediation and notified affected customers. Two additional flaws (access control, XSS) were also fixed. Updates are deployed to hosted instances; self-hosted customers should apply them as soon as possible."
+"summary": "CISA added CVE-2026-138442, a CVSS 9.3 sandbox escape in the ServiceNow AI Platform, to its KEV catalog and told federal agencies to patch by December 25. The unauthenticated flaw lets remote attackers bypass script sandbox restrictions and run arbitrary code. ServiceNow said it detected limited exploitation before remediation and notified affected customers. Fixes cover Zurich, Australia and Brazil releases, with Yokohama also covered per the CVE record. Hosted instances were patched; self-hosted customers should apply updates or upgrade now. A high-severity XSS flaw and a medium access control flaw were also fixed."
 },
 "e23f07d99f": {
 "cves": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:00:53Z",
+ "updated": "2026-12-23T09:31:10Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -75,6 +75,249 @@
   ]
  },
  "cards": [
+  {
+   "id": "e20f692d93",
+   "headline": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
+   "summary": "CISA added CVE-2026-138442, a CVSS 9.3 sandbox escape in the ServiceNow AI Platform, to its KEV catalog and told federal agencies to patch by December 25. The unauthenticated flaw lets remote attackers bypass script sandbox restrictions and run arbitrary code. ServiceNow said it detected limited exploitation before remediation and notified affected customers. Fixes cover Zurich, Australia and Brazil releases, with Yokohama also covered per the CVE record. Hosted instances were patched; self-hosted customers should apply updates or upgrade now. A high-severity XSS flaw and a medium access control flaw were also fixed.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-133518",
+    "CVE-2026-129922"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "published": "2026-12-18T05:21:43Z",
+   "added": "2026-12-18T06:01:03Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-138442": {
+     "kev": true,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
+     "epss0": 0.00624,
+     "epss": 0.01582,
+     "pct": 0.7693,
+     "disclosed": "2026-12-17",
+     "vendor": "ServiceNow",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "ServiceNow AI Platform",
+       "affected": [
+        "before Yokohama Patch 13 Hot Fix 5a",
+        "before Zurich Patch 10 Hot Fix 4b",
+        "before Zurich Patch 12",
+        "before Zurich Patch 12a",
+        "before Zurich Patch 13",
+        "before Australia Patch 5"
+       ],
+       "fixed": [
+        "Yokohama Patch 13 Hot Fix 5a",
+        "Zurich Patch 10 Hot Fix 4b",
+        "Zurich Patch 12",
+        "Zurich Patch 12a",
+        "Zurich Patch 13",
+        "Australia Patch 5"
+       ]
+      }
+     ],
+     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 10 Hot Fix 4b, before Zurich Patch 12, before Zurich Patch 12a and 8 more",
+     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Zurich Patch 12, Zurich Patch 12a and 8 more",
+     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-23T09:31:09Z",
+     "kev_added": "2026-12-22",
+     "due": "2026-12-25",
+     "ransomware": false
+    },
+    "CVE-2026-133518": {
+     "kev": false,
+     "cvss": 6.9,
+     "sev": "medium",
+     "desc": "ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Further, the vulnerability is addressed in the listed patches and hot fixes.",
+     "epss0": 0.00419,
+     "epss": 0.01005,
+     "pct": 0.6479,
+     "disclosed": "2026-12-17",
+     "vendor": "ServiceNow",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "ServiceNow AI Platform",
+       "affected": [
+        "before Yokohama Patch 13 Hot Fix 5a",
+        "before Zurich Patch 12",
+        "before Zurich Patch 12a",
+        "before Zurich Patch 12b",
+        "before Zurich Patch 13",
+        "before Zurich Patch 14"
+       ],
+       "fixed": [
+        "Yokohama Patch 13 Hot Fix 5a",
+        "Zurich Patch 12",
+        "Zurich Patch 12a",
+        "Zurich Patch 12b",
+        "Zurich Patch 13",
+        "Zurich Patch 14"
+       ]
+      }
+     ],
+     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 13 more",
+     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 13 more",
+     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+     "cna_cvss": 6.9,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-23T09:31:09Z"
+    },
+    "CVE-2026-129922": {
+     "kev": false,
+     "cvss": 8.7,
+     "sev": "high",
+     "desc": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
+     "epss0": 0.00497,
+     "epss": 0.00914,
+     "pct": 0.61942,
+     "disclosed": "2026-12-17",
+     "vendor": "ServiceNow",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "ServiceNow AI Platform",
+       "affected": [
+        "before Yokohama Patch 13 Hot Fix 5a",
+        "before Zurich Patch 12",
+        "before Zurich Patch 12a",
+        "before Zurich Patch 12b",
+        "before Zurich Patch 13",
+        "before Australia Patch 5a"
+       ],
+       "fixed": [
+        "Yokohama Patch 13 Hot Fix 5a",
+        "Zurich Patch 12",
+        "Zurich Patch 12a",
+        "Zurich Patch 12b",
+        "Zurich Patch 13",
+        "Australia Patch 5a"
+       ]
+      }
+     ],
+     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 10 more",
+     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 10 more",
+     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+     "cna_cvss": 8.7,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
+     "rec_at": "2026-12-23T09:31:09Z"
+    }
+   },
+   "cve_checked": "2026-12-18T06:01:24Z",
+   "thread": "CVE-2026-138442",
+   "stories": [
+    {
+     "at": "2026-12-18T05:21:43Z",
+     "id": "e20f692d93",
+     "headline": "ServiceNow AI Platform sandbox escape exploited",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "at": "2026-12-22T00:00:00Z",
+     "id": "03da5e1a82",
+     "headline": "ServiceNow AI Platform unsafe reflection flaw in KEV",
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+    },
+    {
+     "at": "2026-12-23T09:22:29Z",
+     "id": "38749b4077",
+     "headline": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    }
+   ],
+   "merged": [
+    "03da5e1a82",
+    "38749b4077"
+   ],
+   "updated": "2026-12-23T09:31:09Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.3",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "ServiceNow AI Platform sandbox escape exploited",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+    },
+    {
+     "at": "2026-12-22",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 25"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "exploited",
+     "text": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    }
+   ],
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T09:22:29Z",
+    "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+    "state": "yes"
+   },
+   "text_at": "2026-12-23T09:22:29Z"
+  },
+  {
+   "id": "00e330a8dc",
+   "headline": "Voya Financial breach exposes financial advisors' personal data",
+   "summary": "Voya Financial disclosed a cyberattack in a December 21 SEC filing. It detected unauthorized access to two online portals on October 29; one, Voya for Professionals, exposed information such as names and Social Security numbers. Filings in Texas and South Carolina show at least 7,696 people affected, though Voya has not disclosed a total. Customer funds remained secure and operations were not disrupted.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "published": "2026-12-23T09:15:10Z",
+   "added": "2026-12-23T09:30:55Z",
+   "also": [],
+   "reason": "Advisors' data stolen; at least 7,696 people affected",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Advisors' data stolen; at least 7,696 people affected"
+   ],
+   "timeline": []
+  },
   {
    "id": "3645aa3740",
    "headline": "Israeli-Russian man pleads guilty to laundering Nomad Bridge heist funds",
@@ -1102,200 +1345,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "e20f692d93",
-   "headline": "ServiceNow AI Platform sandbox escape exploited",
-   "summary": "ServiceNow patched CVE-2026-138442 (CVSS 9.3), a critical sandbox escape in ServiceNow AI Platform that could let unauthenticated users execute arbitrary code. ServiceNow detected limited exploitation before remediation and notified affected customers. Two additional flaws (access control, XSS) were also fixed. Updates are deployed to hosted instances; self-hosted customers should apply them as soon as possible.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-138442",
-    "CVE-2026-133518",
-    "CVE-2026-129922"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "published": "2026-12-18T05:21:43Z",
-   "added": "2026-12-18T06:01:03Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-138442": {
-     "kev": true,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
-     "epss0": 0.00624,
-     "epss": 0.01582,
-     "pct": 0.7693,
-     "disclosed": "2026-12-17",
-     "vendor": "ServiceNow",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "ServiceNow AI Platform",
-       "affected": [
-        "before Yokohama Patch 13 Hot Fix 5a",
-        "before Zurich Patch 10 Hot Fix 4b",
-        "before Zurich Patch 12",
-        "before Zurich Patch 12a",
-        "before Zurich Patch 13",
-        "before Australia Patch 5"
-       ],
-       "fixed": [
-        "Yokohama Patch 13 Hot Fix 5a",
-        "Zurich Patch 10 Hot Fix 4b",
-        "Zurich Patch 12",
-        "Zurich Patch 12a",
-        "Zurich Patch 13",
-        "Australia Patch 5"
-       ]
-      }
-     ],
-     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 10 Hot Fix 4b, before Zurich Patch 12, before Zurich Patch 12a and 8 more",
-     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Zurich Patch 12, Zurich Patch 12a and 8 more",
-     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-22",
-     "due": "2026-12-25",
-     "ransomware": false
-    },
-    "CVE-2026-133518": {
-     "kev": false,
-     "cvss": 6.9,
-     "sev": "medium",
-     "desc": "ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Further, the vulnerability is addressed in the listed patches and hot fixes.",
-     "epss0": 0.00419,
-     "epss": 0.01005,
-     "pct": 0.6479,
-     "disclosed": "2026-12-17",
-     "vendor": "ServiceNow",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "ServiceNow AI Platform",
-       "affected": [
-        "before Yokohama Patch 13 Hot Fix 5a",
-        "before Zurich Patch 12",
-        "before Zurich Patch 12a",
-        "before Zurich Patch 12b",
-        "before Zurich Patch 13",
-        "before Zurich Patch 14"
-       ],
-       "fixed": [
-        "Yokohama Patch 13 Hot Fix 5a",
-        "Zurich Patch 12",
-        "Zurich Patch 12a",
-        "Zurich Patch 12b",
-        "Zurich Patch 13",
-        "Zurich Patch 14"
-       ]
-      }
-     ],
-     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 13 more",
-     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 13 more",
-     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-     "cna_cvss": 6.9,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-129922": {
-     "kev": false,
-     "cvss": 8.7,
-     "sev": "high",
-     "desc": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
-     "epss0": 0.00497,
-     "epss": 0.00914,
-     "pct": 0.61942,
-     "disclosed": "2026-12-17",
-     "vendor": "ServiceNow",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "ServiceNow AI Platform",
-       "affected": [
-        "before Yokohama Patch 13 Hot Fix 5a",
-        "before Zurich Patch 12",
-        "before Zurich Patch 12a",
-        "before Zurich Patch 12b",
-        "before Zurich Patch 13",
-        "before Australia Patch 5a"
-       ],
-       "fixed": [
-        "Yokohama Patch 13 Hot Fix 5a",
-        "Zurich Patch 12",
-        "Zurich Patch 12a",
-        "Zurich Patch 12b",
-        "Zurich Patch 13",
-        "Australia Patch 5a"
-       ]
-      }
-     ],
-     "affects": "ServiceNow AI Platform before Yokohama Patch 13 Hot Fix 5a, before Zurich Patch 12, before Zurich Patch 12a, before Zurich Patch 12b and 10 more",
-     "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 12, Zurich Patch 12a, Zurich Patch 12b and 10 more",
-     "advisory": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
-     "cna_cvss": 8.7,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:L/SI:L/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-18T06:01:24Z",
-   "thread": "CVE-2026-138442",
-   "stories": [
-    {
-     "at": "2026-12-18T05:21:43Z",
-     "id": "e20f692d93",
-     "headline": "ServiceNow AI Platform sandbox escape exploited",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-     "at": "2026-12-22T00:00:00Z",
-     "id": "03da5e1a82",
-     "headline": "ServiceNow AI Platform unsafe reflection flaw in KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
-    }
-   ],
-   "merged": [
-    "03da5e1a82"
-   ],
-   "updated": "2026-12-22T00:00:00Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.3",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "ServiceNow AI Platform sandbox escape exploited",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-    },
-    {
-     "at": "2026-12-22",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 25"
-    }
-   ]
   },
   {
    "id": "3b27e6fce4",
@@ -13533,32 +13582,6 @@
    "added": "2026-12-09T11:30:50Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "ee4180b5a2",
-   "headline": "December Patch Tuesday: Adobe, Arista, Fortra, Ivanti, Nvidia, WatchGuard",
-   "summary": "Adobe patched 116 vulnerabilities across 10 products including critical XXE in ColdFusion enabling code execution. Ivanti released fixes for critical unauthenticated RCE in IT Service Management and admin-access flaws in Virtual Traffic Manager. WatchGuard patched six critical issues in Fireware OS. Nvidia and Arista also fixed critical flaws, and Fortra fixed high-severity and lesser bugs. No active exploitation reported at disclosure.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "Ivanti"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/",
-   "published": "2026-12-09T09:11:10Z",
-   "added": "2026-12-09T09:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
