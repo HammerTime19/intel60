@@ -135,6 +135,30 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Zyxel"
 },
+"CVE-2022-0434": {
+"affects": "Page View Count before 2.4.15",
+"cvss": 9.8,
+"date": "2026-12-23",
+"desc": "The Page View Count WordPress plugin before 2.4.15 does not sanitise and escape the post_ids parameter before using it in a SQL statement via a REST endpoint, available to both unauthenticated and authenticated users. As a result, unauthenticated attackers could perform SQL injection attacks",
+"disclosed": "2022-03-07",
+"epss": 0.14783,
+"fixed_in": "2.4.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 2.4.15"
+],
+"fixed": [
+"2.4.15"
+],
+"name": "Page View Count"
+}
+],
+"rec_at": true,
+"sev": "critical"
+},
 "CVE-2022-26771": {
 "advisory": "https://support.apple.com/en-us/HT213258",
 "affects": "watchOS before 8.6, before 15.5",
@@ -1181,6 +1205,42 @@
 "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
 "vendor": "Trellix"
 },
+"CVE-2026-107509": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
+"affects": "Grafana OSS and 1 more product",
+"cna_cvss": 6.5,
+"cvss": 6.5,
+"date": "2026-12-23",
+"desc": "A user with the Viewer role can make Grafana allocate an unbounded amount of memory, and crash it, with a single SQL Expression query that casts a value to a very large BINARY length (memory allocation with excessive size value).",
+"disclosed": "2026-11-11",
+"epss": 0.00413,
+"kev": false,
+"product_count": 2,
+"products": [
+{
+"affected": [
+"13.1.0 to 13.1.9",
+"13.2.0 to 13.2.5",
+"13.3.0 and earlier"
+],
+"fixed": [],
+"name": "Grafana OSS"
+},
+{
+"affected": [
+"13.1.0 to 13.1.9",
+"13.2.0 to 13.2.5",
+"13.3.0 and earlier"
+],
+"fixed": [],
+"name": "Grafana Enterprise"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
+"vendor": "Grafana"
+},
 "CVE-2026-109618": {
 "cvss": 9.8,
 "date": "2026-11-19",
@@ -1211,6 +1271,61 @@
 "epss0": 0.00543,
 "kev": false,
 "sev": "critical"
+},
+"CVE-2026-111006": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2026-111006",
+"affects": "Grafana Enterprise and 1 more product",
+"cna_cvss": 5.9,
+"cvss": 5.9,
+"date": "2026-12-23",
+"desc": "Grafana OSS and Grafana Enterprise include the full download URL of each plugin configured for installation at startup (through [plugins] preinstall, preinstall_sync or the GF_INSTALL_PLUGINS environment variable) in the frontend settings served to unauthenticated visitors. Anyone who can reach the server can therefore read any credential or token embedded in such a URL, such as basic-auth credentials for a private plugin repository (exposure of sensitive information to an unauthorized actor).",
+"disclosed": "2026-12-09",
+"epss": 0.00623,
+"fixed_in": "12.4.17, 13.0.15, 13.1.12, 13.2.8 and 1 more",
+"kev": false,
+"product_count": 2,
+"products": [
+{
+"affected": [
+"11.5.0 to 11.5.10",
+"11.6.0",
+"12.0.0 to 12.3.11",
+"12.4.0 to before 12.4.17",
+"13.0.0 to before 13.0.15",
+"13.1.0 to before 13.1.12"
+],
+"fixed": [
+"12.4.17",
+"13.0.15",
+"13.1.12",
+"13.2.8",
+"13.3.3"
+],
+"name": "Grafana Enterprise"
+},
+{
+"affected": [
+"11.5.0 to 11.5.10",
+"11.6.0",
+"12.0.0 to 12.3.11",
+"12.4.0 to before 12.4.17",
+"13.0.0 to before 13.0.15",
+"13.1.0 to before 13.1.12"
+],
+"fixed": [
+"12.4.17",
+"13.0.15",
+"13.1.12",
+"13.2.8",
+"13.3.3"
+],
+"name": "Grafana OSS"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
+"vendor": "Grafana"
 },
 "CVE-2026-111182": {
 "affects": "orjson 2.0.10 to 3.13.0",
@@ -1976,17 +2091,37 @@
 "sev": "critical"
 },
 "CVE-2026-125812": {
+"affects": "WP Rocket before 3.24.2",
+"cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-11-30",
+"date": "2026-12-23",
 "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
+"disclosed": "2026-11-25",
 "epss": 0.47223,
 "epss0": 0.01307,
+"fixed_in": "3.24.2",
 "jump": {
 "at": "2026-12-08T18:30:39Z",
 "from": 0.01307
 },
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 3.24.2"
+],
+"fixed": [
+"3.24.2"
+],
+"name": "WP Rocket"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "Update the WordPress WP Rocket plugin to the latest available version (at least 3.24.2).",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "WP Media"
 },
 "CVE-2026-126124": {
 "advisory": "https://hub.ivanti.com/s/article/Security-Advisory-Ivanti-ITSM-Multiple-CVEs",
@@ -2361,6 +2496,90 @@
 "epss0": 0.04764,
 "kev": false,
 "sev": "high"
+},
+"CVE-2026-130388": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
+"affects": "Grafana OSS and 1 more product",
+"cna_cvss": 7.1,
+"cvss": 7.1,
+"date": "2026-12-23",
+"desc": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
+"disclosed": "2026-12-22",
+"epss": 0.00278,
+"kev": false,
+"product_count": 2,
+"products": [
+{
+"affected": [
+"9.0.0 to 11.6.16",
+"12.0.0",
+"12.3.0",
+"12.4.0",
+"13.0.0",
+"13.1.0"
+],
+"fixed": [],
+"name": "Grafana OSS"
+},
+{
+"affected": [
+"9.0.0 to 11.6.16",
+"12.0.0",
+"12.3.0",
+"12.4.0",
+"13.0.0",
+"13.1.0"
+],
+"fixed": [],
+"name": "Grafana Enterprise"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
+"vendor": "Grafana"
+},
+"CVE-2026-130389": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
+"affects": "Grafana OSS and 1 more product",
+"cna_cvss": 7.6,
+"cvss": 7.6,
+"date": "2026-12-23",
+"desc": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
+"disclosed": "2026-12-22",
+"epss": 0.00309,
+"kev": false,
+"product_count": 2,
+"products": [
+{
+"affected": [
+"9.5.0 to 11.6.16",
+"12.0.0",
+"12.3.0",
+"12.4.0",
+"13.0.0",
+"13.1.0"
+],
+"fixed": [],
+"name": "Grafana OSS"
+},
+{
+"affected": [
+"9.5.0 to 11.6.16",
+"12.0.0",
+"12.3.0",
+"12.4.0",
+"13.0.0",
+"13.1.0"
+],
+"fixed": [],
+"name": "Grafana Enterprise"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
+"vendor": "Grafana"
 },
 "CVE-2026-130807": {
 "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
@@ -3412,6 +3631,46 @@
 "solution": "WatchGuard System Manager 2026.5",
 "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:N",
 "vendor": "WatchGuard"
+},
+"CVE-2026-142621": {
+"advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
+"affects": "Grafana OSS and 1 more product",
+"cna_cvss": 9.2,
+"cvss": 9.2,
+"date": "2026-12-23",
+"desc": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions…",
+"disclosed": "2026-12-22",
+"epss": 0.0041,
+"kev": false,
+"product_count": 2,
+"products": [
+{
+"affected": [
+"12.1.10",
+"12.2.8",
+"12.3.6",
+"12.4.2",
+"13.0.0"
+],
+"fixed": [],
+"name": "Grafana OSS"
+},
+{
+"affected": [
+"12.1.10",
+"12.2.8",
+"12.3.6",
+"12.4.2",
+"13.0.0"
+],
+"fixed": [],
+"name": "Grafana Enterprise"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "Grafana"
 },
 "CVE-2026-142748": {
 "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
@@ -12033,6 +12292,19 @@
 "sev": "critical",
 "summary": "Two critical flaws in Xen hypervisor allow a malicious guest virtual machine to read and write memory of other VMs on the same host, including dom0. All Xen versions 4.6 and later are vulnerable. Patches are available with no known workaround. Administrators should apply patches immediately and isolate untrusted VMs until updates are deployed."
 },
+"def381b684": {
+"cves": [
+"CVE-2026-142621",
+"CVE-2026-130389",
+"CVE-2026-130388",
+"CVE-2026-107509",
+"CVE-2026-111006"
+],
+"date": "2026-12-23",
+"headline": "Grafana patches critical SQL Expressions flaw allowing possible code execution",
+"sev": "high",
+"summary": "Grafana Labs patched CVE-2026-142621 (CVSS 9.2), a race condition in SQL Expressions that could crash a server and may allow arbitrary code execution as the Grafana process. Any user with the Viewer role, and anonymous visitors where enabled, can reach it. The feature is on by default in Grafana 13.1.0; earlier versions are affected only when the toggle is on. CISA has recorded no known exploitation."
+},
 "df29d71aed": {
 "cves": [],
 "date": "2026-11-19",
@@ -12708,6 +12980,16 @@
 "headline": "CIA and ODNI breach exposes unclassified intelligence analysis data",
 "sev": "high",
 "summary": "The CIA and Office of the Director of National Intelligence discovered a breach of an open-source intelligence analysis system, exposing unclassified information. Classified networks and other systems were not compromised. While labeled unclassified, the exposed data includes sensitive OSINT materials like satellite imagery and commercial data feeds that reveal analytical priorities to adversaries. The breach is the latest in a series affecting U.S. security agencies."
+},
+"f53af1ab99": {
+"cves": [
+"CVE-2026-125812",
+"CVE-2022-0434"
+],
+"date": "2026-12-23",
+"headline": "AI pentest framework used to hijack five download sites with malware",
+"sev": "high",
+"summary": "A Russian-speaking operator used the open-source AI pentesting framework PentestCode to compromise five gaming and software download sites, including Vimm's Lair, MyRealGames, Ziperto, Windows10Download and ETS2World, swapping legitimate downloads for a remote access bot loader. The campaign targeted 36 domains in total. Censys found over 3,060 files exposed on the attacker's server. Entry points included SQL injection, authorization bypass and the WP Rocket flaw CVE-2026-125812."
 },
 "f53dd46908": {
 "cves": [
