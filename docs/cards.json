@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:01:07Z",
+ "updated": "2026-12-23T18:28:40Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -9,7 +9,9 @@
    "CVE-2026-105133",
    "CVE-2026-145705",
    "CVE-2026-142383",
+   "CVE-2026-125615",
    "CVE-2026-145717",
+   "CVE-2026-133323",
    "CVE-2026-147577",
    "CVE-2026-86934",
    "CVE-2026-131524",
@@ -19,7 +21,9 @@
    "CVE-2026-151754",
    "CVE-2026-58073",
    "CVE-2025-46337",
+   "CVE-2026-133303",
    "CVE-2026-120017",
+   "CVE-2026-156441",
    "CVE-2025-4123",
    "CVE-2023-45648",
    "CVE-2025-54249",
@@ -29,20 +33,20 @@
    "CVE-2024-38474",
    "CVE-2025-4576",
    "CVE-2026-152079",
-   "CVE-2026-146859",
    "CVE-2022-26771",
-   "CVE-2026-146868",
    "CVE-2022-32793",
    "CVE-2024-25608",
    "CVE-2024-3157",
    "CVE-2026-154269",
-   "CVE-2026-146857",
    "CVE-2026-58072",
-   "CVE-2026-146879",
+   "CVE-2026-133311",
    "CVE-2026-152070",
+   "CVE-2026-133324",
+   "CVE-2026-133275",
    "CVE-2026-41225",
+   "CVE-2026-144980",
    "CVE-2026-145459",
-   "CVE-2026-155117",
+   "CVE-2026-156442",
    "CVE-2026-115560",
    "CVE-2026-98432",
    "CVE-2026-129289",
@@ -84,6 +88,28 @@
   ]
  },
  "cards": [
+  {
+   "id": "00371fc741",
+   "headline": "US lawmakers urge financial sector to accelerate post-quantum encryption",
+   "summary": "Leaders of the House Financial Services and Intelligence committees, with their ranking Democrats, sent a letter to 48 trade associations, including the American Bankers Association and SWIFT, urging a faster move to post-quantum cryptography. The letter calls for a 'cryptographic sprint', warns of criminal groups using open-weight AI models, and asks institutions to flag barriers.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+   "published": "2026-12-23T18:15:10Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "Policy letter, no incident reported",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Policy letter, no incident reported"
+   ],
+   "timeline": []
+  },
   {
    "id": "eddce57f8f",
    "headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
@@ -2061,6 +2087,369 @@
    "updated": "2026-12-23T03:45:41Z"
   },
   {
+   "id": "8ff3fb6a32",
+   "headline": "CISA adds Six Apart Movable Type data exposure flaw to KEV",
+   "summary": "CISA added CVE-2026-144980, an observable discrepancy flaw in Six Apart Movable Type's Data API, to its Known Exploited Vulnerabilities catalog. A remote, unauthenticated attacker can obtain sensitive information through list endpoints. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, assess internet exposure of Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "CISA KEV listing, unauthenticated data exposure",
+   "thread": "CVE-2026-144980",
+   "cve_info": {
+    "CVE-2026-144980": {
+     "kev": true,
+     "epss": 0.00759,
+     "pct": 0.5719,
+     "cvss": 8.7,
+     "sev": "high",
+     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 7.5,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "rec_at": "2026-12-23T18:28:37Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:17Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 8.7",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    }
+   ]
+  },
+  {
+   "id": "2a20004da4",
+   "headline": "CISA adds Six Apart Movable Type command injection flaw to KEV",
+   "summary": "CISA added CVE-2026-125615, an OS command injection flaw in Six Apart Movable Type's mt-wizard.cgi, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can run arbitrary operating system commands with a specially crafted request. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, check internet-exposed Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "Unauthenticated command execution, listed as exploited",
+   "thread": "CVE-2026-125615",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-125615": {
+     "kev": true,
+     "epss": 0.26413,
+     "pct": 0.98109,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+     "disclosed": "2026-12-01",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "PowerCMS",
+       "affected": [
+        "7.00 to 7.2",
+        "6.00 to 6.84",
+        "5.00 to 5.44"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Movable Type and 4 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-23T18:28:37Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:23Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.3",
+    "no login needed",
+    "26% exploit odds"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-01",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    }
+   ]
+  },
+  {
+   "id": "5cbba08229",
+   "headline": "CISA adds Quantum CatDV missing-authentication flaw to KEV",
+   "summary": "CISA added CVE-2026-156441, a missing authentication flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. A remote unauthenticated attacker can create a user account, including an administrator account, and use it to gain authenticated access. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, restrict exposure of CatDV servers, and review for unexpected user accounts.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "Unauthenticated admin account creation, listed as exploited",
+   "thread": "CVE-2026-156441",
+   "attack": [
+    {
+     "id": "T1136",
+     "name": "Create Account"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-156441": {
+     "kev": true,
+     "epss": 0.00817,
+     "pct": 0.59096,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+     "disclosed": "2026-12-21",
+     "vendor": "Quantum",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "CatDV",
+       "affected": [
+        "before 10.8.1"
+       ],
+       "fixed": [
+        "10.8.1"
+       ]
+      }
+     ],
+     "affects": "CatDV before 10.8.1",
+     "fixed_in": "10.8.1",
+     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
+     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+     "cna_cvss": 9.1,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-23T18:28:37Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:30Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.1",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-21",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    }
+   ]
+  },
+  {
+   "id": "4cb3b36621",
+   "headline": "CISA adds Quantum CatDV SQL injection flaw to KEV",
+   "summary": "CISA added CVE-2026-156442, an SQL injection flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. The flaw requires a highly privileged authenticated user and can affect application confidentiality and integrity over the network. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations and restrict privileged CatDV accounts until patched.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-156442"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "Listed as exploited, needs privileged authenticated access",
+   "thread": "CVE-2026-156442",
+   "cve_info": {
+    "CVE-2026-156442": {
+     "kev": true,
+     "epss": 0.00457,
+     "pct": 0.41259,
+     "cvss": 7.7,
+     "sev": "high",
+     "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+     "disclosed": "2026-12-21",
+     "vendor": "Quantum",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "CatDV",
+       "affected": [
+        "before 10.8.1"
+       ],
+       "fixed": [
+        "10.8.1"
+       ]
+      }
+     ],
+     "affects": "CatDV before 10.8.1",
+     "fixed_in": "10.8.1",
+     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
+     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+     "cna_cvss": 7.7,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+     "rec_at": "2026-12-23T18:28:37Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:37Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 7.7"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-21",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    }
+   ]
+  },
+  {
    "id": "084bd07464",
    "headline": "Hackers breach Dicker Data, access several Microsoft Cloud tenancies",
    "summary": "Australian tech distributor Dicker Data suffered a breach targeting 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners; attackers accessed several. Attackers used stolen credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No evidence of data theft yet, but attackers may have persistent access. Affected customers should audit Microsoft tenants for unauthorized accounts.",
@@ -3947,7 +4336,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T18:28:37Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -3976,7 +4365,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 9.0,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T18:28:37Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -4005,7 +4394,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.9,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T18:28:37Z",
      "kev_added": "2026-11-25",
      "due": "2026-12-09",
      "ransomware": false
@@ -4034,7 +4423,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T18:28:37Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -4063,7 +4452,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-23T18:28:37Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false

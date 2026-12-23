@@ -2084,6 +2084,75 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
 "vendor": "Google"
 },
+"CVE-2026-125615": {
+"affects": "Movable Type and 4 more products",
+"cna_cvss": 9.8,
+"cvss": 9.3,
+"date": "2026-12-23",
+"desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+"disclosed": "2026-12-01",
+"due": "2026-12-26",
+"epss": 0.26413,
+"fixed_in": "Depends on the product",
+"kev": true,
+"kev_added": "2026-12-23",
+"name": "Six Apart Movable Type OS Command Injection Vulnerability",
+"product_count": 5,
+"products": [
+{
+"affected": [],
+"fixed": [
+"9.3.2",
+"9.0.12",
+"8.8.8"
+],
+"name": "Movable Type"
+},
+{
+"affected": [],
+"fixed": [
+"9.3.2",
+"9.0.12",
+"8.8.8"
+],
+"name": "Movable Type Advanced"
+},
+{
+"affected": [
+"2.20 onwards"
+],
+"fixed": [
+"9.3.2",
+"9.0.12"
+],
+"name": "Movable Type Premium"
+},
+{
+"affected": [
+"2.20 onwards"
+],
+"fixed": [
+"9.3.2",
+"9.0.12"
+],
+"name": "Movable Type Premium Advanced Edition"
+},
+{
+"affected": [
+"7.00 to 7.2",
+"6.00 to 6.84",
+"5.00 to 5.44"
+],
+"fixed": [],
+"name": "PowerCMS"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Six Apart Ltd."
+},
 "CVE-2026-125690": {
 "cvss": 10.0,
 "date": "2026-12-07",
@@ -3897,6 +3966,66 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:N",
 "vendor": "F5"
 },
+"CVE-2026-144980": {
+"affects": "Movable Type and 3 more products",
+"cna_cvss": 7.5,
+"cvss": 8.7,
+"date": "2026-12-23",
+"desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+"disclosed": "2026-12-23",
+"due": "2026-12-26",
+"epss": 0.00759,
+"fixed_in": "Depends on the product",
+"kev": true,
+"kev_added": "2026-12-23",
+"name": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+"product_count": 4,
+"products": [
+{
+"affected": [],
+"fixed": [
+"9.3.3",
+"9.0.13",
+"8.8.9"
+],
+"name": "Movable Type"
+},
+{
+"affected": [],
+"fixed": [
+"9.3.3",
+"9.0.13",
+"8.8.9"
+],
+"name": "Movable Type Advanced"
+},
+{
+"affected": [
+"2.21 onwards"
+],
+"fixed": [
+"9.3.3",
+"9.0.13"
+],
+"name": "Movable Type Premium"
+},
+{
+"affected": [
+"2.21 onwards"
+],
+"fixed": [
+"9.3.3",
+"9.0.13"
+],
+"name": "Movable Type Premium Advanced Edition"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+"vendor": "Six Apart Ltd."
+},
 "CVE-2026-145112": {
 "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0034;hb=HEAD",
 "affects": "glibc 2.3",
@@ -5323,6 +5452,72 @@
 "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Mitel"
 },
+"CVE-2026-156441": {
+"advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+"affects": "CatDV before 10.8.1",
+"cna_cvss": 9.1,
+"cvss": 9.1,
+"date": "2026-12-23",
+"desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+"disclosed": "2026-12-21",
+"due": "2026-12-26",
+"epss": 0.00817,
+"fixed_in": "10.8.1",
+"kev": true,
+"kev_added": "2026-12-23",
+"name": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.8.1"
+],
+"fixed": [
+"10.8.1"
+],
+"name": "CatDV"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"solution": "Upgrade to CatDV Server 10.8.1 or later.",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "Quantum"
+},
+"CVE-2026-156442": {
+"advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+"affects": "CatDV before 10.8.1",
+"cna_cvss": 7.7,
+"cvss": 7.7,
+"date": "2026-12-23",
+"desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+"disclosed": "2026-12-21",
+"due": "2026-12-26",
+"epss": 0.00457,
+"fixed_in": "10.8.1",
+"kev": true,
+"kev_added": "2026-12-23",
+"name": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 10.8.1"
+],
+"fixed": [
+"10.8.1"
+],
+"name": "CatDV"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"solution": "Upgrade to CatDV Server 10.8.1 or later.",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+"vendor": "Quantum"
+},
 "CVE-2026-157425": {
 "affects": "Linux 3.16.48 to before 3.17, 3.18.64 to before 3.19, 4.1.41 to before 4.2, 4.4.81 to before 4.5 and 3 more",
 "date": "2026-12-23",
@@ -6198,6 +6393,13 @@
 "sev": "high",
 "summary": "Two hacking groups claim to have stolen data from Nestle after a cyberattack. Emperador alleges theft of 51GB including 988,000 employee records, 138,000 ID photos, payment logs, and financial information from Nestle's Azure AD, demanding $80 million ransom by December 26. The Cabal made similar claims with overlapping data. Nestle confirmed it is investigating and retained third-party cybersecurity experts; operations continue normally with no identified impact."
 },
+"00371fc741": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "US lawmakers urge financial sector to accelerate post-quantum encryption",
+"sev": "info",
+"summary": "Leaders of the House Financial Services and Intelligence committees, with their ranking Democrats, sent a letter to 48 trade associations, including the American Bankers Association and SWIFT, urging a faster move to post-quantum cryptography. The letter calls for a 'cryptographic sprint', warns of criminal groups using open-weight AI models, and asks institutions to flag barriers."
+},
 "0042b77339": {
 "cves": [],
 "date": "2026-12-03",
@@ -6231,7 +6433,7 @@
 "date": "2026-12-23",
 "headline": "Voya Financial breach exposes financial advisors' personal data",
 "sev": "high",
-"summary": "Voya Financial disclosed a cyberattack in a December 21 SEC filing. It detected unauthorized access to two online portals on October 29; one, Voya for Professionals, exposed information such as names and Social Security numbers. Filings in Texas and South Carolina show at least 7,696 people affected, though Voya has not disclosed a total. Customer funds remained secure and operations were not disrupted."
+"summary": "Voya Financial disclosed that attackers accessed two online portals in late October and stole personal data of a significant number of financial advisors. The company says customer funds were not affected and systems remain operational. Filings with Texas and Massachusetts attorneys general show names and Social Security numbers of more than 8,400 advisors were exposed. The total number affected has not been disclosed, and the attacker has not been identified."
 },
 "00f16364ac": {
 "cves": [],
@@ -6249,15 +6451,6 @@
 "sev": "critical",
 "summary": "ADOdb library contains a SQL injection vulnerability in the pg_insert_id() method when applications pass unsupplied user data to PostgreSQL databases. CISA added CVE-2025-46337 to its KEV catalog with December 19 patching deadline. Update ADOdb library and validate applications for parameterized queries."
 },
-"0187562893": {
-"cves": [
-"CVE-2026-145705"
-],
-"date": "2026-12-17",
-"headline": "Microsoft IIS2Bleed out-of-bounds read actively exploited",
-"sev": "critical",
-"summary": "CVE-2026-145705, an out-of-bounds read in Windows HTTP.sys kernel driver, is being exploited in the wild. The unauthenticated remote vulnerability (CVSS 7.5) affects IIS servers handling HTTP/2 or HTTP/3 traffic, potentially leaking machineKeys, connection strings, and cached data. Attackers can chain it to achieve RCE. CISA added it to KEV; federal agencies must patch by December 19. Organizations should prioritize patching or disable HTTP/2 and HTTP/3 if unable to patch."
-},
 "01bd99f154": {
 "cves": [],
 "date": "2026-12-22",
@@ -6268,9 +6461,9 @@
 "022dcbb719": {
 "cves": [],
 "date": "2026-12-09",
-"headline": "HashiCorp suspends HCP Terraform after cloud environment breach",
-"sev": "critical",
-"summary": "IBM subsidiary HashiCorp suspended HCP Terraform after attackers accessed its cloud environment. In an earlier CI compromise, hackers reportedly stole release keys and credentials from repositories including Vault, Packer, and AWS/Google Cloud/Azure Terraform providers; any link is unconfirmed. HashiCorp found no evidence its Signore1 signing key was compromised. Customers should review logs, pin dependencies, use official distribution channels, and temporarily avoid automated upgrades."
+"headline": "HashiCorp HCP Terraform breach confirms customer impact",
+"sev": "high",
+"summary": "HashiCorp says a breach of HCP Terraform affected a small subset of customers, who have been notified. The service has been offline since Wednesday. It can hold state files, credentials and tokens, but HashiCorp hasn't said whether any were accessed. Customers should check for a notice, review activity logs, pause automated upgrades, and inventory stored credentials so they can rotate them quickly."
 },
 "022f09b65b": {
 "cves": [],
@@ -6278,15 +6471,6 @@
 "headline": "MetLife, Athene, Allstate disclose cyberattacks amid insurance wave",
 "sev": "high",
 "summary": "MetLife, Athene and Allstate disclosed security incidents. MetLife said data in its US group benefits portals was exposed. Athene investigators suspect hackers accessed many individuals' personal information. Allstate believes its attacks were AI-driven; containment caused major outages, with agents still reporting problems. No evidence links the three incidents, though they appear part of a broader wave hitting insurers."
-},
-"02695a13cd": {
-"cves": [
-"CVE-2026-145459"
-],
-"date": "2026-12-22",
-"headline": "Apple iOS SQLi flaw added to CISA KEV catalog",
-"sev": "critical",
-"summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup that may lead to arbitrary code execution when processing maliciously crafted SQLite databases. CISA added CVE-2026-145459 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Apply vendor mitigations immediately following BOD 26-04 guidance."
 },
 "033b7c10af": {
 "cves": [],
@@ -6302,30 +6486,12 @@
 "sev": "high",
 "summary": "Booking.com disclosed a breach at a third-party identity verification service provider that exposed personal information from identification documents and verification images. Booking.com's own systems were not compromised. The specific provider name, number of affected individuals, and breach timeline remain undisclosed. The company warns of phishing and fraud risks and recommends reviewing financial statements and using unique passwords."
 },
-"03da5e1a82": {
-"cves": [
-"CVE-2026-138442"
-],
-"date": "2026-12-22",
-"headline": "ServiceNow AI Platform unsafe reflection flaw in KEV",
-"sev": "critical",
-"summary": "ServiceNow AI Platform contains an unsafe reflection vulnerability allowing unauthenticated remote code execution by bypassing script sandbox restrictions. CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog with a federal patching deadline of December 25. Prioritize remediation immediately per BOD 26-04 guidance."
-},
 "04dad7bd60": {
 "cves": [],
 "date": "2026-10-28",
 "headline": "Chrome 156 and Firefox 159 patch over 200 flaws",
 "sev": "high",
 "summary": "Google Chrome 156 addresses 52 security vulnerabilities, while Mozilla Firefox 159 patches 167 bugs. The combined updates fix over 200 issues across the two most widely used browsers. Users should apply updates immediately to close attack surface. Regular patching of browsers remains critical for defense against exploitation."
-},
-"05223b703a": {
-"cves": [
-"CVE-2026-142383"
-],
-"date": "2026-12-16",
-"headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
-"sev": "critical",
-"summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials."
 },
 "053de5e9cb": {
 "cves": [
@@ -6411,13 +6577,6 @@
 "sev": "high",
 "summary": "Acronis Backup plugins for cPanel, WHM, and Plesk contain an incorrect authorization vulnerability enabling sensitive information disclosure. CISA added the flaw to its Known Exploited Vulnerabilities catalog. Organizations using affected versions must apply vendor mitigations immediately; federal systems have a due date of December 17, 2026. No known ransomware exploitation reported yet."
 },
-"077d449a00": {
-"cves": [],
-"date": "2026-12-16",
-"headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
-"sev": "high",
-"summary": "Czech authorities disconnected the Interior Ministry's network after attackers gained access through an internet-facing application belonging to an independent police trade union. The attackers exploited an account whose password was unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have affected banking. A previous breach, undetected from October 2023, may be related."
-},
 "07d9ece68d": {
 "cves": [
 "CVE-2023-45648"
@@ -6462,7 +6621,7 @@
 "09d44830e4": {
 "cves": [],
 "date": "2026-12-23",
-"headline": "DNSSEC flaw lets BIND, Knot, PowerDNS resolvers accept forged answers",
+"headline": "DNSSEC flaw let BIND, Knot, PowerDNS serve forged answers",
 "sev": "high",
 "summary": "A DNSSEC validation flaw let BIND, Knot Resolver and PowerDNS Recursor return forged addresses for nonexistent names with the Authenticated Data flag set. The attack needs only a DNSSEC-signed domain of the attacker's own and no intercepted traffic or stolen keys. All four affected projects, including Unbound, shipped fixes on July 22. No workaround is known, and no active exploitation has been reported."
 },
@@ -7075,9 +7234,9 @@
 "20121af2d2": {
 "cves": [],
 "date": "2026-12-17",
-"headline": "Suspected Silver Fox hackers target Belarus organization via Telegram",
+"headline": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
 "sev": "high",
-"summary": "Suspected Chinese threat actor Silver Fox targeted an organization in Belarus, using Telegram phishing to deliver ValleyRAT malware, according to Kaspersky, which attributed the attack with medium confidence. The malicious archive was disguised as a purchase order. ValleyRAT enables remote control, system information collection, and command execution. The attack may indicate growing interest in Eastern Europe."
+"summary": "Kaspersky observed ValleyRAT targeting Belarus in October 2026 and attributes it with medium confidence to the Chinese group Silver Fox, suggesting a possible expansion beyond its usual targets. A Telegram phishing message delivers a ZIP with a malicious shortcut, leading to DLL sideloading and the RAT, which can collect data, run commands and take screenshots. Separately, Palo Alto's Unit 42 reported a December ISO-based intrusion likely delivering ValleyRAT."
 },
 "20534b25c7": {
 "cves": [],
@@ -7313,6 +7472,15 @@
 "sev": "high",
 "summary": "CISA added CVE-2022-32793 to its Known Exploited Vulnerabilities catalog. An out-of-bounds write in Apple GPU Drivers component in iOS, iPadOS, macOS, tvOS, and watchOS could allow applications to disclose kernel memory. Federal patching deadline is December 19, 2026."
 },
+"2a20004da4": {
+"cves": [
+"CVE-2026-125615"
+],
+"date": "2026-12-23",
+"headline": "CISA adds Six Apart Movable Type command injection flaw to KEV",
+"sev": "critical",
+"summary": "CISA added CVE-2026-125615, an OS command injection flaw in Six Apart Movable Type's mt-wizard.cgi, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can run arbitrary operating system commands with a specially crafted request. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, check internet-exposed Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable."
+},
 "2a67482d8c": {
 "cves": [
 "CVE-2024-55591",
@@ -7477,13 +7645,6 @@
 "sev": "high",
 "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities, including three rated CVSS 10.0 requiring no authentication. Ivanti's CVE-2026-126124 enables unauthenticated remote code execution on ITSM servers; SAP patches two maximum-severity flaws in Commerce Cloud and BTP Kyma; WatchGuard fixes 46 CVEs across Fireware OS and System Manager. No active exploitation reported. Patch immediately."
 },
-"31472bf1e9": {
-"cves": [],
-"date": "2026-12-21",
-"headline": "Suspected Silver Fox hackers target Belarus with ValleyRAT",
-"sev": "high",
-"summary": "Kaspersky observed ValleyRAT targeting Belarus in October 2026 and attributes it with medium confidence to the Chinese group Silver Fox, suggesting a possible expansion beyond its usual targets. A Telegram phishing message delivers a ZIP with a malicious shortcut, leading to DLL sideloading and the RAT, which can collect data, run commands and take screenshots. Separately, Palo Alto's Unit 42 reported a December ISO-based intrusion likely delivering ValleyRAT."
-},
 "3189ce2b4e": {
 "cves": [],
 "date": "2026-11-05",
@@ -7535,9 +7696,9 @@
 "341b9d0a6d": {
 "cves": [],
 "date": "2026-12-16",
-"headline": "At least 30 Australian organizations hit by cyberattacks",
+"headline": "Overseas crime gangs behind Australian data breaches, officials say",
 "sev": "high",
-"summary": "At least 30 Australian corporations and government agencies suffered cyberattacks in two weeks, including Woolworths, Origin, NSW Police and Legal Aid. Legal Aid was breached through voice phishing, and nearly half a million datasets leaked from a prison visit database. Woolworths reported about $180 million ($115 million USD) in lost sales. The PM blamed AI. Some NSW online police services are unavailable."
+"summary": "Australian officials assess that criminal syndicates overseas, not state actors, are behind almost all recent public cyberattacks, including those on Woolworths, the national postal service, and hardware chain Bunnings. Woolworths records on millions of customers were exposed. Officials say attackers seek sensitive data for financial gain and view the attacks as opportunistic. The Prime Minister urged the public to adopt passkeys and multifactor authentication."
 },
 "342c74932b": {
 "cves": [],
@@ -7577,9 +7738,9 @@
 "35d88e5af9": {
 "cves": [],
 "date": "2026-12-14",
-"headline": "Deloitte breach exposes US employee payroll and personal data",
+"headline": "Deloitte breach exposes 389,000 employee payroll records",
 "sev": "high",
-"summary": "Deloitte disclosed a data breach affecting US employee payroll records discovered on September 21, 2026. Attackers accessed names, Social Security numbers, dates of birth, bank account details, and compensation information. The company found no evidence of data leakage or misuse and stated no clients were affected. Deloitte blocked access, launched an investigation with external experts, and notified law enforcement and regulators."
+"summary": "Deloitte confirmed attackers stole payroll data for 389,450 employees in a September breach discovered on September 21, 2026. Exposed information includes names, Social Security numbers, dates of birth, compensation, and banking details. No clients or client systems were affected. Deloitte immediately blocked access, investigated with external cybersecurity experts, and notified law enforcement. No extortion group has claimed responsibility."
 },
 "3632eace05": {
 "cves": [],
@@ -7666,26 +7827,6 @@
 "headline": "DarkBlinders targets Israeli and Iraqi Kurdish government cloud systems",
 "sev": "high",
 "summary": "An Iran state-aligned threat actor called DarkBlinders compromised government cloud environments affecting Israel and the Kurdistan Region of Iraq between August and October 2026. The attack compromised a high-profile Israeli individual and additional government targets. Researchers from Dream Research Labs disclosed the cyber espionage campaign details. The scope and current status of remediation efforts are under investigation."
-},
-"3992292084": {
-"cves": [
-"CVE-2026-105519",
-"CVE-2026-145705",
-"CVE-2026-142748"
-],
-"date": "2026-12-14",
-"headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
-"sev": "critical",
-"summary": "Three Microsoft flaws—CVE-2026-105519, CVE-2026-145705 (IIS2Bleed), and CVE-2026-142748 (NemesIIS)—are under active exploitation, with the first confirmed as a zero-day. Over 266,480 exploitation attempts recorded in one week. Attacks deliver miners, trojans, and ransomware. Apply patches immediately and monitor for suspicious IIS activity."
-},
-"399e2435fe": {
-"cves": [
-"CVE-2026-131524"
-],
-"date": "2026-12-17",
-"headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
-"sev": "critical",
-"summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19."
 },
 "39a3bbac22": {
 "cves": [],
@@ -7807,13 +7948,6 @@
 "headline": "Erlang/OTP TLS flaw enables server impersonation attacks",
 "sev": "critical",
 "summary": "A critical vulnerability in Erlang/OTP's TLS implementation (CVE-2026-124286, CVSS 9.1) allows attackers to impersonate legitimate HTTPS/TLS servers and intercept encrypted communications. The flaw affects TLS 1.2 clients configured with full server authentication. Organizations using Erlang/OTP for secure communications should apply available patches immediately to prevent man-in-the-middle attacks."
-},
-"3d71f1d338": {
-"cves": [],
-"date": "2026-12-23",
-"headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
-"sev": "high",
-"summary": "Hunt.io found exposed servers revealing an AI-assisted campaign against more than 130 aerospace and defense organizations in the US and Europe. Agents ran most workflows while humans set targets and scope. Artex data showed 42 targets tested and 26 with findings. Attackers reportedly gained administrative access to 138 of roughly 320 JFrog Artifactory servers tested, and recorded command execution on dozens of instances."
 },
 "3d7fd68f46": {
 "cves": [
@@ -7974,12 +8108,13 @@
 "CVE-2026-133303",
 "CVE-2026-133311",
 "CVE-2026-133323",
-"CVE-2026-133324"
+"CVE-2026-133324",
+"CVE-2026-146888"
 ],
 "date": "2026-12-14",
-"headline": "Mitel says critical MiCollab flaws are being actively exploited",
+"headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
 "sev": "critical",
-"summary": "Mitel says critical flaws in MiCollab and MiVoice Business Solution Virtual Instance are being actively exploited, but has not detailed them. Security updates are still in development; customers should apply the hardening guidance and updated script now. Separately, CISA weeks ago listed five other MiCollab vulnerabilities as exploited; organizations should apply Mitel's November patch for those."
+"summary": "Threat actors are exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, including flaws allowing remote code execution and one using hard-coded credentials. Mitel also patched other flaws, including two rated CVSS 10.0, that have not been exploited. Organizations running affected versions should update to MiCollab 10.3.0.105 or later, or MiVB SVI R2.1.0.9-6 or later."
 },
 "42e11bb13d": {
 "cves": [],
@@ -8061,9 +8196,9 @@
 "46a428503b": {
 "cves": [],
 "date": "2026-12-15",
-"headline": "LG cyberattacks shut down 15 South Korean battery plants",
+"headline": "LG subsidiaries targeted in Korean cyberattacks halt battery production",
 "sev": "high",
-"summary": "Cyberattacks targeted multiple LG companies in South Korea, forcing the shutdown of 15 battery manufacturing plants. The incidents prompted investigations by South Korean government and law enforcement. Details on the attack vectors and attribution remain unclear; defenders should monitor for similar incidents affecting industrial facilities in the region."
+"summary": "Three cyberattacks on LG subsidiaries caused 15 battery factories to halt operations in South Korea. The incidents triggered government and law enforcement investigations into the country's industrial cybersecurity defenses. No attribution or further details on the attacks' nature or impact are currently available."
 },
 "46d8d781be": {
 "cves": [],
@@ -8232,16 +8367,6 @@
 "sev": "high",
 "summary": "Shipping giant Maersk confirmed a data breach from a legacy system acquired in a previous acquisition. Threat actors gained unauthorized access and exfiltrated data. WhiteArmor ransomware group is demanding $5 million, indicating a ransomware attack. The incident affects Maersk's operations and customer information."
 },
-"4c405e0a3b": {
-"cves": [
-"CVE-2026-151113",
-"CVE-2026-150630"
-],
-"date": "2026-12-17",
-"headline": "PHP patches critical RCE flaws in Apache mod_php",
-"sev": "high",
-"summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately."
-},
 "4c6744ea78": {
 "cves": [
 "CVE-2026-123158"
@@ -8264,6 +8389,15 @@
 "headline": "France blames Iran for fridge cyberattacks, says some caused fires",
 "sev": "critical",
 "summary": "French authorities attributed October cyberattacks disrupting refrigeration at over 700 supermarkets to Iran's IRGC cyber unit Shahid Kaveh, which previously targeted U.S. water utility industrial controllers. The attacks caused food spoilage and sparked at least 15 fires. This represents a notable escalation in targeting critical retail infrastructure with physical consequences."
+},
+"4cb3b36621": {
+"cves": [
+"CVE-2026-156442"
+],
+"date": "2026-12-23",
+"headline": "CISA adds Quantum CatDV SQL injection flaw to KEV",
+"sev": "high",
+"summary": "CISA added CVE-2026-156442, an SQL injection flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. The flaw requires a highly privileged authenticated user and can affect application confidentiality and integrity over the network. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations and restrict privileged CatDV accounts until patched."
 },
 "4d0f115b64": {
 "cves": [],
@@ -8430,9 +8564,9 @@
 "51f151ad4a": {
 "cves": [],
 "date": "2026-12-22",
-"headline": "Sompo says breach may have exposed up to 27.6M records",
+"headline": "Sompo says vendor breach may have exposed 27.57M records",
 "sev": "high",
-"summary": "Japanese insurance giant Sompo disclosed a December 4 breach via third-party provider Scala Communications that may have exposed up to 27.57 million records. Data potentially includes policyholder names, contact information, dates of birth and policy numbers. About 960,000 records are survey responses that may include health details. No bank, card or national ID numbers were exposed. No misuse is known, and the investigation continues."
+"summary": "Japanese insurer Sompo says hackers breached i-entry, a customer survey system run by vendor Scala Communications, on December 4 and had access for about 15 hours. Roughly 27.57 million records may be affected, including policyholder names, contact details, policy numbers and dates of birth, plus free-text survey responses that may contain health information. Employee data may also be involved."
 },
 "5209bb0904": {
 "cves": [],
@@ -8556,22 +8690,6 @@
 "headline": "Turnitin education platform confirms student data breach",
 "sev": "high",
 "summary": "Education technology company Turnitin confirmed that threat actors gained unauthorized access to its systems between October 1 and November 23. Student data was exposed during the breach. The company has updated affected users on the incident. Turnitin users should review their account security and monitor for credential misuse or phishing attempts."
-},
-"54f4163270": {
-"cves": [],
-"date": "2026-12-22",
-"headline": "Ivanti Cloud ITSM offline, ARTEX AI-powered attack exploits integrations",
-"sev": "critical",
-"summary": "Ivanti took all Cloud ITSM environments offline after ARTEX automated attack stole Entra ID integration credentials. Suspicious activity began December 17 in Washington data center; attackers used harvested credentials for reconnaissance and persistent access via Microsoft Graph. CISA has tracked 36 Ivanti vulnerabilities since 2021; restoration timeline remains unknown."
-},
-"54f4c34892": {
-"cves": [
-"CVE-2026-145705"
-],
-"date": "2026-12-16",
-"headline": "Microsoft Windows HTTP.sys memory disclosure added to KEV",
-"sev": "high",
-"summary": "CISA added CVE-2026-145705 to its catalog of exploited vulnerabilities. Microsoft Windows contains an out-of-bounds read in HTTP.sys allowing unauthenticated remote attackers to disclose sensitive memory via crafted HTTP requests. Federal agencies must patch by December 19 per BOD 26-04 guidance. No ransomware use reported yet."
 },
 "55016e2da8": {
 "cves": [],
@@ -8717,9 +8835,9 @@
 "5ba57fb401": {
 "cves": [],
 "date": "2026-12-15",
-"headline": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
+"headline": "Phishing kit hijacks accounts in as little as 18 seconds",
 "sev": "high",
-"summary": "The Hostile Harbor phishing kit has automated more than 2,800 Microsoft 365 account takeovers across 265 organizations, with activity reportedly dating to February. Emails from compromised contacts redirect victims through legitimate services to fake Microsoft sign-in pages. After victims approve MFA, the kit registers an attacker-controlled TOTP authenticator, in as little as 18 seconds. Use FIDO2 keys, Conditional Access policies and monitor authenticator registrations."
+"summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has been attributed to more than 2,890 successful logins across 286 identities, Huntress says. Emails from compromised trusted contacts lead victims to a spoofed Microsoft sign-in page. In as little as 18 seconds after signing in, the kit enrolls an attacker-controlled authenticator, giving a path to business email compromise that survives password resets."
 },
 "5c6c31b6a9": {
 "cves": [],
@@ -8734,6 +8852,15 @@
 "headline": "Four gVisor flaws enable container escape to host root",
 "sev": "critical",
 "summary": "Google's gVisor sandbox has four chained vulnerabilities (CVE not yet assigned) allowing container breakout and root access on the host in default configuration. Affects releases October 22 to November 11, 2026. Patch available in release-20261130.0 and later; no workaround provided. Researchers report a potential bypass of one fix already under review. No active exploitation confirmed."
+},
+"5cbba08229": {
+"cves": [
+"CVE-2026-156441"
+],
+"date": "2026-12-23",
+"headline": "CISA adds Quantum CatDV missing-authentication flaw to KEV",
+"sev": "critical",
+"summary": "CISA added CVE-2026-156441, a missing authentication flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. A remote unauthenticated attacker can create a user account, including an administrator account, and use it to gain authenticated access. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, restrict exposure of CatDV servers, and review for unexpected user accounts."
 },
 "5cd22c242d": {
 "cves": [],
@@ -9098,13 +9225,6 @@
 "sev": "high",
 "summary": "F5 BIG-IP iControl REST contains an incorrect use of privileged APIs vulnerability allowing highly privileged authenticated attackers with Manager role to create configuration objects executing arbitrary commands. CISA added CVE-2026-41225 to KEV with December 19, 2026 federal deadline. Requires Manager-level access; patch per BOD 26-04."
 },
-"6a2f2ad436": {
-"cves": [],
-"date": "2026-12-23",
-"headline": "Voya Financial breach exposes financial advisors' personal data",
-"sev": "high",
-"summary": "Voya Financial disclosed that attackers accessed two online portals in late October and stole personal data of a significant number of financial advisors. The company says customer funds were not affected and systems remain operational. Filings with Texas and Massachusetts attorneys general show names and Social Security numbers of more than 8,400 advisors were exposed. The total number affected has not been disclosed, and the attacker has not been identified."
-},
 "6a57f5edfd": {
 "cves": [],
 "date": "2026-11-23",
@@ -9312,16 +9432,6 @@
 "sev": "high",
 "summary": "Meta-owned WhatsApp is urging Apple iOS users to update their devices after discovery of malware exploiting vulnerabilities in older iOS versions. The malware can compromise iPhones by simply visiting a malicious website, potentially affecting all installed apps including WhatsApp. Users are advised to update to the latest iOS version to protect against this attack vector."
 },
-"7241a00f6f": {
-"cves": [
-"CVE-2026-123903",
-"CVE-2026-142119"
-],
-"date": "2026-12-16",
-"headline": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
-"sev": "critical",
-"summary": "CISA added two critical flaws to its KEV catalog. VMware vCenter CVE-2026-123903 (CVSS 9.8) allows unauthenticated remote attackers to bypass authentication and create admin accounts; exploited within days of disclosure. ONLYOFFICE Workspace CVE-2026-142119 (CVSS 9.8) enables unauthenticated RCE on Linux via unsafe ViewState deserialization. Both patched in November 2026. Apply patches immediately for internet-facing systems."
-},
 "72cf1a5347": {
 "cves": [],
 "date": "2026-11-27",
@@ -9355,17 +9465,6 @@
 "headline": "Apache HTTP mod_rewrite flaw added to KEV",
 "sev": "high",
 "summary": "Apache HTTP Server mod_rewrite contains an improper encoding vulnerability enabling attackers to execute scripts in protected directories or disclose CGI script source code, depending on rewrite rules and configuration. CISA added CVE-2024-38474 to its KEV catalog with December 19 patching deadline. Review and test rewrite rules before patching."
-},
-"73d77e45cf": {
-"cves": [
-"CVE-2026-133146",
-"CVE-2026-151754",
-"CVE-2026-154269"
-],
-"date": "2026-12-18",
-"headline": "CISA adds 21 flaws to KEV catalog including Ping Identity, Barracuda, Drupal",
-"sev": "critical",
-"summary": "CISA added 21 vulnerabilities to its Known Exploited Vulnerabilities catalog, including CVE-2026-133146 in Ping Identity PingAM (CVSS 9.5), CVE-2026-151754 in Barracuda ESG (CVSS 9.2), and CVE-2026-154269 in Drupal JSON:API (CVSS 5.3), all actively exploited. Additional flaws added were exploited via AI-assisted attack tools. Federal agencies must patch by December 20, 2026."
 },
 "73e090e83b": {
 "cves": [],
@@ -9469,20 +9568,6 @@
 "sev": "high",
 "summary": "Ipsos, a global market research company, is investigating a breach of its internal systems. The incident was disclosed publicly on November 16, five days after the company filed a complaint with authorities. Details about the scope, affected data, or compromise timeline remain limited. Organizations should monitor for potential impacts if Ipsos data is involved in their operations."
 },
-"76687b0fff": {
-"cves": [
-"CVE-2026-146888",
-"CVE-2026-146879",
-"CVE-2026-146868",
-"CVE-2026-146859",
-"CVE-2026-146857",
-"CVE-2026-155117"
-],
-"date": "2026-12-18",
-"headline": "Mitel MiCollab, MiVoice flaws exploited in active attacks",
-"sev": "critical",
-"summary": "Threat actors are exploiting eight vulnerabilities in Mitel MiCollab and MiVoice Business Solution Virtual Instance, including flaws allowing remote code execution and one using hard-coded credentials. Mitel also patched other flaws, including two rated CVSS 10.0, that have not been exploited. Organizations running affected versions should update to MiCollab 10.3.0.105 or later, or MiVB SVI R2.1.0.9-6 or later."
-},
 "77d976efa8": {
 "cves": [
 "CVE-2026-76418"
@@ -9527,12 +9612,14 @@
 "7852360d63": {
 "cves": [
 "CVE-2026-115560",
-"CVE-2026-129289"
+"CVE-2026-129289",
+"CVE-2026-151113",
+"CVE-2026-150630"
 ],
 "date": "2026-12-17",
-"headline": "PHP Foundation schedules critical security release December 17",
+"headline": "PHP patches critical RCE flaws in Apache mod_php",
 "sev": "critical",
-"summary": "PHP Foundation announced a critical security release for December 17, 2026, addressing vulnerabilities in all supported PHP versions. Critical issues require non-default configuration or uncommon setups. The release follows earlier patches for CVE-2026-115560 (session upload RCE via unserialize) and CVE-2026-129289 (decade-old request smuggling enabling FastCGI RCE). Administrators should prepare to upgrade immediately when releases become available."
+"summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately."
 },
 "7881f7cab7": {
 "cves": [],
@@ -9899,9 +9986,9 @@
 "82e3c5a66d": {
 "cves": [],
 "date": "2026-12-10",
-"headline": "Woolworths Australia takes systems offline after cyberattack",
+"headline": "Woolworths reports A$180M sales hit after cyberattack",
 "sev": "high",
-"summary": "Australian grocery giant Woolworths shut down online platforms including its website, app, and rewards program after discovering a cyberattack on Friday. The company accounts for nearly half of Australia's grocery sales. Gift cards cannot be used in stores, and online orders cannot be fulfilled. This is its second cyber incident recently; a separate one exposed 14 million customers' data. Government agencies are investigating."
+"summary": "Australian retailer Woolworths reported about A$180 million (US$115 million) in lost sales after a cyberattack forced services offline. In an earlier breach, attackers accessed a database containing data of up to 14 million customers; financial information and credentials were not affected. A cybercriminal claiming responsibility seeks $100,000-$200,000 for data allegedly including names, emails and addresses. Woolworths is investigating with government agencies and external experts."
 },
 "83019e2e57": {
 "cves": [
@@ -9946,17 +10033,6 @@
 "headline": "Iris Ohyama data breach exposes 7.7 million customers",
 "sev": "high",
 "summary": "Japanese manufacturer Iris Ohyama disclosed unauthorized access to a third-party cloud service used by its Iris Plaza shopping platform, exposing personal information of approximately 7.7 million customers. The breach was discovered after the company detected unauthorized access to the cloud infrastructure. Iris Ohyama is investigating the incident and notifying affected customers. Organizations should review third-party cloud service security controls and implement additional monitoring."
-},
-"84420e3b9d": {
-"cves": [
-"CVE-2026-145705",
-"CVE-2026-142748",
-"CVE-2026-105519"
-],
-"date": "2026-12-11",
-"headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
-"sev": "critical",
-"summary": "Attackers are probing CVE-2026-145705 (IIS2Bleed), a high-severity out-of-bounds read in Windows HTTP.sys that leaks web.config secrets including cryptographic keys enabling RCE on IIS servers. Simultaneously, NemesIIS (CVE-2026-142748, CVSS 9.8) is actively exploiting 3,247 servers across nearly 2,945 organizations. Organizations must urgently patch Microsoft's December 2026 security updates on internet-facing IIS servers."
 },
 "8447ac0105": {
 "cves": [],
@@ -10033,13 +10109,6 @@
 "headline": "Cleverbridge breach exposes customer payment card data",
 "sev": "high",
 "summary": "E-commerce platform Cleverbridge disclosed a data breach affecting customer payment systems. Attackers stole credit card numbers and CVV security codes from compromised systems. The breach exposed sensitive financial information used by customers for transactions. Organizations using Cleverbridge should monitor payment card activity for fraud and consider reissuing affected cards to customers as a preventive measure."
-},
-"85e5cc2b88": {
-"cves": [],
-"date": "2026-12-17",
-"headline": "LG subsidiaries targeted in Korean cyberattacks halt battery production",
-"sev": "high",
-"summary": "Three cyberattacks on LG subsidiaries caused 15 battery factories to halt operations in South Korea. The incidents triggered government and law enforcement investigations into the country's industrial cybersecurity defenses. No attribution or further details on the attacks' nature or impact are currently available."
 },
 "85e6e5cbc3": {
 "cves": [
@@ -10189,9 +10258,9 @@
 "8b06de2473": {
 "cves": [],
 "date": "2026-12-17",
-"headline": "Redis breach hits development systems and some customer data",
+"headline": "Redis says stolen credentials used for unauthorized access after breach",
 "sev": "high",
-"summary": "Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer GitHub accounts, pushing workflows designed to dump CI/CD secrets. Internal repository credentials were exposed. The attacker exfiltrated 8.4 MB associated with backups of 26 customer databases. Redis rotated potentially affected credentials, disabled GitHub Actions and replaced signing keys."
+"summary": "Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases."
 },
 "8b5bcb8e86": {
 "cves": [
@@ -10217,13 +10286,6 @@
 "headline": "US sanctions Prince Group scam center affiliates",
 "sev": "info",
 "summary": "The US government imposed sanctions on four individuals and 41 companies affiliated with Prince Group, a Cambodian operation running a billion-dollar scam scheme. The action targets financial networks supporting the fraudulent enterprise. Prince Group has been identified as a major organized crime operation exploiting victims globally. Organizations should monitor for connections to sanctioned entities and report suspicious transactions."
-},
-"8b7adacdf4": {
-"cves": [],
-"date": "2026-12-21",
-"headline": "Congress votes to extend Section 702 surveillance through June 2027",
-"sev": "info",
-"summary": "Congress sent President Trump a bill extending Section 702 of the Foreign Intelligence Surveillance Act through June 2027, allowing warrantless surveillance of foreign targets. It would stop FISA court certifications from carrying surveillance past that date and require release of a secret court opinion within 45 days. Democrats, set to control Congress next year, say the extension lets them write a bill protecting privacy and civil liberties."
 },
 "8ba2d9ec8f": {
 "cves": [],
@@ -10288,15 +10350,6 @@
 "sev": "high",
 "summary": "Apple removed 19 fake apps impersonating Meta's Ad Manager from the App Store. The malicious apps, approved between November 18-30, displayed Meta-branded login screens and stole Facebook session cookies via a controlled browser, bypassing two-factor authentication. At least three apps contained code to harvest session tokens. After removal, similar apps quickly returned under different names, suggesting an ongoing campaign exploiting Apple's review process."
 },
-"8dd5a2defa": {
-"cves": [
-"CVE-2026-152654"
-],
-"date": "2026-12-18",
-"headline": "SonicWall SMA 1000 authentication bypass exploited in suspected attacks",
-"sev": "critical",
-"summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers can read configurations and modify settings; SSH access enables OS takeover. Exploitation suspected but unconfirmed. Patch available in firmware 12.4.3-04052."
-},
 "8dd5d26e07": {
 "cves": [],
 "date": "2026-10-30",
@@ -10347,6 +10400,15 @@
 "headline": "Crypto thefts hit record $10 billion, North Korea behind most",
 "sev": "high",
 "summary": "Cryptocurrency theft topped $10 billion in 2026, with North Korean groups responsible for most losses, Chainalysis says. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers relied heavily on social engineering and moved stolen stablecoins quickly to evade freezing. Authorities and private companies have frozen over $2.7 billion stolen from Binance."
+},
+"8ff3fb6a32": {
+"cves": [
+"CVE-2026-144980"
+],
+"date": "2026-12-23",
+"headline": "CISA adds Six Apart Movable Type data exposure flaw to KEV",
+"sev": "high",
+"summary": "CISA added CVE-2026-144980, an observable discrepancy flaw in Six Apart Movable Type's Data API, to its Known Exploited Vulnerabilities catalog. A remote, unauthenticated attacker can obtain sensitive information through list endpoints. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, assess internet exposure of Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable."
 },
 "9068a344a0": {
 "cves": [],
@@ -10672,13 +10734,6 @@
 "sev": "high",
 "summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Kaspersky reported finding it on over 220,000 devices. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware."
 },
-"9b0c765aee": {
-"cves": [],
-"date": "2026-12-23",
-"headline": "Sompo says vendor breach may have exposed 27.57M records",
-"sev": "high",
-"summary": "Japanese insurer Sompo says hackers breached i-entry, a customer survey system run by vendor Scala Communications, on December 4 and had access for about 15 hours. Roughly 27.57 million records may be affected, including policyholder names, contact details, policy numbers and dates of birth, plus free-text survey responses that may contain health information. Employee data may also be involved."
-},
 "9b952a7f4c": {
 "cves": [],
 "date": "2026-11-12",
@@ -10790,13 +10845,6 @@
 "headline": "Wellington IT breach impacts 50 Irish credit unions",
 "sev": "high",
 "summary": "A cyberattack on Wellington IT, an IT provider, exposed sensitive information of members across approximately 50 credit unions, with the majority located in Ireland. The breach affected multiple financial institutions that relied on the provider's services. Credit union members should monitor accounts for fraudulent activity. Organizations should assess their own vendor relationships and consider incident response protocols."
-},
-"9fa4544099": {
-"cves": [],
-"date": "2026-12-12",
-"headline": "HashiCorp HCP Terraform breach confirms customer impact",
-"sev": "high",
-"summary": "HashiCorp says a breach of HCP Terraform affected a small subset of customers, who have been notified. The service has been offline since Wednesday. It can hold state files, credentials and tokens, but HashiCorp hasn't said whether any were accessed. Customers should check for a notice, review activity logs, pause automated upgrades, and inventory stored credentials so they can rotate them quickly."
 },
 "9fe769e3c9": {
 "cves": [],
@@ -11030,9 +11078,9 @@
 "a6a7ee3ff3": {
 "cves": [],
 "date": "2026-12-23",
-"headline": "Scylla Cloud attacker regained access using deleted stolen credentials",
-"sev": "critical",
-"summary": "The attacker who breached Scylla Cloud last week returned on Saturday using stolen credentials that ScyllaDB had deleted from its Jenkins server, because the issuing services still accepted them. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and the company notified them. No customer data access during the return has been reported. ScyllaDB says the incident is resolved."
+"headline": "Scylla Cloud attacker returned using still-valid stolen credentials",
+"sev": "high",
+"summary": "The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved."
 },
 "a6d0e88b74": {
 "cves": [],
@@ -11099,15 +11147,6 @@
 "sev": "high",
 "summary": "Malicious GitHub projects disguised as legitimate security tools are targeting cybersecurity professionals with backdoor and information stealer malware. Developers downloading these compromised repositories risk system compromise and credential theft. Security teams should audit GitHub project dependencies, verify tool authenticity before use, and scan systems for indicators of backdoor or infostealer infections."
 },
-"a998381d83": {
-"cves": [
-"CVE-2026-142748"
-],
-"date": "2026-12-12",
-"headline": "NemesIIS attackers use ARTEX AI to steal ASP.NET machine keys",
-"sev": "critical",
-"summary": "Attackers exploiting NemesIIS (CVE-2026-142748) deployed the ARTEX AI framework to hunt for machine keys, database credentials, and cloud tokens on compromised servers within seconds of initial access. ARTEX agents ran privilege-escalation and credential-stealing tools across four observed servers. Huntress tracked 3,374 servers compromised across 3,051 organizations. Administrators must patch, replace machine keys, and rebuild potentially compromised servers."
-},
 "a9d6daf829": {
 "cves": [],
 "date": "2026-12-01",
@@ -11149,15 +11188,6 @@
 "headline": "Stop CSAM Act pressed for defense bill inclusion",
 "sev": "info",
 "summary": "Senators Hawley and Durbin are pushing to include the Stop CSAM Act in the final National Defense Authorization Act. The bill would allow victims of child sexual abuse material to sue social media companies for reckless CSAM policies, piercing Section 230 liability protections. Hawley says the industry hates the bill, while digital rights groups argue it would effectively force companies to break or weaken encryption."
-},
-"ab60c85c03": {
-"cves": [
-"CVE-2026-142748"
-],
-"date": "2026-12-16",
-"headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
-"sev": "critical",
-"summary": "CVE-2026-142748 in Microsoft IIS is being mass exploited by ransomware gangs including Weaxor and Sorry, with intrusions to encryption in 57 seconds. CISA added it to KEV with ransomware tag. At least 3,700 servers across 3,300 organizations compromised, mostly small-to-mid businesses in US. No authentication needed; patches don't remove already-deployed threats."
 },
 "ab9bbe7f3a": {
 "cves": [
@@ -11678,9 +11708,9 @@
 "c13c539a86": {
 "cves": [],
 "date": "2026-12-22",
-"headline": "AI agents used in suspected hacking campaign on defense companies",
-"sev": "critical",
-"summary": "Hunt.io researchers discovered a suspected coordinated campaign using AI agents to target U.S. and European aerospace and defense companies. The attackers used AI-powered frameworks named Hermes and ARTEX built on DeepSeek and xAI's Grok models to automate cyberattack stages from reconnaissance through exploitation, often without human intervention. Infrastructure contained 130-plus targeted defense suppliers, national lab intelligence, and confirmed compromises."
+"headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
+"sev": "high",
+"summary": "Hunt.io found exposed servers revealing an AI-assisted campaign against more than 130 aerospace and defense organizations in the US and Europe. Agents ran most workflows while humans set targets and scope. Artex data showed 42 targets tested and 26 with findings. Attackers reportedly gained administrative access to 138 of roughly 320 JFrog Artifactory servers tested, and recorded command execution on dozens of instances."
 },
 "c1c2013197": {
 "cves": [],
@@ -11754,13 +11784,6 @@
 "sev": "high",
 "summary": "Erroneous or outdated DNS records in US government email infrastructure create security gaps that attackers can exploit to gain unauthorized access and control. The misconfiguration affects email systems across government organizations. Administrators should audit DNS records for accuracy and implement monitoring to detect unauthorized changes."
 },
-"c6540ec126": {
-"cves": [],
-"date": "2026-12-15",
-"headline": "Woolworths reports A$180M sales hit after cyberattack",
-"sev": "high",
-"summary": "Australian retailer Woolworths reported about A$180 million (US$115 million) in lost sales after a cyberattack forced services offline. In an earlier breach, attackers accessed a database containing data of up to 14 million customers; financial information and credentials were not affected. A cybercriminal claiming responsibility seeks $100,000-$200,000 for data allegedly including names, emails and addresses. Woolworths is investigating with government agencies and external experts."
-},
 "c66761e38d": {
 "cves": [],
 "date": "2026-12-14",
@@ -11776,15 +11799,6 @@
 "headline": "Rejetto HTTP File Server RCE added to CISA KEV",
 "sev": "critical",
 "summary": "Rejetto HTTP File Server (HFS) contains a cryptographically weak random number generator flaw that allows unauthenticated remote attackers to forge administrator session cookies and execute arbitrary code. CISA added CVE-2026-61500 to its known exploited vulnerabilities catalog with a federal patching deadline of December 3, 2026. Organizations should prioritize patching or discontinuing use per BOD 26-04 guidance."
-},
-"c7bf1a67ef": {
-"cves": [
-"CVE-2026-131530"
-],
-"date": "2026-12-10",
-"headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
-"sev": "critical",
-"summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately."
 },
 "c7c62d4ce6": {
 "cves": [],
@@ -12224,26 +12238,12 @@
 "sev": "high",
 "summary": "Nebraska's largest city and surrounding Douglas County shut multiple government offices after a cyberattack starting Sunday caused phone and internet outages. Emergency services operate with some manual processes; jurors were told not to report Wednesday. Officials cited unprecedented attack volume and AI-enabled tools. Restoration may take days or weeks. State and federal authorities are involved."
 },
-"d99de70972": {
-"cves": [],
-"date": "2026-12-23",
-"headline": "Ivanti breach attackers signed in with secrets they created",
-"sev": "critical",
-"summary": "Microsoft says attackers who stole credentials from Ivanti's cloud service desk added their own client secrets and certificates in customers' Microsoft tenants between December 18 and 21, then signed in with the new secrets. Replacing the stolen Ivanti credentials alone can leave attackers a way back in. Attackers also searched mailboxes for terms like password and API key."
-},
 "d9a0f8bfa3": {
 "cves": [],
 "date": "2026-11-06",
 "headline": "Japan launches emergency cybersecurity package after attack wave",
 "sev": "high",
 "summary": "Japan announced an emergency cybersecurity package following a wave of attacks targeting dozens of companies and government agencies. The incidents involved unauthorized access to systems and leaks of client data, creating widespread concern across the country. Details on affected sectors and the nature of attacks remain limited; organizations should monitor for broader attribution and coordinated campaign indicators."
-},
-"d9ba1ab2b7": {
-"cves": [],
-"date": "2026-12-22",
-"headline": "Overseas crime gangs behind Australian data breaches, officials say",
-"sev": "high",
-"summary": "Australian officials assess that criminal syndicates overseas, not state actors, are behind almost all recent public cyberattacks, including those on Woolworths, the national postal service, and hardware chain Bunnings. Woolworths records on millions of customers were exposed. Officials say attackers seek sensitive data for financial gain and view the attacks as opportunistic. The Prime Minister urged the public to adopt passkeys and multifactor authentication."
 },
 "d9f7469060": {
 "cves": [
@@ -12304,13 +12304,6 @@
 "headline": "FIFA breach exposes personal and business information",
 "sev": "high",
 "summary": "FIFA, soccer's international governing body, confirmed that hackers accessed a limited set of personal and business information. The organization is working with authorities and law enforcement to investigate the incident. No details were provided about the number of affected individuals, data types accessed, or the attackers' identity. FIFA urged stakeholders to monitor for suspicious activity and offered guidance on account security."
-},
-"dc804eb1f5": {
-"cves": [],
-"date": "2026-12-17",
-"headline": "Phishing kit hijacks accounts in as little as 18 seconds",
-"sev": "high",
-"summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has been attributed to more than 2,890 successful logins across 286 identities, Huntress says. Emails from compromised trusted contacts lead victims to a spoofed Microsoft sign-in page. In as little as 18 seconds after signing in, the kit enrolls an attacker-controlled authenticator, giving a path to business email compromise that survives password resets."
 },
 "dd1c518d70": {
 "cves": [],
@@ -12421,9 +12414,9 @@
 "dfc95b7439": {
 "cves": [],
 "date": "2026-12-21",
-"headline": "Ivanti Cloud ITSM offline after attackers steal integration credentials",
-"sev": "high",
-"summary": "Ivanti suspended its cloud ITSM service after attackers accessed a database of customers' integration credentials. The credentials were used against a limited number of customer environments, with sign-ins to Microsoft 365 applications followed by Microsoft Graph requests for directory information. Whether data was taken is not established. Ivanti advises customers to rotate integration secrets and hunt for unusual application sign-ins from December 17."
+"headline": "Ivanti breach attackers signed in with secrets they created",
+"sev": "critical",
+"summary": "Microsoft says attackers who stole credentials from Ivanti's cloud service desk added their own client secrets and certificates in customers' Microsoft tenants between December 18 and 21, then signed in with the new secrets. Replacing the stolen Ivanti credentials alone can leave attackers a way back in. Attackers also searched mailboxes for terms like password and API key."
 },
 "dfcd48a830": {
 "cves": [],
@@ -12769,9 +12762,9 @@
 "eb8595599a": {
 "cves": [],
 "date": "2026-12-17",
-"headline": "House votes to renew Section 702 surveillance law",
+"headline": "Congress votes to extend Section 702 surveillance through June 2027",
 "sev": "info",
-"summary": "The House passed a six-month reauthorization of Section 702, permitting federal collection of foreigners' communications, including those with Americans. The measure passed 333-88 as Trump officials urged action during the lame-duck session. The deal requires declassification of a FISA court opinion that opponents believe will show abuse of the authority. It now goes to the Senate, where passage is uncertain."
+"summary": "Congress sent President Trump a bill extending Section 702 of the Foreign Intelligence Surveillance Act through June 2027, allowing warrantless surveillance of foreign targets. It would stop FISA court certifications from carrying surveillance past that date and require release of a secret court opinion within 45 days. Democrats, set to control Congress next year, say the extension lets them write a bill protecting privacy and civil liberties."
 },
 "eb93de238d": {
 "cves": [],
@@ -13001,13 +12994,6 @@
 "sev": "info",
 "summary": "EU sanctioned Iran's IRGC cyber unit Shahid Kaveh and three officers for disrupting refrigeration systems at approximately 700 French supermarkets in November, causing stock losses, financial damage, and at least 15 fires. Unit also targeted hydroelectric installations and was previously linked to attacks on US water utilities. Sanctions include asset freezes and travel bans. Farsi artifacts and infrastructure linked attackers."
 },
-"f23de44869": {
-"cves": [],
-"date": "2026-12-18",
-"headline": "Deloitte breach exposes 389,000 employee payroll records",
-"sev": "high",
-"summary": "Deloitte confirmed attackers stole payroll data for 389,450 employees in a September breach discovered on September 21, 2026. Exposed information includes names, Social Security numbers, dates of birth, compensation, and banking details. No clients or client systems were affected. Deloitte immediately blocked access, investigated with external cybersecurity experts, and notified law enforcement. No extortion group has claimed responsibility."
-},
 "f2bf7c7ca8": {
 "cves": [],
 "date": "2026-12-18",
@@ -13139,9 +13125,9 @@
 "f77d132eb6": {
 "cves": [],
 "date": "2026-12-11",
-"headline": "Czech Interior Ministry cyberattack disrupts government services",
+"headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
 "sev": "high",
-"summary": "A cyberattack on the Czech Interior Ministry forced officials to disconnect systems from the internet as a precaution. Outages suspended passport, identity card, and driver's license issuance. Core registers were restored overnight, and the minister hopes most affected services will return by Monday, without a firm timeline. Authorities have not identified attackers or confirmed ransomware involvement; it is unclear whether a November incident is connected."
+"summary": "Czech authorities disconnected the Interior Ministry's network after attackers gained access through an internet-facing application belonging to an independent police trade union. The attackers exploited an account whose password was unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have affected banking. A previous breach, undetected from October 2023, may be related."
 },
 "f7c4262e95": {
 "cves": [],
@@ -13172,13 +13158,6 @@
 "headline": "Tech outages linked to AI-accelerated vulnerability patching race",
 "sev": "info",
 "summary": "Trump administration officials and congressional Democrats attribute recent major tech outages—including aviation groundstops and banking disruptions—not to cyberattacks but to AI-accelerated vulnerability discovery creating patch management strain. AI tools are identifying vulnerabilities across systems at unprecedented speed, forcing companies to patch simultaneously at a pace legacy systems cannot handle. The analysis highlights unintended consequences of rapid AI-driven security vulnerability identification."
-},
-"f8548b41fb": {
-"cves": [],
-"date": "2026-12-23",
-"headline": "Redis says stolen credentials used for unauthorized access after breach",
-"sev": "high",
-"summary": "Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases."
 },
 "f88082b891": {
 "cves": [],

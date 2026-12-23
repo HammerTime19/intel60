@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Redis breach hits development systems and some customer data | Intel60</title>
-<meta name="description" content="Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer…">
+<title>Redis says stolen credentials used for unauthorized access after breach | Intel60</title>
+<meta name="description" content="Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it…">
 <link rel="canonical" href="https://intel60.app/story/8b06de2473">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="Redis breach hits development systems and some customer data | Intel60">
-<meta property="og:description" content="Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer…">
+<meta property="og:title" content="Redis says stolen credentials used for unauthorized access after breach | Intel60">
+<meta property="og:description" content="Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it…">
 <meta property="og:url" content="https://intel60.app/story/8b06de2473">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Redis breach hits development systems and some customer data", "description": "Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer GitHub accounts, pushing workflows designed to dump CI/CD secrets. Internal repository credentials were exposed. The attacker exfiltrated 8.4 MB associated with backups of 26 customer databases. Redis rotated potentially affected credentials, disabled GitHub Actions and replaced signing keys.", "datePublished": "2026-12-17T14:41:17Z", "dateModified": "2026-12-17T15:00:45Z", "url": "https://intel60.app/story/8b06de2473", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/", "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Redis says stolen credentials used for unauthorized access after breach", "description": "Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases.", "datePublished": "2026-12-17T14:41:17Z", "dateModified": "2026-12-23T12:09:21Z", "url": "https://intel60.app/story/8b06de2473", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html", "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/", "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,11 +107,12 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Breach</span><time datetime="2026-12-17T14:41:17Z">Dec 17, 2026</time></div>
-    <h1>Redis breach hits development systems and some customer data</h1>
-    <p class="lede">Redis suffered a cyberattack starting December 13, when an attacker accessed a test-result service and read credentials, then used compromised engineer GitHub accounts, pushing workflows designed to dump CI/CD secrets. Internal repository credentials were exposed. The attacker exfiltrated 8.4 MB associated with backups of 26 customer databases. Redis rotated potentially affected credentials, disabled GitHub Actions and replaced signing keys.</p>
+    <h1>Redis says stolen credentials used for unauthorized access after breach</h1>
+    <p class="why">Why high: Credentials used for unauthorized access; customer backups retrieved. <span>Rated by AI from the story.</span></p><p class="lede">Redis says credentials exposed in its December breach of development systems have been used to gain unauthorized access. It has restricted the access it found, though attempts to use the credentials continue. No additional affected customers have been identified, and the company found no evidence its published software was modified. An attacker retrieved 8.4 MB of backup data from 26 entry-level customer databases.</p>
   </article>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-17">Dec 17, 2026</time><a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/" rel="noopener">Redis breach hits development systems and some customer data</a> <span class="muted">SecurityWeek</span></li><li><time datetime="2026-12-23">Dec 23, 2026</time><a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html" rel="noopener">Redis says stolen credentials used for unauthorized access after breach</a> <span class="muted">The Hacker News</span></li></ol></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1078/" rel="noopener">T1078 Valid Accounts</a></li><li><a href="https://attack.mitre.org/techniques/T1552/" rel="noopener">T1552 Unsecured Credentials</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
-  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li><li><a href="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>
