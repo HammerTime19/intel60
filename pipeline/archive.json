@@ -1138,6 +1138,7 @@
 "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
 "disclosed": "2026-12-14",
 "epss": 0.00699,
+"epss0": 0.00699,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -1163,6 +1164,7 @@
 "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
 "disclosed": "2026-12-14",
 "epss": 0.00702,
+"epss0": 0.00702,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -2764,6 +2766,7 @@
 "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
 "disclosed": "2026-12-14",
 "epss": 0.00679,
+"epss0": 0.00679,
 "kev": false,
 "product_count": 1,
 "products": [
