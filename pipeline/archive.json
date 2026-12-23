@@ -1129,6 +1129,56 @@
 "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
 "vendor": "Microsoft"
 },
+"CVE-2026-107101": {
+"advisory": "https://support.trellix.com/s/article/000015975",
+"affects": "Trellix HX Console 10.0.5 and all prior versions",
+"cna_cvss": 9.2,
+"cvss": 9.2,
+"date": "2026-12-23",
+"desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+"disclosed": "2026-12-14",
+"epss": 0.00699,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.0.5 and all prior versions"
+],
+"fixed": [],
+"name": "Trellix HX Console"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+"vendor": "Trellix"
+},
+"CVE-2026-107105": {
+"advisory": "https://support.trellix.com/s/article/000015975",
+"affects": "Trellix HX Console 10.0.5 and all prior versions",
+"cna_cvss": 9.2,
+"cvss": 9.2,
+"date": "2026-12-23",
+"desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+"disclosed": "2026-12-14",
+"epss": 0.00702,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.0.5 and all prior versions"
+],
+"fixed": [],
+"name": "Trellix HX Console"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+"vendor": "Trellix"
+},
 "CVE-2026-109618": {
 "cvss": 9.8,
 "date": "2026-11-19",
@@ -2704,6 +2754,31 @@
 "kev": true,
 "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
 "sev": "critical"
+},
+"CVE-2026-13403": {
+"advisory": "https://support.trellix.com/s/article/000015975",
+"affects": "Trellix HX Console 10.0.5 and all prior versions",
+"cna_cvss": 10.0,
+"cvss": 10.0,
+"date": "2026-12-23",
+"desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+"disclosed": "2026-12-14",
+"epss": 0.00679,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.0.5 and all prior versions"
+],
+"fixed": [],
+"name": "Trellix HX Console"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "Trellix"
 },
 "CVE-2026-134624": {
 "cvss": 9.3,
@@ -9742,6 +9817,17 @@
 "headline": "Principal cyberattack bars millions from retirement accounts",
 "sev": "critical",
 "summary": "Iowa-based Principal, which manages $785 billion in assets and retirement plans for Fortune 500 companies, discovered a cyberattack December 2. It took customer-facing systems offline December 3; some are restored, but account access remains limited. Some annuity and pension payments are going out, but check payments are delayed. The company hasn't said whether data was stolen. Some customers filed a class action lawsuit."
+},
+"8e0376cbfe": {
+"cves": [
+"CVE-2026-13403",
+"CVE-2026-107105",
+"CVE-2026-107101"
+],
+"date": "2026-12-23",
+"headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+"sev": "critical",
+"summary": "Trellix released updates for three critical flaws in HX endpoint security appliances and confirmed zero-day exploitation on December 5. The zero-day allows unauthenticated remote takeover of internet-accessible appliances; Trellix's wording suggests only one flaw is a zero-day. Automatic updates began December 12. The Dutch NCSC indicated multiple flaws were exploited, and ENISA added all three to its KEV catalog, while CISA had not yet."
 },
 "8ec3d30069": {
 "cves": [

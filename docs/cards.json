@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:30:35Z",
+ "updated": "2026-12-23T07:01:08Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -57,6 +57,7 @@
    "CVE-2026-150543",
    "CVE-2026-150577",
    "CVE-2026-150582",
+   "CVE-2026-13403",
    "CVE-2026-150536",
    "CVE-2026-145930",
    "CVE-2026-149556",
@@ -74,6 +75,137 @@
   ]
  },
  "cards": [
+  {
+   "id": "8e0376cbfe",
+   "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+   "summary": "Trellix released updates for three critical flaws in HX endpoint security appliances and confirmed zero-day exploitation on December 5. The zero-day allows unauthenticated remote takeover of internet-accessible appliances; Trellix's wording suggests only one flaw is a zero-day. Automatic updates began December 12. The Dutch NCSC indicated multiple flaws were exploited, and ENISA added all three to its KEV catalog, while CISA had not yet.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "published": "2026-12-23T06:47:22Z",
+   "added": "2026-12-23T07:00:54Z",
+   "also": [],
+   "reason": "Critical flaws exploited in the wild on security appliances",
+   "thread": "CVE-2026-13403",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T06:47:22Z",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-13403": {
+     "kev": false,
+     "epss": 0.00679,
+     "pct": 0.54091,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-23T07:01:08Z"
+    },
+    "CVE-2026-107105": {
+     "kev": false,
+     "epss": 0.00702,
+     "pct": 0.54998,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-23T07:01:08Z"
+    },
+    "CVE-2026-107101": {
+     "kev": false,
+     "epss": 0.00699,
+     "pct": 0.5486,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-23T07:01:08Z"
+    }
+   },
+   "cve_checked": "2026-12-23T07:01:07Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (reported by SecurityWeek)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "exploited",
+     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ]
+  },
   {
    "id": "3101a052be",
    "headline": "Russian man sentenced to 100 months for oil, gas hacking",
