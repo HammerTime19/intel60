@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:31:19Z",
+ "updated": "2026-12-23T14:00:59Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -76,6 +76,66 @@
   ]
  },
  "cards": [
+  {
+   "id": "b818d4dd14",
+   "headline": "itch.io discloses breach of pre-2015 accounts and source code",
+   "summary": "Indie game marketplace itch.io disclosed a breach affecting accounts registered before April 2015, plus website source code from an older server. Attackers read profiles and earnings for a limited number of accounts, accessed 10 accounts via old email verification links, and claimed 575 old purchases. The stolen database includes usernames, email addresses and password hashes, and may contain partial payment card numbers. itch.io says current infrastructure wasn't accessed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "published": "2026-12-23T13:54:39Z",
+   "added": "2026-12-23T14:00:58Z",
+   "also": [],
+   "reason": "Pre-2015 account data and password hashes stolen",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Pre-2015 account data and password hashes stolen"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "3d71f1d338",
+   "headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
+   "summary": "Hunt.io found exposed servers revealing an AI-assisted campaign against more than 130 aerospace and defense organizations in the US and Europe. Agents ran most workflows while humans set targets and scope. Artex data showed 42 targets tested and 26 with findings. Attackers reportedly gained administrative access to 138 of roughly 320 JFrog Artifactory servers tested, and recorded command execution on dozens of instances.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "published": "2026-12-23T13:49:52Z",
+   "added": "2026-12-23T14:00:58Z",
+   "also": [],
+   "reason": "AI-assisted campaign; admin access to servers reported",
+   "roundup": true,
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T13:49:52Z",
+    "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "AI-assisted campaign; admin access to servers reported"
+   ],
+   "timeline": []
+  },
   {
    "id": "09d44830e4",
    "headline": "DNSSEC flaw lets BIND, Knot, PowerDNS resolvers accept forged answers",
@@ -13807,48 +13867,6 @@
      "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
     }
    ]
-  },
-  {
-   "id": "9cd4fda425",
-   "headline": "Japan's DPP says breach hit nearly 900 members, supporters",
-   "summary": "Japan's Democratic Party for the People disclosed a cyberattack lasting three days starting December 3 that exploited a vulnerability in its newly deployed membership management system. Attackers accessed names, dates of birth, addresses, phone numbers, email addresses, and membership details of nearly 900 members and supporters. The party fixed the flaw and disabled the affected form.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/japan-cyberattack-political-party",
-   "published": "2026-12-09T13:45:00Z",
-   "added": "2026-12-09T14:00:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "0ceda0ab83",
-   "headline": "Siemens, Schneider publish ICS advisories on year-end Patch Tuesday",
-   "summary": "Siemens released 13 advisories covering roughly 30 vulnerabilities, addressing critical code execution flaws in Sicam FCM Configurator and Sentron 7KT PAC1261 Data Manager; some patches are still pending. Schneider Electric issued two new advisories, on high-severity database credential exposure in PowerLogic Engineering Suite and on Node2Shell's impact. ABB, Phoenix Contact and others also published industrial security advisories.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/",
-   "published": "2026-12-09T13:39:14Z",
-   "added": "2026-12-09T14:00:47Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }

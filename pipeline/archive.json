@@ -7499,6 +7499,13 @@
 "sev": "critical",
 "summary": "A critical vulnerability in Erlang/OTP's TLS implementation (CVE-2026-124286, CVSS 9.1) allows attackers to impersonate legitimate HTTPS/TLS servers and intercept encrypted communications. The flaw affects TLS 1.2 clients configured with full server authentication. Organizations using Erlang/OTP for secure communications should apply available patches immediately to prevent man-in-the-middle attacks."
 },
+"3d71f1d338": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "AI-assisted campaign targets 130+ aerospace and defense organizations",
+"sev": "high",
+"summary": "Hunt.io found exposed servers revealing an AI-assisted campaign against more than 130 aerospace and defense organizations in the US and Europe. Agents ran most workflows while humans set targets and scope. Artex data showed 42 targets tested and 26 with findings. Attackers reportedly gained administrative access to 138 of roughly 320 JFrog Artifactory servers tested, and recorded command execution on dozens of instances."
+},
 "3d7fd68f46": {
 "cves": [
 "CVE-2025-4576"
@@ -11101,6 +11108,13 @@
 "headline": "eMudhra revokes 8 more CAs after key compromise",
 "sev": "high",
 "summary": "eMudhra has revoked 8 additional intermediate certificate authorities following its October key compromise incident. Although the 8 CAs' private keys were not directly weakened, a malicious in-house Python script affected them. The company had initially declared these CAs unaffected but subsequently revoked them. This represents an escalating impact from the initial compromise event."
+},
+"b818d4dd14": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "itch.io discloses breach of pre-2015 accounts and source code",
+"sev": "high",
+"summary": "Indie game marketplace itch.io disclosed a breach affecting accounts registered before April 2015, plus website source code from an older server. Attackers read profiles and earnings for a limited number of accounts, accessed 10 accounts via old email verification links, and claimed 575 old purchases. The stolen database includes usernames, email addresses and password hashes, and may contain partial payment card numbers. itch.io says current infrastructure wasn't accessed."
 },
 "b831fe007c": {
 "cves": [],
