@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:01:07Z",
+ "updated": "2026-12-23T21:30:32Z",
  "patch": {
   "ranked": [
    "CVE-2022-0342",
@@ -14840,30 +14840,6 @@
    "added": "2026-12-09T22:00:42Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "06df7ce7ac",
-   "headline": "Fortra Cobalt Strike cyberattack uses AI assistance",
-   "summary": "Fortra confirmed that its incident involving the revocation of all Cobalt Strike licenses and shutdown of its download server was caused by a cyberattack with an AI-assisted component. The company took immediate action to secure its infrastructure and notification to affected users. Investigation ongoing.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-   "published": "2026-12-09T21:14:07Z",
-   "added": "2026-12-09T21:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1588",
-     "name": "Obtain Capabilities"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
