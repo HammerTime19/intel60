@@ -52,5 +52,16 @@ class FactCheck(unittest.TestCase):
             self.run_check([])
 
 
+@unittest.skipIf(brief is None, "pipeline packages not installed")
+class Shorten(unittest.TestCase):
+    def test_only_long_summaries_are_cut_and_only_if_they_get_shorter(self):
+        cards = [{"i": 0, "summary": "a " * 60}, {"i": 1, "summary": "b " * 95}, {"i": 2, "summary": "c " * 95}]
+        reply = {"items": [{"i": 0, "summary": "x " * 40}, {"i": 1, "summary": "y " * 60}, {"i": 2, "summary": "z " * 99}]}
+        usage = {"input": 0, "output": 0, "calls": 0, "cost": 0.0}
+        with mock.patch.object(brief, "call_model", lambda *a, **k: (json.dumps(reply), 10, 10)):
+            brief.shorten("anthropic", cards, usage)
+        self.assertEqual([c["summary"][0] for c in cards], ["a", "y", "c"])
+
+
 if __name__ == "__main__":
     unittest.main()

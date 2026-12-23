@@ -357,6 +357,40 @@ def summarize(name, batch, recent_cards):
             log(f"  ! unreadable reply, retrying: {e}")
 
 
+# ---------- length ----------
+
+MAX_WORDS = 70
+SHORTEN_PROMPT = f"""Each item is a news summary that is too long, with its index i. Rewrite each one in 50 to {MAX_WORDS - 5} words, as one paragraph of complete sentences. Keep what happened, who is affected, the current status and what defenders should do; drop the least important details. Add nothing, and keep every "may", "suspected", "alleged", "up to" and "at least" that qualifies a fact you keep."""
+SHORTEN_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["items"],
+    "properties": {"items": {"type": "array", "items": {
+        "type": "object", "additionalProperties": False, "required": ["i", "summary"],
+        "properties": {"i": {"type": "integer"}, "summary": {"type": "string"}}}}},
+}
+
+
+def words(text):
+    return len((text or "").split())
+
+
+def shorten(name, results, usage):
+    """Has the writer cut summaries that run over MAX_WORDS, in place. Two tries; what is still long stays as it is."""
+    for _ in range(2):
+        long = {n: r for n, r in enumerate(results) if not r.get("skip") and not r.get("duplicate_of") and words(r.get("summary")) > MAX_WORDS}
+        if name != "anthropic" or not long:
+            return
+        try:
+            text, tin, tout = call_model(name, SHORTEN_PROMPT, json.dumps([{"i": n, "summary": r["summary"]} for n, r in long.items()], ensure_ascii=False),
+                                         8000, schema=SHORTEN_SCHEMA)
+            add_usage(usage, config.MODELS[name], tin, tout)
+            for x in json.loads(text)["items"]:
+                if x["i"] in long and 30 <= words(x["summary"]) < words(long[x["i"]]["summary"]):
+                    long[x["i"]]["summary"] = x["summary"].strip()
+        except Exception as e:
+            log(f"  ! shortening failed: {e}")
+            return
+
+
 # ---------- fact check ----------
 
 FACT_CHECK_PROMPT = """You are the fact checker of Intel60, a cybersecurity news app. People act on these cards, so a wrong or overstated card is worse than a dull one. For each item you get the original article (title and text) and the draft card written from it. Compare them claim by claim.
@@ -995,7 +1029,9 @@ def main():
         try:
             results, tin, tout = summarize(ai, batch, recent)
             add_usage(usage, config.MODELS[ai], tin, tout)
+            shorten(ai, results, usage)
             fact_check(ai, batch, results, usage)
+            shorten(ai, results, usage)  # a correction can add words
         except RateLimited as e:  # free-tier limit hit: stop, the rest waits for the next run
             log(f"  ! rate limited, stopping this run: {e}")
             break

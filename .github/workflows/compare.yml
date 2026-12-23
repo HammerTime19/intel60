@@ -1,9 +1,14 @@
-name: Compare article summaries
+name: Test card accuracy
 
-# Manual test: writes the newest stories twice, from the RSS excerpt and from the full article,
-# and saves both for review. Changes nothing on the site.
+# Manual test of the fact check: an exam with known wrong and right cards, then the newest stories
+# through the whole process. Costs about $0.50, or $0.20 without the exam. Changes nothing on the site.
 on:
   workflow_dispatch:
+    inputs:
+      exam:
+        description: "Run the exam too"
+        type: boolean
+        default: true
 
 permissions:
   contents: read
@@ -20,10 +25,11 @@ jobs:
           cache: pip
           cache-dependency-path: pipeline/requirements.txt
       - run: pip install -r pipeline/requirements.txt
-      - name: Summarize before and after
+      - name: Test the fact check
         run: python pipeline/compare.py
         env:
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          EXAM: ${{ inputs.exam }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - uses: actions/upload-artifact@v4
         with:
