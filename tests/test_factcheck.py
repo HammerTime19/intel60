@@ -62,6 +62,15 @@ class Shorten(unittest.TestCase):
             brief.shorten("anthropic", cards, usage)
         self.assertEqual([c["summary"][0] for c in cards], ["a", "y", "c"])
 
+    def test_when_shortening_fails_whole_sentences_are_dropped(self):
+        long = "The U.S. agency said 1.5 million people were hit. " + "It is still looking into what happened there. " * 9
+        cards = [{"i": 0, "summary": long.strip()}]
+        with mock.patch.object(brief, "call_model", side_effect=RuntimeError("down")), mock.patch.object(brief, "log", lambda m: None):
+            brief.shorten("anthropic", cards, {"input": 0, "output": 0, "calls": 0, "cost": 0.0})
+        s = cards[0]["summary"]
+        self.assertTrue(s.startswith("The U.S. agency said 1.5 million people were hit.") and s.endswith("there."))
+        self.assertTrue(40 < brief.words(s) <= brief.MAX_WORDS)
+
 
 if __name__ == "__main__":
     unittest.main()
