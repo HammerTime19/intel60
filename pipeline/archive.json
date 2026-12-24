@@ -6828,6 +6828,13 @@
 "sev": "critical",
 "summary": "CISA added two previously zero-day Ivanti Connect Secure vulnerabilities, CVE-2026-111357 and CVE-2026-118527, to its Known Exploited Vulnerabilities catalog. These flaws were exploited in chained attacks against VPN deployments. Organizations using Ivanti Connect Secure should prioritize patching these flaws and review VPN access logs for signs of compromise."
 },
+"0bdc250cea": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "KFC Japan breach may expose up to 17.45 million customers' personal data",
+"sev": "high",
+"summary": "KFC Japan disclosed that hackers breached a third-party cloud data analytics service and carried out data extraction operations that may have leaked customer data. Potentially compromised details include membership numbers, names, phone numbers, birth dates, emails, KFC card numbers, and account-linking information. The company says no credit card numbers or account passwords were at risk, and the number of affected customers has not been determined."
+},
 "0be8ff22df": {
 "cves": [],
 "date": "2026-11-22",
@@ -10297,6 +10304,13 @@
 "sev": "high",
 "summary": "Fashion retailer Resolve disclosed a breach exposing customer payment card information. The company targets Millennial and Generation Z consumers. No details were provided about the number of affected cardholders, breach timeline, or attribution. Customers should monitor accounts for unauthorized charges and consider payment card replacement."
 },
+"85146fb91c": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "ThreatsDay roundup: Signal tip line hijack, PyPI poisoning, Android botnet",
+"sev": "high",
+"summary": "Suspected Chinese state-affiliated hackers hijacked The Intercept's Signal tip line in June 2026 by claiming its username. Two malicious PyPI pyxcp releases, since removed, carried a launcher, plus a downloader in Linux distributions. The MOTT.ADB botnet, which abuses exposed Android devices and TV boxes for DDoS attacks, comprises 2,720 IP addresses across 83 countries, per CloudSEK. ASIC and another Australian department scheduled holiday system shutdowns."
+},
 "852a324e96": {
 "cves": [
 "CVE-2026-125812"
@@ -11887,6 +11901,13 @@
 "sev": "high",
 "summary": "Security researcher Orange Tsai disclosed how a chain of logic flaws in Microsoft Edge, without memory corruption, can escape the browser sandbox and execute code on Windows systems. The vulnerabilities won $175,000 at Pwn2Own Berlin in May 2026. Microsoft patched the bugs the day after the contest. No active exploitation has been reported."
 },
+"bd6b6eeac8": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "Insurers debate whether AI-driven flaw growth will raise breach risk",
+"sev": "info",
+"summary": "AI has driven up the number of reported vulnerabilities, according to the article, but whether that will lead to more breaches is still up for debate."
+},
 "bd73ebc7b8": {
 "cves": [],
 "date": "2026-11-09",
@@ -13058,9 +13079,9 @@
 "eddce57f8f": {
 "cves": [],
 "date": "2026-12-23",
-"headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
+"headline": "PartyLine skimmer campaign spans 300+ payment pages in eight countries",
 "sev": "high",
-"summary": "Hackers tracked as QuickFetch compromised third-party scripts used by DigiCert, Barnes & Noble and others to plant payment card skimmers. A skimmer injected via TransPerfect's OneLink service on DigiCert's cart stole card numbers, CVVs and contact details, which were encrypted and sent out via WebRTC. Sansec links the campaign to earlier targets including Fandango, Gap, Lowe's and Spectrum, though only Fandango has confirmed a skimmer."
+"summary": "Guardio Labs codenamed PartyLine a card-skimming operation across more than 300 payment pages in eight countries, including parking fine, utility, county tax, Social Security and ticketing portals. Attackers tampered with third-party scripts, such as a Payway checkout form, UserWay's widget, and ArrowPOS files, to load skimmers that send card details over WebRTC. Sansec tracks the actor as QuickFetch, which hit DigiCert and Barnes & Noble."
 },
 "ede0adf4c5": {
 "cves": [],

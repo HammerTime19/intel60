@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:00:38Z",
+ "updated": "2026-12-24T14:31:35Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,161 @@
   ]
  },
  "cards": [
+  {
+   "id": "eddce57f8f",
+   "headline": "PartyLine skimmer campaign spans 300+ payment pages in eight countries",
+   "summary": "Guardio Labs codenamed PartyLine a card-skimming operation across more than 300 payment pages in eight countries, including parking fine, utility, county tax, Social Security and ticketing portals. Attackers tampered with third-party scripts, such as a Payway checkout form, UserWay's widget, and ArrowPOS files, to load skimmers that send card details over WebRTC. Sansec tracks the actor as QuickFetch, which hit DigiCert and Barnes & Noble.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "published": "2026-12-23T17:40:49Z",
+   "added": "2026-12-23T17:51:04Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Ongoing skimming campaign tied to 300+ payment pages"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "PartyLine skimmer campaign spans 300+ payment pages in eight countries",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T17:40:49Z",
+     "id": "eddce57f8f",
+     "headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    },
+    {
+     "at": "2026-12-24T14:09:37Z",
+     "id": "36b882b9de",
+     "headline": "PartyLine skimmer campaign spans 300+ payment pages in eight countries",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "merged": [
+    "36b882b9de"
+   ],
+   "text_at": "2026-12-24T14:09:37Z",
+   "reason": "Ongoing skimming campaign tied to 300+ payment pages",
+   "updated": "2026-12-24T14:09:37Z"
+  },
+  {
+   "id": "85146fb91c",
+   "headline": "ThreatsDay roundup: Signal tip line hijack, PyPI poisoning, Android botnet",
+   "summary": "Suspected Chinese state-affiliated hackers hijacked The Intercept's Signal tip line in June 2026 by claiming its username. Two malicious PyPI pyxcp releases, since removed, carried a launcher, plus a downloader in Linux distributions. The MOTT.ADB botnet, which abuses exposed Android devices and TV boxes for DDoS attacks, comprises 2,720 IP addresses across 83 countries, per CloudSEK. ASIC and another Australian department scheduled holiday system shutdowns.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "published": "2026-12-24T14:06:20Z",
+   "added": "2026-12-24T14:31:08Z",
+   "also": [],
+   "reason": "Multiple campaigns, state-linked hijack, botnet",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Multiple campaigns, state-linked hijack, botnet"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "0bdc250cea",
+   "headline": "KFC Japan breach may expose up to 17.45 million customers' personal data",
+   "summary": "KFC Japan disclosed that hackers breached a third-party cloud data analytics service and carried out data extraction operations that may have leaked customer data. Potentially compromised details include membership numbers, names, phone numbers, birth dates, emails, KFC card numbers, and account-linking information. The company says no credit card numbers or account passwords were at risk, and the number of affected customers has not been determined.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+   "published": "2026-12-24T14:00:43Z",
+   "added": "2026-12-24T14:31:08Z",
+   "also": [],
+   "reason": "Up to 17.45 million users, personal data, unconfirmed scope",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1530",
+     "name": "Data from Cloud Storage"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Up to 17.45 million users, personal data, unconfirmed scope"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "bd6b6eeac8",
+   "headline": "Insurers debate whether AI-driven flaw growth will raise breach risk",
+   "summary": "AI has driven up the number of reported vulnerabilities, according to the article, but whether that will lead to more breaches is still up for debate.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+   "published": "2026-12-24T14:00:33Z",
+   "added": "2026-12-24T14:31:08Z",
+   "also": [],
+   "reason": "Analysis piece, no incident or victim",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Analysis piece, no incident or victim"
+   ],
+   "timeline": []
+  },
   {
    "id": "a6c398fd22",
    "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
@@ -1532,38 +1687,6 @@
    "timeline": []
   },
   {
-   "id": "eddce57f8f",
-   "headline": "QuickFetch skimmer hits DigiCert checkout, Barnes & Noble sites compromised",
-   "summary": "Hackers tracked as QuickFetch compromised third-party scripts used by DigiCert, Barnes & Noble and others to plant payment card skimmers. A skimmer injected via TransPerfect's OneLink service on DigiCert's cart stole card numbers, CVVs and contact details, which were encrypted and sent out via WebRTC. Sansec links the campaign to earlier targets including Fandango, Gap, Lowe's and Spectrum, though only Fandango has confirmed a skimmer.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "published": "2026-12-23T17:40:49Z",
-   "added": "2026-12-23T17:51:04Z",
-   "also": [],
-   "reason": "Active card skimming across multiple retailers, scope partly unverified",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1539",
-     "name": "Steal Web Session Cookie"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Active card skimming across multiple retailers, scope partly unverified"
-   ],
-   "timeline": []
-  },
-  {
    "id": "e6213f2039",
    "headline": "SyncPress campaign combines malware, ClickFix and skimming on WordPress sites",
    "summary": "A single campaign called SyncPress uses credential-stealing malware, ClickFix social engineering and payment skimming to profit from compromised WordPress sites. It targets site administrators, visitors and shoppers alike, turning one compromise into several revenue streams.",
@@ -2705,7 +2828,7 @@
      "pct": 0.12819
     }
    },
-   "cve_checked": "2026-12-24T08:30:56Z",
+   "cve_checked": "2026-12-24T14:31:28Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
