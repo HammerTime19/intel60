@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:00:42Z",
+ "updated": "2026-12-24T09:30:49Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,64 @@
   ]
  },
  "cards": [
+  {
+   "id": "98d411f550",
+   "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
+   "summary": "Palo Alto Networks announced plans to acquire Israeli startup Terra Security to strengthen its AI-powered offensive security capabilities. Financial terms were not disclosed, though Israeli outlets Globes and Calcalist reported prices of roughly $500 million and $550 million. Terra, founded in 2024, has raised $38 million and uses AI agents for continuous penetration testing across networks, cloud, identity and AI systems.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
+   "published": "2026-12-23T16:55:31Z",
+   "added": "2026-12-23T17:01:08Z",
+   "also": [
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Corporate acquisition, no security incident"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T16:55:31Z",
+     "id": "98d411f550",
+     "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+    },
+    {
+     "at": "2026-12-24T08:59:53Z",
+     "id": "96e5a290c4",
+     "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
+    }
+   ],
+   "merged": [
+    "96e5a290c4"
+   ],
+   "text_at": "2026-12-24T08:59:53Z",
+   "reason": "Corporate acquisition, no security incident",
+   "updated": "2026-12-24T08:59:53Z"
+  },
   {
    "id": "380b317eaf",
    "headline": "Unpatched Windows SMB signing flaw CVE-2026-126983 allows session forgery",
@@ -908,30 +966,6 @@
    "rated_by": "ai",
    "why": [
     "Active campaign skimming shoppers, stealing admin credentials"
-   ],
-   "timeline": []
-  },
-  {
-   "id": "98d411f550",
-   "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
-   "summary": "Palo Alto Networks said it intends to acquire Terra Security, an agentic offensive security platform that uses AI agent swarms to probe applications, APIs, cloud and identity systems and chain weaknesses into attack paths. Calcalist reported a $550 million price, which the companies did not confirm. Terra is already offered through Unit 42 and will be built into the Cortex platform.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [
-    "Palo Alto"
-   ],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
-   "published": "2026-12-23T16:55:31Z",
-   "added": "2026-12-23T17:01:08Z",
-   "also": [],
-   "reason": "Corporate acquisition, no security incident",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Corporate acquisition, no security incident"
    ],
    "timeline": []
   },
