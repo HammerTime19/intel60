@@ -5496,7 +5496,7 @@
 "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
 "affects": "CatDV before 10.8.1",
 "cna_cvss": 7.7,
-"cvss": 7.7,
+"cvss": 8.1,
 "date": "2026-12-23",
 "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
 "disclosed": "2026-12-21",
@@ -8877,12 +8877,15 @@
 },
 "5cbba08229": {
 "cves": [
-"CVE-2026-156441"
+"CVE-2026-156441",
+"CVE-2026-156442",
+"CVE-2026-125615",
+"CVE-2026-144980"
 ],
 "date": "2026-12-23",
-"headline": "CISA adds Quantum CatDV missing-authentication flaw to KEV",
+"headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
 "sev": "critical",
-"summary": "CISA added CVE-2026-156441, a missing authentication flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. A remote unauthenticated attacker can create a user account, including an administrator account, and use it to gain authenticated access. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, restrict exposure of CatDV servers, and review for unexpected user accounts."
+"summary": "CISA added four Six Apart Movable Type and Quantum CatDV Server flaws to its KEV catalog after confirming active exploitation. Attackers used CatDV zero-days CVE-2026-156441 and CVE-2026-156442 against one customer on version 10.8.0 to create administrator accounts and write files to the server. Movable Type flaws CVE-2026-125615 and CVE-2026-144980 are also reported exploited in the wild."
 },
 "5cd22c242d": {
 "cves": [],
