@@ -13603,6 +13603,13 @@
 "sev": "high",
 "summary": "Prediction market platform Polymarket suspended trading after attackers compromised a third-party service to inject cryptocurrency-draining JavaScript. Approximately $2.5 million in assets have been traced to a suspected attacker wallet. The incident highlights third-party supply chain risks. Users should verify account integrity and monitor for unauthorized transactions."
 },
+"ffab61f442": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "Singapore NHG Health breach exposes data of 1.1 million people",
+"sev": "high",
+"summary": "Singapore's NHG Health disclosed a breach affecting about 1.1 million people, found December 22. Attackers accessed its patient feedback survey CRM system three times in August and September 2026, through an application weakness and misuse of a session key. Exposed data includes names, contact details, NRIC numbers, ages and chronic disease administrative codes. Medical records and financial data were not exposed. No data modification, exfiltration or ransom demand was reported."
+},
 "ffca7fb09d": {
 "cves": [],
 "date": "2026-12-01",
