@@ -11309,9 +11309,9 @@
 "a6c398fd22": {
 "cves": [],
 "date": "2026-12-24",
-"headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+"headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
 "sev": "high",
-"summary": "PaperCut warns that attackers are using AI tools to chain vulnerabilities in internet-facing PaperCut NG and MF servers, and that targeted exploitation is occurring. Fixes in versions 26.0.8 and 25.0.15 are due December 28 at 23:00 UTC; PaperCut has not shared identifiers for the flaws."
+"summary": "PaperCut warned that threat actors are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, citing security intelligence groups and Anthropic's security research lab. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28, 2026 at 11 p.m. UTC. Until then, PaperCut advises considering taking internet-facing servers offline, checking for signs of compromise such as unknown admin accounts, and preparing to upgrade."
 },
 "a6d0e88b74": {
 "cves": [],
@@ -11590,6 +11590,13 @@
 "headline": "Polymarket prediction market breach forces $3.9M reimbursement",
 "sev": "high",
 "summary": "Polymarket suffered a compromise on October 29 that resulted in user losses. The platform announced it will reimburse affected users and provide compensation for downtime. No details on the breach mechanism or scope were disclosed. Users should monitor their accounts for unauthorized activity."
+},
+"b2ee2c5edb": {
+"cves": [],
+"date": "2026-12-23",
+"headline": "Coalition for Health AI releases two playbooks for healthcare AI attacks",
+"sev": "info",
+"summary": "The Coalition for Health AI has published two new playbooks to help healthcare organizations defend against AI attacks and strengthen their security operations."
 },
 "b2fc4fa53f": {
 "cves": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:01:05Z",
+ "updated": "2026-12-24T16:30:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,81 @@
   ]
  },
  "cards": [
+  {
+   "id": "a6c398fd22",
+   "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
+   "summary": "PaperCut warned that threat actors are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, citing security intelligence groups and Anthropic's security research lab. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28, 2026 at 11 p.m. UTC. Until then, PaperCut advises considering taking internet-facing servers offline, checking for signs of compromise such as unknown admin accounts, and preparing to upgrade.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "published": "2026-12-24T13:02:50Z",
+   "added": "2026-12-24T13:30:48Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+   ],
+   "roundup": true,
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-24T13:02:50Z",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Targeted exploitation of internet-facing servers, fixes pending"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "exploited",
+     "text": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-24T13:02:50Z",
+     "id": "a6c398fd22",
+     "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T16:02:30Z",
+     "id": "c56c5ab286",
+     "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "merged": [
+    "c56c5ab286"
+   ],
+   "text_at": "2026-12-24T16:02:30Z",
+   "reason": "Targeted exploitation of internet-facing servers, fixes pending",
+   "updated": "2026-12-24T16:02:30Z"
+  },
   {
    "id": "ebb75d44fa",
    "headline": "Pentagon strategy recruits private firms for offensive cyber operations",
@@ -261,40 +336,6 @@
    "rated_by": "ai",
    "why": [
     "Analysis piece, no incident or victim"
-   ],
-   "timeline": []
-  },
-  {
-   "id": "a6c398fd22",
-   "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
-   "summary": "PaperCut warns that attackers are using AI tools to chain vulnerabilities in internet-facing PaperCut NG and MF servers, and that targeted exploitation is occurring. Fixes in versions 26.0.8 and 25.0.15 are due December 28 at 23:00 UTC; PaperCut has not shared identifiers for the flaws.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-   "published": "2026-12-24T13:02:50Z",
-   "added": "2026-12-24T13:30:48Z",
-   "also": [],
-   "reason": "Active targeted exploitation of widely used print server software",
-   "roundup": true,
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-24T13:02:50Z",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Active targeted exploitation of widely used print server software"
    ],
    "timeline": []
   },
@@ -1637,6 +1678,28 @@
    "updated": "2026-12-23T20:00:00Z"
   },
   {
+   "id": "b2ee2c5edb",
+   "headline": "Coalition for Health AI releases two playbooks for healthcare AI attacks",
+   "summary": "The Coalition for Health AI has published two new playbooks to help healthcare organizations defend against AI attacks and strengthen their security operations.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+   "published": "2026-12-23T18:49:38Z",
+   "added": "2026-12-24T16:30:52Z",
+   "also": [],
+   "reason": "Industry guidance, no attack or incident reported",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Industry guidance, no attack or incident reported"
+   ],
+   "timeline": []
+  },
+  {
    "id": "b0131a4859",
    "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
    "summary": "The World Wide Web Consortium disclosed a breach in which an attacker exploited a critical remote code execution flaw in the Nu HTML Checker between December 19 and 20. The intruder used compromised SSH keys and passwords to move laterally, potentially accessing password hashes, member databases, staff emails, internal documents and source code. W3C says published specifications were not modified.",
@@ -1981,7 +2044,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-24T04:30:39Z",
+     "rec_at": "2026-12-24T16:30:52Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -2024,7 +2087,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-24T04:30:39Z",
+     "rec_at": "2026-12-24T16:30:52Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -2067,7 +2130,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-24T04:30:39Z",
+     "rec_at": "2026-12-24T16:30:52Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -2104,7 +2167,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-24T04:30:39Z",
+     "rec_at": "2026-12-24T16:30:52Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
@@ -14693,129 +14756,6 @@
     {
      "id": "T1199",
      "name": "Trusted Relationship"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "7e2d51d3e3",
-   "headline": "Linux TCP/IP flaws enable unprivileged root on unpatched systems",
-   "summary": "Two kernel use-after-free bugs (CVE-2026-143204, CVE-2026-143466) in Linux TCP/IP code can let unprivileged local users gain root without needing user namespaces. Researcher Hyunwoo Kim published an Ubuntu 26.04 exploit and reports, without independent verification, rooting a Samsung Galaxy S26 Ultra; that exploit is withheld. Both are rated CVSS 7.8. Fixed kernels and Debian updates are available. Prioritize multi-user systems and container hosts.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-143204",
-    "CVE-2026-143466"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-   "published": "2026-12-10T16:23:21Z",
-   "added": "2026-12-10T17:30:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1068",
-     "name": "Exploitation for Privilege Escalation"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-143204": {
-     "kev": false,
-     "epss": 0.00345,
-     "pct": 0.29763,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: tcp: Do not allow buggy transitions between ehash and lhash2. The following state transitions have long been a playground for syzbot, and recently AI joined in, reporting a lot more bugs. * listen() + shutdown() + connect() * connect() + connect(AF_UNSPEC) + listen() All the fix attempts would add more code to the fast path, which is not worth it. Instead of playing whack-a-mole with these edge-case bugs, let's disallow these transitions. Note that unhashed_state is placed in the 4-byte hole after icsk_pmtu_cookie. $ pahole…",
-     "epss0": 0.00164,
-     "disclosed": "2026-12-03",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "2.6.12 onwards"
-       ],
-       "fixed": [
-        "6.1.194",
-        "6.6.164",
-        "6.12.120",
-        "6.18.66",
-        "7.3.7",
-        "7.4"
-       ]
-      }
-     ],
-     "affects": "Linux 2.6.12 onwards",
-     "fixed_in": "6.1.194, 6.6.164, 6.12.120, 6.18.66 and 2 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-143466": {
-     "kev": false,
-     "epss": 0.00345,
-     "pct": 0.29764,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv6: Remove IPV6_ADDRFORM. Recently, IPV6_ADDRFORM has received many AI-driven bug reports. Fixing them properly would needlessly churn the fast paths in TCP and UDP. IPV6_ADDRFORM was initially introduced in RFC 2133 in 1997, but only two years later, it was removed from RFC 2553 in 1999. In 2026, modern applications natively support dual-stack sockets; notably, systemd's socket activation does not use IPV6_ADDRFORM. Also, getsockopt(IPV6_ADDRFORM) can be replaced with SO_DOMAIN. Let's remove IPV6_ADDRFORM. Later, we can…",
-     "epss0": 0.00164,
-     "disclosed": "2026-12-07",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "2.6.12 onwards"
-       ],
-       "fixed": [
-        "6.1.194",
-        "6.6.164",
-        "6.12.121",
-        "6.18.67",
-        "7.3.8",
-        "7.4"
-       ]
-      }
-     ],
-     "affects": "Linux 2.6.12 onwards",
-     "fixed_in": "6.1.194, 6.6.164, 6.12.121, 6.18.67 and 2 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-10T17:30:54Z",
-   "ai_severity": "high",
-   "why": [
-    "CVE-2026-143204",
-    "CVSS 7.8",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "75055199a2",
-   "headline": "FBI director accused of cover-up in NCIC breach",
-   "summary": "Rep. Jamie Raskin accused FBI Director Kash Patel of trying to cover up cybersecurity failures after a National Crime Information Center breach. He also cited September's FBIJobs.gov attack, which compromised personal information of at least 100,000 people. Raskin said it exploited an unpatched Oracle flaw left open over two months, and alleged Patel told staff not to document the NCIC investigation and limited disclosures. He demanded Patel testify before year-end.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
-   "published": "2026-12-10T16:04:53Z",
-   "added": "2026-12-10T16:30:46Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
     }
    ],
    "ai_severity": "high",
