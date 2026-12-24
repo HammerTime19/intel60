@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:01:03Z",
+ "updated": "2026-12-24T15:30:50Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,28 @@
   ]
  },
  "cards": [
+  {
+   "id": "ebb75d44fa",
+   "headline": "Pentagon strategy recruits private firms for offensive cyber operations",
+   "summary": "The Pentagon released a new cyber strategy introducing \"cyber effects as a service\", which would let vetted private companies carry out offensive hacks against foreign adversaries under government oversight. Defense officials say DOD will define targets while industry supplies tradecraft, infrastructure and talent. The 15-page strategy does not name the overseeing agency or the criteria for qualifying firms.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+   "published": "2026-12-24T15:00:00Z",
+   "added": "2026-12-24T15:30:49Z",
+   "also": [],
+   "reason": "Defense policy shift; no specific incident reported",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Defense policy shift; no specific incident reported"
+   ],
+   "timeline": []
+  },
   {
    "id": "e830709adb",
    "headline": "Trump AI task force tells agencies to use existing laws on AI risks",
