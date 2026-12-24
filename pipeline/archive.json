@@ -8593,15 +8593,6 @@
 "sev": "critical",
 "summary": "French authorities attributed October cyberattacks disrupting refrigeration at over 700 supermarkets to Iran's IRGC cyber unit Shahid Kaveh, which previously targeted U.S. water utility industrial controllers. The attacks caused food spoilage and sparked at least 15 fires. This represents a notable escalation in targeting critical retail infrastructure with physical consequences."
 },
-"4cb3b36621": {
-"cves": [
-"CVE-2026-156442"
-],
-"date": "2026-12-23",
-"headline": "CISA adds Quantum CatDV SQL injection flaw to KEV",
-"sev": "high",
-"summary": "CISA added CVE-2026-156442, an SQL injection flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. The flaw requires a highly privileged authenticated user and can affect application confidentiality and integrity over the network. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations and restrict privileged CatDV accounts until patched."
-},
 "4d0f115b64": {
 "cves": [],
 "date": "2026-12-10",
@@ -9059,9 +9050,7 @@
 "5cbba08229": {
 "cves": [
 "CVE-2026-156441",
-"CVE-2026-156442",
-"CVE-2026-125615",
-"CVE-2026-144980"
+"CVE-2026-156442"
 ],
 "date": "2026-12-23",
 "headline": "CISA orders urgent patching of two exploited Quantum CatDV zero-days",
@@ -9122,7 +9111,7 @@
 "date": "2026-12-23",
 "headline": "Carnegie Mellon and Duke face AI-assisted cyberattacks",
 "sev": "info",
-"summary": "Carnegie Mellon University and Duke University faced AI-assisted cyberattack campaigns that prompted significant cyber defense overhauls to both institutions' default security postures. The changes signal broader shifts to come across higher education. The brief source text gives no details on attack methods, affected data or attribution."
+"summary": "Carnegie Mellon University and Duke University faced AI-assisted cyberattack campaigns that prompted significant cyber defense overhauls to both institutions' default security postures. The changes signal broader shifts to come across higher education."
 },
 "5e7c3d53ea": {
 "cves": [],
@@ -10638,15 +10627,6 @@
 "sev": "high",
 "summary": "Cryptocurrency theft topped $10 billion in 2026, with North Korean groups responsible for most losses, Chainalysis says. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers relied heavily on social engineering and moved stolen stablecoins quickly to evade freezing. Authorities and private companies have frozen over $2.7 billion stolen from Binance."
 },
-"8ff3fb6a32": {
-"cves": [
-"CVE-2026-144980"
-],
-"date": "2026-12-23",
-"headline": "CISA adds Six Apart Movable Type data exposure flaw to KEV",
-"sev": "high",
-"summary": "CISA added CVE-2026-144980, an observable discrepancy flaw in Six Apart Movable Type's Data API, to its Known Exploited Vulnerabilities catalog. A remote, unauthenticated attacker can obtain sensitive information through list endpoints. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, assess internet exposure of Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable."
-},
 "9068a344a0": {
 "cves": [],
 "date": "2026-11-02",
@@ -11322,9 +11302,9 @@
 "a6c398fd22": {
 "cves": [],
 "date": "2026-12-24",
-"headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
-"sev": "high",
-"summary": "PaperCut warned that threat actors are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, citing security intelligence groups and Anthropic's security research lab. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28, 2026 at 11 p.m. UTC. Until then, PaperCut advises considering taking internet-facing servers offline, checking for signs of compromise such as unknown admin accounts, and preparing to upgrade."
+"headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+"sev": "critical",
+"summary": "PaperCut says attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers, using what it calls AI-generated, multi-step attacks. It has not said how many servers were compromised. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28 at 11 p.m. UTC. Until then, block public internet access to affected servers and check for unknown administrator accounts and unexpected configuration changes."
 },
 "a6d0e88b74": {
 "cves": [],
@@ -11926,7 +11906,7 @@
 "date": "2026-12-24",
 "headline": "Insurers debate whether AI-driven flaw growth will raise breach risk",
 "sev": "info",
-"summary": "AI has driven up the number of reported vulnerabilities, according to the article, but whether that will lead to more breaches is still up for debate."
+"summary": "AI has driven up the number of reported vulnerabilities, but whether that will lead to more breaches is still up for debate."
 },
 "bd73ebc7b8": {
 "cves": [],
