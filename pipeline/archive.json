@@ -5395,8 +5395,8 @@
 "vendor": "Drupal"
 },
 "CVE-2026-155101": {
-"advisory": "https://jira.mongodb.org/browse/CLOUDP-483114",
-"affects": "Ops Manager 9.0.0 to 9.0.3, 8.0.0 to 8.0.29",
+"advisory": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903",
+"affects": "Ops Manager 9.0.0 to before 9.0.3, 8.0.0 to before 8.0.29",
 "cna_cvss": 9.3,
 "cvss": 9.8,
 "date": "2026-12-23",
@@ -5404,15 +5404,19 @@
 "disclosed": "2026-12-22",
 "epss": 0.00496,
 "epss0": 0.00496,
+"fixed_in": "9.0.3, 8.0.29",
 "kev": false,
 "product_count": 1,
 "products": [
 {
 "affected": [
-"9.0.0 to 9.0.3",
-"8.0.0 to 8.0.29"
+"9.0.0 to before 9.0.3",
+"8.0.0 to before 8.0.29"
 ],
-"fixed": [],
+"fixed": [
+"9.0.3",
+"8.0.29"
+],
 "name": "Ops Manager"
 }
 ],
