@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:30:35Z",
+ "updated": "2026-12-24T12:00:59Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -408,7 +408,8 @@
      "advisory": "https://access.redhat.com/errata/RHSA-2026:119884",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T07:01:04Z"
+     "rec_at": "2026-12-24T07:01:04Z",
+     "epss0": 0.01127
     }
    },
    "cve_checked": "2026-12-24T07:00:51Z",
@@ -530,7 +531,8 @@
      "rec_at": "2026-12-24T06:31:08Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.00457
     },
     "CVE-2026-125615": {
      "kev": true,
@@ -598,7 +600,8 @@
      "rec_at": "2026-12-24T06:31:08Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.26413
     },
     "CVE-2026-144980": {
      "kev": true,
@@ -657,7 +660,8 @@
      "rec_at": "2026-12-24T06:31:08Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.00759
     }
    },
    "cve_checked": "2026-12-23T18:28:30Z",
@@ -811,7 +815,8 @@
      "rec_at": "2026-12-24T07:01:04Z",
      "kev_added": "2026-11-24",
      "due": "2026-11-27",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.77298
     },
     "CVE-2026-154269": {
      "kev": true,
@@ -848,7 +853,8 @@
      "rec_at": "2026-12-24T07:01:04Z",
      "kev_added": "2026-12-17",
      "due": "2026-12-20",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.01687
     }
    },
    "text_at": "2026-12-24T06:29:15Z",
@@ -14510,263 +14516,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "1522cb50ef",
-   "headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
-   "summary": "Fortinet patched 17 vulnerabilities including CVE-2026-147577, a critical improper authentication flaw in FortiManager, FortiAnalyzer, and cloud variants allowing unauthenticated remote code execution via crafted HTTP/HTTPS requests. It was found exploited in the wild on FortiManager. Fixed in versions 8.0.3 and 7.6.9, with at least some patches available since November 30. Fortinet recommends restricting HTTP/HTTPS access to administrator IPs or disabling the interface.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-147577",
-    "CVE-2026-149137",
-    "CVE-2026-142383",
-    "CVE-2026-149138"
-   ],
-   "watch": [
-    "Fortinet"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-   "published": "2026-12-10T11:32:54Z",
-   "added": "2026-12-10T12:00:38Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-147577": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
-     "epss0": 0.00991,
-     "epss": 0.10608,
-     "pct": 0.96033,
-     "disclosed": "2026-12-09",
-     "vendor": "Fortinet",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "FortiAnalyzer",
-       "affected": [
-        "8.0.1 to 8.0.2",
-        "7.6.8"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiAnalyzer Cloud",
-       "affected": [
-        "8.0.1 to 8.0.2",
-        "7.6.8"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiManager",
-       "affected": [
-        "8.0.1 to 8.0.2",
-        "7.6.8"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiManager Cloud",
-       "affected": [
-        "8.0.1 to 8.0.2",
-        "7.6.8"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "FortiAnalyzer and 3 more products",
-     "solution": "Upgrade to FortiAnalyzer version 8.0.3 or above; Upgrade to FortiAnalyzer version 7.6.9 or above; Upgrade to FortiAnalyzer Cloud version 8.0.3 or above; Upgrade to FortiAnalyzer Cloud version 7.6.9 or above; Upgrade to FortiManager version 8.0.3 or above; Upgrade to FortiManager version 7.6.9 or…",
-     "advisory": "https://fortiguard.fortinet.com/psirt/#9222",
-     "cna_cvss": 9.6,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-23T15:31:28Z",
-     "kev_added": "2026-12-10",
-     "due": "2026-12-13",
-     "ransomware": false
-    },
-    "CVE-2026-149137": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12, FortiManager Cloud 8.0.1, FortiManager Cloud 7.6.0 through…",
-     "epss0": 0.01031,
-     "epss": 0.01808,
-     "pct": 0.79885,
-     "disclosed": "2026-12-09",
-     "vendor": "Fortinet",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "FortiAnalyzer",
-       "affected": [
-        "8.0.0 to 8.0.1",
-        "7.6.0 to 7.6.7",
-        "7.4.0 to 7.4.11",
-        "7.2.0 to 7.2.12"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiAnalyzer Cloud",
-       "affected": [
-        "8.0.1",
-        "7.6.0 to 7.6.7",
-        "7.4.1 to 7.4.11",
-        "7.2.1 to 7.2.12"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiManager",
-       "affected": [
-        "8.0.0 to 8.0.1",
-        "7.6.0 to 7.6.7",
-        "7.4.0 to 7.4.11",
-        "7.2.0 to 7.2.12"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "FortiManager Cloud",
-       "affected": [
-        "8.0.1",
-        "7.6.0 to 7.6.7",
-        "7.4.1 to 7.4.11",
-        "7.2.1 to 7.2.12"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "FortiAnalyzer and 3 more products",
-     "solution": "Upgrade to FortiAnalyzer version 8.0.2 or above; Upgrade to FortiAnalyzer version 7.6.8 or above; Upgrade to FortiAnalyzer version 7.4.12 or above; Upgrade to FortiAnalyzer version 7.2.13 or above; Upgrade to FortiAnalyzer Cloud version 8.0.2 or above; Upgrade to FortiAnalyzer Cloud version 7.6.8…",
-     "advisory": "https://fortiguard.fortinet.com/psirt/#8637",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-142383": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
-     "epss0": 0.0166,
-     "epss": 0.75921,
-     "pct": 0.99544,
-     "jump": {
-      "from": 0.0166,
-      "at": "2026-12-18T18:30:43Z"
-     },
-     "disclosed": "2026-12-09",
-     "vendor": "Fortinet",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "FortiWeb",
-       "affected": [
-        "8.0.2 to 8.0.5",
-        "7.6.5 to 7.6.9",
-        "7.4.10 to 7.4.13",
-        "7.2.12"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "FortiWeb 8.0.2 to 8.0.5, 7.6.5 to 7.6.9, 7.4.10 to 7.4.13, 7.2.12",
-     "solution": "Upgrade to FortiWeb version 8.0.6 or above; Upgrade to FortiWeb version 7.6.10 or above; Upgrade to FortiWeb version 7.4.14 or above; Upgrade to FortiWeb version 7.2.13 or above",
-     "advisory": "https://fortiguard.fortinet.com/psirt/#7607",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-     "rec_at": "2026-12-23T15:31:28Z",
-     "kev_added": "2026-12-16",
-     "due": "2026-12-19",
-     "ransomware": false
-    },
-    "CVE-2026-149138": {
-     "kev": false,
-     "cvss": 9.1,
-     "sev": "critical",
-     "desc": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
-     "epss0": 0.00683,
-     "epss": 0.00895,
-     "pct": 0.61489,
-     "disclosed": "2026-12-09",
-     "vendor": "Fortinet",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "FortiAuthenticator",
-       "affected": [
-        "8.0.0 to 8.0.4",
-        "6.6.0 to 6.6.11"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "FortiAuthenticator 8.0.0 to 8.0.4, 6.6.0 to 6.6.11",
-     "solution": "Upgrade to FortiAuthenticator version 8.0.5 or above; Upgrade to FortiAuthenticator version 6.6.12 or above",
-     "advisory": "https://fortiguard.fortinet.com/psirt/#8531",
-     "cna_cvss": 9.1,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-10T12:00:58Z",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-10T11:32:54Z",
-    "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-147577",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "11% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "exploited",
-     "text": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 13"
-    }
-   ]
   }
  ]
 }
