@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:38:30Z",
+ "updated": "2026-12-24T18:00:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,69 @@
   ]
  },
  "cards": [
+  {
+   "id": "ebb75d44fa",
+   "headline": "Pentagon releases 2026 cyber strategy stressing AI threats, industry ties",
+   "summary": "The Pentagon released an unclassified summary of its 2026 Cyber Strategy, signed by Secretary Pete Hegseth in a memo dated November 20. It warns that AI enables adversaries to automate exploitation and compress attack timelines. The plan calls for accelerating AI adoption in cyber missions, automating defenses, and deepening private-sector partnerships.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
+   "published": "2026-12-24T15:00:00Z",
+   "added": "2026-12-24T15:30:49Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Government strategy document, no specific incident"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Pentagon strategy recruits private firms for offensive cyber operations",
+     "source": "The Record",
+     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Pentagon releases 2026 cyber strategy stressing AI threats, industry ties",
+     "source": "CyberScoop",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-24T15:00:00Z",
+     "id": "ebb75d44fa",
+     "headline": "Pentagon strategy recruits private firms for offensive cyber operations",
+     "source": "The Record",
+     "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    },
+    {
+     "at": "2026-12-24T17:36:29Z",
+     "id": "dbda204f5d",
+     "headline": "Pentagon releases 2026 cyber strategy stressing AI threats, industry ties",
+     "source": "CyberScoop",
+     "url": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/"
+    }
+   ],
+   "merged": [
+    "dbda204f5d"
+   ],
+   "text_at": "2026-12-24T17:36:29Z",
+   "reason": "Government strategy document, no specific incident",
+   "updated": "2026-12-24T17:36:29Z"
+  },
   {
    "id": "a6c398fd22",
    "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
@@ -139,28 +202,6 @@
    "text_at": "2026-12-24T16:02:30Z",
    "reason": "Targeted exploitation of internet-facing servers, fixes pending",
    "updated": "2026-12-24T16:02:30Z"
-  },
-  {
-   "id": "ebb75d44fa",
-   "headline": "Pentagon strategy recruits private firms for offensive cyber operations",
-   "summary": "The Pentagon released a new cyber strategy introducing \"cyber effects as a service\", which would let vetted private companies carry out offensive hacks against foreign adversaries under government oversight. Defense officials say DOD will define targets while industry supplies tradecraft, infrastructure and talent. The 15-page strategy does not name the overseeing agency or the criteria for qualifying firms.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
-   "published": "2026-12-24T15:00:00Z",
-   "added": "2026-12-24T15:30:49Z",
-   "also": [],
-   "reason": "Defense policy shift; no specific incident reported",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Defense policy shift; no specific incident reported"
-   ],
-   "timeline": []
   },
   {
    "id": "e830709adb",
@@ -14579,160 +14620,6 @@
    "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
-   "timeline": []
-  },
-  {
-   "id": "5788999d8b",
-   "headline": "orjson Python library has unpatched code execution flaws",
-   "summary": "Unpatched vulnerabilities in orjson, a JSON library downloaded 238 million times monthly, allow code execution and cache poisoning when applications parse or serialize attacker-controlled data. Five flaws include heap buffer overflows and use-after-free reads affecting versions 2.0.10 through 3.13.0. The maintainer has not responded to disclosure attempts since August. Trail of Bits released a temporary fork as mitigation.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-111182",
-    "CVE-2026-111186",
-    "CVE-2026-111189",
-    "CVE-2026-120505",
-    "CVE-2026-120506"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-   "published": "2026-12-10T17:43:18Z",
-   "added": "2026-12-10T19:00:48Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-111182": {
-     "kev": false,
-     "cvss": 8.2,
-     "sev": "high",
-     "desc": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for…",
-     "epss0": 0.00655,
-     "epss": 0.00728,
-     "pct": 0.56087,
-     "disclosed": "2026-12-10",
-     "vendor": "ijl",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "orjson",
-       "affected": [
-        "2.0.10 to 3.13.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "orjson 2.0.10 to 3.13.0",
-     "cna_cvss": 8.2,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-111186": {
-     "kev": false,
-     "cvss": 8.4,
-     "sev": "high",
-     "desc": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of…",
-     "epss0": 0.00533,
-     "epss": 0.00487,
-     "pct": 0.43537,
-     "disclosed": "2026-12-10",
-     "vendor": "ijl",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "orjson",
-       "affected": [
-        "3.12.0",
-        "3.13.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "orjson 3.12.0, 3.13.0",
-     "cna_cvss": 8.4,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-111189": {
-     "kev": false,
-     "cvss": 6.8,
-     "sev": "medium",
-     "desc": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller. Unfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
-     "epss0": 0.00401,
-     "epss": 0.00439,
-     "pct": 0.39811,
-     "disclosed": "2026-12-10",
-     "vendor": "ijl",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "orjson",
-       "affected": [
-        "3.5.0 to 3.13.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "orjson 3.5.0 to 3.13.0",
-     "cna_cvss": 6.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-120505": {
-     "kev": false,
-     "cvss": null,
-     "sev": null,
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-120506": {
-     "kev": false,
-     "epss": 0.02008,
-     "pct": 0.81997,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as…",
-     "epss0": 0.00409,
-     "disclosed": "2026-12-08",
-     "vendor": "orjson",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "orjson",
-       "affected": [
-        "3.10.6 to 3.13.0",
-        "3.8.4 to 3.8.9",
-        "3.8.4 to 3.8.6",
-        "3.8.4",
-        "3.8.6"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "orjson 3.10.6 to 3.13.0, 3.8.4 to 3.8.9, 3.8.4 to 3.8.6, 3.8.4 and 1 more",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-17T13:00:45Z",
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-120506",
-    "CVSS 9.8",
-    "no login needed",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
    "timeline": []
   }
  ]
