@@ -7553,9 +7553,9 @@
 "CVE-2026-155101"
 ],
 "date": "2026-12-23",
-"headline": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
+"headline": "MongoDB Ops Manager flaw lets attackers reset admin passwords",
 "sev": "high",
-"summary": "MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console accounts, including the Global Owner. It affects installations that allow self-registration, the default setting. Both stable builds, 8.0.29 and 9.0.3, fall within the affected ranges, and no fixed version is named yet. CISA recorded no known exploitation but judged automation possible."
+"summary": "MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user, including the Global Owner, when self-registration is enabled, which is the default. A Unicode case-folding mismatch allows a look-alike account to overwrite a target's password. Affected are versions 9.0.0 through 9.0.2 and 8.0.0 through 8.0.28. Fixes are in 8.0.29 and 9.0.3."
 },
 "29001f8b8f": {
 "cves": [],
@@ -8995,6 +8995,13 @@
 "headline": "EU sanctions Iran over French refrigeration system hacks",
 "sev": "info",
 "summary": "The European Union is voting Wednesday on economic sanctions against Iran in response to cyberattacks targeting 700 supermarket refrigeration units across France. France's cybersecurity agency attributes the campaign to the Iranian Revolutionary Guard Corps (IRGC) Shahid Kaveh unit. Planned sanctions include travel restrictions and asset freezes for three IRGC members, though analysts doubt their practical effectiveness."
+},
+"5d6d007f96": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "Campaign uses 40+ Hugging Face repositories to probe AI model pipelines",
+"sev": "high",
+"summary": "JFrog found more than 40 Hugging Face repositories across two accounts used to test attacks on AI model infrastructure. The payloads include malicious pickle files, malformed SafeTensors files, and SSRF probes aimed at cloud metadata and internal services. Several indicators point to fal.ai as the intended target. One account was created December 20, 2026, and an older account with ML publishing history was also involved."
 },
 "5d7c1511e0": {
 "cves": [],
@@ -10515,9 +10522,9 @@
 "CVE-2026-107101"
 ],
 "date": "2026-12-23",
-"headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+"headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
 "sev": "critical",
-"summary": "Trellix released updates for three critical flaws in HX endpoint security appliances and confirmed zero-day exploitation on December 5. The zero-day allows unauthenticated remote takeover of internet-accessible appliances; Trellix's wording suggests only one flaw is a zero-day. Automatic updates began December 12. The Dutch NCSC indicated multiple flaws were exploited, and ENISA added all three to its KEV catalog, while CISA had not yet."
+"summary": "Trellix HX appliances are under active exploitation, according to European cybersecurity agencies. Three critical flaws are affected: CVE-2026-13403 (CVSS 10.0, SSRF enabling command execution on the HX Console), CVE-2026-107105 and CVE-2026-107101 (CVSS 9.2, authentication bypasses). All can be exploited without authentication. Trellix confirmed zero-day exploitation on December 5, cited reports from a small number of customers, and released patches."
 },
 "8ec3d30069": {
 "cves": [
@@ -13344,6 +13351,13 @@
 "headline": "Agence France-Presse news distribution platform disrupted by cyberattack",
 "sev": "high",
 "summary": "French news agency AFP suffered a cyberattack that forced the shutdown of a primary platform used to distribute news to media organizations globally. The incident disrupted international news distribution but specific details about the attack vector, data exposure, or attribution remain unreported. AFP's recovery status and timeline are unknown at this time."
+},
+"f9723d4f52": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "SpaceX confirms it set speed limit that cut Ukrainian drones offline",
+"sev": "info",
+"summary": "SpaceX confirmed it imposed a speed limit on Starlink terminals that cut satellite connections to fast-moving Ukrainian military drones in October, two months after Elon Musk said such decisions rested with the U.S. government. The company says Air Force-funded subscriptions for Ukraine were contractually barred from drone use, so it acted. The limit was lifted in Ukrainian-controlled areas but kept over Russian-occupied territory."
 },
 "fa1f50764b": {
 "cves": [],

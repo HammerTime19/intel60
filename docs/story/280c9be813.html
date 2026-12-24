@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Critical MongoDB Ops Manager flaw lets attackers reset admin passwords | Intel60</title>
-<meta name="description" content="MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console…">
+<title>MongoDB Ops Manager flaw lets attackers reset admin passwords | Intel60</title>
+<meta name="description" content="MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user…">
 <link rel="canonical" href="https://intel60.app/story/280c9be813">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="Critical MongoDB Ops Manager flaw lets attackers reset admin passwords | Intel60">
-<meta property="og:description" content="MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console…">
+<meta property="og:title" content="MongoDB Ops Manager flaw lets attackers reset admin passwords | Intel60">
+<meta property="og:description" content="MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user…">
 <meta property="og:url" content="https://intel60.app/story/280c9be813">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords", "description": "MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console accounts, including the Global Owner. It affects installations that allow self-registration, the default setting. Both stable builds, 8.0.29 and 9.0.3, fall within the affected ranges, and no fixed version is named yet. CISA recorded no known exploitation but judged automation possible.", "datePublished": "2026-12-23T16:09:00Z", "dateModified": "2026-12-23T17:01:08Z", "url": "https://intel60.app/story/280c9be813", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "MongoDB Ops Manager flaw lets attackers reset admin passwords", "description": "MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user, including the Global Owner, when self-registration is enabled, which is the default. A Unicode case-folding mismatch allows a look-alike account to overwrite a target's password. Affected are versions 9.0.0 through 9.0.2 and 8.0.0 through 8.0.28. Fixes are in 8.0.29 and 9.0.3.", "datePublished": "2026-12-23T16:09:00Z", "dateModified": "2026-12-23T17:01:08Z", "url": "https://intel60.app/story/280c9be813", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/", "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,13 +107,13 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-23T16:09:00Z">Dec 23, 2026</time></div>
-    <h1>Critical MongoDB Ops Manager flaw lets attackers reset admin passwords</h1>
-    <p class="why">Why high: CVSS 9.8, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console accounts, including the Global Owner. It affects installations that allow self-registration, the default setting. Both stable builds, 8.0.29 and 9.0.3, fall within the affected ranges, and no fixed version is named yet. CISA recorded no known exploitation but judged automation possible.</p>
+    <h1>MongoDB Ops Manager flaw lets attackers reset admin passwords</h1>
+    <p class="why">Why high: CVSS 9.8, no login needed, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user, including the Global Owner, when self-registration is enabled, which is the default. A Unicode case-folding mismatch allows a look-alike account to overwrite a target&#x27;s password. Affected are versions 9.0.0 through 9.0.2 and 8.0.0 through 8.0.28. Fixes are in 8.0.29 and 9.0.3.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Ops Manager</td><td>9.0.0 to before 9.0.3, 8.0.0 to before 8.0.29</td><td>9.0.3, 8.0.29</td></tr></table><p style="margin-top:1rem"><a class="btn primary" href="https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
-<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-22">Dec 22, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-23">Dec 23, 2026</time><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html" rel="noopener">Critical MongoDB Ops Manager flaw lets attackers reset admin passwords</a> <span class="muted">The Hacker News</span></li></ol></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-22">Dec 22, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-23">Dec 23, 2026</time><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html" rel="noopener">Critical MongoDB Ops Manager flaw lets attackers reset admin passwords</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-24">Dec 24, 2026</time><a href="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/" rel="noopener">MongoDB Ops Manager flaw lets attackers reset admin passwords</a> <span class="muted">BleepingComputer</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-155101">CVE-2026-155101</a> <span class="chip">CVSS 9.8</span> <span class="chip">EPSS 0.5%</span></li></ul></section>
-  <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>

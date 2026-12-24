@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:30:49Z",
+ "updated": "2026-12-24T10:01:28Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,203 @@
   ]
  },
  "cards": [
+  {
+   "id": "5d6d007f96",
+   "headline": "Campaign uses 40+ Hugging Face repositories to probe AI model pipelines",
+   "summary": "JFrog found more than 40 Hugging Face repositories across two accounts used to test attacks on AI model infrastructure. The payloads include malicious pickle files, malformed SafeTensors files, and SSRF probes aimed at cloud metadata and internal services. Several indicators point to fal.ai as the intended target. One account was created December 20, 2026, and an older account with ML publishing history was also involved.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "published": "2026-12-24T09:24:19Z",
+   "added": "2026-12-24T10:01:06Z",
+   "also": [],
+   "reason": "Suspected targeting of AI infrastructure, compromise unconfirmed",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Suspected targeting of AI infrastructure, compromise unconfirmed"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "8e0376cbfe",
+   "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+   "summary": "Trellix HX appliances are under active exploitation, according to European cybersecurity agencies. Three critical flaws are affected: CVE-2026-13403 (CVSS 10.0, SSRF enabling command execution on the HX Console), CVE-2026-107105 and CVE-2026-107101 (CVSS 9.2, authentication bypasses). All can be exploited without authentication. Trellix confirmed zero-day exploitation on December 5, cited reports from a small number of customers, and released patches.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "published": "2026-12-23T06:47:22Z",
+   "added": "2026-12-23T07:00:54Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ],
+   "reason": "Critical flaws exploited in the wild on security appliances",
+   "thread": "CVE-2026-13403",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T06:47:22Z",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-13403": {
+     "kev": false,
+     "epss": 0.00679,
+     "pct": 0.54195,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-24T10:01:26Z",
+     "epss0": 0.00679
+    },
+    "CVE-2026-107105": {
+     "kev": false,
+     "epss": 0.00702,
+     "pct": 0.55106,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-24T10:01:26Z",
+     "epss0": 0.00702
+    },
+    "CVE-2026-107101": {
+     "kev": false,
+     "epss": 0.00699,
+     "pct": 0.54968,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-24T10:01:26Z",
+     "epss0": 0.00699
+    }
+   },
+   "cve_checked": "2026-12-23T07:01:07Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by SecurityWeek)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "exploited",
+     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T06:47:22Z",
+     "id": "8e0376cbfe",
+     "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T09:24:16Z",
+     "id": "d888781c5a",
+     "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    }
+   ],
+   "merged": [
+    "d888781c5a"
+   ],
+   "text_at": "2026-12-24T09:24:16Z",
+   "updated": "2026-12-24T09:24:16Z"
+  },
   {
    "id": "98d411f550",
    "headline": "Palo Alto Networks to acquire AI offensive security startup Terra Security",
@@ -655,6 +852,28 @@
    "cve_checked": "2026-12-24T07:30:34Z"
   },
   {
+   "id": "f9723d4f52",
+   "headline": "SpaceX confirms it set speed limit that cut Ukrainian drones offline",
+   "summary": "SpaceX confirmed it imposed a speed limit on Starlink terminals that cut satellite connections to fast-moving Ukrainian military drones in October, two months after Elon Musk said such decisions rested with the U.S. government. The company says Air Force-funded subscriptions for Ukraine were contractually barred from drone use, so it acted. The limit was lifted in Ukrainian-controlled areas but kept over Russian-occupied territory.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+   "published": "2026-12-24T00:00:00Z",
+   "added": "2026-12-24T10:01:06Z",
+   "also": [],
+   "reason": "Government and military dispute, no attack involved",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Government and military dispute, no attack involved"
+   ],
+   "timeline": []
+  },
+  {
    "id": "bbafc4e6bd",
    "headline": "MoneyGram agrees to $5 million New York settlement over 2024 cyberattack",
    "summary": "Digital payment firm MoneyGram agreed to pay $5 million to New York's Department of Financial Services over a 2024 cyberattack. Regulators said the company violated cybersecurity rules, including MFA reset procedures and risk assessment policies, and did not govern its third-party IT help desk suppliers. Attackers impersonated employees, got the help desk to reset credentials, and stole data including Social Security numbers and bank details.",
@@ -1025,19 +1244,24 @@
   },
   {
    "id": "280c9be813",
-   "headline": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
-   "summary": "MongoDB disclosed a critical flaw in Ops Manager, tracked as CVE-2026-155101, that lets an unauthenticated attacker set the password of local console accounts, including the Global Owner. It affects installations that allow self-registration, the default setting. Both stable builds, 8.0.29 and 9.0.3, fall within the affected ranges, and no fixed version is named yet. CISA recorded no known exploitation but judged automation possible.",
+   "headline": "MongoDB Ops Manager flaw lets attackers reset admin passwords",
+   "summary": "MongoDB warned of critical authentication bypass CVE-2026-155101 in Ops Manager that lets unauthenticated attackers reset the password of any local user, including the Global Owner, when self-registration is enabled, which is the default. A Unicode case-folding mismatch allows a look-alike account to overwrite a target's password. Affected are versions 9.0.0 through 9.0.2 and 8.0.0 through 8.0.28. Fixes are in 8.0.29 and 9.0.3.",
    "severity": "high",
    "category": "Vulnerability",
    "cves": [
     "CVE-2026-155101"
    ],
    "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
    "published": "2026-12-23T16:09:00Z",
    "added": "2026-12-23T17:01:08Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    }
+   ],
    "reason": "Critical admin takeover; no fixed version named",
    "thread": "CVE-2026-155101",
    "cve_info": {
@@ -1068,7 +1292,7 @@
      "advisory": "https://www.mongodb.com/docs/ops-manager/current/release-notes/application/#ops-manager-server-903",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-24T05:30:40Z",
+     "rec_at": "2026-12-24T10:01:26Z",
      "epss0": 0.00496,
      "fixed_in": "9.0.3, 8.0.29"
     }
@@ -1093,8 +1317,35 @@
      "text": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "MongoDB Ops Manager flaw lets attackers reset admin passwords",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     }
-   ]
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T16:09:00Z",
+     "id": "280c9be813",
+     "headline": "Critical MongoDB Ops Manager flaw lets attackers reset admin passwords",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+     "at": "2026-12-24T09:49:51Z",
+     "id": "880d98c082",
+     "headline": "MongoDB Ops Manager flaw lets attackers reset admin passwords",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    }
+   ],
+   "merged": [
+    "880d98c082"
+   ],
+   "text_at": "2026-12-24T09:49:51Z"
   },
   {
    "id": "def381b684",
@@ -2716,140 +2967,6 @@
    "text_at": "2026-12-23T08:06:55Z",
    "updated": "2026-12-23T08:06:55Z",
    "reason": "Stolen Ivanti credentials used against customer tenants"
-  },
-  {
-   "id": "8e0376cbfe",
-   "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
-   "summary": "Trellix released updates for three critical flaws in HX endpoint security appliances and confirmed zero-day exploitation on December 5. The zero-day allows unauthenticated remote takeover of internet-accessible appliances; Trellix's wording suggests only one flaw is a zero-day. Automatic updates began December 12. The Dutch NCSC indicated multiple flaws were exploited, and ENISA added all three to its KEV catalog, while CISA had not yet.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-13403",
-    "CVE-2026-107105",
-    "CVE-2026-107101"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-   "published": "2026-12-23T06:47:22Z",
-   "added": "2026-12-23T07:00:54Z",
-   "also": [],
-   "reason": "Critical flaws exploited in the wild on security appliances",
-   "thread": "CVE-2026-13403",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-23T06:47:22Z",
-    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-13403": {
-     "kev": false,
-     "epss": 0.00679,
-     "pct": 0.54195,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-24T08:00:43Z",
-     "epss0": 0.00679
-    },
-    "CVE-2026-107105": {
-     "kev": false,
-     "epss": 0.00702,
-     "pct": 0.55106,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-24T08:00:43Z",
-     "epss0": 0.00702
-    },
-    "CVE-2026-107101": {
-     "kev": false,
-     "epss": 0.00699,
-     "pct": 0.54968,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-24T08:00:43Z",
-     "epss0": 0.00699
-    }
-   },
-   "cve_checked": "2026-12-23T07:01:07Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by SecurityWeek)",
-    "CVSS 10.0",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "exploited",
-     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    }
-   ]
   },
   {
    "id": "3101a052be",
@@ -5323,7 +5440,7 @@
      "affects": "WebLogic Server 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0, 12.2.1.2.0",
      "cna_cvss": 7.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-23T22:00:51Z",
+     "rec_at": "2026-12-24T10:01:26Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": true
@@ -5363,7 +5480,7 @@
      "affects": "WebCenter Portal and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-23T22:00:51Z",
+     "rec_at": "2026-12-24T10:01:26Z",
      "kev_added": "2021-11-03",
      "due": "2022-05-03",
      "ransomware": false
@@ -5764,7 +5881,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-23T22:00:51Z"
+     "rec_at": "2026-12-24T10:01:26Z"
     },
     "CVE-2026-150543": {
      "kev": false,
@@ -5790,7 +5907,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-23T22:00:51Z"
+     "rec_at": "2026-12-24T10:01:26Z"
     },
     "CVE-2026-150536": {
      "kev": false,
@@ -5818,7 +5935,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 9.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
-     "rec_at": "2026-12-23T22:00:51Z"
+     "rec_at": "2026-12-24T10:01:26Z"
     },
     "CVE-2026-150582": {
      "kev": false,
@@ -5846,7 +5963,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 8.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-     "rec_at": "2026-12-23T22:00:51Z"
+     "rec_at": "2026-12-24T10:01:26Z"
     }
    },
    "cve_checked": "2026-12-18T11:31:09Z",
@@ -5976,7 +6093,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-23T22:00:51Z"
+     "rec_at": "2026-12-24T10:01:26Z"
     }
    },
    "cve_checked": "2026-12-20T21:30:48Z",
@@ -14663,131 +14780,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "1069bca95b",
-   "headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
-   "summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-131530"
-   ],
-   "watch": [
-    "Cisco"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "published": "2026-12-09T00:00:00Z",
-   "added": "2026-12-09T17:30:40Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-131530": {
-     "kev": true,
-     "cvss": 6.5,
-     "sev": "medium",
-     "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
-     "epss0": 0.02379,
-     "epss": 0.10178,
-     "pct": 0.95911,
-     "disclosed": "2026-12-09",
-     "vendor": "Cisco",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Cisco Secure Email",
-       "affected": [
-        "14.0.0-698",
-        "13.5.1-277",
-        "13.0.0-392",
-        "14.2.0-620",
-        "13.0.5-007",
-        "13.5.4-038"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Cisco Secure Email 14.0.0-698, 13.5.1-277, 13.0.0-392, 14.2.0-620 and 21 more",
-     "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-     "cna_cvss": 6.5,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-24T04:00:40Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T00:00:51Z",
-   "thread": "CVE-2026-131530",
-   "stories": [
-    {
-     "at": "2026-12-09T00:00:00Z",
-     "id": "1069bca95b",
-     "headline": "Cisco Secure Email Gateway RCE flaw added to CISA KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530"
-    },
-    {
-     "at": "2026-12-10T09:44:22Z",
-     "id": "c7bf1a67ef",
-     "headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-    }
-   ],
-   "merged": [
-    "c7bf1a67ef"
-   ],
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-10T09:44:22Z",
-    "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-    "state": "yes"
-   },
-   "text_at": "2026-12-10T09:44:22Z",
-   "updated": "2026-12-10T09:44:22Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 6.5",
-    "no login needed",
-    "10% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 12"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "exploited",
-     "text": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-    }
-   ]
   }
  ]
 }
