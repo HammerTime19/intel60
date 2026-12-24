@@ -1,9 +1,10 @@
 {
- "updated": "2026-12-24T06:31:08Z",
+ "updated": "2026-12-24T07:01:07Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
    "CVE-2026-145705",
+   "CVE-2026-132165",
    "CVE-2026-142383",
    "CVE-2026-125615",
    "CVE-2026-145717",
@@ -37,6 +38,7 @@
    "CVE-2026-152654",
    "CVE-2026-127227",
    "CVE-2026-149568",
+   "CVE-2026-126983",
    "CVE-2026-141110",
    "CVE-2026-126533",
    "CVE-2026-149565",
@@ -63,6 +65,115 @@
   ]
  },
  "cards": [
+  {
+   "id": "380b317eaf",
+   "headline": "Unpatched Windows SMB signing flaw CVE-2026-126983 allows session forgery",
+   "summary": "Microsoft warned of an unpatched SMB signing flaw affecting Windows 11 23H2-26H2 and Windows Server 2022 and 2025. An attacker who intercepts AES-GMAC signed sessions can forge traffic and read, change or delete files without a server account. Microsoft rates it 7.4 and says it is publicly disclosed but not exploited.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-126983"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+   "published": "2026-12-24T06:32:03Z",
+   "added": "2026-12-24T07:00:51Z",
+   "also": [],
+   "reason": "Unpatched, publicly disclosed, no known exploitation",
+   "thread": "CVE-2026-126983",
+   "cve_info": {
+    "CVE-2026-126983": {
+     "kev": false,
+     "epss": 0.01127,
+     "pct": 0.6817,
+     "cvss": 7.4,
+     "sev": "high",
+     "desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
+     "disclosed": "2026-12-11",
+     "vendor": "Samba",
+     "product_count": 18,
+     "products": [
+      {
+       "name": "Samba",
+       "affected": [
+        "4.15.0 to before 4.23.14",
+        "4.24.0 to before 4.24.10",
+        "4.25.0 to before 4.25.3"
+       ],
+       "fixed": [
+        "4.23.14",
+        "4.24.10",
+        "4.25.3"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10",
+       "affected": [],
+       "fixed": [
+        "0:4.24.5-102.el10_3"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.21.3-114.el10_0.2"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.23.5-111.el10_2.1"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 8",
+       "affected": [],
+       "fixed": [
+        "0:4.19.4-18.el8_10"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.15.5-16.el8_6.2"
+       ]
+      }
+     ],
+     "affects": "Samba and 17 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://access.redhat.com/errata/RHSA-2026:119884",
+     "cna_cvss": 7.4,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-24T07:01:04Z"
+    }
+   },
+   "cve_checked": "2026-12-24T07:00:51Z",
+   "ai_severity": "high",
+   "why": [
+    "CVSS 7.4",
+    "no login needed",
+    "no known attacks"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-11",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Unpatched Windows SMB signing flaw CVE-2026-126983 allows session forgery",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ]
+  },
   {
    "id": "5cbba08229",
    "headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
@@ -345,6 +456,146 @@
    "updated": "2026-12-24T06:31:08Z"
   },
   {
+   "id": "81ab2af210",
+   "headline": "Anthropic says maintainers fixed 21,000 issues from its AI scanner",
+   "summary": "Anthropic reports open source maintainers have addressed more than 21,000 issues found by its OSS Scanner, which has enrolled nearly 600 projects and submitted over 85,000 reports. Roughly a quarter were addressed, including 36% of 12,253 critical and high findings. Curl maintainers recognized only five of 45 reports as security issues. Two Drupal flaws the scanner found, CVE-2026-132165 and CVE-2026-154269, have been targeted in real attacks.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [
+    "CVE-2026-132165",
+    "CVE-2026-154269"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+   "published": "2026-12-23T19:36:16Z",
+   "added": "2026-12-23T21:01:01Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Industry update on AI scanner results"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Anthropic says maintainers patched 21,337 flaws found by its AI scanner",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Anthropic says maintainers fixed 21,000 issues from its AI scanner",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T19:36:16Z",
+     "id": "81ab2af210",
+     "headline": "Anthropic says maintainers patched 21,337 flaws found by its AI scanner",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "at": "2026-12-24T06:29:15Z",
+     "id": "ff47f520d7",
+     "headline": "Anthropic says maintainers fixed 21,000 issues from its AI scanner",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+    }
+   ],
+   "merged": [
+    "ff47f520d7"
+   ],
+   "cve_info": {
+    "CVE-2026-132165": {
+     "kev": true,
+     "epss": 0.77298,
+     "pct": 0.99573,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+     "disclosed": "2026-11-26",
+     "vendor": "Drupal",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Drupal core",
+       "affected": [
+        "0.0.0 to before 10.6.22",
+        "11.0.0 to before 11.3.22",
+        "11.4.0 to before 11.4.13"
+       ],
+       "fixed": [
+        "10.6.22",
+        "11.3.22",
+        "11.4.13"
+       ]
+      }
+     ],
+     "affects": "Drupal core 0.0.0 to before 10.6.22, 11.0.0 to before 11.3.22, 11.4.0 to before 11.4.13",
+     "fixed_in": "10.6.22, 11.3.22, 11.4.13",
+     "advisory": "https://www.drupal.org/sa-core-2026-017",
+     "cna_cvss": 8.1,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-24T07:01:04Z",
+     "kev_added": "2026-11-24",
+     "due": "2026-11-27",
+     "ransomware": false
+    },
+    "CVE-2026-154269": {
+     "kev": true,
+     "epss": 0.01687,
+     "pct": 0.78389,
+     "cvss": 5.3,
+     "sev": "medium",
+     "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+     "disclosed": "2026-12-17",
+     "vendor": "Drupal",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Drupal core",
+       "affected": [
+        "0.0.0 to before 10.6.24",
+        "11.0.0 to before 11.4.15",
+        "11.5.0 to before 11.5.1",
+        "12.0.0 to before 12.0.1"
+       ],
+       "fixed": [
+        "10.6.24",
+        "11.4.15",
+        "11.5.1",
+        "12.0.1"
+       ]
+      }
+     ],
+     "affects": "Drupal core 0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1",
+     "fixed_in": "10.6.24, 11.4.15, 11.5.1, 12.0.1",
+     "advisory": "https://www.drupal.org/sa-core-2026-020",
+     "cna_cvss": 5.3,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+     "rec_at": "2026-12-24T07:01:04Z",
+     "kev_added": "2026-12-17",
+     "due": "2026-12-20",
+     "ransomware": false
+    }
+   },
+   "text_at": "2026-12-24T06:29:15Z",
+   "reason": "Industry update on AI scanner results",
+   "updated": "2026-12-24T06:29:15Z"
+  },
+  {
    "id": "bbafc4e6bd",
    "headline": "MoneyGram agrees to $5 million New York settlement over 2024 cyberattack",
    "summary": "Digital payment firm MoneyGram agreed to pay $5 million to New York's Department of Financial Services over a 2024 cyberattack. Regulators said the company violated cybersecurity rules, including MFA reset procedures and risk assessment policies, and did not govern its third-party IT help desk suppliers. Attackers impersonated employees, got the help desk to reset credentials, and stole data including Social Security numbers and bank details.",
@@ -500,28 +751,6 @@
    "text_at": "2026-12-23T20:00:00Z",
    "reason": "Government services disrupted, data stolen, ransom extortion",
    "updated": "2026-12-23T20:00:00Z"
-  },
-  {
-   "id": "81ab2af210",
-   "headline": "Anthropic says maintainers patched 21,337 flaws found by its AI scanner",
-   "summary": "Anthropic says open-source maintainers have fixed 21,337 vulnerabilities reported through its opt-in OSS Scanner since October 2026, out of an estimated 85,077 reports sent. Median fix time was 6.6 days overall and 4.7 days for high- and critical-severity findings. Anthropic also updated the scanner, which it says now finds almost twice as many issues on the same test codebases.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-   "published": "2026-12-23T19:36:16Z",
-   "added": "2026-12-23T21:01:01Z",
-   "also": [],
-   "reason": "Industry research on AI-found vulnerability patching",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Industry research on AI-found vulnerability patching"
-   ],
-   "timeline": []
   },
   {
    "id": "b0131a4859",
@@ -7678,7 +7907,7 @@
      "advisory": "https://www.drupal.org/sa-core-2026-020",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
+     "rec_at": "2026-12-24T07:01:04Z",
      "kev_added": "2026-12-17",
      "due": "2026-12-20",
      "ransomware": false

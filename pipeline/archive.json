@@ -2308,6 +2308,73 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-126983": {
+"advisory": "https://access.redhat.com/errata/RHSA-2026:119884",
+"affects": "Samba and 17 more products",
+"cna_cvss": 7.4,
+"cvss": 7.4,
+"date": "2026-12-24",
+"desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
+"disclosed": "2026-12-11",
+"epss": 0.01127,
+"fixed_in": "Depends on the product",
+"kev": false,
+"product_count": 18,
+"products": [
+{
+"affected": [
+"4.15.0 to before 4.23.14",
+"4.24.0 to before 4.24.10",
+"4.25.0 to before 4.25.3"
+],
+"fixed": [
+"4.23.14",
+"4.24.10",
+"4.25.3"
+],
+"name": "Samba"
+},
+{
+"affected": [],
+"fixed": [
+"0:4.24.5-102.el10_3"
+],
+"name": "Red Hat Enterprise Linux 10"
+},
+{
+"affected": [],
+"fixed": [
+"0:4.21.3-114.el10_0.2"
+],
+"name": "Red Hat Enterprise Linux 10.0 Extended Update Support"
+},
+{
+"affected": [],
+"fixed": [
+"0:4.23.5-111.el10_2.1"
+],
+"name": "Red Hat Enterprise Linux 10.2 Extended Update Support"
+},
+{
+"affected": [],
+"fixed": [
+"0:4.19.4-18.el8_10"
+],
+"name": "Red Hat Enterprise Linux 8"
+},
+{
+"affected": [],
+"fixed": [
+"0:4.15.5-16.el8_6.2"
+],
+"name": "Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "Samba"
+},
 "CVE-2026-127148": {
 "cvss": 9.8,
 "date": "2026-12-03",
@@ -2776,15 +2843,41 @@
 "sev": "critical"
 },
 "CVE-2026-132165": {
+"advisory": "https://www.drupal.org/sa-core-2026-017",
+"affects": "Drupal core 0.0.0 to before 10.6.22, 11.0.0 to before 11.3.22, 11.4.0 to before 11.4.13",
+"cna_cvss": 8.1,
 "cvss": 9.8,
-"date": "2026-11-24",
+"date": "2026-12-23",
 "desc": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22, from 11.4.0 to 11.4.13.",
+"disclosed": "2026-11-26",
 "due": "2026-11-27",
-"epss": 0.14952,
+"epss": 0.77298,
 "epss0": 0.08381,
+"fixed_in": "10.6.22, 11.3.22, 11.4.13",
 "kev": true,
+"kev_added": "2026-11-24",
 "name": "Drupal Core Remote Code Execution Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"0.0.0 to before 10.6.22",
+"11.0.0 to before 11.3.22",
+"11.4.0 to before 11.4.13"
+],
+"fixed": [
+"10.6.22",
+"11.3.22",
+"11.4.13"
+],
+"name": "Drupal core"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Drupal"
 },
 "CVE-2026-132224": {
 "cvss": 8.7,
@@ -5360,7 +5453,7 @@
 "affects": "Drupal core 0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1",
 "cna_cvss": 5.3,
 "cvss": 5.3,
-"date": "2026-12-18",
+"date": "2026-12-23",
 "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
 "disclosed": "2026-12-17",
 "due": "2026-12-20",
@@ -7822,6 +7915,15 @@
 "sev": "critical",
 "summary": "ASUS released Control Center Express v1.7.29 to address three critical vulnerabilities affecting the management console. The flaws involve hard-coded keys that could allow remote attackers to gain administrative control of the management console and connected devices. Organizations using this software should update immediately to the patched version."
 },
+"380b317eaf": {
+"cves": [
+"CVE-2026-126983"
+],
+"date": "2026-12-24",
+"headline": "Unpatched Windows SMB signing flaw CVE-2026-126983 allows session forgery",
+"sev": "high",
+"summary": "Microsoft warned of an unpatched SMB signing flaw affecting Windows 11 23H2-26H2 and Windows Server 2022 and 2025. An attacker who intercepts AES-GMAC signed sessions can forge traffic and read, change or delete files without a server account. Microsoft rates it 7.4 and says it is publicly disclosed but not exploited."
+},
 "3873e33ee2": {
 "cves": [],
 "date": "2026-12-06",
@@ -9995,11 +10097,14 @@
 "summary": "Vanderbilt University's REDCap research data platform contains a code injection vulnerability allowing unauthenticated attackers to execute arbitrary code on servers. Exploitation requires knowledge of a valid public survey hash. CISA added this to the KEV catalog with a federal patching deadline of November 21, 2026."
 },
 "81ab2af210": {
-"cves": [],
+"cves": [
+"CVE-2026-132165",
+"CVE-2026-154269"
+],
 "date": "2026-12-23",
-"headline": "Anthropic says maintainers patched 21,337 flaws found by its AI scanner",
+"headline": "Anthropic says maintainers fixed 21,000 issues from its AI scanner",
 "sev": "info",
-"summary": "Anthropic says open-source maintainers have fixed 21,337 vulnerabilities reported through its opt-in OSS Scanner since October 2026, out of an estimated 85,077 reports sent. Median fix time was 6.6 days overall and 4.7 days for high- and critical-severity findings. Anthropic also updated the scanner, which it says now finds almost twice as many issues on the same test codebases."
+"summary": "Anthropic reports open source maintainers have addressed more than 21,000 issues found by its OSS Scanner, which has enrolled nearly 600 projects and submitted over 85,000 reports. Roughly a quarter were addressed, including 36% of 12,253 critical and high findings. Curl maintainers recognized only five of 45 reports as security issues. Two Drupal flaws the scanner found, CVE-2026-132165 and CVE-2026-154269, have been targeted in real attacks."
 },
 "81c7c458d7": {
 "cves": [],
