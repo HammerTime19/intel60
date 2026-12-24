@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:00:59Z",
+ "updated": "2026-12-24T12:31:07Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,348 @@
   ]
  },
  "cards": [
+  {
+   "id": "2a20004da4",
+   "headline": "CISA adds two Movable Type flaws to KEV; third flaw exploited",
+   "summary": "CISA added two Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog, ordering federal agencies to patch by December 26. CVE-2026-125615, a CVSS 9.3 unauthenticated OS command injection flaw, was patched December 1 and exploited in the wild. CVE-2026-144980, a CVSS 8.7 information disclosure flaw in the Data API, was patched December 22.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-125615",
+    "CVE-2026-144980",
+    "CVE-2026-139968"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [],
+   "reason": "Unauthenticated command execution, listed as exploited",
+   "thread": "CVE-2026-125615",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-125615": {
+     "kev": true,
+     "epss": 0.26413,
+     "pct": 0.98109,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+     "disclosed": "2026-12-01",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "PowerCMS",
+       "affected": [
+        "7.00 to 7.2",
+        "6.00 to 6.84",
+        "5.00 to 5.44"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Movable Type and 4 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-24T12:31:05Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false,
+     "epss0": 0.26413
+    },
+    "CVE-2026-144980": {
+     "kev": true,
+     "epss": 0.00759,
+     "pct": 0.5719,
+     "cvss": 8.7,
+     "sev": "high",
+     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 7.5,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "rec_at": "2026-12-24T12:31:05Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false
+    },
+    "CVE-2026-139968": {
+     "kev": false,
+     "epss": 0.01089,
+     "pct": 0.67232,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-24T12:31:05Z"
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:23Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.3",
+    "no login needed",
+    "26% exploit odds"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-01",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "exploited",
+     "text": "CISA adds two Movable Type flaws to KEV; third flaw exploited",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T00:00:00Z",
+     "id": "2a20004da4",
+     "headline": "CISA adds Six Apart Movable Type command injection flaw to KEV",
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615"
+    },
+    {
+     "at": "2026-12-24T12:25:47Z",
+     "id": "d701f336a6",
+     "headline": "CISA adds two Movable Type flaws to KEV; third flaw exploited",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    }
+   ],
+   "merged": [
+    "d701f336a6"
+   ],
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-24T12:25:47Z",
+    "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+    "state": "yes"
+   },
+   "text_at": "2026-12-24T12:25:47Z",
+   "updated": "2026-12-24T12:31:07Z"
+  },
+  {
+   "id": "a6a7ee3ff3",
+   "headline": "ScyllaDB Cloud breach exposes customer data and source code",
+   "summary": "A threat actor breached ScyllaDB's Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+   "published": "2026-12-23T10:00:46Z",
+   "added": "2026-12-23T10:49:36Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "11 customers affected, data exfiltrated from some clusters"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "Scylla Cloud attacker returned using still-valid stolen credentials",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "ScyllaDB Cloud breach exposes customer data and source code",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T10:00:46Z",
+     "id": "a6a7ee3ff3",
+     "headline": "Scylla Cloud attacker returned using still-valid stolen credentials",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+     "at": "2026-12-24T12:19:04Z",
+     "id": "4586c4d4f4",
+     "headline": "ScyllaDB Cloud breach exposes customer data and source code",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+    }
+   ],
+   "merged": [
+    "4586c4d4f4"
+   ],
+   "text_at": "2026-12-24T12:19:04Z",
+   "reason": "11 customers affected, data exfiltrated from some clusters",
+   "updated": "2026-12-24T12:19:04Z"
+  },
   {
    "id": "5d6d007f96",
    "headline": "Campaign uses 40+ Hugging Face repositories to probe AI model pipelines",
@@ -597,7 +939,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T12:31:05Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
      "ransomware": false,
@@ -657,7 +999,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 7.5,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T12:31:05Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
      "ransomware": false,
@@ -2563,40 +2905,6 @@
    "updated": "2026-12-23T10:40:05Z"
   },
   {
-   "id": "a6a7ee3ff3",
-   "headline": "Scylla Cloud attacker returned using still-valid stolen credentials",
-   "summary": "The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "published": "2026-12-23T10:00:46Z",
-   "added": "2026-12-23T10:49:36Z",
-   "also": [],
-   "reason": "Cloud database breach, 11 customers' data read, attacker returned",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Cloud database breach, 11 customers' data read, attacker returned"
-   ],
-   "timeline": []
-  },
-  {
    "id": "e20f692d93",
    "headline": "CISA orders urgent patching of exploited ServiceNow AI Platform flaw",
    "summary": "ServiceNow warned customers to patch CVE-2026-138442, a critical sandbox escape in its AI Platform that attackers exploited before the fix. The flaw could let unauthenticated attackers bypass script sandbox restrictions and run arbitrary code on unpatched instances. The update was deployed to hosted instances and shared with partners and self-hosted customers. CISA added the flaw to its exploited vulnerabilities catalog and ordered federal agencies to secure systems by Friday.",
@@ -3093,7 +3401,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 7.5,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T12:31:05Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
      "ransomware": false,
@@ -3111,122 +3419,6 @@
    "timeline": [
     {
      "at": "2026-12-23",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
-    }
-   ]
-  },
-  {
-   "id": "2a20004da4",
-   "headline": "CISA adds Six Apart Movable Type command injection flaw to KEV",
-   "summary": "CISA added CVE-2026-125615, an OS command injection flaw in Six Apart Movable Type's mt-wizard.cgi, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can run arbitrary operating system commands with a specially crafted request. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, check internet-exposed Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-125615"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
-   "published": "2026-12-23T00:00:00Z",
-   "added": "2026-12-23T18:28:16Z",
-   "also": [],
-   "reason": "Unauthenticated command execution, listed as exploited",
-   "thread": "CVE-2026-125615",
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-125615": {
-     "kev": true,
-     "epss": 0.26413,
-     "pct": 0.98109,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
-     "disclosed": "2026-12-01",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 5,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "PowerCMS",
-       "affected": [
-        "7.00 to 7.2",
-        "6.00 to 6.84",
-        "5.00 to 5.44"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Movable Type and 4 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T06:31:08Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.26413
-    }
-   },
-   "cve_checked": "2026-12-23T18:28:23Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.3",
-    "no login needed",
-    "26% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-01",
      "type": "disclosed",
      "text": "CVE published"
     },
@@ -14479,39 +14671,6 @@
    "published": "2026-12-10T13:15:00Z",
    "added": "2026-12-10T13:30:39Z",
    "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "a52a5978c3",
-   "headline": "AI attacks hit 17+ states' unemployment systems, official says",
-   "summary": "AI attacks hit at least 17 states' unemployment systems over six days, causing at least seven to take portals offline, an unnamed government official told AP. The official cited spikes in claims from deceased people and unusual changes to claimants' email and banking information. AP found sites offline in at least nine states Wednesday evening, though not all were clearly attack-related.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
-   "published": "2026-12-10T12:29:25Z",
-   "added": "2026-12-10T13:00:42Z",
-   "also": [
-    {
-     "source": "CyberScoop",
-     "url": "https://statescoop.com/at-least-7-state-unemployment-systems-remain-offline-after-cyberattacks-leveraged-by-ai/"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],

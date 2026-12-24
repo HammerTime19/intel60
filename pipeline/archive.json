@@ -3370,6 +3370,62 @@
 "name": "Microsoft Azure API Management Incorrect Authorization Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-139968": {
+"affects": "Movable Type and 3 more products",
+"cna_cvss": 9.8,
+"cvss": 9.3,
+"date": "2026-12-23",
+"desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+"disclosed": "2026-12-23",
+"epss": 0.01089,
+"fixed_in": "Depends on the product",
+"kev": false,
+"product_count": 4,
+"products": [
+{
+"affected": [],
+"fixed": [
+"9.3.3",
+"9.0.13",
+"8.8.9"
+],
+"name": "Movable Type"
+},
+{
+"affected": [],
+"fixed": [
+"9.3.3",
+"9.0.13",
+"8.8.9"
+],
+"name": "Movable Type Advanced"
+},
+{
+"affected": [
+"2.21 onwards"
+],
+"fixed": [
+"9.3.3",
+"9.0.13"
+],
+"name": "Movable Type Premium"
+},
+{
+"affected": [
+"2.21 onwards"
+],
+"fixed": [
+"9.3.3",
+"9.0.13"
+],
+"name": "Movable Type Premium Advanced Edition"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Six Apart Ltd."
+},
 "CVE-2026-140097": {
 "affects": "vite and 1 more product",
 "cna_cvss": 9.1,
@@ -7583,12 +7639,14 @@
 },
 "2a20004da4": {
 "cves": [
-"CVE-2026-125615"
+"CVE-2026-125615",
+"CVE-2026-144980",
+"CVE-2026-139968"
 ],
 "date": "2026-12-23",
-"headline": "CISA adds Six Apart Movable Type command injection flaw to KEV",
+"headline": "CISA adds two Movable Type flaws to KEV; third flaw exploited",
 "sev": "critical",
-"summary": "CISA added CVE-2026-125615, an OS command injection flaw in Six Apart Movable Type's mt-wizard.cgi, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can run arbitrary operating system commands with a specially crafted request. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, check internet-exposed Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable."
+"summary": "CISA added two Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog, ordering federal agencies to patch by December 26. CVE-2026-125615, a CVSS 9.3 unauthenticated OS command injection flaw, was patched December 1 and exploited in the wild. CVE-2026-144980, a CVSS 8.7 information disclosure flaw in the Data API, was patched December 22."
 },
 "2a67482d8c": {
 "cves": [
@@ -11230,9 +11288,9 @@
 "a6a7ee3ff3": {
 "cves": [],
 "date": "2026-12-23",
-"headline": "Scylla Cloud attacker returned using still-valid stolen credentials",
+"headline": "ScyllaDB Cloud breach exposes customer data and source code",
 "sev": "high",
-"summary": "The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved."
+"summary": "A threat actor breached ScyllaDB's Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor."
 },
 "a6d0e88b74": {
 "cves": [],

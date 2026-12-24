@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Scylla Cloud attacker returned using still-valid stolen credentials | Intel60</title>
-<meta name="description" content="The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had…">
+<title>ScyllaDB Cloud breach exposes customer data and source code | Intel60</title>
+<meta name="description" content="A threat actor breached ScyllaDB&#x27;s Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day…">
 <link rel="canonical" href="https://intel60.app/story/a6a7ee3ff3">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="Scylla Cloud attacker returned using still-valid stolen credentials | Intel60">
-<meta property="og:description" content="The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had…">
+<meta property="og:title" content="ScyllaDB Cloud breach exposes customer data and source code | Intel60">
+<meta property="og:description" content="A threat actor breached ScyllaDB&#x27;s Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day…">
 <meta property="og:url" content="https://intel60.app/story/a6a7ee3ff3">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Scylla Cloud attacker returned using still-valid stolen credentials", "description": "The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers' data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved.", "datePublished": "2026-12-23T10:00:46Z", "dateModified": "2026-12-23T10:49:36Z", "url": "https://intel60.app/story/a6a7ee3ff3", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "ScyllaDB Cloud breach exposes customer data and source code", "description": "A threat actor breached ScyllaDB's Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor.", "datePublished": "2026-12-23T10:00:46Z", "dateModified": "2026-12-24T12:19:04Z", "url": "https://intel60.app/story/a6a7ee3ff3", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/", "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,11 +107,12 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Breach</span><time datetime="2026-12-23T10:00:46Z">Dec 23, 2026</time></div>
-    <h1>Scylla Cloud attacker returned using still-valid stolen credentials</h1>
-    <p class="why">Why high: Cloud database breach, 11 customers&#x27; data read, attacker returned. <span>Rated by AI from the story.</span></p><p class="lede">The attacker who breached Scylla Cloud last week returned on Saturday, according to incident responder NebuSec, using stolen credentials ScyllaDB had deleted from its Jenkins server but the issuing services still accepted. The initial break-in went through an internet-facing internal Jenkins tool with an SSRF flaw; 11 customers&#x27; data was read and they were notified. No customer data access during the return has been reported. The incident is marked resolved.</p>
+    <h1>ScyllaDB Cloud breach exposes customer data and source code</h1>
+    <p class="why">Why high: 11 customers affected, data exfiltrated from some clusters. <span>Rated by AI from the story.</span></p><p class="lede">A threat actor breached ScyllaDB&#x27;s Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor.</p>
   </article>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-23">Dec 23, 2026</time><a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html" rel="noopener">Scylla Cloud attacker returned using still-valid stolen credentials</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-24">Dec 24, 2026</time><a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" rel="noopener">ScyllaDB Cloud breach exposes customer data and source code</a> <span class="muted">SecurityWeek</span></li></ol></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li><li><a href="https://attack.mitre.org/techniques/T1552/" rel="noopener">T1552 Unsecured Credentials</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
-  <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/" rel="noopener">SecurityWeek</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>
