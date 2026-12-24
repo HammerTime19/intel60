@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:31:07Z",
+ "updated": "2026-12-24T13:00:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,310 @@
   ]
  },
  "cards": [
+  {
+   "id": "5cbba08229",
+   "headline": "CISA orders urgent patching of two exploited Quantum CatDV zero-days",
+   "summary": "Threat actors exploited two Quantum CatDV Server zero-days, CVE-2026-156441 and CVE-2026-156442, before patches existed. The first flaw lets remote attackers create administrator accounts without restriction; the second is an SQL injection bug needing authentication. Attackers used them to write files to the server, and Quantum has seen exploitation against one customer. Fixes are in CatDV 10.8.1, released December 4.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-156441",
+    "CVE-2026-156442",
+    "CVE-2026-125615",
+    "CVE-2026-144980"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+   "published": "2026-12-23T00:00:00Z",
+   "added": "2026-12-23T18:28:16Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "reason": "Unauthenticated admin account creation, listed as exploited",
+   "thread": "CVE-2026-156441",
+   "attack": [
+    {
+     "id": "T1136",
+     "name": "Create Account"
+    },
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-156441": {
+     "kev": true,
+     "epss": 0.00817,
+     "pct": 0.59096,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+     "disclosed": "2026-12-21",
+     "vendor": "Quantum",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "CatDV",
+       "affected": [
+        "before 10.8.1"
+       ],
+       "fixed": [
+        "10.8.1"
+       ]
+      }
+     ],
+     "affects": "CatDV before 10.8.1",
+     "fixed_in": "10.8.1",
+     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
+     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+     "cna_cvss": 9.1,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-24T13:00:55Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false,
+     "epss0": 0.00817
+    },
+    "CVE-2026-156442": {
+     "kev": true,
+     "epss": 0.00457,
+     "pct": 0.41259,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
+     "disclosed": "2026-12-21",
+     "vendor": "Quantum",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "CatDV",
+       "affected": [
+        "before 10.8.1"
+       ],
+       "fixed": [
+        "10.8.1"
+       ]
+      }
+     ],
+     "affects": "CatDV before 10.8.1",
+     "fixed_in": "10.8.1",
+     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
+     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
+     "cna_cvss": 7.7,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
+     "rec_at": "2026-12-24T13:00:55Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false,
+     "epss0": 0.00457
+    },
+    "CVE-2026-125615": {
+     "kev": true,
+     "epss": 0.26413,
+     "pct": 0.98109,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
+     "disclosed": "2026-12-01",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.2",
+        "9.0.12",
+        "8.8.8"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.20 onwards"
+       ],
+       "fixed": [
+        "9.3.2",
+        "9.0.12"
+       ]
+      },
+      {
+       "name": "PowerCMS",
+       "affected": [
+        "7.00 to 7.2",
+        "6.00 to 6.84",
+        "5.00 to 5.44"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Movable Type and 4 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-24T12:31:05Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false,
+     "epss0": 0.26413
+    },
+    "CVE-2026-144980": {
+     "kev": true,
+     "epss": 0.00759,
+     "pct": 0.5719,
+     "cvss": 8.7,
+     "sev": "high",
+     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 7.5,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "rec_at": "2026-12-24T12:31:05Z",
+     "kev_added": "2026-12-23",
+     "due": "2026-12-26",
+     "ransomware": false,
+     "epss0": 0.00759
+    }
+   },
+   "cve_checked": "2026-12-23T18:28:30Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.1",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-21",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "CISA orders urgent patching of two exploited Quantum CatDV zero-days",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "exploited",
+     "text": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T00:00:00Z",
+     "id": "5cbba08229",
+     "headline": "CISA adds Quantum CatDV missing-authentication flaw to KEV",
+     "source": "CISA KEV",
+     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
+    },
+    {
+     "at": "2026-12-24T05:48:28Z",
+     "id": "c3b19866b4",
+     "headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+     "at": "2026-12-24T12:34:14Z",
+     "id": "b43b7dbabb",
+     "headline": "CISA orders urgent patching of two exploited Quantum CatDV zero-days",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    }
+   ],
+   "merged": [
+    "c3b19866b4",
+    "b43b7dbabb"
+   ],
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-24T05:48:28Z",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+    "state": "yes"
+   },
+   "text_at": "2026-12-24T12:34:14Z",
+   "updated": "2026-12-24T12:34:14Z"
+  },
   {
    "id": "2a20004da4",
    "headline": "CISA adds two Movable Type flaws to KEV; third flaw exploited",
@@ -776,290 +1080,6 @@
      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
    ]
-  },
-  {
-   "id": "5cbba08229",
-   "headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
-   "summary": "CISA added four Six Apart Movable Type and Quantum CatDV Server flaws to its KEV catalog after confirming active exploitation. Attackers used CatDV zero-days CVE-2026-156441 and CVE-2026-156442 against one customer on version 10.8.0 to create administrator accounts and write files to the server. Movable Type flaws CVE-2026-125615 and CVE-2026-144980 are also reported exploited in the wild.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-156441",
-    "CVE-2026-156442",
-    "CVE-2026-125615",
-    "CVE-2026-144980"
-   ],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-   "published": "2026-12-23T00:00:00Z",
-   "added": "2026-12-23T18:28:16Z",
-   "also": [],
-   "reason": "Unauthenticated admin account creation, listed as exploited",
-   "thread": "CVE-2026-156441",
-   "attack": [
-    {
-     "id": "T1136",
-     "name": "Create Account"
-    },
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-156441": {
-     "kev": true,
-     "epss": 0.00817,
-     "pct": 0.59096,
-     "cvss": 9.1,
-     "sev": "critical",
-     "desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-     "disclosed": "2026-12-21",
-     "vendor": "Quantum",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "CatDV",
-       "affected": [
-        "before 10.8.1"
-       ],
-       "fixed": [
-        "10.8.1"
-       ]
-      }
-     ],
-     "affects": "CatDV before 10.8.1",
-     "fixed_in": "10.8.1",
-     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
-     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
-     "cna_cvss": 9.1,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00817
-    },
-    "CVE-2026-156442": {
-     "kev": true,
-     "epss": 0.00457,
-     "pct": 0.41259,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-     "disclosed": "2026-12-21",
-     "vendor": "Quantum",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "CatDV",
-       "affected": [
-        "before 10.8.1"
-       ],
-       "fixed": [
-        "10.8.1"
-       ]
-      }
-     ],
-     "affects": "CatDV before 10.8.1",
-     "fixed_in": "10.8.1",
-     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
-     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
-     "cna_cvss": 7.7,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00457
-    },
-    "CVE-2026-125615": {
-     "kev": true,
-     "epss": 0.26413,
-     "pct": 0.98109,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
-     "disclosed": "2026-12-01",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 5,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "PowerCMS",
-       "affected": [
-        "7.00 to 7.2",
-        "6.00 to 6.84",
-        "5.00 to 5.44"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Movable Type and 4 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.26413
-    },
-    "CVE-2026-144980": {
-     "kev": true,
-     "epss": 0.00759,
-     "pct": 0.5719,
-     "cvss": 8.7,
-     "sev": "high",
-     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
-     "disclosed": "2026-12-23",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      }
-     ],
-     "affects": "Movable Type and 3 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 7.5,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00759
-    }
-   },
-   "cve_checked": "2026-12-23T18:28:30Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.1",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-21",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
-    },
-    {
-     "at": "2026-12-24",
-     "type": "exploited",
-     "text": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-23T00:00:00Z",
-     "id": "5cbba08229",
-     "headline": "CISA adds Quantum CatDV missing-authentication flaw to KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441"
-    },
-    {
-     "at": "2026-12-24T05:48:28Z",
-     "id": "c3b19866b4",
-     "headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-    }
-   ],
-   "merged": [
-    "c3b19866b4"
-   ],
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-24T05:48:28Z",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-    "state": "yes"
-   },
-   "text_at": "2026-12-24T05:48:28Z",
-   "updated": "2026-12-24T06:31:08Z"
   },
   {
    "id": "81ab2af210",
@@ -3474,7 +3494,7 @@
      "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
      "cna_cvss": 7.7,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T13:00:55Z",
      "kev_added": "2026-12-23",
      "due": "2026-12-26",
      "ransomware": false,

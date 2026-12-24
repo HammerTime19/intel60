@@ -9044,9 +9044,9 @@
 "CVE-2026-144980"
 ],
 "date": "2026-12-23",
-"headline": "Quantum CatDV zero-days exploited; Movable Type flaws added to KEV",
+"headline": "CISA orders urgent patching of two exploited Quantum CatDV zero-days",
 "sev": "critical",
-"summary": "CISA added four Six Apart Movable Type and Quantum CatDV Server flaws to its KEV catalog after confirming active exploitation. Attackers used CatDV zero-days CVE-2026-156441 and CVE-2026-156442 against one customer on version 10.8.0 to create administrator accounts and write files to the server. Movable Type flaws CVE-2026-125615 and CVE-2026-144980 are also reported exploited in the wild."
+"summary": "Threat actors exploited two Quantum CatDV Server zero-days, CVE-2026-156441 and CVE-2026-156442, before patches existed. The first flaw lets remote attackers create administrator accounts without restriction; the second is an SQL injection bug needing authentication. Attackers used them to write files to the server, and Quantum has seen exploitation against one customer. Fixes are in CatDV 10.8.1, released December 4."
 },
 "5cd22c242d": {
 "cves": [],
