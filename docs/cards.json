@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:51:52Z",
+ "updated": "2026-12-24T11:00:40Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -334,7 +334,12 @@
    "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
    "published": "2026-12-24T06:32:03Z",
    "added": "2026-12-24T07:00:51Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    }
+   ],
    "reason": "Unpatched, publicly disclosed, no known exploitation",
    "thread": "CVE-2026-126983",
    "cve_info": {
