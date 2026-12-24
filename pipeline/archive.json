@@ -11292,6 +11292,13 @@
 "sev": "high",
 "summary": "A threat actor breached ScyllaDB's Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor."
 },
+"a6c398fd22": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+"sev": "high",
+"summary": "PaperCut warns that attackers are using AI tools to chain vulnerabilities in internet-facing PaperCut NG and MF servers, and that targeted exploitation is occurring. Fixes in versions 26.0.8 and 25.0.15 are due December 28 at 23:00 UTC; PaperCut has not shared identifiers for the flaws."
+},
 "a6d0e88b74": {
 "cves": [],
 "date": "2026-10-29",
