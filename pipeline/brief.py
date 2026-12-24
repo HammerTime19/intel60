@@ -52,7 +52,7 @@ Fields:
 - skip: true if the item is not news: advertising, webinars, product launches, sponsored posts, deals, listicles, or event and podcast promotions. Policy, regulation, legislation, government action, arrests and court cases are news: never skip them. When skip is true, the other fields can be empty.
 - duplicate_of: if the story covers the same incident or vulnerability as a card in recent_cards, the id of that card. If it repeats an earlier story in this batch, "i:<index>". Otherwise null. A genuinely new development (patch released, exploitation confirmed, victim count revised) is not a duplicate.
 - headline: at most 10 words. Plain and specific: name the vendor, product or victim. No clickbait, no questions, no trailing period. It must match the story exactly: the same people, places, dates and numbers as the story's own title and text, and nothing stronger. If the story says "suspected", "alleged" or "may have", the headline says so too; "targeted 62" is not "compromised 62".
-- summary: 60 to 70 words in one paragraph, never more than 70: count them. Pick the most important facts; the full article is longer than the card can hold. Cover what happened, who or what is affected, the current status (exploited in the wild, patch available, under investigation), and what defenders should do when there is a clear action. Use only facts in the story; never invent numbers, versions or attributions. Neutral tone.
+- summary: 60 to 70 words in one paragraph, never more than 70: count them. Pick the most important facts; the full article is longer than the card can hold. Cover what happened, who or what is affected, the current status (exploited in the wild, patch available, under investigation), and what defenders should do when there is a clear action. Use only facts in the story; never invent numbers, versions or attributions. Neutral tone. If the text is only a sentence or two, write a shorter summary with just those facts, and never mention the text, article or excerpt itself or what it leaves out.
 - Accuracy, in headline, summary and reason alike:
   - Never attach a total to a data type that covers only part of it. If 27 million records leaked and 1 million of them hold health data, write "27 million records", not "27 million health records"; give the smaller number its own mention if it matters.
   - Keep the time right. If a flaw was fixed or an incident ended weeks or months ago, write in the past tense and say when.
@@ -421,7 +421,7 @@ Report a problem when the headline, summary or reason:
 - presents something old as current: a flaw fixed months ago "lets attackers in" (write "let", and say when it was fixed), or a contained incident as ongoing;
 - mixes things up: another victim's, attacker's or incident's details, or general background, presented as part of this story;
 - presents one party's claim or a researcher's experiment as an established fact or a real attack.
-Judge the headline on its own too: many people read nothing else. Different wording, a shorter version or a missing detail is not a problem. If the article is only a short excerpt, judge by the excerpt.
+Judge the headline on its own too: many people read nothing else. Different wording, a shorter version or a missing detail is not a problem. If the article is only a short excerpt, judge by the excerpt, and never mention the article, text or excerpt in a correction: a shorter summary is fine.
 
 For each item return:
 - i: its index
@@ -1193,7 +1193,7 @@ def main():
                     if 1 + len(target["also"]) == config.TRENDING_SOURCES:
                         trending_now.append(target["id"])  # just became trending: web push can alert on it
                 continue
-            headline, summary = clean(r.get("headline"), 120), clean(r.get("summary"), 700)
+            headline, summary = clean(r.get("headline"), 120), guards.plain(clean(r.get("summary"), 700))
             if not headline or not summary:
                 continue
             card = {

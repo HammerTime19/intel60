@@ -31,6 +31,20 @@ def unsupported(card_text, article):
     return out
 
 
+# the AI talking about its own source instead of the news
+ABOUT_SOURCE = re.compile(r"\b(?:source text|article text|the (?:brief|short|provided|supplied) (?:text|excerpt|article)|excerpt (?:gives|says|does)|"
+                          r"the (?:article|text|excerpt) (?:gives|does not|doesn't|provides|names no|has no))\b", re.I)
+ACCORDING = re.compile(r",? according to the (?:article|text|excerpt|story),?", re.I)
+
+
+def plain(summary):
+    """The summary without remarks about its source text. Kept as it is if nothing else would be left."""
+    out = ACCORDING.sub("", summary)
+    kept = [s for s in re.split(r"(?<=[a-z0-9)\"][.!?]) +(?=[A-Z0-9])", out) if not ABOUT_SOURCE.search(s)]
+    out = " ".join(kept).strip()
+    return out[:1].upper() + out[1:] if out else summary
+
+
 def names(card):
     """The distinctive names in a card: companies, products, groups and people."""
     text = f"{card['headline']}. {card['summary']}"
@@ -71,6 +85,8 @@ def problems(cards):
         heads.setdefault(key, c["id"])
         if not c["summary"].rstrip().endswith((".", "!", "?", '"', "”", ")")):
             out.append((c["id"], "summary stops mid-sentence"))
+        if ABOUT_SOURCE.search(c["summary"]) or ACCORDING.search(c["summary"]):
+            out.append((c["id"], "summary talks about its source text"))
         if c.get("rated_by") == "rules" and "no known attacks" in (c.get("why") or []) and re.search(
                 r"actively exploited|exploited in (?:the wild|attacks)|zero-day exploited", c["headline"], re.I):
             out.append((c["id"], "headline says exploited, rating says no known attacks"))

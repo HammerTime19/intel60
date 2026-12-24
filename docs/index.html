@@ -841,6 +841,18 @@ dialog.sheet { border-radius: 0; }
 .fixbox .v { min-width: 0; overflow-wrap: anywhere; font-weight: 650; }
 .fixbox .v.none { font-weight: 500; color: var(--muted); }
 .fixbox a { color: inherit; font-weight: 700; }
+/* long stories on small screens: less space between the parts, and the extras that are also on the CVE page go */
+.tight .body { padding: 0.5rem 0; }
+.tight .headline { margin: 0.5rem 0 0.375rem; }
+.tight .whyline { margin: 0.25rem 0 0.375rem; }
+.tight .summary { line-height: 1.35; }
+.tight .fixbox { margin-top: 0.5rem; line-height: 1.3; }
+.tight .fixbox div { padding-top: 0.25rem; }
+.tight .fixbox .v { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.tight .tlbtn { margin-top: 0.5rem; padding: 0.3125rem 0.625rem; }
+.tight .tags { margin: 0.5rem 0; }
+.tight .tag.attack, .tight .tag.cve ~ .tag.cve { display: none; }
+.tight .source { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; overflow: hidden; }
 .tlbtn { justify-self: start; margin-top: 0.75rem; padding: 0.4375rem 0.75rem; border: 1px solid var(--ink); background: transparent; color: var(--ink); font: inherit; font-size: 0.8125rem; font-weight: 700; cursor: pointer; align-self: flex-start; }
 .tline { list-style: none; margin: 1rem 0 0 5px; padding: 0 0 0 1.125rem !important; border-left: 2px solid var(--ink); display: block !important; }
 .tline li { position: relative; padding-bottom: 0.75rem; line-height: 1.35; font-size: 0.875rem; }
@@ -1111,7 +1123,7 @@ dialog.sheet { border-radius: 0; }
         <details><summary>How do I get alerts?</summary><p>Choose <b>Get alerts</b> and pick what you want: critical stories, newly exploited vulnerabilities, trending stories or stories about your watchlist vendors, as they happen or as one summary each morning. On iPhone, add Intel60 to your Home Screen first, then turn alerts on from there.</p></details>
         <details><summary>Where can I see everything about a CVE?</summary><p>Tap any CVE ID on a story, or browse <a href="cve/">every CVE in the news</a>. Each one has a page with its official description, CVSS and EPSS scores, whether it's being exploited, its patch deadline and every Intel60 story that mentions it.</p></details>
         <details><summary>What should I patch first?</summary><p>The <a href="patch">Patch first</a> list ranks vulnerabilities that are new or newly dangerous this week: ones attackers are already exploiting (CISA KEV) come first, then by Intel60's rating, then by chance of exploitation (EPSS). Old bugs that are merely back in the news are listed separately. The top 5 are also at the top of the Deadlines tab. It's a guide: you know which systems you actually run.</p></details>
-        <details><summary>How does For you decide what needs me?</summary><p>It shows vulnerabilities from the last 7 days in the vendors you picked that are Critical, being exploited, or at least 10% likely to be. Mark one done and it goes away, unless something new happens to it. Your picks stay in your browser. It can't see your systems, so check the affected versions.</p></details>
+        <details><summary>How does For you decide what needs me?</summary><p>It shows vulnerabilities in the vendors you picked: ones attackers are using stay until you mark them done or the story leaves Intel60 after about two weeks, and ones that are Critical or at least 10% likely to be exploited stay for 7 days. Mark one done and it goes away, unless something new happens to it. Your picks stay in your browser. It can't see your systems, so check the affected versions.</p></details>
         <details><summary>Where do the fixed versions come from?</summary><p>From the official CVE.org record, which the vendor usually writes. The AI never fills them in. When the record doesn't state a fix, Intel60 says so and links the vendor's advisory if there is one.</p></details>
         <details><summary>What is an exploit risk jump?</summary><p>FIRST's EPSS score estimates the chance a vulnerability is exploited in the next 30 days, and it's updated daily. Intel60 rechecks it every 6 hours, and when a score rises 20 points or more above where it was when the story broke, the CVE gets an &uarr; mark and readers who chose that alert get a notification. A jump often comes before attacks are confirmed.</p></details>
         <details><summary>What are the T-numbers on some stories?</summary><p>They're MITRE ATT&amp;CK techniques, the standard way security teams describe attacker behavior, for example T1566 Phishing. Tap one to open MITRE's page with how the technique works and how to detect it. The AI suggests them from the story and can only choose from a fixed list of real techniques; stories with no attacker activity get none.</p></details>
@@ -1354,7 +1366,8 @@ let done = {};  // card id -> when the reader dealt with it
 try { done = JSON.parse(localStorage.getItem(DONE_KEY) || "{}") || {}; } catch {}
 const isDone = (c) => !!done[c.id] && done[c.id] >= c.published;  // news after that brings it back
 function matters(c) {
-  if (c.category !== "Vulnerability" || Date.now() - new Date(c.published) > 7 * DAY) return false;
+  if (c.category !== "Vulnerability") return false;
+  if (!attacked(c) && Date.now() - new Date(c.updated || c.published) > 7 * DAY) return false;  // one under attack stays until it is marked done
   if (c.severity !== "critical" && !attacked(c) && (cveNow(c).epss || 0) < 0.1) return false;
   if (!c.thread && (c.cves || []).some((v) => data.cards.some((x) => x.thread === v))) return false;  // a round-up of bugs that have their own cards
   const text = `${c.headline} ${makers(c)}`;  // not the summary: a passing mention isn't something to patch
@@ -1434,7 +1447,7 @@ function renderToday() {
     ${need.map(needHTML).join("")}
     ${look.length ? `<h3>Worth a look</h3>${look.map((c) => row(c, `data-open-card="${esc(c.id)}"`, "&rarr;")).join("")}` : ""}
     ${cleared.length ? `<h3>Done</h3>${cleared.map((c) => row(c, `data-undone="${esc(c.id)}"`, "Undo")).join("")}` : ""}
-    <p class="note">Shows vulnerabilities from the last 7 days in what you picked that are Critical, exploited, or at least 10% likely to be. Intel60 can't see your systems, so check the affected versions.</p>`;
+    <p class="note">Vulnerabilities under attack stay here until you mark them done or their story leaves Intel60 after about two weeks. Critical ones, and those at least 10% likely to be exploited, stay for 7 days. Intel60 can't see your systems, so check the affected versions.</p>`;
 }
 
 // why the card has its rating; the pipeline writes the reasons from fixed rules
@@ -1720,8 +1733,11 @@ const MIN_FIT = 0.7;
 function fitCard(card) {
   const body = card.querySelector(".body");
   const fits = () => body.scrollHeight <= body.clientHeight + 1;
+  card.classList.remove("tight");
   card.style.setProperty("--fit", "1");
   if (fits()) return;
+  card.style.setProperty("--fit", String(MIN_FIT));
+  if (!fits()) card.classList.add("tight");  // small text isn't enough: close up the spacing too
   let lo = MIN_FIT, hi = 1;
   for (let i = 0; i < 7; i++) {
     const mid = (lo + hi) / 2;

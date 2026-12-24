@@ -44,6 +44,17 @@ def _story(card):
     return {"at": card["published"], "id": card["id"], "headline": card["headline"], "source": card["source"], "url": card["url"]}
 
 
+def vendor(info):
+    return re.sub(r"\W+", " ", (info or {}).get("vendor") or "").strip().lower()
+
+
+def same_vendor(card, cve, other=None):
+    """False only when the official records name different vendors for the card's CVE and this one."""
+    infos = {**((other or {}).get("cve_info") or {}), **(card.get("cve_info") or {})}
+    mine, its = vendor(infos.get(card.get("thread"))), vendor(infos.get(cve))
+    return not mine or not its or mine == its
+
+
 def merge(old, new):
     """Folds a newer story into the card for the same CVE."""
     old.setdefault("stories", [_story(old)])
@@ -64,7 +75,8 @@ def merge(old, new):
     if rank.get((new.get("exploited") or {}).get("state"), 0) > rank.get((old.get("exploited") or {}).get("state"), 0):
         old["exploited"] = new["exploited"]
     for v in new.get("cves") or []:
-        if v not in old["cves"] and len(old["cves"]) < 6:
+        # a story can cover two vendors' bugs: this card only takes the ones from its own vendor
+        if v not in old["cves"] and len(old["cves"]) < 6 and same_vendor(old, v, new):
             old["cves"].append(v)
     for v, info in (new.get("cve_info") or {}).items():
         if v in old["cves"]:
@@ -125,6 +137,24 @@ def merge_all(cards):
                 add_story(by_cve[v], c)
             continue
         out.append(c)
+    return fold_catalog(out)
+
+
+def fold_catalog(cards):
+    """CISA lists every bug separately. When a news card already covers one of them together with its own
+    attacked bug from the same vendor, CISA's bare entry joins that card instead of repeating it."""
+    out = []
+    for k in cards:
+        v = k.get("thread")
+        host = None
+        if v and k["source"] == "CISA KEV":
+            host = next((c for c in cards if c is not k and c["source"] != "CISA KEV" and c.get("thread") and v in c["cves"]
+                         and vendor((c.get("cve_info") or {}).get(v)) and same_vendor(c, v)
+                         and ((c.get("cve_info") or {}).get(c["thread"]) or {}).get("kev")), None)
+        if host:
+            host["merged"] = list(dict.fromkeys((host.get("merged") or []) + [k["id"]] + (k.get("merged") or [])))
+        else:
+            out.append(k)
     return out
 
 

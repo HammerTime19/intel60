@@ -30,6 +30,41 @@ class Numbers(unittest.TestCase):
         self.assertEqual(guards.unsupported("5 million people and CVE-2026-99999.", article), ["CVE-2026-99999", "5"])
 
 
+class Wording(unittest.TestCase):
+    def test_remarks_about_the_source_text_go(self):
+        self.assertEqual(guards.plain("Duke was attacked. The brief source text gives no details on methods."), "Duke was attacked.")
+        self.assertEqual(guards.plain("AI raised the number of bugs, according to the article, but not breaches."), "AI raised the number of bugs but not breaches.")
+        for fine in ("The source code was stolen.", "Attackers sent short text messages. No fix is out.", "The excerpt of the database was posted."):
+            self.assertEqual(guards.plain(fine), fine)
+        self.assertEqual(guards.plain("The article gives no details."), "The article gives no details.")
+
+
+class Vendors(unittest.TestCase):
+    A, B, C = "CVE-2026-1001", "CVE-2026-1002", "CVE-2026-2001"
+
+    def vuln(self, i, cves, source="SecurityWeek", **more):
+        makers = {self.A: "Quantum", self.B: "Quantum", self.C: "Six Apart Ltd."}
+        return card(i, f"Story {i}", category="Vulnerability", source=source, cves=list(cves), thread=cves[0],
+                    cve_info={v: {"vendor": makers[v], "kev": True} for v in cves}, **more)
+
+    def test_another_vendors_bug_is_not_added(self):
+        first = self.vuln("a", [self.A])
+        threads.merge(first, self.vuln("b", [self.A, self.B, self.C], day=23))
+        self.assertEqual((first["cves"], list(first["cve_info"])), ([self.A, self.B], [self.A, self.B]))
+
+    def test_cisa_entry_joins_the_news_card_that_covers_it(self):
+        news, entry = self.vuln("a", [self.A, self.B, self.C]), self.vuln("k", [self.B], source="CISA KEV")
+        other = self.vuln("o", [self.C], source="CISA KEV")
+        out = threads.merge_all([news, entry, other])
+        self.assertEqual([c["id"] for c in out], ["a", "o"])  # the other vendor's entry keeps its own card
+        self.assertEqual(out[0]["merged"], ["k"])
+
+    def test_cisa_entry_stays_when_the_news_card_is_not_under_attack(self):
+        news, entry = self.vuln("a", [self.A, self.B]), self.vuln("k", [self.B], source="CISA KEV")
+        news["cve_info"][self.A]["kev"] = False
+        self.assertEqual(len(threads.merge_all([news, entry])), 2)
+
+
 class Incidents(unittest.TestCase):
     def setUp(self):
         self.a = card("a", "Voya Financial breach exposes advisors' data", reason="old", ai_severity="critical")

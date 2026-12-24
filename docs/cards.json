@@ -162,9 +162,9 @@
   },
   {
    "id": "a6c398fd22",
-   "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
-   "summary": "PaperCut warned that threat actors are using AI tools to build multi-step attacks against internet-exposed PaperCut NG/MF servers, citing security intelligence groups and Anthropic's security research lab. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28, 2026 at 11 p.m. UTC. Until then, PaperCut advises considering taking internet-facing servers offline, checking for signs of compromise such as unknown admin accounts, and preparing to upgrade.",
-   "severity": "high",
+   "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+   "summary": "PaperCut says attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers, using what it calls AI-generated, multi-step attacks. It has not said how many servers were compromised. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28 at 11 p.m. UTC. Until then, block public internet access to affected servers and check for unknown administrator accounts and unexpected configuration changes.",
+   "severity": "critical",
    "category": "Vulnerability",
    "cves": [],
    "watch": [],
@@ -191,16 +191,16 @@
      "name": "Exploit Public-Facing Application"
     }
    ],
-   "ai_severity": "high",
+   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [
-    "Targeted exploitation of internet-facing servers, fixes pending"
+    "Unpatched zero-days exploited; fixes due December 28"
    ],
    "timeline": [
     {
      "at": "2026-12-24",
      "type": "story",
-     "text": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
+     "text": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     },
@@ -223,7 +223,7 @@
     {
      "at": "2026-12-24T16:02:30Z",
      "id": "c56c5ab286",
-     "headline": "PaperCut warns of AI-assisted attacks on internet-facing NG/MF servers",
+     "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     }
@@ -232,7 +232,7 @@
     "c56c5ab286"
    ],
    "text_at": "2026-12-24T16:02:30Z",
-   "reason": "Targeted exploitation of internet-facing servers, fixes pending",
+   "reason": "Unpatched zero-days exploited; fixes due December 28",
    "updated": "2026-12-24T16:02:30Z"
   },
   {
@@ -393,7 +393,7 @@
   {
    "id": "bd6b6eeac8",
    "headline": "Insurers debate whether AI-driven flaw growth will raise breach risk",
-   "summary": "AI has driven up the number of reported vulnerabilities, according to the article, but whether that will lead to more breaches is still up for debate.",
+   "summary": "AI has driven up the number of reported vulnerabilities, but whether that will lead to more breaches is still up for debate.",
    "severity": "info",
    "category": "Research",
    "cves": [],
@@ -420,9 +420,7 @@
    "category": "Vulnerability",
    "cves": [
     "CVE-2026-156441",
-    "CVE-2026-156442",
-    "CVE-2026-125615",
-    "CVE-2026-144980"
+    "CVE-2026-156442"
    ],
    "watch": [
     "AWS"
@@ -515,140 +513,6 @@
      "due": "2026-12-26",
      "ransomware": false,
      "epss0": 0.00457
-    },
-    "CVE-2026-125615": {
-     "kev": true,
-     "epss": 0.74634,
-     "pct": 0.99518,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
-     "disclosed": "2026-12-01",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 5,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.2",
-        "9.0.12",
-        "8.8.8"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.20 onwards"
-       ],
-       "fixed": [
-        "9.3.2",
-        "9.0.12"
-       ]
-      },
-      {
-       "name": "PowerCMS",
-       "affected": [
-        "7.00 to 7.2",
-        "6.00 to 6.84",
-        "5.00 to 5.44"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Movable Type and 4 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.26413,
-     "jump": {
-      "from": 0.26413,
-      "to": 0.74634,
-      "at": "2026-12-24T18:30:37Z"
-     }
-    },
-    "CVE-2026-144980": {
-     "kev": true,
-     "epss": 0.01172,
-     "pct": 0.69279,
-     "cvss": 8.7,
-     "sev": "high",
-     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
-     "disclosed": "2026-12-23",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      }
-     ],
-     "affects": "Movable Type and 3 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 7.5,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00759
     }
    },
    "cve_checked": "2026-12-23T18:28:30Z",
@@ -710,7 +574,8 @@
    ],
    "merged": [
     "c3b19866b4",
-    "b43b7dbabb"
+    "b43b7dbabb",
+    "4cb3b36621"
    ],
    "exploited": {
     "by": "The Hacker News",
@@ -989,7 +854,8 @@
     }
    ],
    "merged": [
-    "d701f336a6"
+    "d701f336a6",
+    "8ff3fb6a32"
    ],
    "exploited": {
     "by": "SecurityWeek",
@@ -1685,7 +1551,7 @@
   {
    "id": "5e71ec4805",
    "headline": "Carnegie Mellon and Duke face AI-assisted cyberattacks",
-   "summary": "Carnegie Mellon University and Duke University faced AI-assisted cyberattack campaigns that prompted significant cyber defense overhauls to both institutions' default security postures. The changes signal broader shifts to come across higher education. The brief source text gives no details on attack methods, affected data or attribution.",
+   "summary": "Carnegie Mellon University and Duke University faced AI-assisted cyberattack campaigns that prompted significant cyber defense overhauls to both institutions' default security postures. The changes signal broader shifts to come across higher education.",
    "severity": "info",
    "category": "Breach",
    "cves": [],
@@ -3702,178 +3568,6 @@
    "why": [],
    "timeline": [],
    "updated": "2026-12-23T03:45:41Z"
-  },
-  {
-   "id": "8ff3fb6a32",
-   "headline": "CISA adds Six Apart Movable Type data exposure flaw to KEV",
-   "summary": "CISA added CVE-2026-144980, an observable discrepancy flaw in Six Apart Movable Type's Data API, to its Known Exploited Vulnerabilities catalog. A remote, unauthenticated attacker can obtain sensitive information through list endpoints. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations, assess internet exposure of Movable Type instances, and follow BOD 26-04 guidance or discontinue use if mitigations are unavailable.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-144980"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
-   "published": "2026-12-23T00:00:00Z",
-   "added": "2026-12-23T18:28:16Z",
-   "also": [],
-   "reason": "CISA KEV listing, unauthenticated data exposure",
-   "thread": "CVE-2026-144980",
-   "cve_info": {
-    "CVE-2026-144980": {
-     "kev": true,
-     "epss": 0.01172,
-     "pct": 0.69279,
-     "cvss": 8.7,
-     "sev": "high",
-     "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
-     "disclosed": "2026-12-23",
-     "vendor": "Six Apart Ltd.",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "Movable Type",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Advanced",
-       "affected": [],
-       "fixed": [
-        "9.3.3",
-        "9.0.13",
-        "8.8.9"
-       ]
-      },
-      {
-       "name": "Movable Type Premium",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      },
-      {
-       "name": "Movable Type Premium Advanced Edition",
-       "affected": [
-        "2.21 onwards"
-       ],
-       "fixed": [
-        "9.3.3",
-        "9.0.13"
-       ]
-      }
-     ],
-     "affects": "Movable Type and 3 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 7.5,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00759
-    }
-   },
-   "cve_checked": "2026-12-23T18:28:17Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 8.7",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-23",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
-    }
-   ]
-  },
-  {
-   "id": "4cb3b36621",
-   "headline": "CISA adds Quantum CatDV SQL injection flaw to KEV",
-   "summary": "CISA added CVE-2026-156442, an SQL injection flaw in Quantum CatDV Server, to its Known Exploited Vulnerabilities catalog. The flaw requires a highly privileged authenticated user and can affect application confidentiality and integrity over the network. Federal agencies must patch by December 26, 2026. Known ransomware use is unknown. Defenders should apply vendor mitigations and restrict privileged CatDV accounts until patched.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-156442"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
-   "published": "2026-12-23T00:00:00Z",
-   "added": "2026-12-23T18:28:16Z",
-   "also": [],
-   "reason": "Listed as exploited, needs privileged authenticated access",
-   "thread": "CVE-2026-156442",
-   "cve_info": {
-    "CVE-2026-156442": {
-     "kev": true,
-     "epss": 0.00868,
-     "pct": 0.60734,
-     "cvss": 7.7,
-     "sev": "high",
-     "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
-     "disclosed": "2026-12-21",
-     "vendor": "Quantum",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "CatDV",
-       "affected": [
-        "before 10.8.1"
-       ],
-       "fixed": [
-        "10.8.1"
-       ]
-      }
-     ],
-     "affects": "CatDV before 10.8.1",
-     "fixed_in": "10.8.1",
-     "solution": "Upgrade to CatDV Server 10.8.1 or later.",
-     "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
-     "cna_cvss": 7.7,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T13:00:55Z",
-     "kev_added": "2026-12-23",
-     "due": "2026-12-26",
-     "ransomware": false,
-     "epss0": 0.00457
-    }
-   },
-   "cve_checked": "2026-12-23T18:28:37Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 7.7"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-21",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 26"
-    }
-   ]
   },
   {
    "id": "084bd07464",
