@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:01:07Z",
+ "updated": "2026-12-24T07:30:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -593,7 +593,8 @@
    },
    "text_at": "2026-12-24T06:29:15Z",
    "reason": "Industry update on AI scanner results",
-   "updated": "2026-12-24T06:29:15Z"
+   "updated": "2026-12-24T06:29:15Z",
+   "cve_checked": "2026-12-24T07:30:34Z"
   },
   {
    "id": "bbafc4e6bd",
@@ -14751,106 +14752,6 @@
      "text": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/"
-    }
-   ]
-  },
-  {
-   "id": "921bc8301b",
-   "headline": "Apache HTTP/2 flaw CVE-2026-137827 could allow code execution",
-   "summary": "Apache disclosed CVE-2026-137827, a critical heap corruption flaw in mod_http2 affecting versions 2.4.17-2.4.71. Only servers with HTTP/2 enabled performing reverse DNS lookups are vulnerable. Remote attackers can corrupt memory, crash child processes, and potentially execute code. Apache 2.4.72 released December 9 fixes the flaw. No public exploits or attacks reported; upgrading is recommended.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-137827",
-    "CVE-2026-130807"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
-   "published": "2026-12-10T07:27:01Z",
-   "added": "2026-12-10T08:11:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-137827": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Missing synchronization in mod_http2 in Apache HTTP Server 2.4.17 through 2.4.71 allows a remote attacker to corrupt heap memory and crash a child process, possibly leading to remote code execution, via concurrent HTTP/2 requests to a resource that requires a reverse DNS lookup of the client address. Only servers with HTTP/2 enabled in a configuration which performs reverse DNS lookups of the client address (such as \"Require host\" or \"HostnameLookups On\") are affected. All releases of mod_http2 from GitHub are affected by this issue. Users are recommended to upgrade to version 2.4.72, which…",
-     "epss0": 0.02884,
-     "epss": 0.0294,
-     "pct": 0.87903,
-     "disclosed": "2026-12-10",
-     "vendor": "Apache Software Foundation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Apache HTTP Server",
-       "affected": [
-        "2.4.17 to 2.4.71"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Apache HTTP Server 2.4.17 to 2.4.71",
-     "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-130807": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Use after free in mod_ssl in Apache Software Foundation Apache HTTP Server 2.4.17 through 2.4.71 on all platforms allows an unauthenticated client to crash a child process or possibly execute arbitrary code via a TLS protocol error sent on an HTTP/2 connection while requests are in progress.",
-     "epss0": 0.01339,
-     "epss": 0.01509,
-     "pct": 0.75924,
-     "disclosed": "2026-12-10",
-     "vendor": "Apache Software Foundation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Apache HTTP Server",
-       "affected": [
-        "2.4.17 to 2.4.71"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Apache HTTP Server 2.4.17 to 2.4.71",
-     "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-10T21:00:52Z",
-   "thread": "CVE-2026-137827",
-   "ai_severity": "critical",
-   "why": [
-    "CVSS 9.8",
-    "no login needed",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-10",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "story",
-     "text": "Apache HTTP/2 flaw CVE-2026-137827 could allow code execution",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
     }
    ]
   }
