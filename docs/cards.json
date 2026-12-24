@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:30:55Z",
+ "updated": "2026-12-24T17:00:42Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14733,34 +14733,6 @@
     "no known attacks"
    ],
    "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "a32131493c",
-   "headline": "Imperialis group uses stolen credentials to target sister company",
-   "summary": "The Imperialis threat group leveraged credentials obtained from one company intrusion to conduct a coordinated attack against a related sister company. The incident demonstrates lateral expansion tactics using compromised credentials across connected organizations. No patch or immediate mitigation is mentioned; defenders should audit credential access logs and strengthen inter-company network segmentation.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
-   "published": "2026-12-10T16:33:02Z",
-   "added": "2026-12-10T17:00:49Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1199",
-     "name": "Trusted Relationship"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
    "timeline": []
   }
  ]
