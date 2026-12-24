@@ -45,6 +45,16 @@ class FactCheck(unittest.TestCase):
     def test_headline_is_the_publishers(self):
         self.assertEqual(self.run_check()[0]["headline"], "Police seize Akira servers")
 
+    def test_a_headline_the_article_does_not_support_is_corrected(self):
+        self.assertEqual(self.run_check(headline="Police seize some Akira servers.")[0]["headline"], "Police seize some Akira servers")
+        self.assertEqual(self.run_check(headline="Police seize 40 Akira servers")[0]["headline"], "Police seize Akira servers")
+
+    def test_long_summaries_lose_whole_sentences_only(self):
+        first = "Police seized servers belonging to the Akira gang on Monday, officials said this week."
+        draft = self.run_check([claim(k, [0]) for k in range(9)], summary=" ".join([first] * 8))[0]
+        self.assertLessEqual(brief.words(draft["summary"]), brief.MAX_WORDS)
+        self.assertEqual(draft["summary"], " ".join([first] * (brief.words(draft["summary"]) // brief.words(first))))
+
     def test_proven_claims_stay_and_are_paid_for(self):
         draft, _, usage = self.run_check()
         self.assertTrue(draft["summary"].startswith("Police seized") and draft["summary"].endswith("taken from it."))
@@ -81,6 +91,31 @@ class FactCheck(unittest.TestCase):
     def test_unchecked_cards_are_held_back(self):
         with self.assertRaises(Exception):
             self.run_check(reply=[])
+
+
+@unittest.skipIf(brief is None, "pipeline packages not installed")
+class Reread(unittest.TestCase):
+    def run_reread(self, text, age=8):
+        stamp = brief.iso(brief.now() - brief.dt.timedelta(hours=age))
+        card = {"source": "The Record", "url": "u", "headline": "Old headline", "summary": "Old summary.", "severity": "high",
+                "published": stamp, "added": stamp, "text_hash": brief.text_hash(ARTICLE), "source_title": "Old headline"}
+        new = {"i": 0, "headline": "New headline", "summary": "New summary.", "severity": "high"}
+        with mock.patch.multiple(brief, article_text=lambda u: text, page_title=lambda u: "New headline | The Record", log=lambda m: None,
+                                 summarize=lambda *a: ([dict(new)], 1, 1), shorten=lambda *a: None, fact_check=lambda *a: None):
+            brief.reread("anthropic", [card], {"input": 0, "output": 0, "calls": 0, "cost": 0.0})
+        return card
+
+    def test_changed_article_updates_the_card(self):
+        card = self.run_reread(ARTICLE + " A second victim came forward.")
+        self.assertEqual((card["headline"], card["summary"], card["reread"]), ("New headline", "New summary.", True))
+
+    def test_unchanged_or_fresh_cards_are_left_alone(self):
+        self.assertEqual(self.run_reread(ARTICLE)["summary"], "Old summary.")
+        self.assertEqual(self.run_reread("Different. Text.", age=1)["summary"], "Old summary.")
+
+    def test_site_name_is_cut_from_a_page_title(self):
+        self.assertEqual(brief.without_site("Gang hit - BleepingComputer", "BleepingComputer"), "Gang hit")
+        self.assertEqual(brief.without_site("Gang hit | The Record", "The Record"), "Gang hit")
 
 
 @unittest.skipIf(brief is None, "pipeline packages not installed")

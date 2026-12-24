@@ -208,14 +208,8 @@ def text_hash(text):
     return hashlib.sha1("\n".join(sorted(guards.sentences(text))).encode()).hexdigest()[:16]
 
 
-def follow_headlines(items, cards):
-    """A publisher that rewrites its headline gets the new one on the card."""
-    titles = {it["url"]: it["title"] for it in items if it["source"] != "CISA KEV"}
-    for c in cards:
-        new = titles.get(c["url"])
-        if c.get("proven") and new and new != c["headline"]:
-            log(f"  new headline at the source: {new}")
-            c["headline"] = new
+def without_site(title, source):
+    return re.sub(rf"\s*[|\u2013\u2014-]\s*(?:The )?{re.escape(source.removeprefix('The '))}\s*$", "", title, flags=re.I)
 
 
 REREAD_AFTER_HOURS = 6
@@ -237,7 +231,8 @@ def reread(name, cards, usage):
             continue  # blocked for now: try again next run
         c["reread"] = True
         if text_hash(text) != c["text_hash"]:
-            changed.append((c, {"source": c["source"], "url": c["url"], "title": c["headline"], "published": c["published"], "text": text}))
+            title = without_site(page_title(c["url"]), c["source"]) or c.get("source_title") or c["headline"]
+            changed.append((c, {"source": c["source"], "url": c["url"], "title": title, "published": c["published"], "text": text}))
     if not changed:
         return
     batch = [it for _, it in changed]
@@ -255,7 +250,8 @@ def reread(name, cards, usage):
             continue
         c, it = changed[i]
         log(f"  updated after re-reading: {c['headline']}")
-        c["summary"] = guards.plain(clean(r["summary"], 700))
+        c["headline"], c["source_title"] = clean(r["headline"], 300), it["title"]
+        c["summary"], c["text_hash"] = guards.plain(clean(r["summary"], 700)), text_hash(it["text"])
         if r.get("reason"):
             c["reason"] = clean(r["reason"], 80)
         order = ["no", "suspected", "yes"]
@@ -452,7 +448,7 @@ def words(text):
 def trim(text):
     """The leading whole sentences that fit in MAX_WORDS, for a summary that couldn't be shortened."""
     kept = ""
-    for s in re.split(r"(?<=[a-z0-9)\"][.!?]) +(?=[A-Z0-9])", text):
+    for s in guards.sentences(text):
         if kept and words(kept) + words(s) > MAX_WORDS:
             break
         kept = f"{kept} {s}".strip()
@@ -493,8 +489,11 @@ For each claim return:
 - text: "" if the claim is proven as written. Otherwise a corrected sentence that the article proves, changing as little as possible, or "drop" if nothing close to it can be proven
 - evidence: the numbers of the article sentences that prove the final sentence, as few as possible; [] if dropped
 
+Each item also has "title", the publisher's own headline. Judge it against the whole article: publishers often write headlines stronger than their own story. It is not supported if anywhere the article qualifies the same fact ("potentially", "may", "suspected", "claims", "up to", "not yet determined") and the headline states it flat, or if a number or name in it isn't what the article says.
+
 Also return for each item:
 - i: its index
+- headline: "" if the publisher's headline is supported. Otherwise a corrected headline of at most 12 words that the article proves, keeping as close to the publisher's words as possible
 - severity: "critical", "high" or "info". Repeat the draft's, unless it rests on something not proven; then lower it
 - exploited: "yes", "suspected" or "no": does the article say the vulnerability is used in real attacks? "suspected" if that is only reported, claimed or likely
 - critical_ground: which of these the article itself clearly supports, else "none". Judge strictly; a small number of victims, a contained or resolved incident, or a possible risk is "none":
@@ -513,6 +512,7 @@ def _obj(**props):
 
 FACT_CHECK_SCHEMA = _obj(checks={"type": "array", "items": _obj(
     i={"type": "integer"},
+    headline={"type": "string"},
     claims={"type": "array", "items": _obj(k={"type": "integer"}, text={"type": "string"},
                                            evidence={"type": "array", "items": {"type": "integer"}})},
     severity={"type": "string", "enum": ["critical", "high", "info"]},
@@ -536,7 +536,8 @@ def claims_of(r):
 
 
 def fact_check(name, batch, results, usage):
-    """Makes every draft publishable, in place: the headline is the publisher's own, and each summary sentence
+    """Makes every draft publishable, in place: the headline is the publisher's own unless the article doesn't
+    support it, and each summary sentence
     and the reason stay only if sentences of the article prove them. Raises if the drafts couldn't be
     checked, so the stories wait for the next run instead of going out unchecked."""
     drafts = {}
@@ -568,10 +569,10 @@ def fact_check(name, batch, results, usage):
             if model == models[-1]:
                 raise
     for i, r in drafts.items():
-        apply_check(r, checks[i], articles[i], batch[i]["title"])
+        apply_check(r, checks[i], articles[i], batch[i]["title"], batch[i]["text"])
 
 
-def apply_check(r, c, article, title):
+def apply_check(r, c, article, title, text):
     """Puts one check into a draft. A claim survives only if it was checked, cites real article sentences and
     passes the code's own comparison with them. A check can lower the severity, never raise it."""
     order = ["no", "suspected", "yes"]
@@ -594,10 +595,17 @@ def apply_check(r, c, article, title):
             log(f"  removed: {claim} ({why})")
         proven.append("" if why else said)
     reason = proven.pop() if r.get("reason") else ""
-    summary = " ".join(s for s in proven if s)
+    summary = trim(" ".join(s for s in proven if s))  # only whole proven sentences are ever cut
     r["summary"] = summary if words(summary) >= 15 else UNVERIFIED
     r["reason"] = reason
     r["headline"] = title
+    fix = c.get("headline", "").strip().rstrip(".")
+    if fix and fix != title:
+        if bad := guards.unsupported(fix, f"{title} {text}"):
+            log(f"  headline correction ignored, not in the article: {', '.join(bad)}")
+        else:
+            log(f"  headline corrected: {title} -> {fix}")
+            r["headline"] = fix
 
 
 # ---------- one card per incident ----------
@@ -1257,7 +1265,7 @@ def main():
                 "watch": watch_hits(f"{it['title']} {it['text']} {summary}"),
                 "source": it["source"], "url": it["url"],
                 "published": it["published"], "added": iso(now()), "also": [],
-                "proven": True,
+                "proven": True, "source_title": it["title"],
             }
             if it.get("full"):
                 card["text_hash"] = text_hash(it["text"])
@@ -1287,7 +1295,6 @@ def main():
                     f"{len(ai_errors)} batch(es) failed; stories will be retried. Error: {ai_errors[0]}",
                     state, key="ai", every_hours=6)
 
-    follow_headlines(items, cards)
     reread(ai, cards, usage)
     enrich_cves(cards)
     official_records(cards)
