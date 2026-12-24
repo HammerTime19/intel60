@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:30:32Z",
+ "updated": "2026-12-24T00:00:43Z",
  "items": [
   {
    "cve": "CVE-2026-156442",
@@ -822,28 +822,6 @@
    "name": "Drupal Core Remote Code Execution Vulnerability",
    "added": "2026-11-24",
    "due": "2026-11-27",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
-   "card": null
-  },
-  {
-   "cve": "CVE-2026-133968",
-   "vendor": "Project MONAI",
-   "product": "MONAI Label",
-   "name": "Project MONAI MONAI Label Path Traversal Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
-   "card": null
-  },
-  {
-   "cve": "CVE-2026-134624",
-   "vendor": "N-able",
-   "product": "MailAssure",
-   "name": "N-able MailAssure (SpamExperts) Server-Side Request Forgery (SSRF) Vulnerability",
-   "added": "2026-11-23",
-   "due": "2026-11-26",
    "ransomware": false,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": null

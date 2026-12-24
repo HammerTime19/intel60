@@ -1,56 +1,34 @@
 {
- "updated": "2026-12-23T23:30:32Z",
+ "updated": "2026-12-24T00:00:44Z",
  "patch": {
   "ranked": [
-   "CVE-2022-0342",
    "CVE-2026-142748",
-   "CVE-2025-29927",
-   "CVE-2026-105134",
-   "CVE-2026-105133",
    "CVE-2026-145705",
    "CVE-2026-142383",
    "CVE-2026-125615",
    "CVE-2026-145717",
    "CVE-2026-133323",
    "CVE-2026-147577",
-   "CVE-2026-86934",
    "CVE-2026-131524",
    "CVE-2026-146888",
    "CVE-2026-133146",
    "CVE-2026-138442",
    "CVE-2026-151754",
-   "CVE-2026-58073",
-   "CVE-2025-46337",
    "CVE-2026-133303",
-   "CVE-2026-120017",
    "CVE-2026-156441",
-   "CVE-2025-4123",
-   "CVE-2023-45648",
-   "CVE-2025-54249",
-   "CVE-2024-37152",
-   "CVE-2025-4388",
    "CVE-2026-131530",
-   "CVE-2024-38474",
-   "CVE-2025-4576",
    "CVE-2026-152079",
-   "CVE-2022-26771",
-   "CVE-2022-32793",
-   "CVE-2024-25608",
-   "CVE-2024-3157",
    "CVE-2026-154269",
-   "CVE-2026-58072",
    "CVE-2026-133311",
    "CVE-2026-152070",
    "CVE-2026-133324",
    "CVE-2026-133275",
-   "CVE-2026-41225",
    "CVE-2026-144980",
    "CVE-2026-145459",
    "CVE-2026-156442",
    "CVE-2026-115560",
    "CVE-2026-98432",
    "CVE-2026-129289",
-   "CVE-2026-127507",
    "CVE-2026-123007",
    "CVE-2026-125812",
    "CVE-2026-143945",
@@ -58,7 +36,6 @@
    "CVE-2026-150630",
    "CVE-2026-152654",
    "CVE-2026-127227",
-   "CVE-2026-151084",
    "CVE-2026-149568",
    "CVE-2026-141110",
    "CVE-2026-126533",
@@ -68,7 +45,6 @@
    "CVE-2026-150582",
    "CVE-2026-13403",
    "CVE-2026-150536",
-   "CVE-2026-145930",
    "CVE-2026-155101",
    "CVE-2026-149556",
    "CVE-2026-149558",
@@ -80,7 +56,6 @@
   "older": [
    "CVE-2017-10271",
    "CVE-2020-2555",
-   "CVE-2023-20867",
    "CVE-2025-43520",
    "CVE-2026-43284",
    "CVE-2022-0434",
@@ -14441,402 +14416,6 @@
      "text": "Apache HTTP/2 flaw CVE-2026-137827 could allow code execution",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
-    }
-   ]
-  },
-  {
-   "id": "d24d50b1cd",
-   "headline": "Palo Alto Networks PAN-OS SAML auth flaw added to KEV",
-   "summary": "CISA added CVE-2026-0342 to its known exploited vulnerabilities catalog. The flaw is an improper cryptographic signature verification in PAN-OS SAML authentication allowing unauthenticated attackers to cause denial of service or make unauthorized internal requests. Federal agencies must patch by December 24. No ransomware exploitation reported yet.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-0342"
-   ],
-   "watch": [
-    "Palo Alto"
-   ],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
-   "published": "2026-12-10T00:00:00Z",
-   "added": "2026-12-10T15:30:38Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-0342": {
-     "kev": true,
-     "epss": 0.04342,
-     "pct": 0.91726,
-     "cvss": 8.3,
-     "sev": "high",
-     "desc": "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS® software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services. Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode. This issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series). The security risk posed by this issue is partially minimized if you secure access to…",
-     "epss0": 0.00426,
-     "disclosed": "2026-12-09",
-     "vendor": "Palo Alto Networks",
-     "product_count": 3,
-     "products": [
-      {
-       "name": "Cloud NGFW",
-       "affected": [],
-       "fixed": []
-      },
-      {
-       "name": "PAN-OS",
-       "affected": [
-        "12.2.0 to before 12.2.4-h5",
-        "12.1.0 to before 12.1.11-h1",
-        "11.2.0 to before 11.2.16-h4",
-        "11.1.0 to before 11.1.16-h8",
-        "10.2.0 to before 10.2.18-h16"
-       ],
-       "fixed": [
-        "12.2.4-h5",
-        "12.1.11-h1",
-        "11.2.16-h4",
-        "11.1.16-h8",
-        "10.2.18-h16"
-       ]
-      },
-      {
-       "name": "Prisma Access",
-       "affected": [
-        "12.1.0 to before 12.1.10-h7",
-        "11.2.0 to before 11.2.7-h26",
-        "10.2.0 to before 10.2.10-h46"
-       ],
-       "fixed": [
-        "12.1.10-h7",
-        "11.2.7-h26",
-        "10.2.10-h46"
-       ]
-      }
-     ],
-     "affects": "Cloud NGFW and 2 more products",
-     "fixed_in": "Depends on the product",
-     "solution": "VERSION MINOR VERSION SUGGESTED SOLUTION; Cloud NGFW No action needed.; PAN-OS 12.2 12.2.0 through 12.2.4-h* Upgrade to 12.2.4-h5 or later.; PAN-OS 12.1 12.1.11 through 12.1.11-h* Upgrade to 12.1.11-h1 or later.; 12.1.8 through 12.1.10-h* Upgrade to 12.1.10-h7 or 12.1.11-h1 or later.; 12.1.5…",
-     "advisory": "https://security.paloaltonetworks.com/CVE-2026-0342",
-     "cna_cvss": 8.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-10",
-     "due": "2026-12-24",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T15:30:38Z",
-   "thread": "CVE-2026-0342",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 8.3",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 24"
-    }
-   ]
-  },
-  {
-   "id": "4d33b7a205",
-   "headline": "JetBrains TeamCity build agent takeover flaw added to KEV",
-   "summary": "CISA added CVE-2026-136858 to its known exploited vulnerabilities catalog. The authorization bypass in TeamCity On-Premises build-agent registration allows unauthenticated attackers to impersonate and take over build agents, potentially intercepting builds and accessing secrets. Federal agencies must patch by December 13.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-136858"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
-   "published": "2026-12-10T00:00:00Z",
-   "added": "2026-12-10T15:30:38Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-136858": {
-     "kev": true,
-     "epss": 0.685,
-     "pct": 0.99363,
-     "cvss": 9.1,
-     "sev": "critical",
-     "desc": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
-     "epss0": 0.01662,
-     "jump": {
-      "from": 0.01662,
-      "at": "2026-12-15T15:30:55Z"
-     },
-     "disclosed": "2026-12-02",
-     "vendor": "JetBrains",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "TeamCity",
-       "affected": [
-        "before 2026.3, 2026.2.3, 2026.1.7"
-       ],
-       "fixed": [
-        "2026.3, 2026.2.3, 2026.1.7"
-       ]
-      }
-     ],
-     "affects": "TeamCity before 2026.3, 2026.2.3, 2026.1.7",
-     "fixed_in": "2026.3, 2026.2.3, 2026.1.7",
-     "advisory": "https://www.jetbrains.com/privacy-security/issues-fixed/",
-     "cna_cvss": 9.1,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-10",
-     "due": "2026-12-13",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T15:30:45Z",
-   "thread": "CVE-2026-136858",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.1",
-    "no login needed",
-    "68% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-02",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 13"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "epss",
-     "text": "Exploit odds jumped from 2% to 68%"
-    }
-   ]
-  },
-  {
-   "id": "8b5bcb8e86",
-   "headline": "Microsoft IIS CVE-2026-105519 added to CISA KEV",
-   "summary": "Microsoft Windows IIS contains an improper path resolution vulnerability allowing unauthenticated remote code execution. Exploitation requires ASP.NET Forms authentication and configuration-based access restrictions. CISA added CVE-2026-105519 to the Known Exploited Vulnerabilities catalog with a December 13 federal deadline for patching.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-   "published": "2026-12-10T00:00:00Z",
-   "added": "2026-12-10T20:30:40Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/microsoft-emergency-out-of-band-iis-patch-cve-2026-105519/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-105519": {
-     "kev": true,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
-     "epss0": 0.09476,
-     "epss": 0.9918,
-     "pct": 0.99936,
-     "jump": {
-      "from": 0.09476,
-      "at": "2026-12-12T18:00:53Z"
-     },
-     "disclosed": "2026-12-10",
-     "vendor": "Microsoft",
-     "product_count": 20,
-     "products": [
-      {
-       "name": "Microsoft Visual Studio 2017 version 15.9",
-       "affected": [
-        "15.9.0 to before 15.9.87"
-       ],
-       "fixed": [
-        "15.9.87"
-       ]
-      },
-      {
-       "name": "Microsoft Visual Studio 2019 version 16.11",
-       "affected": [
-        "16.11.0 to before 16.11.65"
-       ],
-       "fixed": [
-        "16.11.65"
-       ]
-      },
-      {
-       "name": "Microsoft Visual Studio 2022 version 17.14",
-       "affected": [
-        "17.14.0 to before 17.14.47"
-       ],
-       "fixed": [
-        "17.14.47"
-       ]
-      },
-      {
-       "name": "Microsoft Visual Studio 2026 version 18.11",
-       "affected": [
-        "18.11.0 to before 18.11.6"
-       ],
-       "fixed": [
-        "18.11.6"
-       ]
-      },
-      {
-       "name": "Microsoft Visual Studio 2026 version 18.13",
-       "affected": [
-        "18.0 to before 18.13.1"
-       ],
-       "fixed": [
-        "18.13.1"
-       ]
-      },
-      {
-       "name": "Windows 10 Version 1607",
-       "affected": [
-        "10.0.14393.0 to before 10.0.14393.9784"
-       ],
-       "fixed": [
-        "10.0.14393.9784"
-       ]
-      }
-     ],
-     "affects": "Microsoft Visual Studio 2017 version 15.9 and 19 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
-     "cna_cvss": 8.1,
-     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-10",
-     "due": "2026-12-13",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-10T20:30:41Z",
-   "thread": "CVE-2026-105519",
-   "stories": [
-    {
-     "at": "2026-12-10T00:00:00Z",
-     "id": "8b5bcb8e86",
-     "headline": "Microsoft IIS CVE-2026-105519 added to CISA KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519"
-    },
-    {
-     "at": "2026-12-11T13:37:18Z",
-     "id": "84420e3b9d",
-     "headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "at": "2026-12-14T15:37:39Z",
-     "id": "3992292084",
-     "headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-    }
-   ],
-   "merged": [
-    "84420e3b9d",
-    "3992292084"
-   ],
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 8.1",
-    "no login needed",
-    "99% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-10",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 13"
-    },
-    {
-     "at": "2026-12-11",
-     "type": "story",
-     "text": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "at": "2026-12-12",
-     "type": "epss",
-     "text": "Exploit odds jumped from 9% to 99%"
-    },
-    {
-     "at": "2026-12-14",
-     "type": "story",
-     "text": "Microsoft IIS zero-day and critical flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
     }
    ]
   }
