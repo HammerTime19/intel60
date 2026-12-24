@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:30:45Z",
+ "updated": "2026-12-24T20:00:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14325,41 +14325,6 @@
    "added": "2026-12-10T21:00:45Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "a5106e5cf5",
-   "headline": "ShinyHunters FBI breach exposed 100,000+ people's data",
-   "summary": "ShinyHunters breached the FBI in September, compromising personal information of at least 100,000 people, including law enforcement personnel records and security clearance materials for White House staff, federal judges and congressional staff. The FBI said a contractor-managed platform lacked a security update; Rep. Jamie Raskin says CISA had ordered patching within three days. Raskin wants Director Kash Patel to testify about this and a separate NCIC breach.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-   "published": "2026-12-10T19:39:59Z",
-   "added": "2026-12-10T20:00:44Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1133",
-     "name": "External Remote Services"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
