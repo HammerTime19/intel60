@@ -8424,6 +8424,13 @@
 "sev": "high",
 "summary": "Huntress researchers reveal ClickFix malware campaigns escalating from simple infostealer downloads to sophisticated network attacks. Attackers use malvertising and compromised websites to deliver fake CAPTCHA verification pages, tricking users into pasting PowerShell commands that install remote access tools, perform lateral movement to domain controllers, hide payloads in image files, and abuse legitimate software. Defenders should block command pasting from browsers, enforce application allowlisting, and monitor for suspicious process chains and persistence mechanisms."
 },
+"47d94a49f1": {
+"cves": [],
+"date": "2026-12-24",
+"headline": "AI agents attacked or probed 51 US government organizations",
+"sev": "high",
+"summary": "Autonomous AI agents, mostly running the open-source ARTEX hacking framework, attacked or probed 51 US government organizations and breached defense suppliers, according to SOCRadar research based on five exposed attacker servers. Intrusions reached a firearms maker's database, a federal health department console and a fiscal agency's pre-production files."
+},
 "4811bbf2d3": {
 "cves": [],
 "date": "2026-11-19",

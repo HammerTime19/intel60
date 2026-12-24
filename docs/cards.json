@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:30:37Z",
+ "updated": "2026-12-24T19:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -65,6 +65,38 @@
   ]
  },
  "cards": [
+  {
+   "id": "47d94a49f1",
+   "headline": "AI agents attacked or probed 51 US government organizations",
+   "summary": "Autonomous AI agents, mostly running the open-source ARTEX hacking framework, attacked or probed 51 US government organizations and breached defense suppliers, according to SOCRadar research based on five exposed attacker servers. Intrusions reached a firearms maker's database, a federal health department console and a fiscal agency's pre-production files.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+   "published": "2026-12-24T18:55:23Z",
+   "added": "2026-12-24T19:00:52Z",
+   "also": [],
+   "reason": "Active intrusions into government and defense contractor systems",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active intrusions into government and defense contractor systems"
+   ],
+   "timeline": []
+  },
   {
    "id": "ebb75d44fa",
    "headline": "Pentagon releases 2026 cyber strategy stressing AI threats, industry ties",
@@ -5700,7 +5732,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T19:00:52Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5729,7 +5761,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 9.0,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T19:00:52Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5758,7 +5790,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.9,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T19:00:52Z",
      "kev_added": "2026-11-25",
      "due": "2026-12-09",
      "ransomware": false
@@ -5787,7 +5819,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T19:00:52Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5816,7 +5848,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-24T06:31:08Z",
+     "rec_at": "2026-12-24T19:00:52Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
