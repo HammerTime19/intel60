@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:00:40Z",
+ "updated": "2026-12-24T22:30:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -1057,7 +1057,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-24T10:01:26Z",
+     "rec_at": "2026-12-24T22:30:36Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -1083,7 +1083,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-24T10:01:26Z",
+     "rec_at": "2026-12-24T22:30:36Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -1109,7 +1109,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-24T10:01:26Z",
+     "rec_at": "2026-12-24T22:30:36Z",
      "epss0": 0.00699
     }
    },
@@ -5737,7 +5737,7 @@
      "affects": "WebLogic Server 10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0, 12.2.1.2.0",
      "cna_cvss": 7.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-24T10:01:26Z",
+     "rec_at": "2026-12-24T22:30:36Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": true
@@ -5777,7 +5777,7 @@
      "affects": "WebCenter Portal and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T10:01:26Z",
+     "rec_at": "2026-12-24T22:30:36Z",
      "kev_added": "2021-11-03",
      "due": "2022-05-03",
      "ransomware": false
@@ -6178,7 +6178,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T10:01:26Z"
+     "rec_at": "2026-12-24T22:30:36Z"
     },
     "CVE-2026-150543": {
      "kev": false,
@@ -6204,7 +6204,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T10:01:26Z"
+     "rec_at": "2026-12-24T22:30:36Z"
     },
     "CVE-2026-150536": {
      "kev": false,
@@ -6232,7 +6232,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 9.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:H/A:N",
-     "rec_at": "2026-12-24T10:01:26Z"
+     "rec_at": "2026-12-24T22:30:36Z"
     },
     "CVE-2026-150582": {
      "kev": false,
@@ -6260,7 +6260,7 @@
      "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
      "cna_cvss": 8.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
-     "rec_at": "2026-12-24T10:01:26Z"
+     "rec_at": "2026-12-24T22:30:36Z"
     }
    },
    "cve_checked": "2026-12-18T11:31:09Z",
@@ -6390,7 +6390,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T10:01:26Z"
+     "rec_at": "2026-12-24T22:30:36Z"
     }
    },
    "cve_checked": "2026-12-20T21:30:48Z",
@@ -14302,39 +14302,6 @@
    },
    "cve_checked": "2026-12-10T23:30:53Z",
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "7206042e03",
-   "headline": "Paragon spyware on Thai politician's phone built to persist",
-   "summary": "Researchers found novel Paragon spyware on a Thai opposition politician's iPhone, infected in February 2026. It is designed to withstand iOS updates and may have modified the operating system to ease reinfection, so updating and rebooting may not remove it. Researchers say it can upload call history and Signal and WhatsApp messages. Attacks coincided with political events; the politician says only governments can obtain Paragon's product.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
-   "published": "2026-12-10T22:01:00Z",
-   "added": "2026-12-10T22:30:37Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    },
-    {
-     "id": "T1555",
-     "name": "Credentials from Password Stores"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
