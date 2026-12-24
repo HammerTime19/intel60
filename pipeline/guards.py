@@ -66,6 +66,9 @@ HEDGE = re.compile(r"\b(?:may|might|could|suspect\w*|alleg\w*|reported(?:ly)?|cl
                    r"accus\w*|expected|planned|consider\w*|up to|at least)\b", re.I)
 
 
+DROPPED_CAUTION = "drops the article's caution"  # a word match only, so the checker gets to look again
+
+
 def unproven(claim, quotes, title=""):
     """Why the article sentences cited for a claim don't carry it, or "" if code finds nothing wrong."""
     if not quotes:
@@ -73,7 +76,7 @@ def unproven(claim, quotes, title=""):
     if bad := unsupported(claim, f"{title} {' '.join(quotes)}"):
         return f"not in the cited sentences: {', '.join(bad)}"
     if all(HEDGE.search(q) for q in quotes) and not HEDGE.search(claim):
-        return "drops the article's caution"
+        return DROPPED_CAUTION
     return ""
 
 

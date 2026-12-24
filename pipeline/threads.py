@@ -93,7 +93,7 @@ def merge(old, new):
     if new["source"] != "CISA KEV" or old["source"] == "CISA KEV":
         if new["published"] >= (old.get("text_at") or old["published"]):
             old["headline"], old["summary"], old["text_at"] = new["headline"], new["summary"], new["published"]
-            for k in ("proven", "source_title", "text_hash", "reread"):  # these describe the text, so they move with it
+            for k in ("proven", "source_title", "text_marks", "reread"):  # these describe the text, so they move with it
                 old.pop(k, None)
                 if k in new:
                     old[k] = new[k]
