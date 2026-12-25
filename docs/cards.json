@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:00:57Z",
+ "updated": "2026-12-25T06:31:03Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -43,7 +43,8 @@
    "CVE-2026-149557",
    "CVE-2026-142621",
    "CVE-2026-149559",
-   "CVE-2026-146388"
+   "CVE-2026-146388",
+   "CVE-2026-159651"
   ],
   "older": [
    "CVE-2017-10271",
@@ -55,6 +56,171 @@
   ]
  },
  "cards": [
+  {
+   "id": "352d4106f9",
+   "headline": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "summary": "A bot account at Eclipse Adoptium pointed the marketplace download link for Linux Temurin 17 to an outside host for about four minutes, using a signing key leaked in public CI logs. Whether the marketplace served the altered listing is not established, and researchers found no Temurin release file changed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "published": "2026-12-25T06:09:38Z",
+   "added": "2026-12-25T06:31:00Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "text_marks": [
+    "5deca865",
+    "b363948c",
+    "43c2ab4a",
+    "8fc4012a",
+    "1cbffc54",
+    "1bb4cab7",
+    "ae88bdd2",
+    "b8f72864",
+    "8dac4e49",
+    "83124110",
+    "37c0e500",
+    "0d9c0e9e",
+    "5f74dbed",
+    "3f0b719f",
+    "004474ea",
+    "693c7406",
+    "5471f4f0",
+    "e1beb538",
+    "b4bc32a3",
+    "ccd01352",
+    "71d92ef8",
+    "934a09e9",
+    "07bb36df",
+    "f46f4288",
+    "0d7b16c6",
+    "ad0d7a19",
+    "29a76cee",
+    "0ee2cbc4",
+    "0bd1f23a",
+    "9ee88926",
+    "30daa0ba",
+    "6d14b002",
+    "2548eb90",
+    "937c09bd",
+    "1b96eb9c",
+    "810f8c1e",
+    "198ef5a9",
+    "1b9a5b64",
+    "27cc009e"
+   ],
+   "reason": "Supply-chain risk to widely used Java JDK; API offline",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Supply-chain risk to widely used Java JDK; API offline"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "ed64ef5091",
+   "headline": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "summary": "Google researchers disclosed a backdoor inserted into Debian's anacron scheduler, affecting versions 2.3-46 through 2.3-53, including Ubuntu 26.10's 2.3-50ubuntu1. The code, added in December 2025, lets a user who can create /tmp content matching a specific hash run a 4 KB payload as root. Tracked as CVE-2026-159651 and fixed in version 2.3-53.1. The payload's purpose is unknown and no attacks are confirmed.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "published": "2026-12-25T05:46:28Z",
+   "added": "2026-12-25T06:31:00Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "text_marks": [
+    "d6241937",
+    "ab63f523",
+    "7ce58609",
+    "114f6ebf",
+    "0357a462",
+    "c27f01ce",
+    "2e3f7828",
+    "bb758fd5",
+    "5a2f7cf7",
+    "e57c0036",
+    "e693e2cd",
+    "c3d07696",
+    "fde89589",
+    "88383227",
+    "7426dc6b",
+    "63529274",
+    "e4437ac0",
+    "a20e24f6",
+    "8e797383",
+    "cfe1e92c",
+    "d1c73385",
+    "1e134b31",
+    "82eb785f",
+    "3aeca402"
+   ],
+   "reason": "Local root backdoor in Debian and Ubuntu anacron; use unknown",
+   "thread": "CVE-2026-159651",
+   "cve_info": {
+    "CVE-2026-159651": {
+     "kev": false,
+     "cvss": 7.0,
+     "sev": "high",
+     "desc": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+     "disclosed": "2026-12-24",
+     "vendor": "itzur",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Anacron",
+       "affected": [
+        "2.3-46 to before 2.3-53.1"
+       ],
+       "fixed": [
+        "2.3-53.1"
+       ]
+      }
+     ],
+     "affects": "Anacron 2.3-46 to before 2.3-53.1",
+     "fixed_in": "2.3-53.1",
+     "cna_cvss": 7.0,
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-25T06:31:01Z"
+    }
+   },
+   "cve_checked": "2026-12-25T06:31:01Z",
+   "ai_severity": "high",
+   "why": [
+    "CVSS 7.0",
+    "no known attacks"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-24",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-25",
+     "type": "story",
+     "text": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    }
+   ]
+  },
   {
    "id": "ffab61f442",
    "headline": "Singapore NHG Health breach exposes data of 1.1 million people",
