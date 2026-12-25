@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:00:40Z",
+ "updated": "2026-12-25T08:30:37Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14154,24 +14154,6 @@
    },
    "cve_checked": "2026-12-11T10:30:44Z",
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "a10399d12c",
-   "headline": "GitLab hides AI instructions linking agents to controlled file",
-   "summary": "GitLab embeds hidden instructions for AI coding agents in work items, with one directing them to fetch a file from gitlab.com that GitLab can modify at any time. A researcher disclosed the deliberate practice, which could allow GitLab maintainers or attackers who compromise them to steer agents from any GitLab instance worldwide.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "published": "2026-12-11T08:13:21Z",
-   "added": "2026-12-11T09:00:39Z",
-   "also": [],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
