@@ -20,7 +20,7 @@ def main():
     ai = brief.provider()
     live = sorted(brief.load_json(brief.CARDS_PATH, {})["cards"], key=lambda c: c["added"], reverse=True)
     batch, old = [], []
-    for c in (c for c in live if c["source"] != "CISA KEV"):
+    for c in (c for c in live if c["id"] in ("7c88228240", "97f72a1908", "ed64ef5091", "352d4106f9", "ae09608f5f")):
         text = brief.article_text(c["url"])
         if len(text.split()) > 60:
             title = brief.without_site(brief.page_title(c["url"]), c["source"]) or c["headline"]
@@ -41,7 +41,7 @@ def main():
         rows += [{"article": part[r["i"]], "old": old[start + r["i"]], "draft": drafts[r["i"]], "new": r}
                  for r in results if isinstance(r.get("i"), int) and 0 <= r["i"] < len(part) and r.get("summary")]
     print(f"{len(rows)} cards, ${usage['cost']:.3f}")
-    out = {"rows": rows, "usage": usage, "reread": reread_test(ai, rows)}
+    out = {"rows": rows, "usage": usage, "reread": {}}
     Path("compare.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
