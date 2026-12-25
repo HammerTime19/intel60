@@ -19,7 +19,7 @@ KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulner
 EXCLUDE_PATTERNS = [
     r"\bwebinar\b", r"\bsponsored\b", r"\bpodcast\b", r"\bdeals?\b.*\boff\b",
     r"\d+% off", r"\bweek in review\b", r"\bweekly recap\b", r"\bon-demand\b",
-    r"\bwhitepaper\b", r"\bgiveaway\b",
+    r"\bwhitepaper\b", r"\bgiveaway\b", r"\bin other news\b", r"\bthreatsday\b",
 ]
 
 # Stories mentioning these get a watchlist tag. High-severity matches also push a notification.

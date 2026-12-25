@@ -141,6 +141,13 @@ class Reread(unittest.TestCase):
 
 
 @unittest.skipIf(brief is None, "pipeline packages not installed")
+class Roundups(unittest.TestCase):
+    def test_roundups_are_skipped_and_news_is_not(self):
+        for title in ("In Other News: RSA Research, Polish Firms Hacked", "ThreatsDay roundup: PyPI poisoning"):
+            self.assertTrue(brief.excluded({"title": title}), title)
+        self.assertFalse(brief.excluded({"title": "Hackers leak news site subscriber data"}))
+
+
 class Shorten(unittest.TestCase):
     def test_only_long_summaries_are_cut_and_only_if_they_get_shorter(self):
         cards = [{"i": 0, "summary": "a " * 60}, {"i": 1, "summary": "b " * 95}, {"i": 2, "summary": "c " * 95}]
