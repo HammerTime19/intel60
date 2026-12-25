@@ -12737,6 +12737,13 @@
 "sev": "high",
 "summary": "PostgreSQL released security updates addressing 52 vulnerabilities, including CVE-2026-6460, a 22-year-old type confusion flaw (CVSS 8.8) allowing authenticated users with object creation privileges to execute arbitrary code with database user rights. Administrators must patch PostgreSQL and rebuild any C-language extensions. This is a high-severity issue for widely deployed database systems."
 },
+"e0673355fb": {
+"cves": [],
+"date": "2026-12-25",
+"headline": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+"sev": "high",
+"summary": "Adminer released version 6.3.4 to fix a critical pre-authentication flaw that lets a visitor run code on the web server through the login page, rated 9.8 out of 10. Upgrading to 6.3.4 does not undo earlier tampering, so compare deployed files with known-good copies if a login page was exposed."
+},
 "e12779d580": {
 "cves": [],
 "date": "2026-11-13",
