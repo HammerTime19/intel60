@@ -20,7 +20,7 @@ def main():
     ai = brief.provider()
     live = sorted(brief.load_json(brief.CARDS_PATH, {})["cards"], key=lambda c: c["added"], reverse=True)
     batch, old = [], []
-    for c in (c for c in live if c["id"] in ("7c88228240", "97f72a1908", "ed64ef5091", "352d4106f9", "ae09608f5f")):
+    for c in (c for c in live if c["id"] in ("7c88228240", "ed64ef5091")):
         text = brief.article_text(c["url"])
         if len(text.split()) > 60:
             title = brief.without_site(brief.page_title(c["url"]), c["source"]) or c["headline"]

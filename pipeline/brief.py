@@ -529,7 +529,7 @@ Each item also has "title", the publisher's own headline. Judge it against the w
 
 Also return for each item:
 - i: its index
-- missing: what a reader must not be left without. First, a risk the article says remains despite the fix (another flaw not yet fixed, a bypass that still works, stolen keys or passwords that stay valid); second, the version that fixes the problem. If the article gives either and the claims you keep do not say it, set text to one sentence of at most 25 words stating it, with the article's caution words, and evidence to the sentences that prove it. Otherwise text "" and evidence []
+- missing: what a reader must not be left without. First, a risk the article says remains despite the fix (another flaw not yet fixed, a bypass that still works, stolen keys or passwords that stay valid); second, the version that fixes the problem. If the article gives either and the claims you keep do not say it, set text to one sentence of at most 25 words stating it, with the article's caution words. It is placed second and later sentences may be cut for length, so when a risk remains, name the fixed version in the same sentence. Set evidence to the sentences that prove all of it. Otherwise text "" and evidence []
 - headline: "" if the publisher's headline is supported. Otherwise a corrected headline of at most 12 words that the article proves, keeping as close to the publisher's words as possible
 - severity: "critical", "high" or "info". Repeat the draft's, unless it rests on something not proven; then lower it
 - exploited: "yes", "suspected" or "no": does the article say the vulnerability is used in real attacks? "suspected" if that is only reported, claimed or likely
