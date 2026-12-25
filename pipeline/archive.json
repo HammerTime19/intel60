@@ -10911,6 +10911,13 @@
 "sev": "high",
 "summary": "The FBI and CISA issued a warning about active cyberattacks targeting industrial refrigeration and cold-chain monitoring systems globally. Attackers can cause food spoilage, equipment damage, and fire hazards. Organizations using refrigeration systems should implement network segmentation, monitor for unusual system behavior, and apply vendor patches to critical control systems."
 },
+"97f72a1908": {
+"cves": [],
+"date": "2026-12-25",
+"headline": "3 wolfSSL Client Certificate Bypasses Patched; No Dedicated CVEs Found",
+"sev": "high",
+"summary": "Researcher Abhinav Agarwal found three ways to bypass client certificate authentication in wolfSSL, a TLS library used by servers and embedded devices. In nginx tests with client verification enabled, a rejected client could later get through, a server-chain certificate was trusted, and a TLS 1.3 resumed session accepted a client identity without key proof."
+},
 "988b46d175": {
 "cves": [
 "CVE-2026-126325"
@@ -11551,6 +11558,13 @@
 "headline": "Claude document-processing flaw enables Linux code execution",
 "sev": "high",
 "summary": "A flaw in Claude's document-processing tool allows attackers to create temporary files that Anthropic's AI assistant can access and execute on a user's machine. The vulnerability enables arbitrary code execution on systems running the affected tool. Users should avoid processing untrusted documents."
+},
+"ae09608f5f": {
+"cves": [],
+"date": "2026-12-25",
+"headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+"sev": "high",
+"summary": "Gen Digital researchers describe a rewritten version of the BLINDINGCAN backdoor, used by North Korea-linked Lazarus Group against a machine in Japan in November 2026. The new build uses X25519, ChaCha20 and libcurl, and supports file management, process injection and persistence through a privileged service or LSA package. A memory scan of one loader-related process found ChromElevator, a public tool designed to recover browser data protected by App-Bound Encryption."
 },
 "aed2d28d20": {
 "cves": [],
