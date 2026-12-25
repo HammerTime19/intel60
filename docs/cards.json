@@ -824,38 +824,6 @@
    "updated": "2026-12-24T14:09:37Z"
   },
   {
-   "id": "85146fb91c",
-   "headline": "ThreatsDay roundup: Signal tip line hijack, PyPI poisoning, Android botnet",
-   "summary": "Suspected Chinese state-affiliated hackers hijacked The Intercept's Signal tip line in June 2026 by claiming its username. Two malicious PyPI pyxcp releases, since removed, carried a launcher, plus a downloader in Linux distributions. The MOTT.ADB botnet, which abuses exposed Android devices and TV boxes for DDoS attacks, comprises 2,720 IP addresses across 83 countries, per CloudSEK. ASIC and another Australian department scheduled holiday system shutdowns.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "published": "2026-12-24T14:06:20Z",
-   "added": "2026-12-24T14:31:08Z",
-   "also": [],
-   "reason": "Multiple campaigns, state-linked hijack, botnet",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Multiple campaigns, state-linked hijack, botnet"
-   ],
-   "timeline": []
-  },
-  {
    "id": "0bdc250cea",
    "headline": "KFC Japan breach may expose up to 17.45 million customers' personal data",
    "summary": "KFC Japan disclosed that hackers breached a third-party cloud data analytics service and carried out data extraction operations that may have leaked customer data. Potentially compromised details include membership numbers, names, phone numbers, birth dates, emails, KFC card numbers, and account-linking information. The company says no credit card numbers or account passwords were at risk, and the number of affected customers has not been determined.",
