@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:00:43Z",
+ "updated": "2026-12-25T15:30:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -449,7 +449,12 @@
    "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
    "published": "2026-12-25T05:46:28Z",
    "added": "2026-12-25T06:31:00Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    }
+   ],
    "proven": true,
    "source_title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
    "text_marks": [
@@ -13938,42 +13943,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "4a02f97000",
-   "headline": "Changi Airport breach hits about 1.7 million passengers' booking data",
-   "summary": "Singapore's Changi Airport disclosed a cloud environment intrusion discovered December 6 that exposed flight booking data and passport information for approximately 1.7 million passengers. No credit card or banking information was compromised. Critical airport systems and flight operations remained unaffected. The breach affected support systems rather than operational infrastructure.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-   "published": "2026-12-11T15:25:18Z",
-   "added": "2026-12-11T15:30:39Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "66df549485",
-   "headline": "CISA and National Cyber Director nominees advance despite election doubts",
-   "summary": "The Senate Homeland Security Committee voted 7-5 along party lines to advance Michael LoSapio for CISA director and Kirsten Davies for National Cyber Director. Both had cast doubt on the 2020 election's integrity and denied January 6 was an attack. LoSapio also faces holds from Senators Thom Tillis and Ron Wyden. Davies has received significantly more bipartisan support.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/",
-   "published": "2026-12-11T15:18:56Z",
-   "added": "2026-12-11T15:30:39Z",
-   "also": [],
-   "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
    "timeline": []
