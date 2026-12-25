@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:30:38Z",
+ "updated": "2026-12-25T12:00:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14067,30 +14067,6 @@
     {
      "id": "T1583",
      "name": "Acquire Infrastructure"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "4939b72162",
-   "headline": "Avant data breach exposes personal data of nearly 11 million",
-   "summary": "Online lender Avant disclosed a breach affecting nearly 11 million people after hackers accessed stored data from April 8 using a third-party vendor's credentials. Data varies by individual but could include names, Social Security numbers, addresses, government IDs and bank account details. The N0n extortion group listed Avant on December 2, claiming the company refused to pay. The breach ranks among 2026's largest.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "published": "2026-12-11T11:54:55Z",
-   "added": "2026-12-11T12:00:52Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
     }
    ],
    "ai_severity": "high",
