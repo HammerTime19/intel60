@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:00:44Z",
+ "updated": "2026-12-25T14:29:47Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14006,30 +14006,6 @@
    "added": "2026-12-11T15:30:39Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "e2ed7054b5",
-   "headline": "UK shoppers report vanished gift card balances after Runa incident",
-   "summary": "UK consumers report hundreds of pounds vanishing from gift cards, including John Lewis, Sainsbury's and Marks & Spencer cards, after a security incident at supplier Runa. Runa reportedly told partners encrypted gift card information was accessed. Its CEO says attackers used AI against gift card platforms. Runa hasn't said whether the incident caused the losses, and responsibility for reimbursement is unclear.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-   "published": "2026-12-11T14:11:00Z",
-   "added": "2026-12-11T14:30:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1621",
-     "name": "Multi-Factor Authentication Request Generation"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
