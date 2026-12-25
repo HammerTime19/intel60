@@ -10009,7 +10009,7 @@
 "date": "2026-12-25",
 "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
 "sev": "high",
-"summary": "Calif reports a certificate flaw (CVE-2026-114015) in Apple's BoringSSL build let a nearby attacker impersonate an iPhone owner via AirDrop and push a PDF that opened without a tap, even in Contacts Only mode. Apple fixed it in iOS 27.3.1 and other updates, with its advisory mentioning only traffic interception. Calif says it withheld further exploits used in a claimed device takeover, which is unverified."
+"summary": "Security firm Calif reports a certificate flaw in Apple's BoringSSL build let a nearby attacker impersonate a device owner via AirDrop and deliver a file that opened without a tap, even with Contacts Only set. Calif says iOS 27.3.1 fixes this flaw, but stolen AirDrop keys still work and a separate bug still allows nearby strangers no-tap delivery."
 },
 "7ca8ed11e0": {
 "cves": [
@@ -12401,15 +12401,6 @@
 "headline": "CryptoPayment Gateway WordPress plugin CVSS 10.0 flaw exploited",
 "sev": "critical",
 "summary": "Threat actors are actively exploiting CVE-2026-81648, a maximum-severity flaw in the CryptoPayment Gateway WordPress plugin with a CVSS score of 10.0. The vulnerability allows unauthenticated attackers to delete arbitrary files and extract wallet credentials. Organizations using this plugin should immediately apply available patches or disable the plugin until fixes are released."
-},
-"d40cf565d7": {
-"cves": [
-"CVE-2026-126983"
-],
-"date": "2026-12-25",
-"headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
-"sev": "info",
-"summary": "SecurityWeek's weekly roundup covers several developments. Reuters reports the US State Department took some systems offline while investigating a possible incident, with no confirmed link to the NemesIIS vulnerability. Polish energy firms Orlen and Tauron disclosed cyberattacks on December 17; ransomware disrupted Orlen's gas trading and petrol stations, while refineries kept running."
 },
 "d4855f4b06": {
 "cves": [
