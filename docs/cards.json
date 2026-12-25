@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:30:36Z",
+ "updated": "2026-12-25T18:01:05Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -57,6 +57,56 @@
   ]
  },
  "cards": [
+  {
+   "id": "89c144aa73",
+   "headline": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "summary": "Coinbase says attackers exploited a bug in its deposit processing and took a small amount of corporate cash. The bug has been patched, and the company reports no access to its systems or accounts, with customer funds unaffected. Coinbase has not given a figure; on-chain trackers reported about $80 million to over $86 million in withdrawals, which Coinbase has not confirmed are connected to the bug.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+   "published": "2026-12-25T17:19:21Z",
+   "added": "2026-12-25T18:01:04Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "text_marks": [
+    "31b3da0f",
+    "c9f01b9d",
+    "baa56b1c",
+    "f41c7278",
+    "1d04068f",
+    "dfbb03fb",
+    "5bc8f792",
+    "e075247d",
+    "59417aa4",
+    "929f5112",
+    "8ae444eb",
+    "37dc4378",
+    "712297bd",
+    "b5f5b679",
+    "deee2b76",
+    "f48e86c1"
+   ],
+   "reason": "Exploited bug, small corporate loss and no customer funds affected, Coinbase say",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1657",
+     "name": "Financial Theft"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Exploited bug, small corporate loss and no customer funds affected, Coinbase say"
+   ],
+   "timeline": []
+  },
   {
    "id": "e0673355fb",
    "headline": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -13877,30 +13927,6 @@
    "added": "2026-12-11T19:30:56Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "8102d41cb9",
-   "headline": "FL Studio project files enable arbitrary code execution",
-   "summary": "FL Studio versions from FruityLoops 2.7 through 2026.1 contain a code execution flaw in the shared image-loading parser. Opening a malicious project file or archive can run code on the computer. Image-Line released version 2026.2 as a free update. Its advisory suggests malicious project files were first seen in late 2026, but BleepingComputer has not confirmed exploitation. Update immediately.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "published": "2026-12-11T17:30:58Z",
-   "added": "2026-12-11T17:58:04Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []

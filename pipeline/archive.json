@@ -10502,6 +10502,13 @@
 "sev": "high",
 "summary": "The GhostAction hacking campaign, initially widespread, is scaling back public activity but attackers remain embedded in GitHub and other development environments. The shift toward targeting developer endpoints and cloud access suggests the group is transitioning tactics to maintain persistence. Defenders should monitor developer tools, GitHub repositories, and authentication logs for suspicious activity from compromised developer accounts."
 },
+"89c144aa73": {
+"cves": [],
+"date": "2026-12-25",
+"headline": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+"sev": "high",
+"summary": "Coinbase says attackers exploited a bug in its deposit processing and took a small amount of corporate cash. The bug has been patched, and the company reports no access to its systems or accounts, with customer funds unaffected. Coinbase has not given a figure; on-chain trackers reported about $80 million to over $86 million in withdrawals, which Coinbase has not confirmed are connected to the bug."
+},
 "8a136bc71d": {
 "cves": [],
 "date": "2026-12-15",
