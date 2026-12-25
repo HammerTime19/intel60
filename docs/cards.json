@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:30:38Z",
+ "updated": "2026-12-25T10:01:02Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -3152,7 +3152,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12218
+     "pct": 0.12211
     },
     "CVE-2026-146391": {
      "kev": false,
@@ -3183,7 +3183,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12218
+     "pct": 0.12225
     },
     "CVE-2026-157425": {
      "kev": false,
@@ -3219,7 +3219,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12221
+     "pct": 0.12233
     },
     "CVE-2026-157519": {
      "kev": false,
@@ -3248,10 +3248,10 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00219,
      "epss": 0.00219,
-     "pct": 0.1281
+     "pct": 0.12819
     }
    },
-   "cve_checked": "2026-12-25T03:30:57Z",
+   "cve_checked": "2026-12-25T10:01:02Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -14001,76 +14001,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "b002b83678",
-   "headline": "Intel Etherscape VM escape via network card driver flaws",
-   "summary": "Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through network card driver flaws. In demonstrations, crafted commands sent through SR-IOV virtual interfaces could gain host kernel privileges, potentially exposing other customers' data. A further search found over 25 high or critical flaws. Intel is releasing an open source fuzzing tool.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2024-23497"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "published": "2026-12-11T09:33:14Z",
-   "added": "2026-12-11T10:00:49Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1068",
-     "name": "Exploitation for Privilege Escalation"
-    }
-   ],
-   "cve_info": {
-    "CVE-2024-23497": {
-     "kev": false,
-     "epss": 0.00183,
-     "pct": 0.07819,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "Out-of-bounds write in Linux kernel mode driver for some Intel(R) Ethernet Network Controllers and Adapters before version 28.3 may allow an authenticated user to potentially enable escalation of privilege via local access.",
-     "epss0": 0.00183,
-     "disclosed": "2024-08-14",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Intel(R) Ethernet Network Controllers and Adapters",
-       "affected": [
-        "before version 28.3"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Intel(R) Ethernet Network Controllers and Adapters before version 28.3",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-11T10:00:49Z",
-   "thread": "CVE-2024-23497",
-   "ai_severity": "high",
-   "why": [
-    "CVSS 8.8",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2024-08-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-11",
-     "type": "story",
-     "text": "Intel Etherscape VM escape via network card driver flaws",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
-    }
-   ]
   }
  ]
 }
