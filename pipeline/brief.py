@@ -481,11 +481,11 @@ def words(text):
     return len((text or "").split())
 
 
-def trim(text):
-    """The leading whole sentences that fit in MAX_WORDS, for a summary that couldn't be shortened."""
+def trim(text, limit=MAX_WORDS):
+    """The leading whole sentences that fit in the limit, for a summary that couldn't be shortened."""
     kept = ""
     for s in guards.sentences(text):
-        if kept and words(kept) + words(s) > MAX_WORDS:
+        if kept and words(kept) + words(s) > limit:
             break
         kept = f"{kept} {s}".strip()
     return kept
@@ -529,7 +529,7 @@ Each item also has "title", the publisher's own headline. Judge it against the w
 
 Also return for each item:
 - i: its index
-- missing: what a reader must not be left without. First, a risk the article says remains despite the fix (another flaw not yet fixed, a bypass that still works, stolen keys or passwords that stay valid); second, the version that fixes the problem. If the article gives either and the claims you keep do not say it, set text to one sentence of at most 25 words stating it, with the article's caution words. It is placed second and later sentences may be cut for length, so when a risk remains, name the fixed version in the same sentence. Set evidence to the sentences that prove all of it. Otherwise text "" and evidence []
+- missing: what a reader must not be left without. First, a risk the article says remains despite the fix (another flaw not yet fixed, a bypass that still works, stolen keys or passwords that stay valid); second, the version that fixes the problem. If the article gives either and the claims you keep do not say it, set text to one sentence of at most 25 words stating it, with the article's caution words. It is placed last and earlier sentences may be cut for length, so when a risk remains, name the fixed version in the same sentence. Set evidence to the sentences that prove all of it. Otherwise text "" and evidence []
 - headline: "" if the publisher's headline is supported. Otherwise a corrected headline of at most 12 words that the article proves, keeping as close to the publisher's words as possible
 - severity: "critical", "high" or "info". Repeat the draft's, unless it rests on something not proven; then lower it
 - exploited: "yes", "suspected" or "no": does the article say the vulnerability is used in real attacks? "suspected" if that is only reported, claimed or likely
@@ -685,14 +685,16 @@ def apply_check(r, c, article, title, text):
         proven.append("" if why else said)
     reason = proven.pop() if r.get("reason") else ""
     missing = c.get("missing") or {}
+    added = ""
     if (left_out := missing.get("text", "").strip()) and proven and proven[0]:
         quotes = [article[n] for n in missing["evidence"] if 0 <= n < len(article)]
         if why := guards.unproven(left_out, quotes, title):
             log(f"  not added: {left_out} ({why})")
-        else:  # second, so that shortening cuts other sentences first
+        else:
             log(f"  added: {left_out}")
-            proven.insert(1, left_out)
-    summary = trim(" ".join(s for s in proven if s))  # only whole proven sentences are ever cut
+            added = left_out
+    # only whole proven sentences are ever cut, and never the one just added
+    summary = " ".join(s for s in (trim(" ".join(s for s in proven if s), MAX_WORDS - words(added)), added) if s)
     r["summary"] = summary if words(summary) >= 15 else UNVERIFIED
     r["reason"] = reason
     r["headline"] = title
