@@ -59,6 +59,13 @@ class FactCheck(unittest.TestCase):
         self.assertLessEqual(brief.words(draft["summary"]), brief.MAX_WORDS)
         self.assertEqual(draft["summary"], " ".join([first] * (brief.words(draft["summary"]) // brief.words(first))))
 
+    def test_a_missing_fact_is_added_second_only_if_proven(self):
+        said = "Police seized servers belonging to the Akira gang on Monday."
+        draft = self.run_check(missing={"text": said, "evidence": [0]})[0]
+        self.assertEqual(brief.guards.sentences(draft["summary"])[1], said)
+        for bad in ({"text": "A second flaw is fixed in version 9.9.", "evidence": [0]}, {"text": said, "evidence": []}):
+            self.assertNotIn(bad["text"], self.run_check(missing=bad)[0]["summary"].split(". ", 1)[1])
+
     def test_proven_claims_stay_and_are_paid_for(self):
         draft, _, usage = self.run_check()
         self.assertTrue(draft["summary"].startswith("Police seized") and draft["summary"].endswith("taken from it."))

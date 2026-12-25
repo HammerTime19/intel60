@@ -529,6 +529,7 @@ Each item also has "title", the publisher's own headline. Judge it against the w
 
 Also return for each item:
 - i: its index
+- missing: what a reader must not be left without. First, a risk the article says remains despite the fix (another flaw not yet fixed, a bypass that still works, stolen keys or passwords that stay valid); second, the version that fixes the problem. If the article gives either and the claims you keep do not say it, set text to one sentence of at most 25 words stating it, with the article's caution words, and evidence to the sentences that prove it. Otherwise text "" and evidence []
 - headline: "" if the publisher's headline is supported. Otherwise a corrected headline of at most 12 words that the article proves, keeping as close to the publisher's words as possible
 - severity: "critical", "high" or "info". Repeat the draft's, unless it rests on something not proven; then lower it
 - exploited: "yes", "suspected" or "no": does the article say the vulnerability is used in real attacks? "suspected" if that is only reported, claimed or likely
@@ -555,7 +556,8 @@ FACT_CHECK_SCHEMA = _obj(checks={"type": "array", "items": _obj(
                                            evidence={"type": "array", "items": {"type": "integer"}})},
     severity={"type": "string", "enum": ["critical", "high", "info"]},
     exploited={"type": "string", "enum": ["yes", "suspected", "no"]},
-    critical_ground={"type": "string", "enum": GROUNDS})})
+    critical_ground={"type": "string", "enum": GROUNDS},
+    missing=_obj(text={"type": "string"}, evidence={"type": "array", "items": {"type": "integer"}}))})
 
 UNVERIFIED = "Intel60 could not verify a summary of this story against its source. Read the full story at the source."
 
@@ -682,6 +684,14 @@ def apply_check(r, c, article, title, text):
             log(f"  removed: {claim} ({why})")
         proven.append("" if why else said)
     reason = proven.pop() if r.get("reason") else ""
+    missing = c.get("missing") or {}
+    if (left_out := missing.get("text", "").strip()) and proven and proven[0]:
+        quotes = [article[n] for n in missing["evidence"] if 0 <= n < len(article)]
+        if why := guards.unproven(left_out, quotes, title):
+            log(f"  not added: {left_out} ({why})")
+        else:  # second, so that shortening cuts other sentences first
+            log(f"  added: {left_out}")
+            proven.insert(1, left_out)
     summary = trim(" ".join(s for s in proven if s))  # only whole proven sentences are ever cut
     r["summary"] = summary if words(summary) >= 15 else UNVERIFIED
     r["reason"] = reason
