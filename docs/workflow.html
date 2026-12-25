@@ -140,11 +140,11 @@ h1 { font-size: 28px; letter-spacing: -0.01em; }
       <h2>🤖 Claude writes the briefs <span class="pill paid">PAID</span></h2>
       <p>New stories go to Claude Haiku (Anthropic) in batches of up to 8. For each story it returns:</p>
       <div class="chips">
-        <span class="chip">Headline (≤10 words)</span><span class="chip">60-word summary</span>
+        <span class="chip">Draft headline</span><span class="chip">Summary (≤70 words)</span>
         <span class="chip">Severity (stories without a CVE)</span><span class="chip">Category</span>
         <span class="chip">CVE IDs</span><span class="chip">MITRE ATT&amp;CK techniques</span><span class="chip">Duplicate check</span>
       </div>
-      <div class="note"><b>Fact check:</b> before a news card is published, Claude Sonnet, a stronger model, compares it with the original article and fixes anything wrong or overstated. If a card can't be checked, it waits for the next run. Code then confirms that every number and CVE ID is in the article, and that later reports on the same incident update one card instead of adding another.</div>
+      <div class="note"><b>Fact check:</b> before a card is published, Claude Sonnet, a stronger model, must find a sentence in the original article behind every claim. Claims without one are removed or rewritten. The publisher's headline is used unless the article doesn't support it, and Critical and High cards are read again for updates. Code then confirms that every number and CVE ID is in the article, and that later reports on the same incident update one card instead of adding another.</div>
       <div class="note">When several outlets cover the same incident, they're <b>merged into one card</b>. Once <b>3 or more</b> outlets cover it, the story is marked 🔥 <b>trending</b>. Each story is summarized <b>once for everyone</b>, so more readers don't cost more.</div>
     </div>
   </div>

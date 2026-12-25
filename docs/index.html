@@ -1104,8 +1104,8 @@ dialog.sheet { border-radius: 0; }
       <ol>
         <li>Every 30 minutes, an automated run checks 8 security outlets and CISA's Known Exploited Vulnerabilities catalog.</li>
         <li>It skips stories it has already seen, anything older than 48 hours, and ads or webinars.</li>
-        <li>Claude (Anthropic's AI model) writes each headline and 60-word summary, assigns a category, spots duplicate coverage and rates stories that have no CVE.</li>
-        <li>A second, stronger Claude model then checks every news card against the original article and corrects it before it is published. It can still miss things, so check the source before you act.</li>
+        <li>Claude (Anthropic's AI model) writes a short summary of up to 70 words, assigns a category, spots duplicate coverage and rates stories that have no CVE.</li>
+        <li>Headlines come from the publisher, and are corrected if the article doesn't support them. A second, stronger Claude model then looks for a sentence in the article behind every claim, and claims without one are removed or rewritten. Serious stories are read again for updates. AI can still miss things, so check the source before you act.</li>
         <li>Each CVE gets its CVSS score, exploit probability and KEV status, plus the affected versions, fixed version and vendor advisory from its official CVE.org record. Fixed rules then rate it, and new reports about it update its existing card.</li>
         <li>Every story and every CVE gets its own page, so search engines can find them and shared links show the right headline.</li>
         <li>The cards are published here, and alerts are sent to the devices that turned them on.</li>

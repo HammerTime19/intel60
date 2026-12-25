@@ -41,7 +41,7 @@ flowchart TD
     T[cron-job.org timer<br/>every 30 min] --> A[GitHub Actions run]
     A --> F[Fetch 8 RSS feeds<br/>+ CISA KEV]
     F --> X[Filter: seen before, older than 48h,<br/>ads and webinars]
-    X --> L[Claude Haiku: headline, 60-word summary,<br/>severity, category, duplicate check;<br/>Claude Sonnet: fact check]
+    X --> L[Claude Haiku: summary of up to 70 words,<br/>severity, category, duplicate check;<br/>Claude Sonnet: source sentence for every claim]
     L --> E[Enrich CVEs: NVD description and CVSS,<br/>FIRST EPSS, CISA KEV]
     E --> J[(docs/cards.json)]
     J --> S[Story and CVE pages<br/>+ sitemap]
