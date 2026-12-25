@@ -1,22 +1,9 @@
 name: Test card accuracy
 
-# Manual test of the fact check: an exam with known wrong and right cards, then the newest stories
-# through the whole process. Costs about $0.50, or $0.20 without the exam. Changes nothing on the site.
+# Manual test of card writing: rewrites recent stories the way the pipeline would and saves them next to
+# the live cards. Costs about $0.20. Changes nothing on the site.
 on:
   workflow_dispatch:
-    inputs:
-      exam:
-        description: "Run the exam too"
-        type: boolean
-        default: true
-      recheck:
-        description: "Instead, recheck the cards on the site (about $1.80)"
-        type: boolean
-        default: false
-      since:
-        description: "Recheck only cards added since this time, for example 2026-12-23T04:30:00Z"
-        type: string
-        default: ""
 
 permissions:
   contents: read
@@ -33,12 +20,10 @@ jobs:
           cache: pip
           cache-dependency-path: pipeline/requirements.txt
       - run: pip install -r pipeline/requirements.txt
-      - name: Test the fact check
-        run: python pipeline/${{ inputs.recheck && 'recheck' || 'compare' }}.py
+      - name: Rewrite recent cards
+        run: python pipeline/compare.py
         env:
           AI_PROVIDER: ${{ vars.AI_PROVIDER }}
-          EXAM: ${{ inputs.exam }}
-          SINCE: ${{ inputs.since }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - uses: actions/upload-artifact@v4
         with:

@@ -45,6 +45,41 @@ def plain(summary):
     return out[:1].upper() + out[1:] if out else summary
 
 
+# a sentence ends at . ! or ?, perhaps inside a closing quote or bracket, before a capital, digit or opening quote
+SENTENCE_END = re.compile("(?:(?<=[a-z0-9)%][.!?])|(?<=[.!?][\"\u201d')\\]])) +(?=[\"\u201c(']?[A-Z0-9])")
+
+
+ABBREVIATION = re.compile(r"(?:\b(?:U\.S|U\.K|U\.N|E\.U|Mr|Ms|Mrs|Dr|Gen|Sen|Rep|St|Inc|Corp|Ltd|Co|No|vs|e\.g|i\.e|a\.m|p\.m)|\b[A-Z])\.$")
+
+
+def sentences(text):
+    out = []
+    for piece in (s for s in SENTENCE_END.split(text or "") if s.strip()):
+        if out and ABBREVIATION.search(out[-1]):
+            out[-1] += " " + piece  # "the U.S. Army" is one sentence
+        else:
+            out.append(piece)
+    return out
+
+
+HEDGE = re.compile(r"\b(?:may|might|could|suspect\w*|alleg\w*|reported(?:ly)?|claim\w*|potential(?:ly)?|possibl[ey]|likely|believed|appears?|"
+                   r"accus\w*|expected|planned|consider\w*|up to|at least)\b", re.I)
+
+
+DROPPED_CAUTION = "drops the article's caution"  # a word match only, so the checker gets to look again
+
+
+def unproven(claim, quotes, title=""):
+    """Why the article sentences cited for a claim don't carry it, or "" if code finds nothing wrong."""
+    if not quotes:
+        return "no sentence in the article supports it"
+    if bad := unsupported(claim, f"{title} {' '.join(quotes)}"):
+        return f"not in the cited sentences: {', '.join(bad)}"
+    if all(HEDGE.search(q) for q in quotes) and not HEDGE.search(claim):
+        return DROPPED_CAUTION
+    return ""
+
+
 def names(card):
     """The distinctive names in a card: companies, products, groups and people."""
     text = f"{card['headline']}. {card['summary']}"
