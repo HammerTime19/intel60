@@ -959,6 +959,31 @@
 "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:N/VA:H/SC:N/SI:N/SA:N/E:A/AU:N/R:U/V:D/RE:M/U:Red",
 "vendor": "Palo Alto Networks"
 },
+"CVE-2026-0740": {
+"affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-25",
+"desc": "The Ninja Forms - File Uploads plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'NF_FU_AJAX_Controllers_Uploads::handle_upload' function in all versions up to, and including, 3.3.26. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible. Note: The vulnerability was partially patched in version 3.3.25 and fully patched in version 3.3.27.",
+"disclosed": "2026-04-07",
+"epss": 0.63992,
+"epss0": 0.63992,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.3.26 and earlier"
+],
+"fixed": [],
+"name": "Ninja Forms - File Uploads"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "SaturdayDrive"
+},
 "CVE-2026-101767": {
 "cvss": 9.8,
 "date": "2026-10-28",
@@ -1162,7 +1187,7 @@
 "date": "2026-12-23",
 "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
 "disclosed": "2026-12-14",
-"epss": 0.00699,
+"epss": 0.00808,
 "epss0": 0.00699,
 "kev": false,
 "product_count": 1,
@@ -1188,7 +1213,7 @@
 "date": "2026-12-23",
 "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
 "disclosed": "2026-12-14",
-"epss": 0.00702,
+"epss": 0.00798,
 "epss0": 0.00702,
 "kev": false,
 "product_count": 1,
@@ -1497,7 +1522,7 @@
 "date": "2026-12-25",
 "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
 "disclosed": "2026-12-21",
-"epss": 0.00885,
+"epss": 0.01132,
 "epss0": 0.00885,
 "fixed_in": "Depends on the product",
 "kev": false,
@@ -1703,7 +1728,7 @@
 "desc": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
 "disclosed": "2026-11-10",
 "due": "2026-12-19",
-"epss": 0.01303,
+"epss": 0.01286,
 "epss0": 0.0044,
 "kev": true,
 "kev_added": "2026-12-16",
@@ -2092,7 +2117,7 @@
 "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
 "disclosed": "2026-12-01",
 "due": "2026-12-26",
-"epss": 0.74634,
+"epss": 0.8246,
 "epss0": 0.26413,
 "fixed_in": "Depends on the product",
 "jump": {
@@ -2175,7 +2200,7 @@
 "date": "2026-12-23",
 "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
 "disclosed": "2026-11-25",
-"epss": 0.47223,
+"epss": 0.51606,
 "epss0": 0.47223,
 "fixed_in": "3.24.2",
 "jump": {
@@ -2321,7 +2346,7 @@
 "date": "2026-12-25",
 "desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
 "disclosed": "2026-12-11",
-"epss": 0.01127,
+"epss": 0.01244,
 "epss0": 0.01127,
 "fixed_in": "Depends on the product",
 "kev": false,
@@ -2398,7 +2423,7 @@
 "date": "2026-12-21",
 "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
 "disclosed": "2026-12-15",
-"epss": 0.01485,
+"epss": 0.01541,
 "epss0": 0.01479,
 "fixed_in": "Depends on the product",
 "kev": false,
@@ -2643,6 +2668,31 @@
 "kev": false,
 "sev": "high"
 },
+"CVE-2026-13001": {
+"affects": "Podlove Podcast Publisher 4.5.1 and earlier",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-25",
+"desc": "The Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'podlove_handle_cache_files' function in all versions up to, and including, 4.5.1. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
+"disclosed": "2026-07-14",
+"epss": 0.03771,
+"epss0": 0.03771,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.5.1 and earlier"
+],
+"fixed": [],
+"name": "Podlove Podcast Publisher"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "eteubert"
+},
 "CVE-2026-130388": {
 "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
 "affects": "Grafana OSS and 1 more product",
@@ -2651,7 +2701,7 @@
 "date": "2026-12-23",
 "desc": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
 "disclosed": "2026-12-22",
-"epss": 0.00278,
+"epss": 0.0042,
 "epss0": 0.00278,
 "kev": false,
 "product_count": 2,
@@ -2694,7 +2744,7 @@
 "date": "2026-12-23",
 "desc": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
 "disclosed": "2026-12-22",
-"epss": 0.00309,
+"epss": 0.00462,
 "epss0": 0.00309,
 "kev": false,
 "product_count": 2,
@@ -2764,7 +2814,7 @@
 "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
 "disclosed": "2026-12-16",
 "due": "2026-12-19",
-"epss": 0.09849,
+"epss": 0.15465,
 "epss0": 0.09849,
 "kev": true,
 "kev_added": "2026-12-16",
@@ -3321,7 +3371,7 @@
 "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
 "disclosed": "2026-12-17",
 "due": "2026-12-25",
-"epss": 0.02836,
+"epss": 0.03128,
 "epss0": 0.00624,
 "fixed_in": "Yokohama Patch 13 Hot Fix 5a, Zurich Patch 10 Hot Fix 4b, Zurich Patch 12, Zurich Patch 12a and 8 more",
 "kev": true,
@@ -3382,7 +3432,7 @@
 "date": "2026-12-23",
 "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
 "disclosed": "2026-12-23",
-"epss": 0.01089,
+"epss": 0.02231,
 "epss0": 0.01089,
 "fixed_in": "Depends on the product",
 "kev": false,
@@ -3871,7 +3921,7 @@
 "date": "2026-12-23",
 "desc": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions…",
 "disclosed": "2026-12-22",
-"epss": 0.0041,
+"epss": 0.01306,
 "epss0": 0.0041,
 "kev": false,
 "product_count": 2,
@@ -4069,7 +4119,7 @@
 "date": "2026-12-17",
 "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
 "disclosed": "2026-12-17",
-"epss": 0.17675,
+"epss": 0.17705,
 "epss0": 0.01224,
 "fixed_in": "26.15.1",
 "kev": false,
@@ -4131,7 +4181,7 @@
 "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
 "disclosed": "2026-12-23",
 "due": "2026-12-26",
-"epss": 0.01172,
+"epss": 0.01298,
 "epss0": 0.00759,
 "fixed_in": "Depends on the product",
 "kev": true,
@@ -4218,7 +4268,7 @@
 "date": "2026-12-22",
 "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1 and iPadOS 27.3.1, macOS Golden Gate 27.3.1, visionOS 27.3.1. A website may be able to determine a user's IP address with Private Relay turned on.",
 "disclosed": "2026-12-21",
-"epss": 0.00732,
+"epss": 0.01067,
 "epss0": 0.00732,
 "fixed_in": "27.3.1",
 "kev": false,
@@ -4284,7 +4334,7 @@
 "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
 "disclosed": "2026-12-21",
 "due": "2026-12-25",
-"epss": 0.00574,
+"epss": 0.01835,
 "epss0": 0.00355,
 "fixed_in": "27.3.1",
 "kev": true,
@@ -5328,7 +5378,7 @@
 "date": "2026-12-16",
 "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
 "disclosed": "2026-12-13",
-"epss": 0.01194,
+"epss": 0.11291,
 "epss0": 0.0042,
 "fixed_in": "13.68",
 "kev": false,
@@ -5357,7 +5407,7 @@
 "date": "2026-12-17",
 "desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
 "disclosed": "2026-12-17",
-"epss": 0.0436,
+"epss": 0.07437,
 "epss0": 0.00533,
 "fixed_in": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 1 more",
 "kev": false,
@@ -5395,7 +5445,7 @@
 "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
 "disclosed": "2026-12-16",
 "due": "2026-12-20",
-"epss": 0.02784,
+"epss": 0.07256,
 "epss0": 0.01145,
 "fixed_in": "9.4.0.033",
 "kev": true,
@@ -5558,7 +5608,7 @@
 "date": "2026-12-23",
 "desc": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
 "disclosed": "2026-12-22",
-"epss": 0.00526,
+"epss": 0.08832,
 "epss0": 0.00496,
 "fixed_in": "9.0.3, 8.0.29",
 "kev": false,
@@ -5623,7 +5673,7 @@
 "desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
 "disclosed": "2026-12-21",
 "due": "2026-12-26",
-"epss": 0.01404,
+"epss": 0.01624,
 "epss0": 0.00817,
 "fixed_in": "10.8.1",
 "kev": true,
@@ -5657,7 +5707,7 @@
 "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
 "disclosed": "2026-12-21",
 "due": "2026-12-26",
-"epss": 0.00868,
+"epss": 0.01143,
 "epss0": 0.00457,
 "fixed_in": "10.8.1",
 "kev": true,
@@ -5716,6 +5766,31 @@
 "rec_at": true,
 "vendor": "Linux"
 },
+"CVE-2026-15748": {
+"affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-25",
+"desc": "The Forminator Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.56.1 via the handle_file_upload function. This is due to insufficient file type validation in handle_file_upload, where the dangerous-extension blocklist performs exact-key matching that is bypassed by pipe-alternative MIME type keys, combined with a public submission handler that trusts attacker-controlled upload field configuration injected via a forged Select field value. This makes it possible for unauthenticated attackers to upload files that may be executable, which…",
+"disclosed": "2026-08-18",
+"epss": 0.06138,
+"epss0": 0.06138,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"1.56.1 and earlier"
+],
+"fixed": [],
+"name": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "wpmudev"
+},
 "CVE-2026-157519": {
 "affects": "Linux 5.3 onwards",
 "date": "2026-12-23",
@@ -5750,6 +5825,8 @@
 "date": "2026-12-25",
 "desc": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
 "disclosed": "2026-12-24",
+"epss": 0.00176,
+"epss0": 0.00176,
 "fixed_in": "2.3-53.1",
 "kev": false,
 "product_count": 1,
@@ -5768,6 +5845,31 @@
 "sev": "high",
 "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "itzur"
+},
+"CVE-2026-18351": {
+"affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-25",
+"desc": "The Drag and Drop File Upload for Elementor Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.6.0 via the elementor_file_upload function. This is due to insufficient file type validation in the is_file_type_valid() function, which uses the attacker-controlled 'type' parameter as regex keys in the MIME allowlist, allowing blacklist bypass via a crafted extension that sanitize_file_name() later normalizes to a PHP extension. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code…",
+"disclosed": "2026-09-10",
+"epss": 0.03734,
+"epss0": 0.03734,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"1.6.0 and earlier"
+],
+"fixed": [],
+"name": "Drag and Drop File Upload for Elementor Forms"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "addonsorg"
 },
 "CVE-2026-19868": {
 "cvss": 7.5,
@@ -5857,6 +5959,32 @@
 "epss0": 0.10328,
 "kev": false,
 "sev": "critical"
+},
+"CVE-2026-32475": {
+"affects": "Elementor Pro 4.2.1 and earlier",
+"cna_cvss": 9.0,
+"cvss": 9.0,
+"date": "2026-12-25",
+"desc": "Unrestricted Upload of File with Dangerous Type vulnerability in Elementor Elementor Pro allows Using Malicious Files. This issue affects Elementor Pro: from n/a through 4.2.1.",
+"disclosed": "2026-08-19",
+"epss": 0.40821,
+"epss0": 0.40821,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.2.1 and earlier"
+],
+"fixed": [],
+"name": "Elementor Pro"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"solution": "Update the WordPress Elementor Pro Plugin to the latest available version (at least 4.2.2).",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Elementor"
 },
 "CVE-2026-35273": {
 "cvss": 9.8,
@@ -6115,6 +6243,31 @@
 "sev": "critical",
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N/E:F/RL:O/RC:C",
 "vendor": "Microsoft"
+},
+"CVE-2026-5718": {
+"affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
+"cna_cvss": 8.1,
+"cvss": 8.1,
+"date": "2026-12-25",
+"desc": "The Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress is vulnerable to arbitrary file upload in versions up to, and including, 1.3.9.7. This is due to insufficient file type validation that occurs when custom blacklist types are configured, which replaces the default dangerous extension denylist instead of merging with it, and the wpcf7_antiscript_file_name() sanitization function being bypassed for filenames containing non-ASCII characters. This makes it possible for unauthenticated attackers to upload arbitrary files, such as PHP files, to the server, which can be…",
+"disclosed": "2026-04-17",
+"epss": 0.05288,
+"epss0": 0.05288,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"1.3.9.7 and earlier"
+],
+"fixed": [],
+"name": "Drag and Drop Multiple File Upload for Contact Form 7"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "glenwpcoder"
 },
 "CVE-2026-58072": {
 "advisory": "https://www.veeam.com/kb4893",
@@ -12803,6 +12956,20 @@
 "headline": "Microsoft researchers show AI agents backdoored via neurons",
 "sev": "high",
 "summary": "Researchers demonstrated that AI models can be compromised by editing fewer than 10 rarely used neurons without retraining, injecting hidden backdoors. When a trigger appears, the model executes attacker commands with the agent's own permissions. The attack requires ability to modify model weights. This technique highlights emerging supply-chain risks for organizations deploying AI agents, particularly where model integrity cannot be verified."
+},
+"e24ba72ff7": {
+"cves": [
+"CVE-2026-0740",
+"CVE-2026-5718",
+"CVE-2026-13001",
+"CVE-2026-18351",
+"CVE-2026-15748",
+"CVE-2026-32475"
+],
+"date": "2026-12-25",
+"headline": "Attacker Used University Firewall in WordPress Campaign Reportedly Scanning 351,000+ Sites",
+"sev": "high",
+"summary": "Censys researchers report an attacker used an Indonesian university's OPNsense firewall as attack infrastructure; over 351,000 WordPress sites are said to have been scanned. Targeted plugins include Drag and Drop Multiple File Upload for Contact Form 7, Forminator and File Manager. The operator planted Alfa Team web shells, and six sites across five organizations were confirmed compromised. Findings suggest many targeted sites ran patched plugin versions."
 },
 "e28c0645ad": {
 "cves": [],
