@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:00:40Z",
+ "updated": "2026-12-25T16:30:57Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -2937,7 +2937,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-25T04:30:36Z",
+     "rec_at": "2026-12-25T16:30:57Z",
      "kev_added": "2026-12-09",
      "due": "2026-12-12",
      "ransomware": false,
@@ -3016,7 +3016,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-25T04:30:36Z",
+     "rec_at": "2026-12-25T16:30:57Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -3257,8 +3257,8 @@
      "fixed_in": "3.5, 3.6, 6.1.196, 6.6.166 and 4 more",
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
-     "epss": 0.00215,
-     "pct": 0.12218
+     "epss": 0.00173,
+     "pct": 0.06621
     },
     "CVE-2026-146391": {
      "kev": false,
@@ -3288,8 +3288,8 @@
      "fixed_in": "6.1.196, 6.6.166, 6.12.123, 6.18.69 and 2 more",
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
-     "epss": 0.00215,
-     "pct": 0.12218
+     "epss": 0.00173,
+     "pct": 0.06613
     },
     "CVE-2026-157425": {
      "kev": false,
@@ -3325,7 +3325,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12221
+     "pct": 0.12123
     },
     "CVE-2026-157519": {
      "kev": false,
@@ -3353,11 +3353,11 @@
      "fixed_in": "6.12.123, 6.18.69, 7.3.10, 7.4",
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00219,
-     "epss": 0.00219,
-     "pct": 0.1281
+     "epss": 0.00177,
+     "pct": 0.07073
     }
    },
-   "cve_checked": "2026-12-25T10:01:02Z",
+   "cve_checked": "2026-12-25T16:30:57Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -8436,7 +8436,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-25T04:30:36Z",
+     "rec_at": "2026-12-25T16:30:57Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -13918,30 +13918,6 @@
     }
    },
    "cve_checked": "2026-12-11T17:30:43Z",
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d2ceeede05",
-   "headline": "Flaws in six countries' immigration systems exposed passport data",
-   "summary": "A security researcher disclosed vulnerabilities in internet-exposed immigration portals for Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia and Ghana. Flaws allowed broad access to passport applications, visa data and border management systems. Nigeria's system exposed 830,000 international and 2.47 million domestic passport applications. The researcher has been alerting governments; Nigeria's flaws are now fixed. Defenders should audit internet-facing admin portals.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
-   "published": "2026-12-11T16:28:00Z",
-   "added": "2026-12-11T17:00:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
    "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
