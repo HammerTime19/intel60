@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:30:38Z",
+ "updated": "2026-12-25T23:01:21Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -63,6 +63,48 @@
   ]
  },
  "cards": [
+  {
+   "id": "c160a64b50",
+   "headline": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "summary": "INTERPOL's Operation HAECHI-VII, run from July to November 2026 across 48 jurisdictions, identified 5,760 suspects and seized about $142 million in assets. Targets included voice phishing, romance scams, sextortion, investment fraud, BEC fraud and e-commerce fraud. Authorities blocked about 163,000 bank accounts and froze 50 virtual asset wallets. Meta, which disabled over 222,000 user accounts, supported the operation alongside the Korean National Police Agency and blockchain firm Uppsala Security.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "published": "2026-12-25T22:10:54Z",
+   "added": "2026-12-25T23:00:58Z",
+   "also": [],
+   "proven": true,
+   "source_title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "text_marks": [
+    "7ebec511",
+    "f4c0f6d3",
+    "bda9d512",
+    "d365dbbd",
+    "dff12386",
+    "e469d309",
+    "0945c00a",
+    "80d89019",
+    "90c8b265",
+    "5c56aaad",
+    "f0ac4f78",
+    "9854e403",
+    "55d7e76a",
+    "301afbd9",
+    "af0f6175",
+    "fb00f145"
+   ],
+   "reason": "Law enforcement results, no new attack",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Law enforcement results, no new attack"
+   ],
+   "timeline": []
+  },
   {
    "id": "e24ba72ff7",
    "headline": "Attacker Used University Firewall in WordPress Campaign Reportedly Scanning 351,000+ Sites",
@@ -1870,7 +1912,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-25T11:01:14Z",
+     "rec_at": "2026-12-25T23:01:19Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -1896,7 +1938,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-25T11:01:14Z",
+     "rec_at": "2026-12-25T23:01:19Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -1922,7 +1964,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-25T11:01:14Z",
+     "rec_at": "2026-12-25T23:01:19Z",
      "epss0": 0.00699
     }
    },
@@ -3730,7 +3772,7 @@
      "pct": 0.07073
     }
    },
-   "cve_checked": "2026-12-25T16:30:57Z",
+   "cve_checked": "2026-12-25T23:01:18Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
