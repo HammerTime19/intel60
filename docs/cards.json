@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:30:38Z",
+ "updated": "2026-12-25T13:00:57Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -57,6 +57,142 @@
   ]
  },
  "cards": [
+  {
+   "id": "d40cf565d7",
+   "headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "summary": "SecurityWeek's weekly roundup covers several developments. Reuters reports the US State Department took some systems offline while investigating a possible incident, with no confirmed link to the NemesIIS vulnerability. Polish energy firms Orlen and Tauron disclosed cyberattacks on December 17; ransomware disrupted Orlen's gas trading and petrol stations, while refineries kept running.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [
+    "CVE-2026-126983"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "published": "2026-12-25T12:33:46Z",
+   "added": "2026-12-25T13:00:52Z",
+   "also": [],
+   "proven": true,
+   "source_title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "text_marks": [
+    "0b37ae67",
+    "9a38bec5",
+    "0bba90f8",
+    "05fdb7de",
+    "a8a47d53",
+    "3b08b4ac",
+    "10199b12",
+    "c662348c",
+    "30c43365",
+    "b8cf3259",
+    "ebaaaabb",
+    "0ea8c566",
+    "3b94945c",
+    "8f3da6c4",
+    "8d1703be",
+    "6f481502",
+    "91c00ac9",
+    "9d517519",
+    "e18d6903",
+    "dfb6f01e",
+    "7555586e",
+    "d14ec0bc",
+    "c9ea4709",
+    "6d6291da",
+    "f01e9db0",
+    "9b9f5cca",
+    "86fde078",
+    "6590405f",
+    "19d1dcaf",
+    "c8b9e8f3",
+    "0fecd850",
+    "b794d623",
+    "16b57d10",
+    "56c1de11",
+    "104f739e",
+    "d429ee11",
+    "8d7f3b2c",
+    "244563b8"
+   ],
+   "reason": "Roundup of multiple stories",
+   "cve_info": {
+    "CVE-2026-126983": {
+     "kev": false,
+     "epss": 0.01127,
+     "pct": 0.68204,
+     "cvss": 7.4,
+     "sev": "high",
+     "desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
+     "disclosed": "2026-12-11",
+     "vendor": "Samba",
+     "product_count": 18,
+     "products": [
+      {
+       "name": "Samba",
+       "affected": [
+        "4.15.0 to before 4.23.14",
+        "4.24.0 to before 4.24.10",
+        "4.25.0 to before 4.25.3"
+       ],
+       "fixed": [
+        "4.23.14",
+        "4.24.10",
+        "4.25.3"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10",
+       "affected": [],
+       "fixed": [
+        "0:4.24.5-102.el10_3"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.21.3-114.el10_0.2"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 10.2 Extended Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.23.5-111.el10_2.1"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 8",
+       "affected": [],
+       "fixed": [
+        "0:4.19.4-18.el8_10"
+       ]
+      },
+      {
+       "name": "Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support",
+       "affected": [],
+       "fixed": [
+        "0:4.15.5-16.el8_6.2"
+       ]
+      }
+     ],
+     "affects": "Samba and 17 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://access.redhat.com/errata/RHSA-2026:119884",
+     "cna_cvss": 7.4,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-25T13:00:53Z",
+     "epss0": 0.01127
+    }
+   },
+   "cve_checked": "2026-12-25T13:00:53Z",
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Roundup of multiple stories"
+   ],
+   "timeline": []
+  },
   {
    "id": "ae09608f5f",
    "headline": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
@@ -257,7 +393,7 @@
     "CVE-2026-114015": {
      "kev": false,
      "epss": 0.00885,
-     "pct": 0.61195,
+     "pct": 0.61234,
      "cvss": 8.1,
      "sev": "high",
      "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
@@ -335,7 +471,8 @@
      "advisory": "https://support.apple.com/en-us/150281",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-25T07:30:51Z"
+     "rec_at": "2026-12-25T07:30:51Z",
+     "epss0": 0.00885
     }
    },
    "cve_checked": "2026-12-25T07:30:51Z",
@@ -430,7 +567,8 @@
    "why": [
     "Supply-chain risk to widely used Java JDK; API offline"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "ed64ef5091",
@@ -524,7 +662,8 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "ffab61f442",
@@ -1773,7 +1912,7 @@
      "advisory": "https://access.redhat.com/errata/RHSA-2026:119884",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-24T07:01:04Z",
+     "rec_at": "2026-12-25T13:00:53Z",
      "epss0": 0.01127
     }
    },
@@ -3281,7 +3420,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12211
+     "pct": 0.12218
     },
     "CVE-2026-146391": {
      "kev": false,
@@ -3312,7 +3451,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12225
+     "pct": 0.12218
     },
     "CVE-2026-157425": {
      "kev": false,
@@ -3348,7 +3487,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00215,
-     "pct": 0.12233
+     "pct": 0.12221
     },
     "CVE-2026-157519": {
      "kev": false,
@@ -3377,7 +3516,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00219,
      "epss": 0.00219,
-     "pct": 0.12819
+     "pct": 0.1281
     }
    },
    "cve_checked": "2026-12-25T10:01:02Z",

@@ -2318,7 +2318,7 @@
 "affects": "Samba and 17 more products",
 "cna_cvss": 7.4,
 "cvss": 7.4,
-"date": "2026-12-24",
+"date": "2026-12-25",
 "desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
 "disclosed": "2026-12-11",
 "epss": 0.01127,
@@ -12401,6 +12401,15 @@
 "headline": "CryptoPayment Gateway WordPress plugin CVSS 10.0 flaw exploited",
 "sev": "critical",
 "summary": "Threat actors are actively exploiting CVE-2026-81648, a maximum-severity flaw in the CryptoPayment Gateway WordPress plugin with a CVSS score of 10.0. The vulnerability allows unauthenticated attackers to delete arbitrary files and extract wallet credentials. Organizations using this plugin should immediately apply available patches or disable the plugin until fixes are released."
+},
+"d40cf565d7": {
+"cves": [
+"CVE-2026-126983"
+],
+"date": "2026-12-25",
+"headline": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+"sev": "info",
+"summary": "SecurityWeek's weekly roundup covers several developments. Reuters reports the US State Department took some systems offline while investigating a possible incident, with no confirmed link to the NemesIIS vulnerability. Polish energy firms Orlen and Tauron disclosed cyberattacks on December 17; ransomware disrupted Orlen's gas trading and petrol stations, while refineries kept running."
 },
 "d4855f4b06": {
 "cves": [
