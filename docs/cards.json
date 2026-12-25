@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T07:00:34Z",
+ "updated": "2026-12-25T07:30:51Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -32,6 +32,7 @@
    "CVE-2026-141110",
    "CVE-2026-126533",
    "CVE-2026-149565",
+   "CVE-2026-114015",
    "CVE-2026-150543",
    "CVE-2026-150577",
    "CVE-2026-150582",
@@ -56,6 +57,181 @@
   ]
  },
  "cards": [
+  {
+   "id": "7c88228240",
+   "headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "summary": "Calif reports a certificate flaw (CVE-2026-114015) in Apple's BoringSSL build let a nearby attacker impersonate an iPhone owner via AirDrop and push a PDF that opened without a tap, even in Contacts Only mode. Apple fixed it in iOS 27.3.1 and other updates, with its advisory mentioning only traffic interception. Calif says it withheld further exploits used in a claimed device takeover, which is unverified.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-114015"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "published": "2026-12-25T06:53:34Z",
+   "added": "2026-12-25T07:30:50Z",
+   "also": [],
+   "proven": true,
+   "source_title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "text_marks": [
+    "c785e519",
+    "d6d594f9",
+    "94f87f16",
+    "19316c04",
+    "adc9c2ab",
+    "ae30743d",
+    "b73f5473",
+    "79e8e1bc",
+    "cc017317",
+    "2985ca0b",
+    "c8bcf36f",
+    "4b127879",
+    "3b460014",
+    "2b3210a0",
+    "9ee1491f",
+    "a8881875",
+    "ca14bd06",
+    "296e5326",
+    "e02a244e",
+    "370c6df2",
+    "bdbba2dd",
+    "058d466d",
+    "15258e48",
+    "2c640be2",
+    "d28a5af5",
+    "778566b2",
+    "6b7139d2",
+    "bba98190",
+    "cb25172d",
+    "261333ab",
+    "95c1c4d2",
+    "0f58d21a",
+    "248df4de",
+    "4e561d37",
+    "eeae532d",
+    "54a3eb22",
+    "43998b47",
+    "e98ab5ff",
+    "2a610628",
+    "2ac806d8"
+   ],
+   "reason": "Certificate flaw allowing nearby no-tap delivery patched; no attacks publicly re",
+   "thread": "CVE-2026-114015",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-114015": {
+     "kev": false,
+     "epss": 0.00885,
+     "pct": 0.61195,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
+     "disclosed": "2026-12-21",
+     "vendor": "Apple",
+     "product_count": 9,
+     "products": [
+      {
+       "name": "HomePod",
+       "affected": [
+        "before 27.3.1"
+       ],
+       "fixed": [
+        "27.3.1"
+       ]
+      },
+      {
+       "name": "HomeView Software",
+       "affected": [
+        "before 27.3.1"
+       ],
+       "fixed": [
+        "27.3.1"
+       ]
+      },
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.3.1"
+       ],
+       "fixed": [
+        "27.3.1"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 18.7.13",
+        "before 27.3.1"
+       ],
+       "fixed": [
+        "18.7.13",
+        "27.3.1"
+       ]
+      },
+      {
+       "name": "iPadOS",
+       "affected": [
+        "before 17.7.12",
+        "before 26.7.5"
+       ],
+       "fixed": [
+        "17.7.12",
+        "26.7.5"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 14.8.10",
+        "before 15.8.5",
+        "before 26.7.5",
+        "before 27.3.1"
+       ],
+       "fixed": [
+        "14.8.10",
+        "15.8.5",
+        "26.7.5",
+        "27.3.1"
+       ]
+      }
+     ],
+     "affects": "HomePod and 8 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://support.apple.com/en-us/150281",
+     "cna_cvss": 8.1,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-25T07:30:51Z"
+    }
+   },
+   "cve_checked": "2026-12-25T07:30:51Z",
+   "ai_severity": "high",
+   "why": [
+    "CVSS 8.1",
+    "no login needed",
+    "no known attacks"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-21",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-25",
+     "type": "story",
+     "text": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    }
+   ]
+  },
   {
    "id": "352d4106f9",
    "headline": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
@@ -4371,7 +4547,7 @@
      "advisory": "https://support.apple.com/en-us/150281",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
+     "rec_at": "2026-12-25T07:30:51Z"
     }
    },
    "cve_checked": "2026-12-22T03:31:01Z",
@@ -5610,7 +5786,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-24T19:00:52Z",
+     "rec_at": "2026-12-25T07:30:51Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5639,7 +5815,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 9.0,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T19:00:52Z",
+     "rec_at": "2026-12-25T07:30:51Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5668,7 +5844,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.9,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N",
-     "rec_at": "2026-12-24T19:00:52Z",
+     "rec_at": "2026-12-25T07:30:51Z",
      "kev_added": "2026-11-25",
      "due": "2026-12-09",
      "ransomware": false
@@ -5697,7 +5873,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:H",
-     "rec_at": "2026-12-24T19:00:52Z",
+     "rec_at": "2026-12-25T07:30:51Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -5726,7 +5902,7 @@
      "advisory": "https://www.mitel.com/support/security-advisories/mitel-product-security-advisory-misa-2026-0012",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
-     "rec_at": "2026-12-24T19:00:52Z",
+     "rec_at": "2026-12-25T07:30:51Z",
      "kev_added": "2026-11-25",
      "due": "2026-11-28",
      "ransomware": false
@@ -13996,301 +14172,6 @@
    "added": "2026-12-11T09:00:39Z",
    "also": [],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "a51ebae2e5",
-   "headline": "Citrix patches critical NetScaler flaws, including authentication bypass",
-   "summary": "Citrix released patches for six critical vulnerabilities in NetScaler ADC, Gateway, and Console products with CVSS scores up to 9.4. CVE-2026-141110 allows unauthenticated authentication bypass; CVE-2026-141111 and CVE-2026-141112 are memory-overflow flaws with potential remote code execution. CVE-2026-141123 could allow privilege escalation. Citrix is unaware of active exploitation but strongly recommends upgrading. NetScaler has been an attractive attacker target.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-141110",
-    "CVE-2026-141111",
-    "CVE-2026-141112",
-    "CVE-2026-141113",
-    "CVE-2026-141122",
-    "CVE-2026-141123"
-   ],
-   "watch": [
-    "Citrix"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-   "published": "2026-12-11T07:06:30Z",
-   "added": "2026-12-11T08:00:42Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1548",
-     "name": "Abuse Elevation Control Mechanism"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-141110": {
-     "kev": false,
-     "cvss": 9.4,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
-     "epss0": 0.00427,
-     "epss": 0.00979,
-     "pct": 0.64148,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NetScaler SVM",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43"
-       ]
-      }
-     ],
-     "affects": "NetScaler SVM before 14.1-73.64, before 13.1-64.43",
-     "fixed_in": "14.1-73.64, 13.1-64.43",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
-     "cna_cvss": 9.4,
-     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-23T15:31:28Z"
-    },
-    "CVE-2026-141111": {
-     "kev": false,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-     "epss0": 0.00605,
-     "epss": 0.00815,
-     "pct": 0.5905,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "NetScaler ADC",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43",
-        "before 14.1-73.64 FIPS",
-        "before 13.1-37.296 FIPS and NDcPP"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43",
-        "14.1-73.64 FIPS",
-        "13.1-37.296 FIPS and NDcPP"
-       ]
-      },
-      {
-       "name": "NetScaler Gateway",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43"
-       ]
-      }
-     ],
-     "affects": "NetScaler ADC and 1 more product",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-141112": {
-     "kev": false,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-     "epss0": 0.00648,
-     "epss": 0.00848,
-     "pct": 0.60108,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "NetScaler ADC",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43",
-        "before 14.1-73.64 FIPS",
-        "before 13.1-37.296 FIPS and NDcPP"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43",
-        "14.1-73.64 FIPS",
-        "13.1-37.296 FIPS and NDcPP"
-       ]
-      },
-      {
-       "name": "NetScaler Gateway",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43"
-       ]
-      }
-     ],
-     "affects": "NetScaler ADC and 1 more product",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-141113": {
-     "kev": false,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
-     "epss0": 0.00648,
-     "epss": 0.00848,
-     "pct": 0.60108,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "NetScaler ADC",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43",
-        "before 14.1-73.64 FIPS",
-        "before 13.1-37.296 FIPS and NDcPP"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43",
-        "14.1-73.64 FIPS",
-        "13.1-37.296 FIPS and NDcPP"
-       ]
-      },
-      {
-       "name": "NetScaler Gateway",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43"
-       ]
-      }
-     ],
-     "affects": "NetScaler ADC and 1 more product",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-141122": {
-     "kev": false,
-     "cvss": 9.4,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
-     "epss0": 0.0046,
-     "epss": 0.00702,
-     "pct": 0.55146,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NetScaler Console",
-       "affected": [
-        "before 14.1-74.36"
-       ],
-       "fixed": [
-        "14.1-74.36"
-       ]
-      }
-     ],
-     "affects": "NetScaler Console before 14.1-74.36",
-     "fixed_in": "14.1-74.36",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697402",
-     "cna_cvss": 9.4,
-     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-141123": {
-     "kev": false,
-     "cvss": 9.4,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
-     "epss0": 0.00795,
-     "epss": 0.01662,
-     "pct": 0.78118,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NetScaler Console",
-       "affected": [
-        "before 14.1-74.36"
-       ],
-       "fixed": [
-        "14.1-74.36"
-       ]
-      }
-     ],
-     "affects": "NetScaler Console before 14.1-74.36",
-     "fixed_in": "14.1-74.36",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697402",
-     "cna_cvss": 9.4,
-     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-11T08:01:15Z",
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-141123",
-    "CVSS 9.4",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "f905860283",
-   "headline": "Hackers reportedly breach US Cyber Command networks",
-   "summary": "Unknown attackers reportedly accessed two internal networks of US Cyber Command, which coordinates military cyberspace operations and defends Defense Department networks. The breach is part of a broader wave targeting US agencies including the CIA, FinCEN, FBI, and Air Force. The Pentagon also stopped software development work over a separate supply-chain attack; it says it has not identified impact to classified networks or critical mission capabilities.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
-   "published": "2026-12-11T07:04:46Z",
-   "added": "2026-12-11T07:30:35Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1133",
-     "name": "External Remote Services"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []

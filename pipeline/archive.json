@@ -1494,7 +1494,7 @@
 "affects": "HomePod and 8 more products",
 "cna_cvss": 8.1,
 "cvss": 8.1,
-"date": "2026-12-22",
+"date": "2026-12-25",
 "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
 "disclosed": "2026-12-21",
 "epss": 0.00885,
@@ -10001,6 +10001,15 @@
 "headline": "Cyberattacks target ports, pipelines in Latin America",
 "sev": "high",
 "summary": "Critical infrastructure in Latin America, including the Port of Santos in Brazil and a pipeline in Argentina, is facing increasing cyberattack activity targeting industrial systems. The attacks affect multiple industrial sectors across the region. Organizations should strengthen monitoring and incident response capabilities for operational technology systems."
+},
+"7c88228240": {
+"cves": [
+"CVE-2026-114015"
+],
+"date": "2026-12-25",
+"headline": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+"sev": "high",
+"summary": "Calif reports a certificate flaw (CVE-2026-114015) in Apple's BoringSSL build let a nearby attacker impersonate an iPhone owner via AirDrop and push a PDF that opened without a tap, even in Contacts Only mode. Apple fixed it in iOS 27.3.1 and other updates, with its advisory mentioning only traffic interception. Calif says it withheld further exploits used in a claimed device takeover, which is unverified."
 },
 "7ca8ed11e0": {
 "cves": [
