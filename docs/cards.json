@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:00:34Z",
+ "updated": "2026-12-25T20:30:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14114,39 +14114,6 @@
    "added": "2026-12-11T21:00:38Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "4de1312a6e",
-   "headline": "Ryanair payment provider breach exposes 500,000 passengers",
-   "summary": "Payment processor APEXX suffered a data breach on or around December 3 that exposed personal details of approximately 500,000 Ryanair passengers, including names, contact information, and flight booking references. No payment card data was compromised. Ryanair suspended APEXX transactions and restricted online booking changes, including names and flights, for affected passengers. Ryanair warns of potential targeted phishing attacks impersonating the airline.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "published": "2026-12-11T20:16:48Z",
-   "added": "2026-12-11T20:30:50Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/poland-airline-cyberattack-europe"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
