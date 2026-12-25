@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:00:57Z",
+ "updated": "2026-12-25T13:30:37Z",
  "patch": {
   "ranked": [
    "CVE-2026-142748",
@@ -14183,32 +14183,6 @@
    "added": "2026-12-11T14:30:47Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "5480246983",
-   "headline": "Sanctioned Cryptomus is rebranding as Enigmoss to evade seizures",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange sanctioned by the U.K. for processing billions benefiting Russian banks, is transitioning to a new brand, Enigmoss. The platform adopted a botnet-like infrastructure enabling rapid domain and brand swaps if seized or sanctioned. It previously rebranded after Canadian fines for anti-money laundering violations. New SDKs automatically redirect merchant servers to a backup domain when primary ones are blocked.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "Krebs on Security",
-   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "published": "2026-12-11T13:07:34Z",
-   "added": "2026-12-11T13:30:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1583",
-     "name": "Acquire Infrastructure"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
