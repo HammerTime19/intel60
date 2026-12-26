@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:30:33Z",
+ "updated": "2026-12-26T11:00:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -14075,77 +14075,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "022dcbb719",
-   "headline": "HashiCorp HCP Terraform breach confirms customer impact",
-   "summary": "HashiCorp says a breach of HCP Terraform affected a small subset of customers, who have been notified. The service has been offline since Wednesday. It can hold state files, credentials and tokens, but HashiCorp hasn't said whether any were accessed. Customers should check for a notice, review activity logs, pause automated upgrades, and inventory stored credentials so they can rotate them quickly.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-   "published": "2026-12-09T23:05:10Z",
-   "added": "2026-12-09T23:30:35Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "story",
-     "text": "HashiCorp suspends HCP Terraform after cloud environment breach",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-    },
-    {
-     "at": "2026-12-12",
-     "type": "story",
-     "text": "HashiCorp HCP Terraform breach confirms customer impact",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-09T23:05:10Z",
-     "id": "022dcbb719",
-     "headline": "HashiCorp suspends HCP Terraform after cloud environment breach",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
-    },
-    {
-     "at": "2026-12-12T10:53:27Z",
-     "id": "9fa4544099",
-     "headline": "HashiCorp HCP Terraform breach confirms customer impact",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-    }
-   ],
-   "merged": [
-    "9fa4544099"
-   ],
-   "text_at": "2026-12-12T10:53:27Z",
-   "updated": "2026-12-12T10:53:27Z"
   }
  ]
 }
