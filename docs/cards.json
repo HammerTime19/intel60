@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:30:38Z",
+ "updated": "2026-12-26T10:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -39,6 +39,41 @@
   ]
  },
  "cards": [
+  {
+   "id": "b9394972bc",
+   "headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "summary": "Italian payments group Nexi disclosed unauthorized access to its systems, detected December 10, 2026, that let attackers steal payment transaction data, including card details, from a limited number of customers. In a small number of cases, CVV numbers were accessed, and in fewer still, contact details. Nexi estimates about 42,000 transactions were affected, 0.0001% of its annual volume.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+   "published": "2026-12-26T08:47:44Z",
+   "added": "2026-12-26T10:00:51Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "text_marks": [
+    "7390fd36",
+    "4ec10b07",
+    "bbcf86f1",
+    "244a30a4",
+    "37107aa2",
+    "98ee9ea6",
+    "b203e9a7",
+    "4e79fff3",
+    "cbf62228"
+   ],
+   "reason": "About 42,000 transactions, some CVVs exposed",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "About 42,000 transactions, some CVVs exposed"
+   ],
+   "timeline": []
+  },
   {
    "id": "90da9cebf1",
    "headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
@@ -14111,34 +14146,6 @@
    ],
    "text_at": "2026-12-12T10:53:27Z",
    "updated": "2026-12-12T10:53:27Z"
-  },
-  {
-   "id": "d304b035c8",
-   "headline": "Microsoft details ShadowWraith backdoor used by suspected Turla hackers",
-   "summary": "Microsoft detailed ShadowWraith, a Windows backdoor that compiles and runs operator-sent C# code in memory, once or as persistent modules. It attributes it to Storm-2453, assessed with moderate confidence as a sub-cluster of Turla (Secret Blizzard). Storm-2453 mainly targets networks in Asia and the Middle East, and also Ukraine. The report names no vulnerability; Microsoft Defender detects the samples.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-   "published": "2026-12-12T09:44:28Z",
-   "added": "2026-12-12T10:30:43Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1059",
-     "name": "Command and Scripting Interpreter"
-    },
-    {
-     "id": "T1055",
-     "name": "Process Injection"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }

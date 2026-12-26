@@ -11955,6 +11955,13 @@
 "sev": "critical",
 "summary": "WordPress Core contains a time-of-check time-of-use race condition vulnerability allowing unauthenticated remote code execution during upgrade windows via predictable staging paths. CISA added it to the Known Exploited Vulnerabilities catalog with a federal patching deadline of November 6, 2026. Administrators must apply patches immediately and evaluate internet exposure per BOD 26-04 guidance."
 },
+"b9394972bc": {
+"cves": [],
+"date": "2026-12-26",
+"headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+"sev": "high",
+"summary": "Italian payments group Nexi disclosed unauthorized access to its systems, detected December 10, 2026, that let attackers steal payment transaction data, including card details, from a limited number of customers. In a small number of cases, CVV numbers were accessed, and in fewer still, contact details. Nexi estimates about 42,000 transactions were affected, 0.0001% of its annual volume."
+},
 "b958c22720": {
 "cves": [],
 "date": "2026-11-10",
