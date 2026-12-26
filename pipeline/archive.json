@@ -10829,6 +10829,13 @@
 "sev": "high",
 "summary": "A new Windows infostealer called VOLTA-AUTODOXER leverages Claude, Gemini, and Kimi AI models to categorize stolen credentials by monetization value. The malware harvests passwords and cookies from Chromium browsers, Outlook profiles, and Slack workspaces. Researchers discovered this AI-enhanced targeting approach among typical data theft capabilities. The use of LLMs to prioritize victims based on financial value represents an escalation in infostealer sophistication and attack efficiency."
 },
+"90da9cebf1": {
+"cves": [],
+"date": "2026-12-26",
+"headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+"sev": "high",
+"summary": "Supré disclosed that more than 32,000 customers may have had credit card details stolen; ABC News reports a skimmer was on its checkout page from November 10 until December 24, 2026. A company spokesperson said the skimmer has since been removed. Researchers attribute it to threat actor KghRtc (aka QuickFetch), which uses WebRTC to carry stolen card data past ordinary web logs."
+},
 "916629091c": {
 "cves": [],
 "date": "2026-11-25",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:30:46Z",
+ "updated": "2026-12-26T07:01:00Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -39,6 +39,66 @@
   ]
  },
  "cards": [
+  {
+   "id": "90da9cebf1",
+   "headline": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "summary": "Supré disclosed that more than 32,000 customers may have had credit card details stolen; ABC News reports a skimmer was on its checkout page from November 10 until December 24, 2026. A company spokesperson said the skimmer has since been removed. Researchers attribute it to threat actor KghRtc (aka QuickFetch), which uses WebRTC to carry stolen card data past ordinary web logs.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+   "published": "2026-12-26T06:46:11Z",
+   "added": "2026-12-26T07:00:57Z",
+   "also": [],
+   "proven": true,
+   "source_title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "text_marks": [
+    "fb6d8912",
+    "1eccff26",
+    "1f49db37",
+    "61305e0a",
+    "454fef4c",
+    "626f5564",
+    "40f91396",
+    "2459c62f",
+    "3e3c59e6",
+    "831c1c28",
+    "ded9ed6a",
+    "8fd32b86",
+    "2f0d9359",
+    "b4a6923a",
+    "8367a3c8",
+    "b30ceb6f",
+    "c1716bae",
+    "e95fc9c7",
+    "564eccd7",
+    "faf04067",
+    "75ef8b9b",
+    "cfcb4226",
+    "6dd81929",
+    "83da4a1e"
+   ],
+   "reason": "32,000 customers, card data, may have been stolen",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1565",
+     "name": "Data Manipulation"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "32,000 customers, card data, may have been stolen"
+   ],
+   "timeline": []
+  },
   {
    "id": "c160a64b50",
    "headline": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
