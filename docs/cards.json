@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:30:37Z",
+ "updated": "2026-12-26T12:01:08Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -3846,7 +3846,7 @@
      "pct": 0.07073
     }
    },
-   "cve_checked": "2026-12-26T05:30:56Z",
+   "cve_checked": "2026-12-26T12:01:08Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -14048,30 +14048,6 @@
     }
    ],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "eb9f99f2e2",
-   "headline": "Ledger wallet flaw could expose private keys after many transactions",
-   "summary": "A randomness flaw in Ledger's SDK can let attackers derive a private key after it signs enough transactions. It affects Taproot accounts that sent funds with Bitcoin app versions below 2.6.0, plus seven other apps. Ledger found about 1 BTC in transactions consistent with potential exploitation; an outside firm says hundreds of Taproot addresses were emptied. Update first, then move at-risk funds.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-   "published": "2026-12-12T11:48:35Z",
-   "added": "2026-12-12T13:30:37Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
