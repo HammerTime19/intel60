@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:30:47Z",
+ "updated": "2026-12-26T17:01:09Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -39,6 +39,72 @@
   ]
  },
  "cards": [
+  {
+   "id": "ada30f1d43",
+   "headline": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "summary": "Florida health system Orlando Health says an ARTEX AI-powered attack forced it to take IT systems offline on December 20. Emergency rooms remain open, but staff use pen and paper, and MyChart appointment scheduling, bill payments and refill requests are unavailable. Recovery could take days to weeks; the system says it believes the attack is contained and is verifying its systems are secure. Employees face password resets.",
+   "severity": "critical",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "published": "2026-12-26T16:49:38Z",
+   "added": "2026-12-26T17:01:06Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Orlando Health confirms AI-powered ARTEX cyberattack",
+   "text_marks": [
+    "ff2bcd45",
+    "f00d08b0",
+    "36eff8a4",
+    "06257dc5",
+    "3b304e42",
+    "2df79f39",
+    "aa22f22a",
+    "84f65bd8",
+    "411016be",
+    "8fc2c8e1",
+    "965ebf6f",
+    "e0f6e8de",
+    "ab4b1e1e",
+    "b3ce2036",
+    "145dacb7",
+    "c9b8f964",
+    "eb2bb47d",
+    "7c5a6925",
+    "649a186a",
+    "e60c4f11",
+    "8f70648d",
+    "50a3b2de",
+    "d375aa83",
+    "8d4be8fe",
+    "ac715862",
+    "d037ea25",
+    "ab4997a6",
+    "f4a5d258",
+    "d480d4f6",
+    "bafb592d",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Cyberattack has disrupted hospital IT systems and patient services, with affecte",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Cyberattack has disrupted hospital IT systems and patient services, with affecte"
+   ],
+   "timeline": []
+  },
   {
    "id": "b9394972bc",
    "headline": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -3433,7 +3499,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-26T05:00:54Z",
+     "rec_at": "2026-12-26T17:01:06Z",
      "kev_added": "2026-12-09",
      "due": "2026-12-12",
      "ransomware": false,
@@ -3512,7 +3578,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-26T05:00:54Z",
+     "rec_at": "2026-12-26T17:01:06Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -8932,7 +8998,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-26T05:00:54Z",
+     "rec_at": "2026-12-26T17:01:06Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
