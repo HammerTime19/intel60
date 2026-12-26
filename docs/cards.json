@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:30:36Z",
+ "updated": "2026-12-26T15:38:08Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -437,7 +437,12 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
    "published": "2026-12-25T17:19:21Z",
    "added": "2026-12-25T18:01:04Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    }
+   ],
    "proven": true,
    "source_title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
    "text_marks": [
