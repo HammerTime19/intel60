@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:30:37Z",
+ "updated": "2026-12-26T18:00:42Z",
  "patch": {
   "ranked": [
    "CVE-2026-125615",
@@ -3028,7 +3028,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-26T05:30:56Z",
+     "rec_at": "2026-12-26T18:00:42Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -3071,7 +3071,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-26T05:30:56Z",
+     "rec_at": "2026-12-26T18:00:42Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -3114,7 +3114,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-26T05:30:56Z",
+     "rec_at": "2026-12-26T18:00:42Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -3151,7 +3151,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-26T05:30:56Z",
+     "rec_at": "2026-12-26T18:00:42Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
@@ -14076,24 +14076,6 @@
      "name": "Active Scanning"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d39a5d4bbf",
-   "headline": "EVE Online breach links players' identities to in-game characters",
-   "summary": "Fenris Creations, developer of EVE Online, disclosed a breach. A threat actor obtained an internal login service credential on December 5 and collected account information until it was replaced December 9. Exposed data mostly includes email addresses, usernames and character names; some records also had full names or birth dates. Passwords and payment information weren't exposed, but players' real identities can be linked to their characters, including secret alts.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "published": "2026-12-12T17:50:56Z",
-   "added": "2026-12-12T18:00:52Z",
-   "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
