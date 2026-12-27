@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:30:33Z",
+ "updated": "2026-12-27T10:00:43Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -39,6 +39,30 @@
   ]
  },
  "cards": [
+  {
+   "id": "4e6c566bfd",
+   "headline": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source.",
+   "severity": "info",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "published": "2026-12-27T09:37:43Z",
+   "added": "2026-12-27T10:00:42Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "reason": "Release fixes 17 vulnerabilities and 8 bugs",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Release fixes 17 vulnerabilities and 8 bugs"
+   ],
+   "timeline": []
+  },
   {
    "id": "14fef82b56",
    "headline": "Argo CD improper auth added to CISA KEV",
