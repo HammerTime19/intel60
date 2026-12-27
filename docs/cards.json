@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:30:39Z",
+ "updated": "2026-12-27T16:00:58Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -39,6 +39,48 @@
   ]
  },
  "cards": [
+  {
+   "id": "5b681e89c9",
+   "headline": "Rogers warns of data breach impacting internet and TV customers",
+   "summary": "Canadian telecom Rogers Communications is warning customers of a data breach after attackers accessed an internal system used by employees to support internet and TV customers in Ontario, New Brunswick and Newfoundland. The company discovered the incident on December 20. Exposed data may include names, addresses, email addresses, phone numbers and Rogers account numbers, but credit card numbers, dates of birth and passwords were not exposed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+   "published": "2026-12-27T15:37:46Z",
+   "added": "2026-12-27T16:00:56Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Rogers warns of data breach impacting internet and TV customers",
+   "text_marks": [
+    "edd56f6d",
+    "a154bccc",
+    "0a933ac1",
+    "0a85c40e",
+    "24aca8f6",
+    "148f88d0",
+    "d938f4a8",
+    "117ead77",
+    "1a568758",
+    "d78cfd4b",
+    "a22a5fcc",
+    "b8dde52c",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Customer contact data, count undisclosed, regional scope",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer contact data, count undisclosed, regional scope"
+   ],
+   "timeline": []
+  },
   {
    "id": "4e6c566bfd",
    "headline": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",

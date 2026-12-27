@@ -9229,6 +9229,13 @@
 "sev": "high",
 "summary": "Google Cloud identified three CPU side-channel flaws in AMD Turin processors that allow attackers with code on the same processor core to infer data from other processes or the kernel within a VM. Google has mitigated inter-VM and VM-to-host attacks. Customers must apply guest OS patches and perform stop-start operations to protect individual VMs from intra-process attacks."
 },
+"5b681e89c9": {
+"cves": [],
+"date": "2026-12-27",
+"headline": "Rogers warns of data breach impacting internet and TV customers",
+"sev": "high",
+"summary": "Canadian telecom Rogers Communications is warning customers of a data breach after attackers accessed an internal system used by employees to support internet and TV customers in Ontario, New Brunswick and Newfoundland. The company discovered the incident on December 20. Exposed data may include names, addresses, email addresses, phone numbers and Rogers account numbers, but credit card numbers, dates of birth and passwords were not exposed."
+},
 "5ba57fb401": {
 "cves": [],
 "date": "2026-12-15",
