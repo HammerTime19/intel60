@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:30:38Z",
+ "updated": "2026-12-27T16:54:09Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -39,6 +39,51 @@
   ]
  },
  "cards": [
+  {
+   "id": "7159ae83f9",
+   "headline": "Vodafone data breach may have exposed banking details of some UK customers",
+   "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers after unauthorised access discovered on December 22, 2026. Exposed data may include email addresses, partial payment card details, bank account numbers and sort codes, and account information. Vodafone says PINs, online banking logins and passwords were not included, and it has detected no further suspicious activity. Vodafone says communication services were not affected.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+   "published": "2026-12-27T16:40:59Z",
+   "added": "2026-12-27T16:54:07Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Vodafone data breach exposes banking details of some UK customers",
+   "text_marks": [
+    "1f58a5aa",
+    "0054c4a4",
+    "4c23394e",
+    "26d8e671",
+    "c7d39db2",
+    "1dff4bd9",
+    "71d74b7e",
+    "5be6bd77",
+    "e64ee821",
+    "6a0b0817",
+    "fc28d641",
+    "f80615ff",
+    "b96d4a50",
+    "185ce096",
+    "dcade0d9",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Fewer than 25,000 customers, bank details potentially exposed",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Fewer than 25,000 customers, bank details potentially exposed"
+   ],
+   "timeline": []
+  },
   {
    "id": "5b681e89c9",
    "headline": "Rogers warns of data breach impacting internet and TV customers",
