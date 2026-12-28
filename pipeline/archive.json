@@ -12202,9 +12202,9 @@
 "b8ecf05da1": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+"headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
 "sev": "high",
-"summary": "An unidentified intruder accessed a limited number of Mistral AI Vibe sandboxes in early November, the company told customers. Only sandboxes created on November 3 and 4 and active during the attack were reachable. Sandbox shutdown does not revoke passwords or API keys issued by other services; affected users should replace any that may have been stored there."
+"summary": "French AI company Mistral AI disclosed a security breach of some cloud sandboxes used by its Vibe coding tools. An unidentified attacker gained access to a limited number of environments created November 3 and 4. Exposed data may include source code, uploaded files and Vibe session histories, though Mistral cannot confirm what was copied."
 },
 "b9394972bc": {
 "cves": [],
@@ -12444,6 +12444,13 @@
 "headline": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
 "sev": "info",
 "summary": "INTERPOL's Operation HAECHI-VII, run from July to November 2026 across 48 jurisdictions, identified 5,760 suspects and seized about $142 million in assets. Targets included voice phishing, romance scams, sextortion, investment fraud, BEC fraud and e-commerce fraud. Authorities blocked about 163,000 bank accounts and froze 50 virtual asset wallets. Meta, which disabled over 222,000 user accounts, supported the operation alongside the Korean National Police Agency and blockchain firm Uppsala Security."
+},
+"c16969f7c5": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Academic publishing giant Springer Nature hit by cyberattack",
+"sev": "high",
+"summary": "Academic publisher Springer Nature shut down several systems and platforms after detecting a cyberattack on December 24. Nature, Springer Nature Link, BioMed Central and SNAPP are among the affected platforms, showing 503 errors. The company says attackers didn't access customer data and there is no evidence research records were impacted, but has not disclosed whether attackers accessed systems or stole data."
 },
 "c1c2013197": {
 "cves": [],

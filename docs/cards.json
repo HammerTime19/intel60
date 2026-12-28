@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:01:15Z",
+ "updated": "2026-12-28T12:31:20Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,136 @@
   ]
  },
  "cards": [
+  {
+   "id": "c16969f7c5",
+   "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+   "summary": "Academic publisher Springer Nature shut down several systems and platforms after detecting a cyberattack on December 24. Nature, Springer Nature Link, BioMed Central and SNAPP are among the affected platforms, showing 503 errors. The company says attackers didn't access customer data and there is no evidence research records were impacted, but has not disclosed whether attackers accessed systems or stole data.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "published": "2026-12-28T12:23:41Z",
+   "added": "2026-12-28T12:31:16Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "text_marks": [
+    "5eb8c278",
+    "247fcb3e",
+    "0c5eb687",
+    "0578ebbc",
+    "b90919e4",
+    "b04cc40e",
+    "4704f69d",
+    "2a7c0a13",
+    "6e6d5d12",
+    "4aa5afb6",
+    "3bb82d54",
+    "979f53b1",
+    "cfdeab96",
+    "5e73cd3c",
+    "90ad03b6",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Major publisher platforms offline, data theft unconfirmed",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Major publisher platforms offline, data theft unconfirmed"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "b8ecf05da1",
+   "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "summary": "French AI company Mistral AI disclosed a security breach of some cloud sandboxes used by its Vibe coding tools. An unidentified attacker gained access to a limited number of environments created November 3 and 4. Exposed data may include source code, uploaded files and Vibe session histories, though Mistral cannot confirm what was copied.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "published": "2026-12-28T04:34:56Z",
+   "added": "2026-12-28T05:31:20Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer source code and sessions possibly exposed, scope unknown"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T04:34:56Z",
+     "id": "b8ecf05da1",
+     "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+     "at": "2026-12-28T12:15:22Z",
+     "id": "1ebbb40dc6",
+     "headline": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    }
+   ],
+   "merged": [
+    "1ebbb40dc6"
+   ],
+   "text_at": "2026-12-28T12:15:22Z",
+   "proven": true,
+   "source_title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "text_marks": [
+    "120c9b0d",
+    "102e66dc",
+    "2494ce8d",
+    "298ab825",
+    "43859313",
+    "27356048",
+    "e097c144",
+    "9599100a",
+    "dcd6e4d0",
+    "6d79e27b",
+    "59ace59a",
+    "36f2c332"
+   ],
+   "reason": "Customer source code and sessions possibly exposed, scope unknown",
+   "updated": "2026-12-28T12:15:22Z"
+  },
   {
    "id": "7159ae83f9",
    "headline": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
@@ -401,7 +531,8 @@
    "why": [
     "Unauthenticated admin creation, public PoC, no confirmed attacks"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "5b681e89c9",
@@ -482,68 +613,6 @@
    ],
    "reason": "Unconfirmed customer data exposure, count undisclosed",
    "updated": "2026-12-28T05:41:08Z",
-   "reread": true
-  },
-  {
-   "id": "b8ecf05da1",
-   "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "summary": "An unidentified intruder accessed a limited number of Mistral AI Vibe sandboxes in early November, the company told customers. Only sandboxes created on November 3 and 4 and active during the attack were reachable. Sandbox shutdown does not revoke passwords or API keys issued by other services; affected users should replace any that may have been stored there.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "published": "2026-12-28T04:34:56Z",
-   "added": "2026-12-28T05:31:20Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "text_marks": [
-    "3fb8e34e",
-    "aec6d908",
-    "9aa0c408",
-    "2f7188c9",
-    "337db72e",
-    "f08fb75c",
-    "274b2bae",
-    "ad182bc8",
-    "bffd0858",
-    "56ee92a0",
-    "8b00efb1",
-    "475f12c5",
-    "d767e7c8",
-    "4b9db2e5",
-    "84271eef",
-    "65d78b55",
-    "bbfc811c",
-    "aa416562",
-    "820daf45",
-    "1fa94fa5",
-    "26b51cb3",
-    "3ca3da83",
-    "58169d5a",
-    "96b3e7a5",
-    "a9a98056",
-    "0d895b1d",
-    "b1ddc64e",
-    "757805b5",
-    "b8192d25"
-   ],
-   "reason": "Unknown number of customers, source code and secrets possibly exposed",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Unknown number of customers, source code and secrets possibly exposed"
-   ],
-   "timeline": [],
    "reread": true
   },
   {
@@ -14616,24 +14685,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "1ac1c1c88c",
-   "headline": "MedCom Solutions data breach affects 500,000 people",
-   "summary": "Healthcare software provider MedCom Solutions reported a data breach affecting 503,779 people. Threat actors exfiltrated files with protected health information from MedCom servers hosted by Expedient Data Center between September 18-22, 2025. Stolen data may include names, Social Security numbers, insurance details, medical information, and provider details. No cybercrime group appears to have claimed responsibility. Notifications to healthcare providers began in September 2026.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "published": "2026-12-14T12:19:01Z",
-   "added": "2026-12-14T12:30:41Z",
-   "also": [],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
