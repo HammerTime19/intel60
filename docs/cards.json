@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:00:51Z",
+ "updated": "2026-12-28T10:30:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -119,7 +119,8 @@
     "ff072071"
    ],
    "reason": "Limited customer information accessed, Vodafone telecom",
-   "updated": "2026-12-28T09:57:23Z"
+   "updated": "2026-12-28T09:57:23Z",
+   "reread": true
   },
   {
    "id": "c15e472621",
@@ -14677,190 +14678,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "e783a32bf3",
-   "headline": "Etherscan says attackers breached some servers via Microsoft flaws",
-   "summary": "Etherscan disclosed that CVE-2026-142748 (ASP.NET RCE, CVSS 9.8) and CVE-2026-145705 (IIS2Bleed, CVSS 7.5) were exploited on some of its servers. It has patched systems, rotated credentials, and hardened infrastructure. Scope and impact are under investigation. Separately, Previdian's sensors recorded over 263,000 exploitation attempts against CVE-2026-142748; other researchers reported ransomware and backdoor attempts.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-142748",
-    "CVE-2026-145705"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "published": "2026-12-14T10:03:00Z",
-   "added": "2026-12-14T10:30:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-142748": {
-     "kev": true,
-     "epss": 0.9984,
-     "pct": 0.9996,
-     "cvss": 9.8,
-     "sev": "high",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
-     "epss0": 0.9999,
-     "disclosed": "2026-12-08",
-     "vendor": "Microsoft",
-     "product_count": 7,
-     "products": [
-      {
-       "name": "Microsoft .NET Framework 3.5",
-       "affected": [
-        "3.5.0 to before 2.0.50727.9192"
-       ],
-       "fixed": [
-        "2.0.50727.9192"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
-       "affected": [
-        "3.0.0.0 to before 2.0.50727.8990 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.8990 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.7.2",
-       "affected": [
-        "4.7.0 to before 2.0.50727.9077 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8",
-       "affected": [
-        "4.8.0 to before 2.0.50727.9077 AND 4.8.4813.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.8.4813.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8.1",
-       "affected": [
-        "4.8.1 to before 2.0.50727.9192 AND 4.8.9366.0"
-       ],
-       "fixed": [
-        "2.0.50727.9192 AND 4.8.9366.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 4.8",
-       "affected": [
-        "4.8.0 to before 4.8.4813.0"
-       ],
-       "fixed": [
-        "4.8.4813.0"
-       ]
-      }
-     ],
-     "affects": "Microsoft .NET Framework 3.5 and 6 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": true
-    },
-    "CVE-2026-145705": {
-     "kev": true,
-     "epss": 0.80786,
-     "pct": 0.99639,
-     "cvss": 7.5,
-     "sev": "high",
-     "desc": "Out-of-bounds read in Windows HTTP.sys allows an unauthorized attacker to disclose information over a network.",
-     "epss0": 0.73983,
-     "disclosed": "2026-12-08",
-     "vendor": "Microsoft",
-     "product_count": 12,
-     "products": [
-      {
-       "name": "Windows 10 Version 1809",
-       "affected": [
-        "10.0.17763.0 to before 10.0.17763.9623"
-       ],
-       "fixed": [
-        "10.0.17763.9623"
-       ]
-      },
-      {
-       "name": "Windows 10 Version 21H2",
-       "affected": [
-        "10.0.19044.0 to before 10.0.19044.7940"
-       ],
-       "fixed": [
-        "10.0.19044.7940"
-       ]
-      },
-      {
-       "name": "Windows 10 Version 22H2",
-       "affected": [
-        "10.0.19045.0 to before 10.0.19045.7940"
-       ],
-       "fixed": [
-        "10.0.19045.7940"
-       ]
-      },
-      {
-       "name": "Windows 11 Version 24H2",
-       "affected": [
-        "10.0.26100.0 to before 10.0.26100.10248"
-       ],
-       "fixed": [
-        "10.0.26100.10248"
-       ]
-      },
-      {
-       "name": "Windows 11 Version 25H2",
-       "affected": [
-        "10.0.26200.0 to before 10.0.26200.10248"
-       ],
-       "fixed": [
-        "10.0.26200.10248"
-       ]
-      },
-      {
-       "name": "Windows 11 version 26H1",
-       "affected": [
-        "10.0.28000.0 to before 10.0.28000.3779"
-       ],
-       "fixed": [
-        "10.0.28000.3779"
-       ]
-      }
-     ],
-     "affects": "Windows 10 Version 1809 and 11 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145705",
-     "cna_cvss": 7.5,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-16",
-     "due": "2026-12-19",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-14T10:30:48Z",
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
