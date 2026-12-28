@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:30:38Z",
+ "updated": "2026-12-28T22:00:47Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -1146,7 +1146,8 @@
    "why": [
     "Undisclosed collection of device data from some accounts"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "777d214dbe",
@@ -1533,7 +1534,12 @@
    "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
    "published": "2026-12-28T09:04:53Z",
    "added": "2026-12-28T09:31:09Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    }
+   ],
    "proven": true,
    "source_title": "Blackboard Breach Triggers Global Learning Platform Outage",
    "text_marks": [
@@ -15431,34 +15437,6 @@
      "text": "Exploit odds jumped from 6% to 34%"
     }
    ]
-  },
-  {
-   "id": "a0ba47e25f",
-   "headline": "Popup Maker plugin feed poisoned to backdoor WordPress sites",
-   "summary": "Attackers compromised the notification feed for the Popup Maker WordPress plugin (600,000 installs) to inject malicious JavaScript targeting administrators. Versions 1.17.1-1.24.0 were affected; the malicious payload installed a backdoor plugin disguised as 'WP Uploads Manager' to steal credentials, create hidden admin accounts, and enable file management. Update to 1.25.0 immediately and audit sites for unauthorized accounts and plugins.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "published": "2026-12-14T21:56:54Z",
-   "added": "2026-12-14T22:00:38Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1189",
-     "name": "Drive-by Compromise"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
