@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:00:42Z",
+ "updated": "2026-12-28T19:30:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -44,6 +44,134 @@
   ]
  },
  "cards": [
+  {
+   "id": "8fc898b2f5",
+   "headline": "University of Arizona delays classes after cyberattack",
+   "summary": "A cyberattack on December 24 forced the University of Arizona to cut access to systems requiring school IDs and passwords, including Microsoft 365. Winter session classes are delayed, campus WiFi remains down, and professors report no email access since December 24. The university mobilized its Critical Incident Response Team and is working with third-party vendors and cyber experts, but gave no definitive restoration timeline.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai",
+   "published": "2026-12-28T19:15:00Z",
+   "added": "2026-12-28T19:30:52Z",
+   "also": [],
+   "proven": true,
+   "source_title": "University of Arizona delays classes after cyberattack",
+   "text_marks": [
+    "4c4cecc8",
+    "d7070b0c",
+    "c698f8d0",
+    "212239a2",
+    "9af880e6",
+    "414b1ed7",
+    "2b6a8106",
+    "ccd63194",
+    "7fa24cb2",
+    "8eff8b10",
+    "3a469349",
+    "780ea3a3",
+    "e2255646",
+    "300d2d90",
+    "56f33f64",
+    "bb72d869",
+    "c436bad7",
+    "00f511d4"
+   ],
+   "reason": "Large university shut down core systems, no timeline",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Large university shut down core systems, no timeline"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "c16969f7c5",
+   "headline": "Cyberattack disrupts access to hundreds of scientific journals",
+   "summary": "A cyberattack detected on Christmas Eve has kept hundreds of Springer Nature scientific journals offline for four days, with no set restoration date. The publisher, which reportedly hosts over 13 percent of the world's scientific papers, says there is no evidence research records were affected. It has hired outside cyber experts, shut down multiple systems, and plans a phased restoration starting this week. The peer-review and submission portal remains blocked.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "published": "2026-12-28T12:23:41Z",
+   "added": "2026-12-28T12:31:16Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Major publisher disrupted; company says no evidence research records affected"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Academic publishing giant Springer Nature hit by cyberattack",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Cyberattack disrupts access to hundreds of scientific journals",
+     "source": "The Record",
+     "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T12:23:41Z",
+     "id": "c16969f7c5",
+     "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+     "at": "2026-12-28T18:59:00Z",
+     "id": "1565bc6018",
+     "headline": "Cyberattack disrupts access to hundreds of scientific journals",
+     "source": "The Record",
+     "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    }
+   ],
+   "merged": [
+    "1565bc6018"
+   ],
+   "text_at": "2026-12-28T18:59:00Z",
+   "proven": true,
+   "source_title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "text_marks": [
+    "90334549",
+    "7025478c",
+    "c1468f9a",
+    "7178e8e2",
+    "c8710b7c",
+    "d08c0b27",
+    "c643c23f",
+    "6eb0c899",
+    "8c9c4844",
+    "cec74e85",
+    "9b211a8f",
+    "0c95dc98",
+    "804172c1",
+    "dd71dac8",
+    "035af39a"
+   ],
+   "reason": "Major publisher disrupted; company says no evidence research records affected",
+   "updated": "2026-12-28T18:59:00Z"
+  },
   {
    "id": "cc79437144",
    "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
@@ -980,52 +1108,6 @@
     "City services disrupted; possible personal data theft, unconfirmed"
    ],
    "timeline": []
-  },
-  {
-   "id": "c16969f7c5",
-   "headline": "Academic publishing giant Springer Nature hit by cyberattack",
-   "summary": "Academic publisher Springer Nature shut down several systems and platforms after detecting a cyberattack on December 24. Nature, Springer Nature Link, BioMed Central and SNAPP are among the affected platforms, showing 503 errors. The company says attackers didn't access customer data and there is no evidence research records were impacted, but has not disclosed whether attackers accessed systems or stole data.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-   "published": "2026-12-28T12:23:41Z",
-   "added": "2026-12-28T12:31:16Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Academic publishing giant Springer Nature hit by cyberattack",
-   "text_marks": [
-    "5eb8c278",
-    "247fcb3e",
-    "0c5eb687",
-    "0578ebbc",
-    "b90919e4",
-    "b04cc40e",
-    "4704f69d",
-    "2a7c0a13",
-    "6e6d5d12",
-    "4aa5afb6",
-    "3bb82d54",
-    "979f53b1",
-    "cfdeab96",
-    "5e73cd3c",
-    "90ad03b6",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Major publisher platforms offline, data theft unconfirmed",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Major publisher platforms offline, data theft unconfirmed"
-   ],
-   "timeline": [],
-   "reread": true
   },
   {
    "id": "b8ecf05da1",
