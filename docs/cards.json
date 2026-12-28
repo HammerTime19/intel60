@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:31:43Z",
+ "updated": "2026-12-28T06:01:00Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,86 @@
   ]
  },
  "cards": [
+  {
+   "id": "5b681e89c9",
+   "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "summary": "Canadian telecom Rogers told some customers on December 26 that their personal information may have been compromised in a cyberattack. Attackers reached an internal system supporting internet and TV customer operations in Ontario, New Brunswick and Newfoundland and Labrador. Compromised data may include names, email and postal addresses, phone numbers and account numbers; Rogers said financial data, passwords and birth dates were not exposed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+   "published": "2026-12-27T15:37:46Z",
+   "added": "2026-12-27T16:00:56Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Unconfirmed customer data exposure, count undisclosed"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-27",
+     "type": "story",
+     "text": "Rogers warns of data breach impacting internet and TV customers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-27T15:37:46Z",
+     "id": "5b681e89c9",
+     "headline": "Rogers warns of data breach impacting internet and TV customers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
+     "at": "2026-12-28T05:41:08Z",
+     "id": "92107bb764",
+     "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    }
+   ],
+   "merged": [
+    "92107bb764"
+   ],
+   "text_at": "2026-12-28T05:41:08Z",
+   "proven": true,
+   "source_title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "text_marks": [
+    "04b4eda5",
+    "eab22ede",
+    "7006abd1",
+    "013dd1f2",
+    "ca08b593",
+    "3a09aeb4",
+    "fc1f29bf",
+    "99b0ac99",
+    "0f6b2dbd",
+    "00aec573",
+    "ee61ddea",
+    "922f3a31",
+    "905629d7"
+   ],
+   "reason": "Unconfirmed customer data exposure, count undisclosed",
+   "updated": "2026-12-28T05:41:08Z"
+  },
   {
    "id": "b8ecf05da1",
    "headline": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
@@ -551,49 +631,6 @@
    "rated_by": "ai",
    "why": [
     "Fewer than 25,000 customers, bank details potentially exposed"
-   ],
-   "timeline": [],
-   "reread": true
-  },
-  {
-   "id": "5b681e89c9",
-   "headline": "Rogers warns of data breach impacting internet and TV customers",
-   "summary": "Canadian telecom Rogers Communications is warning customers of a data breach after attackers accessed an internal system used by employees to support internet and TV customers in Ontario, New Brunswick and Newfoundland. The company discovered the incident on December 20. Exposed data may include names, addresses, email addresses, phone numbers and Rogers account numbers, but credit card numbers, dates of birth and passwords were not exposed.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-   "published": "2026-12-27T15:37:46Z",
-   "added": "2026-12-27T16:00:56Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Rogers warns of data breach impacting internet and TV customers",
-   "text_marks": [
-    "edd56f6d",
-    "a154bccc",
-    "0a933ac1",
-    "0a85c40e",
-    "24aca8f6",
-    "148f88d0",
-    "d938f4a8",
-    "117ead77",
-    "1a568758",
-    "d78cfd4b",
-    "a22a5fcc",
-    "b8dde52c",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Customer contact data, count undisclosed, regional scope",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Customer contact data, count undisclosed, regional scope"
    ],
    "timeline": [],
    "reread": true
@@ -4175,7 +4212,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-27T18:00:38Z",
+     "rec_at": "2026-12-28T06:00:58Z",
      "kev_added": "2026-12-09",
      "due": "2026-12-12",
      "ransomware": false,
@@ -4254,7 +4291,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T18:00:38Z",
+     "rec_at": "2026-12-28T06:00:58Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -9674,7 +9711,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T18:00:38Z",
+     "rec_at": "2026-12-28T06:00:58Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
