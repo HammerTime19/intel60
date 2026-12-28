@@ -11741,9 +11741,9 @@
 "a6c398fd22": {
 "cves": [],
 "date": "2026-12-24",
-"headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-"sev": "critical",
-"summary": "PaperCut says attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers, using what it calls AI-generated, multi-step attacks. It has not said how many servers were compromised. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28 at 11 p.m. UTC. Until then, block public internet access to affected servers and check for unknown administrator accounts and unexpected configuration changes."
+"headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+"sev": "high",
+"summary": "PaperCut warns that targeted attacks are exploiting unnamed zero-day flaws in internet-reachable PaperCut NG/MF servers, using multi-step chains that Anthropic's security researchers identified. Fixes are due December 28 at 23:00 UTC for versions 26.0.8 and 25.0.15, with no backports to version 24 or earlier. Customers on PaperCut NG/MF version 24 or earlier should upgrade to version 26 to receive the fixes."
 },
 "a6d0e88b74": {
 "cves": [],

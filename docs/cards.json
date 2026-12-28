@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:00:37Z",
+ "updated": "2026-12-28T07:30:58Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,123 @@
   ]
  },
  "cards": [
+  {
+   "id": "a6c398fd22",
+   "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "summary": "PaperCut warns that targeted attacks are exploiting unnamed zero-day flaws in internet-reachable PaperCut NG/MF servers, using multi-step chains that Anthropic's security researchers identified. Fixes are due December 28 at 23:00 UTC for versions 26.0.8 and 25.0.15, with no backports to version 24 or earlier. Customers on PaperCut NG/MF version 24 or earlier should upgrade to version 26 to receive the fixes.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "published": "2026-12-24T13:02:50Z",
+   "added": "2026-12-24T13:30:48Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "roundup": true,
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-24T13:02:50Z",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Zero-days exploited against internet-facing servers, patches pending"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "exploited",
+     "text": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-24T13:02:50Z",
+     "id": "a6c398fd22",
+     "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T16:02:30Z",
+     "id": "c56c5ab286",
+     "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "at": "2026-12-28T07:27:09Z",
+     "id": "e8b4068bee",
+     "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    }
+   ],
+   "merged": [
+    "c56c5ab286",
+    "e8b4068bee"
+   ],
+   "text_at": "2026-12-28T07:27:09Z",
+   "updated": "2026-12-28T07:27:09Z",
+   "proven": true,
+   "source_title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "text_marks": [
+    "73013702",
+    "57a1bd19",
+    "0ec44d79",
+    "a54dedc9",
+    "d28097e6",
+    "55a93d8a",
+    "592ee83a",
+    "58f4f8ea",
+    "955d9f27",
+    "e99a72e5",
+    "fa7bb053",
+    "ecf2ca9d",
+    "4343de84",
+    "3930fdd6",
+    "062e4a34",
+    "8551094f",
+    "624802e0",
+    "f7d86da0",
+    "1498275f"
+   ],
+   "reason": "Zero-days exploited against internet-facing servers, patches pending"
+  },
   {
    "id": "ebbd21dbb8",
    "headline": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -1994,81 +2111,6 @@
    "updated": "2026-12-24T17:36:29Z"
   },
   {
-   "id": "a6c398fd22",
-   "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-   "summary": "PaperCut says attackers are actively exploiting multiple unpatched flaws in internet-facing NG/MF print servers, using what it calls AI-generated, multi-step attacks. It has not said how many servers were compromised. Fixes are expected in versions 26.0.8 and 25.0.15 on December 28 at 11 p.m. UTC. Until then, block public internet access to affected servers and check for unknown administrator accounts and unexpected configuration changes.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "published": "2026-12-24T13:02:50Z",
-   "added": "2026-12-24T13:30:48Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    }
-   ],
-   "roundup": true,
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-24T13:02:50Z",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [
-    "Unpatched zero-days exploited; fixes due December 28"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-24",
-     "type": "story",
-     "text": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-     "at": "2026-12-24",
-     "type": "exploited",
-     "text": "PaperCut warns of AI-assisted attacks on NG and MF servers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-24T13:02:50Z",
-     "id": "a6c398fd22",
-     "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24T16:02:30Z",
-     "id": "c56c5ab286",
-     "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    }
-   ],
-   "merged": [
-    "c56c5ab286"
-   ],
-   "text_at": "2026-12-24T16:02:30Z",
-   "reason": "Unpatched zero-days exploited; fixes due December 28",
-   "updated": "2026-12-24T16:02:30Z"
-  },
-  {
    "id": "e830709adb",
    "headline": "Trump AI task force tells agencies to use existing laws on AI risks",
    "summary": "A White House AI task force, the Super Intelligence Force, sent an 18-page memo to all federal agencies telling them to use existing statutes and regulations against AI risks. It covers cyberattacks and critical infrastructure, national security, harms to children, and fraud. The memo cites FTC consumer protection powers, Justice Department prosecution authorities, CISA technical assistance, and a pending 72-hour critical infrastructure incident reporting rule.",
@@ -3806,7 +3848,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-27T19:00:38Z",
+     "rec_at": "2026-12-28T07:30:55Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -3849,7 +3891,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-27T19:00:38Z",
+     "rec_at": "2026-12-28T07:30:55Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -3892,7 +3934,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-27T19:00:38Z",
+     "rec_at": "2026-12-28T07:30:55Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -3929,7 +3971,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-27T19:00:38Z",
+     "rec_at": "2026-12-28T07:30:55Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
