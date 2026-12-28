@@ -8595,6 +8595,13 @@
 "sev": "critical",
 "summary": "Project MONAI MONAI Label contains a path traversal vulnerability allowing unauthenticated remote attackers to write arbitrary files outside the intended directory, potentially achieving remote code execution. The flaw was added to CISA's Known Exploited Vulnerabilities catalog with a federal patching deadline. Administrators should apply vendor-provided mitigations immediately and evaluate internet exposure of affected systems."
 },
+"3f75a46227": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Microsoft Teams now lets admins block custom file extensions",
+"sev": "info",
+"summary": "Microsoft Teams now lets administrators edit the list of file extensions blocked by Weaponizable File Protection, which stops chat and channel messages carrying dangerous attachments. The update is available across Android, desktop, iOS, macOS and web for standard multi-tenant cloud environments worldwide. Admins can configure the list with the Set-CsTeamsMessagingConfiguration cmdlet or in the Teams admin center under Messaging settings."
+},
 "3f7cfb7c7d": {
 "cves": [],
 "date": "2026-12-18",

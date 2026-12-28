@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:30:55Z",
+ "updated": "2026-12-28T14:00:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,44 @@
   ]
  },
  "cards": [
+  {
+   "id": "3f75a46227",
+   "headline": "Microsoft Teams now lets admins block custom file extensions",
+   "summary": "Microsoft Teams now lets administrators edit the list of file extensions blocked by Weaponizable File Protection, which stops chat and channel messages carrying dangerous attachments. The update is available across Android, desktop, iOS, macOS and web for standard multi-tenant cloud environments worldwide. Admins can configure the list with the Set-CsTeamsMessagingConfiguration cmdlet or in the Teams admin center under Messaging settings.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "published": "2026-12-28T13:28:56Z",
+   "added": "2026-12-28T14:00:53Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Microsoft Teams now lets admins block custom file extensions",
+   "text_marks": [
+    "e776f3af",
+    "43b8a264",
+    "e77acf4b",
+    "389595dd",
+    "b734250b",
+    "f39e774b",
+    "d3b73b9f",
+    "a1c6594a",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Product feature update",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Product feature update"
+   ],
+   "timeline": []
+  },
   {
    "id": "1b31355d54",
    "headline": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
