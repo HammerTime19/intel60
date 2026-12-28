@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:01:05Z",
+ "updated": "2026-12-28T15:31:07Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,55 @@
   ]
  },
  "cards": [
+  {
+   "id": "90f9ffd6b6",
+   "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
+   "summary": "Anthropic disabled an undocumented device-fingerprinting module, Umber Finch, in Claude Desktop for Windows and macOS after a researcher found it. According to researcher Wild Variable, the component reported 136 data fields, including device identifiers, security software, IP and network settings, and usernames, and could be remotely controlled by Anthropic's servers. Claude Desktop 20.3155.2 for Windows and macOS no longer includes the Umber Finch module, the LiteLoaderCC project confirmed.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "published": "2026-12-28T15:23:54Z",
+   "added": "2026-12-28T15:31:05Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Anthropic removes Claude app system scanner after backlash",
+   "text_marks": [
+    "763945fd",
+    "6ce3169c",
+    "e94f2dab",
+    "7530ce1f",
+    "8b13ea63",
+    "f65ab06d",
+    "338d5779",
+    "8c5b6aee",
+    "a4b931fa",
+    "f153bfcc",
+    "425b1f33",
+    "53a92b24",
+    "94ba8468",
+    "9333dbda",
+    "a80c8cf0",
+    "f6ee9b38",
+    "111fe61d",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Undisclosed collection of device data from some accounts",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Undisclosed collection of device data from some accounts"
+   ],
+   "timeline": []
+  },
   {
    "id": "777d214dbe",
    "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
