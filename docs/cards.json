@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:30:59Z",
+ "updated": "2026-12-28T23:00:56Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -46,6 +46,56 @@
   ]
  },
  "cards": [
+  {
+   "id": "d98d15f21a",
+   "headline": "Japan suspends some online services after My Number Portal breach",
+   "summary": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal, potentially exposing personal information of about 300,000 people, including national ID numbers of about 9,000. The incident was found on December 19 and is under investigation, and the numbers may change. The Digital Agency warned that the leaked data could be used in phishing and impersonation attacks.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+   "published": "2026-12-28T22:51:08Z",
+   "added": "2026-12-28T23:00:53Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Japan suspends some online services after My Number Portal breach",
+   "text_marks": [
+    "dc8f0852",
+    "e2db5a40",
+    "11d55d1a",
+    "b56f407e",
+    "4f06271a",
+    "f31b7faf",
+    "3bee9b61",
+    "86e4c0f9",
+    "a629101f",
+    "b9d90349",
+    "1f76805d",
+    "5384f802",
+    "99ef38de",
+    "978132c6",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "About 300,000 people potentially affected, including national ID numbers of abou",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "About 300,000 people potentially affected, including national ID numbers of abou"
+   ],
+   "timeline": []
+  },
   {
    "id": "e0e651f89c",
    "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -973,7 +1023,8 @@
    "why": [
     "LiteLLM deployments compromised in real attacks, including theft of a master key"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "9b7b9b9f1b",
@@ -1025,7 +1076,8 @@
    "why": [
     "Credential stealer in AI library, with persistence"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "79314947bb",
@@ -1101,7 +1153,8 @@
    "why": [
     "npm malware campaign delivering a RAT that can steal credentials"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "90f9ffd6b6",
