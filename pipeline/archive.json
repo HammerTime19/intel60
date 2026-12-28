@@ -896,13 +896,52 @@
 "vendor": "Adobe"
 },
 "CVE-2025-55182": {
+"affects": "react-server-dom-webpack and 2 more products",
+"cna_cvss": 10.0,
 "cvss": 10.0,
-"date": "2026-12-03",
+"date": "2026-12-28",
 "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
+"disclosed": "2025-12-03",
+"due": "2025-12-12",
 "epss": 0.99731,
 "epss0": 0.99731,
 "kev": true,
-"sev": "critical"
+"kev_added": "2025-12-05",
+"product_count": 3,
+"products": [
+{
+"affected": [
+"19.0.0 and earlier",
+"19.1.0 to 19.1.1",
+"19.2.0 and earlier"
+],
+"fixed": [],
+"name": "react-server-dom-webpack"
+},
+{
+"affected": [
+"19.0.0 and earlier",
+"19.1.0 to 19.1.1",
+"19.2.0 and earlier"
+],
+"fixed": [],
+"name": "react-server-dom-turbopack"
+},
+{
+"affected": [
+"19.0.0 and earlier",
+"19.1.0 to 19.1.1",
+"19.2.0 and earlier"
+],
+"fixed": [],
+"name": "react-server-dom-parcel"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Meta"
 },
 "CVE-2026-0342": {
 "advisory": "https://security.paloaltonetworks.com/CVE-2026-0342",
@@ -6280,6 +6319,60 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-42208": {
+"affects": "litellm >= 1.81.16, < 1.83.7",
+"cna_cvss": 9.3,
+"cvss": 9.8,
+"date": "2026-12-28",
+"desc": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.81.16 to before version 1.83.7, a database query used during proxy API key checks mixed the caller-supplied key value into the query text instead of passing it as a separate parameter. An unauthenticated attacker could send a specially crafted Authorization header to any LLM API route (for example POST /chat/completions) and reach this query through the proxy's error-handling path. An attacker could read data from the proxy's database and may be able to modify it, leading to unauthorised…",
+"disclosed": "2026-05-08",
+"due": "2026-05-11",
+"epss": 0.91269,
+"kev": true,
+"kev_added": "2026-05-08",
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 1.81.16, < 1.83.7"
+],
+"fixed": [],
+"name": "litellm"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "BerriAI"
+},
+"CVE-2026-42271": {
+"affects": "litellm >= 1.74.2, < 1.83.7",
+"cna_cvss": 8.7,
+"cvss": 8.8,
+"date": "2026-12-28",
+"desc": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.74.2 to before version 1.83.7, two endpoints used to preview an MCP server before saving it — POST /mcp-rest/test/connection and POST /mcp-rest/test/tools/list — accepted a full server configuration in the request body, including the command, args, and env fields used by the stdio transport. When called with a stdio configuration, the endpoints attempted to connect, which spawned the supplied command as a subprocess on the proxy host with the privileges of the proxy process. The endpoints were…",
+"disclosed": "2026-05-08",
+"due": "2026-06-22",
+"epss": 0.9519,
+"kev": true,
+"kev_added": "2026-06-08",
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 1.74.2, < 1.83.7"
+],
+"fixed": [],
+"name": "litellm"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
+"vendor": "BerriAI"
+},
 "CVE-2026-43284": {
 "affects": "Linux 4.11 onwards",
 "cna_cvss": 8.8,
@@ -10305,6 +10398,13 @@
 "sev": "high",
 "summary": "Apify detected unauthorized access to its internal systems and took remediation steps including rotating critical secrets and revoking some third-party OAuth connections. The company also prompted users to reset two-factor authentication. No details on the scope of unauthorized data access or attacker identity have been disclosed. Users should verify account security and monitor for suspicious activity."
 },
+"79314947bb": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+"sev": "high",
+"summary": "Three npm packages, raster-svg, raster-decode and raster-run, split a malware kit so no single package detonates the attack. The packages are off npm, but if the installer was launched, treat the Windows host as compromised and rotate credentials."
+},
 "79815295aa": {
 "cves": [],
 "date": "2026-11-13",
@@ -11412,6 +11512,17 @@
 "sev": "high",
 "summary": "Google and partners disrupted a major botnet operation called XCPE that infected over 1.3 million Android set-top boxes and IoT devices with a backdoor. The botnet was allegedly operated by device manufacturer Videostrong and used to create infrastructure for criminal activity. The disruption represents a significant takedown of a widespread IoT attack network."
 },
+"9a1e48027e": {
+"cves": [
+"CVE-2025-55182",
+"CVE-2026-42208",
+"CVE-2026-42271"
+],
+"date": "2026-12-28",
+"headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+"sev": "high",
+"summary": "Broadcom observed one IP address sending 267 requests to an AI gateway honeypot between October 10 and 16, 2026, attempting MCP code injection, SQL injection and cloud metadata theft, all unsuccessful. Lupovis documented two LiteLLM compromises: one used React2Shell (CVE-2025-55182) to steal a master key and mint a virtual key with a $1,000,000 budget, and another exploited the patched SQL injection CVE-2026-42208."
+},
 "9ac8296dad": {
 "cves": [
 "CVE-2026-97229"
@@ -11434,6 +11545,13 @@
 "headline": "Germany uses Keenadu backdoor to warn owners of infected devices",
 "sev": "high",
 "summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Kaspersky reported finding it on over 220,000 devices. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware."
+},
+"9b7b9b9f1b": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+"sev": "high",
+"summary": "Attackers pushed nine malicious versions, 1.1.5 to 1.1.13, of the adalflow Python library to PyPI over two hours on December 24, 2026, and the package has been quarantined. If compromise is detected, remove persistence, rotate every reachable credential from a clean machine, and pin adalflow to clean version 1.1.4."
 },
 "9b952a7f4c": {
 "cves": [],
@@ -13722,6 +13840,13 @@
 "headline": "Tens of thousands consumer devices found on critical networks",
 "sev": "high",
 "summary": "A new study reveals tens of thousands of consumer devices including game consoles and smartwatches are connected to operational technology and healthcare networks. These devices create potential security gaps and unauthorized entry points for attackers to exploit. Organizations should conduct network audits to identify and isolate consumer devices from critical infrastructure."
+},
+"ef7a1a5b4d": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+"sev": "info",
+"summary": "Google has begun rolling out safeguards on its Gemini models Carbon and Neon to stop them being used to break widely used cryptographic schemes. Its Generative AI Prohibited Use Policy now explicitly bans such use, following similar curbs by Anthropic and OpenAI. Defensive work such as post-quantum migration, security reviews and cryptography study remains allowed, though some legitimate requests may be refused."
 },
 "ef86579085": {
 "cves": [],

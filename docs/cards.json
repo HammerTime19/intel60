@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:01:08Z",
+ "updated": "2026-12-28T16:31:51Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -28,6 +28,9 @@
    "CVE-2026-146388"
   ],
   "older": [
+   "CVE-2025-55182",
+   "CVE-2026-42271",
+   "CVE-2026-42208",
    "CVE-2025-43520",
    "CVE-2026-0740",
    "CVE-2026-43284",
@@ -41,6 +44,348 @@
   ]
  },
  "cards": [
+  {
+   "id": "9a1e48027e",
+   "headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "summary": "Broadcom observed one IP address sending 267 requests to an AI gateway honeypot between October 10 and 16, 2026, attempting MCP code injection, SQL injection and cloud metadata theft, all unsuccessful. Lupovis documented two LiteLLM compromises: one used React2Shell (CVE-2025-55182) to steal a master key and mint a virtual key with a $1,000,000 budget, and another exploited the patched SQL injection CVE-2026-42208.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [
+    "CVE-2025-55182",
+    "CVE-2026-42208",
+    "CVE-2026-42271"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "published": "2026-12-28T16:27:40Z",
+   "added": "2026-12-28T16:31:31Z",
+   "also": [],
+   "proven": true,
+   "source_title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "text_marks": [
+    "f7396f22",
+    "0726993d",
+    "79cc2d35",
+    "9b9736e6",
+    "b1067290",
+    "5fc31395",
+    "9c564df0",
+    "2bb76be5",
+    "318b8ce7",
+    "dff1133d",
+    "511759ad",
+    "bee3c0b0",
+    "234de4e6",
+    "726b69e0",
+    "828a7256",
+    "fa57cbce",
+    "37b17014",
+    "a1ebb873",
+    "096155a2",
+    "85f6411b",
+    "664e3cbf",
+    "d4ad5cd9",
+    "14f21689",
+    "af9cc155",
+    "08440508",
+    "8a109e95"
+   ],
+   "reason": "LiteLLM deployments compromised in real attacks, including theft of a master key",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ],
+   "cve_info": {
+    "CVE-2025-55182": {
+     "kev": true,
+     "epss": 0.99731,
+     "pct": 0.99952,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
+     "disclosed": "2025-12-03",
+     "vendor": "Meta",
+     "product_count": 3,
+     "products": [
+      {
+       "name": "react-server-dom-webpack",
+       "affected": [
+        "19.0.0 and earlier",
+        "19.1.0 to 19.1.1",
+        "19.2.0 and earlier"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "react-server-dom-turbopack",
+       "affected": [
+        "19.0.0 and earlier",
+        "19.1.0 to 19.1.1",
+        "19.2.0 and earlier"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "react-server-dom-parcel",
+       "affected": [
+        "19.0.0 and earlier",
+        "19.1.0 to 19.1.1",
+        "19.2.0 and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "react-server-dom-webpack and 2 more products",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "rec_at": "2026-12-28T16:31:45Z",
+     "kev_added": "2025-12-05",
+     "due": "2025-12-12",
+     "ransomware": true
+    },
+    "CVE-2026-42208": {
+     "kev": true,
+     "epss": 0.91269,
+     "pct": 0.99813,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.81.16 to before version 1.83.7, a database query used during proxy API key checks mixed the caller-supplied key value into the query text instead of passing it as a separate parameter. An unauthenticated attacker could send a specially crafted Authorization header to any LLM API route (for example POST /chat/completions) and reach this query through the proxy's error-handling path. An attacker could read data from the proxy's database and may be able to modify it, leading to unauthorised…",
+     "disclosed": "2026-05-08",
+     "vendor": "BerriAI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "litellm",
+       "affected": [
+        ">= 1.81.16, < 1.83.7"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "litellm >= 1.81.16, < 1.83.7",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-28T16:31:45Z",
+     "kev_added": "2026-05-08",
+     "due": "2026-05-11",
+     "ransomware": false
+    },
+    "CVE-2026-42271": {
+     "kev": true,
+     "epss": 0.9519,
+     "pct": 0.99865,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "LiteLLM is a proxy server (AI Gateway) to call LLM APIs in OpenAI (or native) format. From version 1.74.2 to before version 1.83.7, two endpoints used to preview an MCP server before saving it — POST /mcp-rest/test/connection and POST /mcp-rest/test/tools/list — accepted a full server configuration in the request body, including the command, args, and env fields used by the stdio transport. When called with a stdio configuration, the endpoints attempted to connect, which spawned the supplied command as a subprocess on the proxy host with the privileges of the proxy process. The endpoints were…",
+     "disclosed": "2026-05-08",
+     "vendor": "BerriAI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "litellm",
+       "affected": [
+        ">= 1.74.2, < 1.83.7"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "litellm >= 1.74.2, < 1.83.7",
+     "cna_cvss": 8.7,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
+     "rec_at": "2026-12-28T16:31:45Z",
+     "kev_added": "2026-06-08",
+     "due": "2026-06-22",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-28T16:31:45Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "LiteLLM deployments compromised in real attacks, including theft of a master key"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "9b7b9b9f1b",
+   "headline": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "summary": "Attackers pushed nine malicious versions, 1.1.5 to 1.1.13, of the adalflow Python library to PyPI over two hours on December 24, 2026, and the package has been quarantined. If compromise is detected, remove persistence, rotate every reachable credential from a clean machine, and pin adalflow to clean version 1.1.4.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "published": "2026-12-28T16:09:24Z",
+   "added": "2026-12-28T16:31:31Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "text_marks": [
+    "05cf2dca",
+    "8fcb56d3",
+    "bb80d9f5",
+    "6daedb16",
+    "ef92b4c9",
+    "8ce449dd",
+    "283b617e",
+    "5547b103",
+    "cc8d7c2f",
+    "708e2e0c",
+    "52612cfa",
+    "ff342849",
+    "c0e56578",
+    "0374c81d",
+    "5fd8ab02",
+    "db017870",
+    "60cc7e9c",
+    "0743b877"
+   ],
+   "reason": "Credential stealer in AI library, with persistence",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Credential stealer in AI library, with persistence"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "79314947bb",
+   "headline": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "summary": "Three npm packages, raster-svg, raster-decode and raster-run, split a malware kit so no single package detonates the attack. The packages are off npm, but if the installer was launched, treat the Windows host as compromised and rotate credentials.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "published": "2026-12-28T16:04:50Z",
+   "added": "2026-12-28T16:31:31Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "text_marks": [
+    "87d4c2f8",
+    "5d9d2599",
+    "0b15d318",
+    "e732be17",
+    "d2e73b6e",
+    "4341f6a7",
+    "c74c5561",
+    "571ce5df",
+    "fdec6b5c",
+    "9150393d",
+    "a4835d50",
+    "5f74ac6e",
+    "fc767d62",
+    "1c1d370d",
+    "67840d24",
+    "b62a3a32",
+    "5ce389b3",
+    "c3c38cea",
+    "1243d0de",
+    "bdfbb952",
+    "e445ca34",
+    "d636e4ef",
+    "f773c143",
+    "872c7ace",
+    "4e33e2f8",
+    "532ae1d2",
+    "035bc329",
+    "00aa9d2d",
+    "69d3d436",
+    "bc697cb6",
+    "6c90857b",
+    "038ad04a",
+    "3a30d29b",
+    "b331c776",
+    "48911e8f",
+    "e24c2fdb",
+    "3f2baa58",
+    "50342fef",
+    "405144e6",
+    "9bda6c2e"
+   ],
+   "reason": "npm malware campaign delivering a RAT that can steal credentials",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "npm malware campaign delivering a RAT that can steal credentials"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "ef7a1a5b4d",
+   "headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "summary": "Google has begun rolling out safeguards on its Gemini models Carbon and Neon to stop them being used to break widely used cryptographic schemes. Its Generative AI Prohibited Use Policy now explicitly bans such use, following similar curbs by Anthropic and OpenAI. Defensive work such as post-quantum migration, security reviews and cryptography study remains allowed, though some legitimate requests may be refused.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "published": "2026-12-28T15:47:05Z",
+   "added": "2026-12-28T16:31:31Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "text_marks": [
+    "7ea245d0",
+    "a7112c62",
+    "32aad2f9",
+    "4e77c587",
+    "afe323a8",
+    "d5916ad9",
+    "efe013b4",
+    "4ea5aaf7",
+    "19f9a9a1",
+    "b01a531f",
+    "c3929a3b",
+    "fa28de35",
+    "af84dfd4",
+    "20546724",
+    "b3d609e3",
+    "159ba563",
+    "85dd79b0"
+   ],
+   "reason": "AI policy change, no attack reported",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "AI policy change, no attack reported"
+   ],
+   "timeline": []
+  },
   {
    "id": "90f9ffd6b6",
    "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
