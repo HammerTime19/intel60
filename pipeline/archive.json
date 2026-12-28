@@ -3501,10 +3501,13 @@
 "date": "2026-12-23",
 "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
 "disclosed": "2026-12-23",
+"due": "2026-12-31",
 "epss": 0.02231,
 "epss0": 0.01089,
 "fixed_in": "Depends on the product",
-"kev": false,
+"kev": true,
+"kev_added": "2026-12-28",
+"name": "Six Apart Movable Type Code Injection Vulnerability",
 "product_count": 4,
 "products": [
 {
@@ -3546,6 +3549,7 @@
 "name": "Movable Type Premium Advanced Edition"
 }
 ],
+"ransomware": false,
 "rec_at": true,
 "sev": "critical",
 "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -5746,9 +5750,12 @@
 "date": "2026-12-18",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
 "disclosed": "2026-12-17",
+"due": "2026-12-31",
 "epss": 0.01991,
 "epss0": 0.00361,
-"kev": false,
+"kev": true,
+"kev_added": "2026-12-28",
+"name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
 "product_count": 1,
 "products": [
 {
@@ -5759,6 +5766,7 @@
 "name": "SMA1000"
 }
 ],
+"ransomware": false,
 "rec_at": true,
 "sev": "critical",
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -5871,6 +5879,35 @@
 "sev": "high",
 "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Mitel"
+},
+"CVE-2026-155261": {
+"advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+"affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
+"cna_cvss": 7.2,
+"cvss": 7.2,
+"date": "2026-12-28",
+"desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+"disclosed": "2026-12-18",
+"due": "2026-12-31",
+"epss": 0.00584,
+"kev": true,
+"kev_added": "2026-12-28",
+"name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"10.0.0"
+],
+"fixed": [],
+"name": "Rocket Terminal Emulator Web Edition (RTE Web)"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+"vendor": "Rocket Software"
 },
 "CVE-2026-156441": {
 "advisory": "https://www.quantum.com/en/service-support/security-bulletins/",
@@ -12187,6 +12224,15 @@
 "headline": "Intel Etherscape VM escape via network card driver flaws",
 "sev": "high",
 "summary": "Intel researchers detailed Etherscape, an attack method that lets a malicious cloud tenant escape a VM and take control of the physical server through network card driver flaws. In demonstrations, crafted commands sent through SR-IOV virtual interfaces could gain host kernel privileges, potentially exposing other customers' data. A further search found over 25 high or critical flaws. Intel is releasing an open source fuzzing tool."
+},
+"b00665d20c": {
+"cves": [
+"CVE-2026-155261"
+],
+"date": "2026-12-28",
+"headline": "CISA adds CVE-2026-155261 (Rocket Software Rocket Terminal Emulator) to KEV catalog",
+"sev": "high",
+"summary": "CISA added CVE-2026-155261, a missing authentication flaw in Rocket Software Rocket Terminal Emulator Web Edition, to its Known Exploited Vulnerabilities catalog. Apply mitigations per vendor instructions, or discontinue use of the product if mitigations are unavailable. A remote unauthenticated attacker could use the application as a proxy to open TCP connections to any address it can access, including otherwise unreachable networks."
 },
 "b0131a4859": {
 "cves": [],

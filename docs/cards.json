@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:30:55Z",
+ "updated": "2026-12-28T19:57:41Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -11,9 +11,11 @@
    "CVE-2026-147577",
    "CVE-2026-138442",
    "CVE-2026-156441",
+   "CVE-2026-152654",
    "CVE-2026-154269",
    "CVE-2026-131530",
    "CVE-2026-145459",
+   "CVE-2026-155261",
    "CVE-2026-125812",
    "CVE-2026-155101",
    "CVE-2026-141110",
@@ -44,6 +46,132 @@
   ]
  },
  "cards": [
+  {
+   "id": "7ad7d1ad5b",
+   "headline": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
+   "summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers could read configurations and modify settings; where SSH is reachable, they may be able to take over the OS. Exploitation attempts are suspected, but customer compromise is unconfirmed. Patch available in firmware 12.4.3-04052.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "watch": [
+    "SonicWall"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "published": "2026-12-18T05:21:26Z",
+   "added": "2026-12-18T06:01:03Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-152654": {
+     "kev": true,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+     "epss": 0.01991,
+     "pct": 0.81857,
+     "epss0": 0.00361,
+     "disclosed": "2026-12-17",
+     "vendor": "SonicWall",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "SMA1000",
+       "affected": [
+        "12.4.3-03670 (platform-hotfix) and older versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
+     "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-24T22:30:36Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-20T21:30:48Z",
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-18T05:21:26Z",
+    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+    "state": "suspected"
+   },
+   "thread": "CVE-2026-152654",
+   "stories": [
+    {
+     "at": "2026-12-18T05:21:26Z",
+     "id": "7ad7d1ad5b",
+     "headline": "SonicWall SMA 1000 auth bypass exploited in wild",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+     "at": "2026-12-18T09:06:31Z",
+     "id": "8dd5a2defa",
+     "headline": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    }
+   ],
+   "merged": [
+    "8dd5a2defa"
+   ],
+   "text_at": "2026-12-18T09:06:31Z",
+   "updated": "2026-12-28T19:57:41Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.8",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "story",
+     "text": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+    },
+    {
+     "at": "2026-12-18",
+     "type": "exploited",
+     "text": "SonicWall SMA 1000 auth bypass exploited in wild",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 31"
+    }
+   ]
+  },
   {
    "id": "8fc898b2f5",
    "headline": "University of Arizona delays classes after cyberattack",
@@ -170,7 +298,8 @@
     "035af39a"
    ],
    "reason": "Major publisher disrupted; company says no evidence research records affected",
-   "updated": "2026-12-28T18:59:00Z"
+   "updated": "2026-12-28T18:59:00Z",
+   "reread": true
   },
   {
    "id": "cc79437144",
@@ -1107,7 +1236,8 @@
    "why": [
     "City services disrupted; possible personal data theft, unconfirmed"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "b8ecf05da1",
@@ -2068,6 +2198,82 @@
     }
    ],
    "reread": true
+  },
+  {
+   "id": "b00665d20c",
+   "headline": "CISA adds CVE-2026-155261 (Rocket Software Rocket Terminal Emulator) to KEV catalog",
+   "summary": "CISA added CVE-2026-155261, a missing authentication flaw in Rocket Software Rocket Terminal Emulator Web Edition, to its Known Exploited Vulnerabilities catalog. Apply mitigations per vendor instructions, or discontinue use of the product if mitigations are unavailable. A remote unauthenticated attacker could use the application as a proxy to open TCP connections to any address it can access, including otherwise unreachable networks.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-155261"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "published": "2026-12-28T00:00:00Z",
+   "added": "2026-12-28T19:57:31Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2026-155261 (Rocket Software Rocket Terminal Emulator) to KEV catalog",
+   "reason": "Added to KEV; flaw could allow unauthenticated proxy access to unreachable netwo",
+   "thread": "CVE-2026-155261",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-155261": {
+     "kev": true,
+     "epss": 0.00584,
+     "pct": 0.49252,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+     "disclosed": "2026-12-18",
+     "vendor": "Rocket Software",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
+       "affected": [
+        "10.0.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
+     "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "rec_at": "2026-12-28T19:57:41Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-28T19:57:34Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 7.2",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-18",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Dec 31"
+    }
+   ]
   },
   {
    "id": "4e6c566bfd",
@@ -3786,7 +3992,7 @@
      "epss0": 0.00759
     },
     "CVE-2026-139968": {
-     "kev": false,
+     "kev": true,
      "epss": 0.02231,
      "pct": 0.83826,
      "cvss": 9.3,
@@ -3839,8 +4045,11 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T12:31:05Z",
-     "epss0": 0.01089
+     "rec_at": "2026-12-28T19:57:41Z",
+     "epss0": 0.01089,
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
     }
    },
    "cve_checked": "2026-12-23T18:28:23Z",
@@ -3894,7 +4103,8 @@
    ],
    "merged": [
     "d701f336a6",
-    "8ff3fb6a32"
+    "8ff3fb6a32",
+    "51a3dc8899"
    ],
    "exploited": {
     "by": "SecurityWeek",
@@ -5044,7 +5254,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-28T07:30:55Z",
+     "rec_at": "2026-12-28T19:57:41Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -5087,7 +5297,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-28T07:30:55Z",
+     "rec_at": "2026-12-28T19:57:41Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -5130,7 +5340,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-28T07:30:55Z",
+     "rec_at": "2026-12-28T19:57:41Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -5167,7 +5377,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-28T07:30:55Z",
+     "rec_at": "2026-12-28T19:57:41Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
@@ -9350,124 +9560,6 @@
    ],
    "text_at": "2026-12-18T10:20:40Z",
    "updated": "2026-12-18T10:20:40Z"
-  },
-  {
-   "id": "7ad7d1ad5b",
-   "headline": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
-   "summary": "SonicWall released emergency fixes for CVE-2026-152654 (CVSS 9.8), an authentication bypass in SMA 1000 management console affecting firmware 12.4.x. Remote unauthenticated attackers could read configurations and modify settings; where SSH is reachable, they may be able to take over the OS. Exploitation attempts are suspected, but customer compromise is unconfirmed. Patch available in firmware 12.4.3-04052.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-152654"
-   ],
-   "watch": [
-    "SonicWall"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-   "published": "2026-12-18T05:21:26Z",
-   "added": "2026-12-18T06:01:03Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-152654": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
-     "epss": 0.01991,
-     "pct": 0.81857,
-     "epss0": 0.00361,
-     "disclosed": "2026-12-17",
-     "vendor": "SonicWall",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "SMA1000",
-       "affected": [
-        "12.4.3-03670 (platform-hotfix) and older versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
-     "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T22:30:36Z"
-    }
-   },
-   "cve_checked": "2026-12-20T21:30:48Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-18T05:21:26Z",
-    "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-    "state": "suspected"
-   },
-   "thread": "CVE-2026-152654",
-   "stories": [
-    {
-     "at": "2026-12-18T05:21:26Z",
-     "id": "7ad7d1ad5b",
-     "headline": "SonicWall SMA 1000 auth bypass exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    },
-    {
-     "at": "2026-12-18T09:06:31Z",
-     "id": "8dd5a2defa",
-     "headline": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-    }
-   ],
-   "merged": [
-    "8dd5a2defa"
-   ],
-   "text_at": "2026-12-18T09:06:31Z",
-   "updated": "2026-12-18T09:06:31Z",
-   "ai_severity": "critical",
-   "why": [
-    "attacks suspected (The Hacker News)",
-    "CVSS 9.8",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "exploited",
-     "text": "SonicWall SMA 1000 auth bypass exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-    }
-   ]
   },
   {
    "id": "1cd8a463c6",
@@ -15325,78 +15417,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "0d092bdeb2",
-   "headline": "Python fastcore path traversal unfixed for five months",
-   "summary": "CVE-2026-65320, a critical path traversal flaw in Python library fastcore, remains unpatched despite July disclosure and September exploit code. Crafted TAR archives can write files outside the target directory, potentially leading to code execution. The library has over 19 million monthly downloads; Google Colab and Kaggle depend on it. No exploitation is confirmed. As temporary mitigation, use Python 3.14+ or avoid extracting untrusted archives.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-65320"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "published": "2026-12-14T19:32:22Z",
-   "added": "2026-12-14T20:00:42Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-65320": {
-     "kev": false,
-     "epss": 0.01455,
-     "pct": 0.75041,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "fastcore through 2.2.44 contains a path traversal vulnerability in the fastcore.xtras.untar_dir() archive extraction helper that allows attackers who supply a crafted tar archive to write files outside the intended extraction directory. The internal _unpack() function passes the archive to shutil.unpack_archive() without a tar extraction filter, member path validation, or a containment check, so archive members with absolute paths or ../ traversal sequences are written to arbitrary locations writable by the application process when running on Python versions before 3.14. Applications that…",
-     "epss0": 0.01455,
-     "disclosed": "2026-11-24",
-     "vendor": "AnswerDotAI",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "fastcore",
-       "affected": [
-        "2.3.20 and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "fastcore 2.3.20 and earlier",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-14T20:00:43Z",
-   "thread": "CVE-2026-65320",
-   "ai_severity": "critical",
-   "why": [
-    "CVSS 8.1",
-    "no login needed",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-11-24",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-14",
-     "type": "story",
-     "text": "Python fastcore path traversal unfixed for five months",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/"
-    }
-   ]
   }
  ]
 }
