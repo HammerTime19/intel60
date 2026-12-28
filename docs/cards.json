@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:30:58Z",
+ "updated": "2026-12-28T08:01:06Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,60 @@
   ]
  },
  "cards": [
+  {
+   "id": "61e4b3dd6f",
+   "headline": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "summary": "An Amsterdam court ordered an immediate ban on selling Meta smart glasses in the Netherlands, saying use of the glasses with built-in cameras can lead to large-scale, structural privacy breaches. The court also barred Meta from using recordings of Dutch residents to train AI models. Non-compliance carries fines of 100,000 euros per day from January 18, capped at 10 million euros. Meta says it disagrees and will appeal.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "published": "2026-12-28T07:50:08Z",
+   "added": "2026-12-28T08:01:04Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "text_marks": [
+    "7cf7b33b",
+    "f2bf4db8",
+    "b44fadb7",
+    "7faaf4de",
+    "d9134c79",
+    "1bc2b953",
+    "c8f1d3da",
+    "b8a54eeb",
+    "a310ea1e",
+    "67ca413b",
+    "c785787e",
+    "b959f0ee",
+    "7cb46964",
+    "2ca52c63",
+    "24f6cc56",
+    "d1f5644d",
+    "c1a65a9e",
+    "dc69598c",
+    "d7aa2e41",
+    "d199f346",
+    "3944402c",
+    "34c61f37",
+    "868086cd",
+    "0a0b1150",
+    "2d1c4277",
+    "06bda748",
+    "683e6490",
+    "353e98bd"
+   ],
+   "reason": "Court ruling on privacy, no attack activity",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Court ruling on privacy, no attack activity"
+   ],
+   "timeline": []
+  },
   {
    "id": "a6c398fd22",
    "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
@@ -1241,7 +1295,7 @@
      "affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T20:00:42Z",
+     "rec_at": "2026-12-28T08:01:04Z",
      "epss0": 0.63992
     },
     "CVE-2026-5718": {
@@ -1266,7 +1320,7 @@
      "affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T20:00:42Z",
+     "rec_at": "2026-12-28T08:01:04Z",
      "epss0": 0.05288
     },
     "CVE-2026-13001": {
@@ -1291,7 +1345,7 @@
      "affects": "Podlove Podcast Publisher 4.5.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T20:00:42Z",
+     "rec_at": "2026-12-28T08:01:04Z",
      "epss0": 0.03771
     },
     "CVE-2026-18351": {
@@ -1316,7 +1370,7 @@
      "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T20:00:42Z",
+     "rec_at": "2026-12-28T08:01:04Z",
      "epss0": 0.03734
     },
     "CVE-2026-15748": {
@@ -1341,7 +1395,7 @@
      "affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-27T20:00:42Z",
+     "rec_at": "2026-12-28T08:01:04Z",
      "epss0": 0.06138
     },
     "CVE-2026-32475": {
