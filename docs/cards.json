@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:00:58Z",
+ "updated": "2026-12-28T17:31:11Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -44,6 +44,143 @@
   ]
  },
  "cards": [
+  {
+   "id": "cc79437144",
+   "headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "summary": "An unidentified attacker hijacked the Chaos Computer Club's Request Tracker system and sent automated fake security warnings about the 40th Chaos Communication Congress in Hamburg. Messages in German and English told some recipients not to travel and those in the city to leave, and included a pro-Palestinian slogan.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+   "published": "2026-12-28T17:15:00Z",
+   "added": "2026-12-28T17:31:07Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "text_marks": [
+    "5ccb3f88",
+    "36a31c4f",
+    "7ef1dd40",
+    "068639bc",
+    "eb878a5e",
+    "dd826c5e",
+    "0873fe8d",
+    "15f51252",
+    "8ac829c6",
+    "dbb4e59b",
+    "dc732e64",
+    "2e18f149",
+    "e6081fbe",
+    "285f7ed2",
+    "e42cd1b3",
+    "192cff1a",
+    "ef3c9e8a",
+    "4feb8d2d",
+    "c498fb6a",
+    "463c2577",
+    "ac65f17e",
+    "b18a3602"
+   ],
+   "reason": "Unauthorized access to event systems, no data theft found",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Unauthorized access to event systems, no data theft found"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "ef7a1a5b4d",
+   "headline": "Google is putting crypto-cracking guardrails on Gemini",
+   "summary": "Google has started rolling out safeguards on its newest Gemini models, Carbon and Neon, to block use in breaking or weakening widely used encryption protocols. Google attributed the move to recent cryptanalysis progress, saying some widespread schemes are not as secure as previously thought against AI or quantum attackers. Anthropic and OpenAI have announced similar measures. Defenders can still port code to post-quantum cryptography and secure software with cryptographic libraries.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/",
+   "published": "2026-12-28T15:47:05Z",
+   "added": "2026-12-28T16:31:31Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "AI vendor policy change, no attacks reported"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Google is putting crypto-cracking guardrails on Gemini",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T15:47:05Z",
+     "id": "ef7a1a5b4d",
+     "headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+     "at": "2026-12-28T16:59:13Z",
+     "id": "dea7c19d98",
+     "headline": "Google is putting crypto-cracking guardrails on Gemini",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/"
+    }
+   ],
+   "merged": [
+    "dea7c19d98"
+   ],
+   "text_at": "2026-12-28T16:59:13Z",
+   "proven": true,
+   "source_title": "Google is putting crypto-cracking guardrails on Gemini",
+   "text_marks": [
+    "573be952",
+    "0b5f1b3f",
+    "68f218c9",
+    "af4db828",
+    "805f27ba",
+    "ddeed878",
+    "f958901c",
+    "534c5fab",
+    "afd18ae9",
+    "55262c88",
+    "a99e9bac",
+    "3fcf6d1c",
+    "63db76b6",
+    "2cfad753",
+    "1895081b",
+    "c292c5e7"
+   ],
+   "reason": "AI vendor policy change, no attacks reported",
+   "updated": "2026-12-28T16:59:13Z"
+  },
   {
    "id": "89c144aa73",
    "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
@@ -440,49 +577,6 @@
    "rated_by": "ai",
    "why": [
     "npm malware campaign delivering a RAT that can steal credentials"
-   ],
-   "timeline": []
-  },
-  {
-   "id": "ef7a1a5b4d",
-   "headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "summary": "Google has begun rolling out safeguards on its Gemini models Carbon and Neon to stop them being used to break widely used cryptographic schemes. Its Generative AI Prohibited Use Policy now explicitly bans such use, following similar curbs by Anthropic and OpenAI. Defensive work such as post-quantum migration, security reviews and cryptography study remains allowed, though some legitimate requests may be refused.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "published": "2026-12-28T15:47:05Z",
-   "added": "2026-12-28T16:31:31Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "text_marks": [
-    "7ea245d0",
-    "a7112c62",
-    "32aad2f9",
-    "4e77c587",
-    "afe323a8",
-    "d5916ad9",
-    "efe013b4",
-    "4ea5aaf7",
-    "19f9a9a1",
-    "b01a531f",
-    "c3929a3b",
-    "fa28de35",
-    "af84dfd4",
-    "20546724",
-    "b3d609e3",
-    "159ba563",
-    "85dd79b0"
-   ],
-   "reason": "AI policy change, no attack reported",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "AI policy change, no attack reported"
    ],
    "timeline": []
   },

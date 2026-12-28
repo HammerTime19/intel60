@@ -12777,6 +12777,13 @@
 "sev": "high",
 "summary": "Phishing emails impersonating Anthropic are evading detection by leading secure email gateway (SEG) products, despite containing obvious red flags. The campaign exploits gaps in security tool configurations or signatures. Organizations should review email filtering rules, implement additional sender authentication mechanisms, and conduct phishing awareness training to defend against credential harvesting attempts."
 },
+"cc79437144": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+"sev": "high",
+"summary": "An unidentified attacker hijacked the Chaos Computer Club's Request Tracker system and sent automated fake security warnings about the 40th Chaos Communication Congress in Hamburg. Messages in German and English told some recipients not to travel and those in the city to leave, and included a pro-Palestinian slogan."
+},
 "ccc788a835": {
 "cves": [],
 "date": "2026-12-09",
@@ -13844,9 +13851,9 @@
 "ef7a1a5b4d": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+"headline": "Google is putting crypto-cracking guardrails on Gemini",
 "sev": "info",
-"summary": "Google has begun rolling out safeguards on its Gemini models Carbon and Neon to stop them being used to break widely used cryptographic schemes. Its Generative AI Prohibited Use Policy now explicitly bans such use, following similar curbs by Anthropic and OpenAI. Defensive work such as post-quantum migration, security reviews and cryptography study remains allowed, though some legitimate requests may be refused."
+"summary": "Google has started rolling out safeguards on its newest Gemini models, Carbon and Neon, to block use in breaking or weakening widely used encryption protocols. Google attributed the move to recent cryptanalysis progress, saying some widespread schemes are not as secure as previously thought against AI or quantum attackers. Anthropic and OpenAI have announced similar measures. Defenders can still port code to post-quantum cryptography and secure software with cryptographic libraries."
 },
 "ef86579085": {
 "cves": [],
