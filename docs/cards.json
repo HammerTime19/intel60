@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:01:00Z",
+ "updated": "2026-12-28T06:30:46Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,70 @@
   ]
  },
  "cards": [
+  {
+   "id": "ebbd21dbb8",
+   "headline": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "summary": "A researcher found a critical Cacti network monitoring flaw, scored 9.8, that lets an unauthenticated attacker create a permanent administrator account when nginx forwards PHP requests without checking that the file exists. Closing the route doesn't remove accounts already created, and no release fixes the flaw; review users and change SNMP strings that may have been seen.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "published": "2026-12-28T05:46:55Z",
+   "added": "2026-12-28T06:30:44Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "text_marks": [
+    "488665c6",
+    "3451fcab",
+    "bc5cbe24",
+    "7f43e914",
+    "31b8971e",
+    "b807bb97",
+    "6448dd79",
+    "cdd869fe",
+    "d9ef2159",
+    "1c7f4476",
+    "cef1f419",
+    "c5634e57",
+    "5820a819",
+    "037e23eb",
+    "99583818",
+    "f75224b1",
+    "d06cc681",
+    "24ced2c6",
+    "a38ae65a",
+    "8b1a0e80",
+    "d11d6b68",
+    "4c3ee259",
+    "21358120",
+    "799fc311",
+    "2c2db753",
+    "9ed64b44",
+    "2b49259b",
+    "8ba854e0",
+    "d0785bd7",
+    "24056c70",
+    "c26a052a",
+    "9f4ae050"
+   ],
+   "reason": "Unauthenticated admin creation, public PoC, no confirmed attacks",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Unauthenticated admin creation, public PoC, no confirmed attacks"
+   ],
+   "timeline": []
+  },
   {
    "id": "5b681e89c9",
    "headline": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
@@ -119,7 +183,8 @@
     "905629d7"
    ],
    "reason": "Unconfirmed customer data exposure, count undisclosed",
-   "updated": "2026-12-28T05:41:08Z"
+   "updated": "2026-12-28T05:41:08Z",
+   "reread": true
   },
   {
    "id": "b8ecf05da1",
@@ -14637,34 +14702,6 @@
    "added": "2026-12-14T10:30:41Z",
    "also": [],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "06a85b7f21",
-   "headline": "Phishing email hides credential stealer in HTML attachment",
-   "summary": "A SANS ISC handler received a \"December Salaris Bonus\" phishing email with an HTML attachment containing a credential-stealing kit. It includes a hidden clone of a legitimate website, a technique used to dilute scanner scoring. An obfuscated two-stage script displays a fake email login page mimicking Microsoft's sign-in and sends entered credentials to a Telegram bot.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "SANS ISC",
-   "url": "https://isc.sans.edu/diary/rss/33622",
-   "published": "2026-12-14T06:30:32Z",
-   "added": "2026-12-14T07:00:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []

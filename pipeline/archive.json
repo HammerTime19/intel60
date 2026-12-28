@@ -13557,6 +13557,13 @@
 "sev": "info",
 "summary": "The Pentagon released an unclassified summary of its 2026 Cyber Strategy, signed by Secretary Pete Hegseth in a memo dated November 20. It warns that AI enables adversaries to automate exploitation and compress attack timelines. The plan calls for accelerating AI adoption in cyber missions, automating defenses, and deepening private-sector partnerships."
 },
+"ebbd21dbb8": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+"sev": "high",
+"summary": "A researcher found a critical Cacti network monitoring flaw, scored 9.8, that lets an unauthenticated attacker create a permanent administrator account when nginx forwards PHP requests without checking that the file exists. Closing the route doesn't remove accounts already created, and no release fixes the flaw; review users and change SNMP strings that may have been seen."
+},
 "ec4d3306f1": {
 "cves": [],
 "date": "2026-12-09",
