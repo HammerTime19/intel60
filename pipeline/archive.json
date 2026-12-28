@@ -10214,6 +10214,13 @@
 "sev": "high",
 "summary": "Ipsos, a global market research company, is investigating a breach of its internal systems. The incident was disclosed publicly on November 16, five days after the company filed a complaint with authorities. Details about the scope, affected data, or compromise timeline remain limited. Organizations should monitor for potential impacts if Ipsos data is involved in their operations."
 },
+"777d214dbe": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+"sev": "high",
+"summary": "Paris law firm DVMB, whose clients include Telegram's Pavel Durov, confirmed a cyberattack after the Anubis ransomware group claimed responsibility. Anubis alleges it stole nearly one terabyte of data, including criminal case documents and M&A files, and threatened to leak it on December 29. The firm also warned that individuals had been impersonating its partners to obtain information or trick recipients into signing documents."
+},
 "77d976efa8": {
 "cves": [
 "CVE-2026-76418"
@@ -13891,6 +13898,13 @@
 "headline": "North Korea-linked PolinRider poisons 7600 GitHub repositories",
 "sev": "high",
 "summary": "PolinRider, a North Korea-linked threat actor, has compromised over 7,600 GitHub repositories by injecting a Python loader into utility packages and conftest.py files. The malware disguises itself in legitimate Python imports, with evidence suggesting activity began as early as February 2025. Developers should audit GitHub projects for suspicious dependencies and loader signatures in package configurations."
+},
+"f6608a40de": {
+"cves": [],
+"date": "2026-12-28",
+"headline": "Microsoft to disable Exchange Online basic auth by default in January",
+"sev": "info",
+"summary": "Microsoft will disable SMTP AUTH basic authentication for Exchange Online by default starting late January 2027 for existing tenants, and by default for new tenants. Admins can re-enable it until mid-March 2027, and a self-service exemption covers up to 50 mailboxes until March 31, 2027. Basic auth lets attackers steal credentials via man-in-the-middle attacks or infostealers, or guess them in password-spray attacks."
 },
 "f66e964ba9": {
 "cves": [],

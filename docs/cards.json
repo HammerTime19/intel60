@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:30:38Z",
+ "updated": "2026-12-28T15:01:05Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,110 @@
   ]
  },
  "cards": [
+  {
+   "id": "777d214dbe",
+   "headline": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "summary": "Paris law firm DVMB, whose clients include Telegram's Pavel Durov, confirmed a cyberattack after the Anubis ransomware group claimed responsibility. Anubis alleges it stole nearly one terabyte of data, including criminal case documents and M&A files, and threatened to leak it on December 29. The firm also warned that individuals had been impersonating its partners to obtain information or trick recipients into signing documents.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis",
+   "published": "2026-12-28T14:45:00Z",
+   "added": "2026-12-28T15:01:02Z",
+   "also": [],
+   "proven": true,
+   "source_title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "text_marks": [
+    "2792ee33",
+    "666def98",
+    "39197266",
+    "33f68398",
+    "d2b84137",
+    "2a371f86",
+    "fd6021c6",
+    "f2f284c6",
+    "37644d64",
+    "46cef64b",
+    "3f5d73c3",
+    "c1341a18",
+    "e52fae08",
+    "2b523ed3",
+    "66b301d1",
+    "1069136b",
+    "23d9bb02",
+    "3585ce7d",
+    "c498fb6a",
+    "463c2577",
+    "ac65f17e",
+    "b18a3602"
+   ],
+   "reason": "Law firm breach claimed, unverified, sensitive client data",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Law firm breach claimed, unverified, sensitive client data"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "f6608a40de",
+   "headline": "Microsoft to disable Exchange Online basic auth by default in January",
+   "summary": "Microsoft will disable SMTP AUTH basic authentication for Exchange Online by default starting late January 2027 for existing tenants, and by default for new tenants. Admins can re-enable it until mid-March 2027, and a self-service exemption covers up to 50 mailboxes until March 31, 2027. Basic auth lets attackers steal credentials via man-in-the-middle attacks or infostealers, or guess them in password-spray attacks.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [
+    "Microsoft 365",
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "published": "2026-12-28T14:39:18Z",
+   "added": "2026-12-28T15:01:02Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "text_marks": [
+    "59e2b157",
+    "af7d7fa1",
+    "b5299164",
+    "1150f78b",
+    "8da8911c",
+    "67d19df1",
+    "7cb23f38",
+    "11249016",
+    "2e22ff95",
+    "bdea575c",
+    "90f05695",
+    "9f879fee",
+    "aef98dc8",
+    "72353abc",
+    "67928a4b",
+    "bf7aa12b",
+    "acb7beef",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Planned service change",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Planned service change"
+   ],
+   "timeline": []
+  },
   {
    "id": "3f75a46227",
    "headline": "Microsoft Teams now lets admins block custom file extensions",
@@ -14551,30 +14655,6 @@
     {
      "id": "T1583",
      "name": "Acquire Infrastructure"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "56c1b8662f",
-   "headline": "Moscow film school hacked over sexual harassment allegations",
-   "summary": "Hackers defaced the Moscow Institute of Film and Television's website, accusing an instructor of sexually harassing female students. They claimed access to personal data and payment systems, and demanded a public apology and policy reversal by Monday. The university suspended the instructor pending investigation. One alleged hacker later called the leak threat a bluff. The allegations and data access claims are unverified.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-   "published": "2026-12-14T14:45:00Z",
-   "added": "2026-12-14T15:00:57Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1491",
-     "name": "Defacement"
     }
    ],
    "ai_severity": "high",
