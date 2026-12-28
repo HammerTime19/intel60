@@ -13418,9 +13418,9 @@
 "e0e651f89c": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+"headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
 "sev": "high",
-"summary": "A public proof-of-concept chain called Halo2Shell lets attackers run code on HaloPSA servers without logging in, according to its researcher and security companies. Halo took all hosted instances offline as a precaution while it patches the original flaw and other confirmed issues. A security update does not remove earlier access: unauthorized API applications, compromised credentials, malicious files or Windows persistence can all survive an upgrade."
+"summary": "Attackers are exploiting a critical, unauthenticated flaw, dubbed Halo2Shell, in unpatched self-hosted HaloPSA servers, after a public exploit chain appeared December 27. The bug can lead to remote code execution with SYSTEM privileges. Halo has taken its hosted platform offline briefly and says hosted instances are patched, but self-hosted customers must take instances offline and apply the published patch."
 },
 "e12779d580": {
 "cves": [],

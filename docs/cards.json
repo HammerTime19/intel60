@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:57:41Z",
+ "updated": "2026-12-28T20:01:11Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -46,6 +46,115 @@
   ]
  },
  "cards": [
+  {
+   "id": "e0e651f89c",
+   "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "summary": "Attackers are exploiting a critical, unauthenticated flaw, dubbed Halo2Shell, in unpatched self-hosted HaloPSA servers, after a public exploit chain appeared December 27. The bug can lead to remote code execution with SYSTEM privileges. Halo has taken its hosted platform offline briefly and says hosted instances are patched, but self-hosted customers must take instances offline and apply the published patch.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+   "published": "2026-12-28T03:49:24Z",
+   "added": "2026-12-28T05:31:20Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active exploitation of a platform used by MSPs, no authentication"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "exploited",
+     "text": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T03:49:24Z",
+     "id": "e0e651f89c",
+     "headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+     "at": "2026-12-28T19:59:35Z",
+     "id": "769f87ec4a",
+     "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    }
+   ],
+   "merged": [
+    "769f87ec4a"
+   ],
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-28T19:59:35Z",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "state": "yes"
+   },
+   "text_at": "2026-12-28T19:59:35Z",
+   "proven": true,
+   "source_title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "text_marks": [
+    "b58abec1",
+    "a06e56dd",
+    "3360f889",
+    "539c5543",
+    "a15adfda",
+    "139c76a6",
+    "069ec311",
+    "65fd9178",
+    "fe34d5fd",
+    "ecd197f3",
+    "239a9ee5",
+    "143cd765",
+    "ecc01ff2",
+    "d3f53d7b",
+    "658019fc",
+    "9ccec5cd",
+    "a9f14683",
+    "e2b6388d",
+    "391ec920",
+    "bcf69478",
+    "23b46285",
+    "276e23bb",
+    "711023ff",
+    "bd9551ea",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Active exploitation of a platform used by MSPs, no authentication",
+   "updated": "2026-12-28T20:01:10Z"
+  },
   {
    "id": "7ad7d1ad5b",
    "headline": "SonicWall patches critical SMA 1000 flaw, possibly targeted",
@@ -103,7 +212,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-24T22:30:36Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -2026,75 +2135,6 @@
    "reread": true
   },
   {
-   "id": "e0e651f89c",
-   "headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "summary": "A public proof-of-concept chain called Halo2Shell lets attackers run code on HaloPSA servers without logging in, according to its researcher and security companies. Halo took all hosted instances offline as a precaution while it patches the original flaw and other confirmed issues. A security update does not remove earlier access: unauthorized API applications, compromised credentials, malicious files or Windows persistence can all survive an upgrade.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-   "published": "2026-12-28T03:49:24Z",
-   "added": "2026-12-28T05:31:20Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-   "text_marks": [
-    "882222c5",
-    "9faa152e",
-    "90ae63f2",
-    "f85f672b",
-    "2363c029",
-    "cd304ac0",
-    "a06d4663",
-    "679e07cc",
-    "57fdc274",
-    "9ce92693",
-    "b50c4200",
-    "606e0a60",
-    "4c495c1d",
-    "37bfc2a3",
-    "d3330f22",
-    "c182d8a1",
-    "2b97803f",
-    "89007f96",
-    "7b9e4ad7",
-    "c999c4d6",
-    "9dc3c4b6",
-    "1566849e",
-    "99949b03",
-    "dd4fdf28",
-    "284d7044",
-    "68b8767f",
-    "593e77c1",
-    "2d7660de",
-    "e84469ed",
-    "d772601e",
-    "ae47e885",
-    "16b0e8db",
-    "cfbe2459",
-    "827249ca",
-    "294777c8",
-    "ddb1c097"
-   ],
-   "reason": "Public exploit chain, no fixed self-hosted version, no attacks seen",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Public exploit chain, no fixed self-hosted version, no attacks seen"
-   ],
-   "timeline": [],
-   "reread": true
-  },
-  {
    "id": "1535b36aa7",
    "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
    "summary": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated.",
@@ -2699,7 +2739,7 @@
      "affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T08:01:04Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "epss0": 0.63992
     },
     "CVE-2026-5718": {
@@ -2724,7 +2764,7 @@
      "affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T08:01:04Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "epss0": 0.05288
     },
     "CVE-2026-13001": {
@@ -2749,7 +2789,7 @@
      "affects": "Podlove Podcast Publisher 4.5.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T08:01:04Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "epss0": 0.03771
     },
     "CVE-2026-18351": {
@@ -2774,7 +2814,7 @@
      "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T08:01:04Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "epss0": 0.03734
     },
     "CVE-2026-15748": {
@@ -2799,7 +2839,7 @@
      "affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T08:01:04Z",
+     "rec_at": "2026-12-28T20:01:08Z",
      "epss0": 0.06138
     },
     "CVE-2026-32475": {
