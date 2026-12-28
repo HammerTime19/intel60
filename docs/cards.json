@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:00:41Z",
+ "updated": "2026-12-28T09:31:32Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,6 +41,52 @@
   ]
  },
  "cards": [
+  {
+   "id": "c15e472621",
+   "headline": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "summary": "Education technology company Blackboard took its learning management system, used by nearly 1,000 institutions in more than 70 countries, offline worldwide in response to a cyberattack. Hackers accessed environments of a limited number of customers through a single sign-on configuration issue, and some institutions' data may have been compromised. Blackboard has not said what data is involved.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "published": "2026-12-28T09:04:53Z",
+   "added": "2026-12-28T09:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "text_marks": [
+    "ef437c01",
+    "4523b3be",
+    "d8609b5a",
+    "b536cd6c",
+    "f624df9b",
+    "871e9e9b",
+    "aaa5bb7b",
+    "d5cf042b",
+    "74768424",
+    "fb487557",
+    "f628278a",
+    "db372e15",
+    "9ed5fd02",
+    "432a0021"
+   ],
+   "reason": "Global platform outage, possible data compromise at some institutions",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Global platform outage, possible data compromise at some institutions"
+   ],
+   "timeline": []
+  },
   {
    "id": "61e4b3dd6f",
    "headline": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
@@ -823,7 +869,8 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "7159ae83f9",
@@ -4793,7 +4840,7 @@
      "pct": 0.07006
     }
    },
-   "cve_checked": "2026-12-28T03:01:01Z",
+   "cve_checked": "2026-12-28T09:31:30Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -14780,24 +14827,6 @@
    },
    "cve_checked": "2026-12-14T10:30:48Z",
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "fc1e3e0a31",
-   "headline": "India mandates SIM binding for messaging apps from January 2027",
-   "summary": "India's government requires messaging apps such as WhatsApp, Telegram, and Signal to create new accounts only with SIM binding from January 1, 2027. Accounts existing on December 31, 2026 must also be bound through automated SIM checks. The measure aims to curb phishing, scams, and fraud. App providers must use a graded, non-intrusive approach with in-app notifications and phased restrictions before enforcement.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-   "published": "2026-12-14T09:28:23Z",
-   "added": "2026-12-14T10:30:41Z",
-   "also": [],
-   "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
    "timeline": []
