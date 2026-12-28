@@ -5856,6 +5856,33 @@
 "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "itzur"
 },
+"CVE-2026-160591": {
+"advisory": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+"affects": "Vim before 9.2.1608",
+"cna_cvss": 8.5,
+"cvss": 8.5,
+"date": "2026-12-28",
+"desc": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
+"disclosed": "2026-12-27",
+"fixed_in": "9.2.1608",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 9.2.1608"
+],
+"fixed": [
+"9.2.1608"
+],
+"name": "Vim"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "Vim"
+},
 "CVE-2026-18351": {
 "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
 "cna_cvss": 9.8,
@@ -7297,6 +7324,15 @@
 "headline": "Fortinet FortiManager unauthenticated RCE CVE-2026-147577 exploited",
 "sev": "critical",
 "summary": "Fortinet patched 17 vulnerabilities including CVE-2026-147577, a critical improper authentication flaw in FortiManager, FortiAnalyzer, and cloud variants allowing unauthenticated remote code execution via crafted HTTP/HTTPS requests. It was found exploited in the wild on FortiManager. Fixed in versions 8.0.3 and 7.6.9, with at least some patches available since November 30. Fortinet recommends restricting HTTP/HTTPS access to administrator IPs or disabling the interface."
+},
+"1535b36aa7": {
+"cves": [
+"CVE-2026-160591"
+],
+"date": "2026-12-28",
+"headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+"sev": "high",
+"summary": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated."
 },
 "15568c30b1": {
 "cves": [],

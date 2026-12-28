@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:01:01Z",
+ "updated": "2026-12-28T03:30:54Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -23,7 +23,8 @@
    "CVE-2026-126983",
    "CVE-2026-13403",
    "CVE-2026-159651",
-   "CVE-2026-146388"
+   "CVE-2026-146388",
+   "CVE-2026-160591"
   ],
   "older": [
    "CVE-2025-43520",
@@ -39,6 +40,107 @@
   ]
  },
  "cards": [
+  {
+   "id": "1535b36aa7",
+   "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "summary": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160591"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "published": "2026-12-28T03:04:29Z",
+   "added": "2026-12-28T03:30:53Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "text_marks": [
+    "573f2ce3",
+    "d5a615a8",
+    "6f27a7af",
+    "c05894c2",
+    "a12c7f41",
+    "2e9c75d1",
+    "2bbac2b1",
+    "b3f7fa41",
+    "a47c7092",
+    "a0b6c346",
+    "b275cfd0",
+    "a845af35",
+    "d3583027",
+    "dce44561",
+    "86851a35",
+    "a14402db",
+    "4f24d8a2",
+    "de3bf901",
+    "ef4271e2",
+    "83e874a5",
+    "8c059163",
+    "17f22554",
+    "3fde8014",
+    "b1aa25b8",
+    "f0fa1f7d",
+    "26fc2fda",
+    "4424579c",
+    "d4fa94c3",
+    "0f8e3694",
+    "b8d1b3ca"
+   ],
+   "reason": "CVSS 8.5 flaw, user opens file, no attacks reported",
+   "thread": "CVE-2026-160591",
+   "cve_info": {
+    "CVE-2026-160591": {
+     "kev": false,
+     "cvss": 8.5,
+     "sev": "high",
+     "desc": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
+     "disclosed": "2026-12-27",
+     "vendor": "Vim",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Vim",
+       "affected": [
+        "before 9.2.1608"
+       ],
+       "fixed": [
+        "9.2.1608"
+       ]
+      }
+     ],
+     "affects": "Vim before 9.2.1608",
+     "fixed_in": "9.2.1608",
+     "advisory": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+     "cna_cvss": 8.5,
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-28T03:30:53Z"
+    }
+   },
+   "cve_checked": "2026-12-28T03:30:53Z",
+   "ai_severity": "high",
+   "why": [
+    "CVSS 8.5",
+    "no known attacks"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-27",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    }
+   ]
+  },
   {
    "id": "7159ae83f9",
    "headline": "Vodafone data breach may have exposed banking details of some UK customers",
