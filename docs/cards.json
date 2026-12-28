@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:31:01Z",
+ "updated": "2026-12-28T00:00:43Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -2260,7 +2260,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-27T12:00:35Z",
+     "rec_at": "2026-12-28T00:00:43Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -2286,7 +2286,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-27T12:00:35Z",
+     "rec_at": "2026-12-28T00:00:43Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -2312,7 +2312,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-27T12:00:35Z",
+     "rec_at": "2026-12-28T00:00:43Z",
      "epss0": 0.00699
     }
    },
@@ -14155,32 +14155,6 @@
     {
      "id": "T1598",
      "name": "Phishing for Information"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "a02c7138c4",
-   "headline": "UK blames Russia's FSB for energy cyberattack, sanctions unit",
-   "summary": "Britain said Russia's FSB Center 16 was \"almost certainly\" behind a June cyberattack on a UK energy organization. Impact was limited and energy supply was never threatened. The UK sanctioned the unit and announced the attribution alongside Poland, whose energy grid the same unit is blamed for attacking in December 2025; Britain said that attack could have cut power to 500,000 people.",
-   "severity": "info",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [
-    "Cisco"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack",
-   "published": "2026-12-14T00:00:00Z",
-   "added": "2026-12-14T09:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
     }
    ],
    "ai_severity": "high",
