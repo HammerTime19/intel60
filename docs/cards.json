@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:30:34Z",
+ "updated": "2026-12-28T11:01:04Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -14649,35 +14649,6 @@
    "added": "2026-12-14T12:00:45Z",
    "also": [],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "e79eb756a4",
-   "headline": "Some Mailbird Next Windows installers and updates carried malware",
-   "summary": "Some official Windows installers and in-app updates for Mailbird Next 4.38.2 were modified to include malware that gave potential attacker access; the company cannot confirm it was used. Users should update to 4.39.1 or later, which detects and removes the identified malware, and run a full antivirus scan. If malware was found, change passwords from another trusted device and reinstall Windows.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "published": "2026-12-14T10:59:08Z",
-   "added": "2026-12-14T12:00:45Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
