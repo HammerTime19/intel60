@@ -8811,6 +8811,13 @@
 "sev": "high",
 "summary": "After developers pulled ARTEX from GitHub in October 2026, 7,596 new exposed consoles appeared by November, up from under 10 weekly before. The LLM-driven penetration testing framework now has 4,200+ consoles online. Forks and translations proliferated; defenders should hunt for behavioral patterns like exact-interval login attempts rather than relying on tool-specific indicators, as frameworks rotate IPs and user agents rapidly."
 },
+"2c91eb7e3b": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Yale New Haven Health to pay $7 million over 2025 breach",
+"sev": "info",
+"summary": "Yale New Haven Health agreed to pay $7 million and overhaul its cybersecurity after a March 2025 breach, state attorneys general said. A hacker allegedly gained access after a firewall engineer temporarily disabled multifactor authentication on the VPN in October 2024. Data for about 5.83 million patients may have been accessed, including Social Security numbers."
+},
 "2da8441cf1": {
 "cves": [],
 "date": "2026-12-08",
@@ -12001,9 +12008,9 @@
 "CVE-2026-90436"
 ],
 "date": "2026-12-29",
-"headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
-"sev": "high",
-"summary": "Citrix says an attacker exploited the known Apache Axis 1.x flaw CVE-2026-90436 on December 24 to breach its Citrix Endpoint Management cloud service. The intruder reached customer databases, backups and service credentials. Citrix advises all CEM cloud customers to replace potentially compromised secrets; exploitation of unmitigated on-premises XenMobile Server has been observed, and updates are released."
+"headline": "Citrix says breach potentially exposed customers’ device management credentials",
+"sev": "critical",
+"summary": "Citrix said an attacker breached its Endpoint Management cloud service on Christmas Eve and may have stolen customer data, including credentials, tokens, certificates and keys. Sales intelligence firm Enlyft estimates roughly 1,700 organizations use Citrix’s device-management software. The attacker exploited CVE-2026-90436 in Apache Axis 1.4, which CISA added to its KEV catalog. Citrix says attackers have also exploited the same bug against unpatched on-premises XenMobile servers."
 },
 "94b0f5e33b": {
 "cves": [
