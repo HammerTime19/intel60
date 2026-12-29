@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:36:18Z",
+ "updated": "2026-12-29T05:00:37Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -254,7 +254,8 @@
     "b9028d14",
     "96eca496"
    ],
-   "reason": "Active targeted attacks on internet-facing servers; critical flaws"
+   "reason": "Active targeted attacks on internet-facing servers; critical flaws",
+   "cve_checked": "2026-12-29T05:00:37Z"
   },
   {
    "id": "e0e651f89c",
@@ -367,7 +368,8 @@
     "0c282b90",
     "7337df23"
    ],
-   "reason": "Exploited zero-day, public PoC, administrator access and command execution"
+   "reason": "Exploited zero-day, public PoC, administrator access and command execution",
+   "reread": true
   },
   {
    "id": "c9f91b395d",
