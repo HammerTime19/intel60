@@ -5249,6 +5249,7 @@
 "CVE-2026-149118": {
 "advisory": "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq",
 "affects": "Apache ActiveMQ HTTP and 3 more products",
+"cvss": 8.1,
 "date": "2026-12-28",
 "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS…",
 "disclosed": "2026-12-27",
@@ -5304,6 +5305,7 @@
 }
 ],
 "rec_at": true,
+"sev": "high",
 "vendor": "Apache Software Foundation"
 },
 "CVE-2026-149137": {

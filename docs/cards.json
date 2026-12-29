@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:00:57Z",
+ "updated": "2026-12-29T19:31:10Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1090,7 +1090,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-29T13:01:30Z",
+   "cve_checked": "2026-12-29T19:30:43Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -1110,7 +1110,8 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "eae6832c99",
@@ -1148,7 +1149,8 @@
    "why": [
     "Critical flaw in Laravel framework Livewire could allow RCE; Livewire mentions n"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "5c20871dab",
@@ -1324,7 +1326,8 @@
     "no login needed"
    ],
    "rated_by": "rules",
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "605100386d",
@@ -2106,7 +2109,12 @@
    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
    "published": "2026-12-29T07:50:25Z",
    "added": "2026-12-29T08:31:05Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    }
+   ],
    "proven": true,
    "source_title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
    "text_marks": [
@@ -4734,8 +4742,8 @@
    "cve_info": {
     "CVE-2026-149118": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 8.1,
+     "sev": "high",
      "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS…",
      "disclosed": "2026-12-27",
      "vendor": "Apache Software Foundation",
@@ -4900,11 +4908,11 @@
      "pct": 0.21631
     }
    },
-   "cve_checked": "2026-12-29T13:02:16Z",
+   "cve_checked": "2026-12-29T19:31:10Z",
    "ai_severity": "high",
    "why": [
-    "no known attacks",
-    "not scored yet"
+    "CVSS 8.1",
+    "no known attacks"
    ],
    "rated_by": "rules",
    "timeline": [
