@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:01:06Z",
+ "updated": "2026-12-29T08:00:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -2827,7 +2827,7 @@
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T08:00:44Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -5834,7 +5834,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T08:00:44Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -5877,7 +5877,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T08:00:44Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -5920,7 +5920,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T08:00:44Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -5957,7 +5957,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T08:00:44Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
@@ -15685,24 +15685,6 @@
      "name": "Exploitation for Client Execution"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "4941ee6ec4",
-   "headline": "Barnes & Noble breached via Yotpo service provider",
-   "summary": "Hackers accessed Barnes & Noble customer data through compromised marketing platform Yotpo, exposing first names, last names, email addresses, and some phone numbers. Payment information was not exposed. Customers are warned of potential phishing attacks using exposed order details. The retailer has not disclosed victim count, attack method, or threat actor attribution.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "published": "2026-12-15T07:29:12Z",
-   "added": "2026-12-15T07:30:34Z",
-   "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
