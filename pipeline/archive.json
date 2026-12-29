@@ -75,6 +75,7 @@
 "disclosed": "2020-10-07",
 "due": "2027-01-01",
 "epss": 0.69859,
+"epss0": 0.69859,
 "kev": true,
 "kev_added": "2026-12-29",
 "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
@@ -6672,6 +6673,7 @@
 "disclosed": "2026-12-28",
 "due": "2027-01-01",
 "epss": 0.02955,
+"epss0": 0.02955,
 "kev": true,
 "kev_added": "2026-12-29",
 "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
@@ -7074,6 +7076,7 @@
 "disclosed": "2026-12-23",
 "due": "2027-01-01",
 "epss": 0.00685,
+"epss0": 0.00685,
 "kev": true,
 "kev_added": "2026-12-29",
 "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
@@ -9726,6 +9729,13 @@
 "headline": "Chinese hackers use AI framework ARTEX targeting 200+ organizations",
 "sev": "high",
 "summary": "Chinese state-sponsored threat actor Vapor Panda has deployed a Go-based AI-powered penetration testing framework called ARTEX against high-value targets worldwide. CrowdStrike identified the campaign targeting multiple organizations simultaneously. No patch or mitigation specifics are mentioned in available details. Organizations should enhance monitoring for ARTEX indicators and apply principle of least privilege to critical systems."
+},
+"46ddb5d571": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Happy 17th Birthday to KrebsOnSecurity.com",
+"sev": "info",
+"summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source."
 },
 "46f2978c7d": {
 "cves": [],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:00:53Z",
+ "updated": "2026-12-29T23:31:24Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -58,6 +58,70 @@
   ]
  },
  "cards": [
+  {
+   "id": "46ddb5d571",
+   "headline": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "Krebs on Security",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-29T23:17:21Z",
+   "added": "2026-12-29T23:30:53Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "text_marks": [
+    "eedf4572",
+    "a858dfc5",
+    "c836df3e",
+    "09d00b95",
+    "4fa3f27b",
+    "bd4c484d",
+    "23e4c73d",
+    "df473420",
+    "639354c1",
+    "d5c8625a",
+    "674b1afc",
+    "81e31c4d",
+    "65ccd123",
+    "65211259",
+    "2ff33f24",
+    "6cb55224",
+    "8cde146d",
+    "aeb82691",
+    "916c5be8",
+    "1135f9e7",
+    "afca3d64",
+    "7b374778",
+    "d354d798",
+    "97fa7620",
+    "38500a63",
+    "e6c34b2f",
+    "eb8f03b3",
+    "64d1ae9e",
+    "b7c077ff",
+    "ed145725",
+    "8fc5393c",
+    "00249229",
+    "4ad1d6a5",
+    "166d8366",
+    "ba79ffa8",
+    "3f2386fc"
+   ],
+   "reason": "Anniversary retrospective, no new incident",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Anniversary retrospective, no new incident"
+   ],
+   "timeline": []
+  },
   {
    "id": "739dd3f235",
    "headline": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
@@ -145,7 +209,8 @@
     "bb984318"
    ],
    "reason": "State services affected, some personal information taken, ongoing investigation",
-   "updated": "2026-12-29T21:19:00Z"
+   "updated": "2026-12-29T21:19:00Z",
+   "reread": true
   },
   {
    "id": "365b839985",
@@ -906,7 +971,8 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "94b0dd7a8d",
@@ -1953,7 +2019,7 @@
      "affects": "Apache Struts 2.1.x series, 2.3.x series",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T11:31:21Z",
+     "rec_at": "2026-12-29T23:31:22Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": false,
@@ -1987,7 +2053,7 @@
      "advisory": "https://www.ibm.com/support/pages/node/6206875",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
-     "rec_at": "2026-12-29T11:31:21Z",
+     "rec_at": "2026-12-29T23:31:22Z",
      "epss0": 0.71951
     }
    },
@@ -2974,7 +3040,8 @@
      "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.69859
     }
    },
    "cve_checked": "2026-12-29T18:31:16Z",
@@ -3050,7 +3117,8 @@
      "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.00685
     }
    },
    "cve_checked": "2026-12-29T18:31:23Z",
@@ -3131,7 +3199,8 @@
      "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.02955
     }
    },
    "cve_checked": "2026-12-29T18:31:30Z",
@@ -9086,7 +9155,7 @@
      "pct": 0.12972
     }
    },
-   "cve_checked": "2026-12-29T17:01:54Z",
+   "cve_checked": "2026-12-29T23:31:22Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
