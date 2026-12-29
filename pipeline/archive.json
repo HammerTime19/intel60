@@ -951,6 +951,7 @@
 "desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
 "disclosed": "2025-12-02",
 "epss": 0.00544,
+"epss0": 0.00544,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -7055,6 +7056,7 @@
 "desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
 "disclosed": "2026-11-19",
 "epss": 0.01097,
+"epss0": 0.01097,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -7112,6 +7114,7 @@
 "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
 "disclosed": "2026-08-27",
 "epss": 0.00534,
+"epss0": 0.00534,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -7289,6 +7292,7 @@
 "desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
 "disclosed": "2026-12-09",
 "epss": 0.004,
+"epss0": 0.004,
 "kev": false,
 "product_count": 1,
 "products": [
