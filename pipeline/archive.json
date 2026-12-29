@@ -6319,6 +6319,35 @@
 "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "PaperCut"
 },
+"CVE-2026-160777": {
+"advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+"affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
+"cna_cvss": 9.3,
+"cvss": 9.8,
+"date": "2026-12-29",
+"desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+"disclosed": "2026-12-28",
+"fixed_in": "2.250.115, 2.264.9",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 2.250.115",
+"2.251.0 to before 2.264.9"
+],
+"fixed": [
+"2.250.115",
+"2.264.9"
+],
+"name": "HaloPSA"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "Halo Service Solutions"
+},
 "CVE-2026-18351": {
 "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
 "cna_cvss": 9.8,
@@ -11676,6 +11705,15 @@
 "headline": "Mitel MiCollab OS command injection added to CISA KEV",
 "sev": "critical",
 "summary": "CISA added CVE-2026-133323, an unauthenticated OS command injection flaw in Mitel MiCollab's Audio, Web, and Video Conferencing component, to its Known Exploited Vulnerabilities catalog. The vulnerability allows remote attackers to execute arbitrary system commands. Organizations using MiCollab must apply vendor mitigations by November 28, 2026, per CISA BOD 26-04 guidance."
+},
+"935949db59": {
+"cves": [
+"CVE-2026-160777"
+],
+"date": "2026-12-29",
+"headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"sev": "critical",
+"summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise."
 },
 "935ffd840a": {
 "cves": [],

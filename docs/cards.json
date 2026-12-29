@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:00:43Z",
+ "updated": "2026-12-29T10:30:48Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -28,6 +28,7 @@
    "CVE-2026-13403",
    "CVE-2026-159651",
    "CVE-2026-146388",
+   "CVE-2026-160777",
    "CVE-2026-160619",
    "CVE-2026-160620"
   ],
@@ -46,6 +47,116 @@
   ]
  },
  "cards": [
+  {
+   "id": "935949db59",
+   "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "published": "2026-12-29T10:25:43Z",
+   "added": "2026-12-29T10:30:47Z",
+   "also": [],
+   "proven": true,
+   "source_title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "text_marks": [
+    "09c42ec3",
+    "1de89d71",
+    "6be292a2",
+    "5409bb27",
+    "a2108779",
+    "8bd1268c",
+    "32af7147",
+    "6cd70a9e",
+    "4e73757a",
+    "06821658",
+    "e4be270c",
+    "947b625a",
+    "bfd55a93",
+    "b0ece278",
+    "efddce1b",
+    "b85a4cc6",
+    "082728c8",
+    "f1bd127f",
+    "fc0f065d",
+    "96823f93",
+    "b36c62e4",
+    "83bc5713",
+    "2b1a7c18",
+    "b0fcd235"
+   ],
+   "reason": "Exploited in the wild; self-hosted instances need patching",
+   "thread": "CVE-2026-160777",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-29T10:25:43Z",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-160777": {
+     "kev": false,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+     "disclosed": "2026-12-28",
+     "vendor": "Halo Service Solutions",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "HaloPSA",
+       "affected": [
+        "before 2.250.115",
+        "2.251.0 to before 2.264.9"
+       ],
+       "fixed": [
+        "2.250.115",
+        "2.264.9"
+       ]
+      }
+     ],
+     "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
+     "fixed_in": "2.250.115, 2.264.9",
+     "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T10:30:47Z"
+    }
+   },
+   "cve_checked": "2026-12-29T10:30:47Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by SecurityWeek)",
+    "CVSS 9.8",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    }
+   ]
+  },
   {
    "id": "365b839985",
    "headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
