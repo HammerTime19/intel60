@@ -66,6 +66,34 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Apache Software Foundation"
 },
+"CVE-2020-15175": {
+"affects": "glpi < 9.5.2",
+"cna_cvss": 7.4,
+"cvss": 9.1,
+"date": "2026-12-29",
+"desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+"disclosed": "2020-10-07",
+"due": "2027-01-01",
+"epss": 0.69859,
+"kev": true,
+"kev_added": "2026-12-29",
+"name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"< 9.5.2"
+],
+"fixed": [],
+"name": "glpi"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "glpi-project"
+},
 "CVE-2020-2555": {
 "affects": "WebCenter Portal and 1 more product",
 "cna_cvss": 9.8,
@@ -5415,6 +5443,15 @@
 "rec_at": true,
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-149358": {
+"date": "2026-12-29",
+"due": "2027-01-01",
+"kev": true,
+"kev_added": "2026-12-29",
+"name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"ransomware": false,
+"rec_at": true
+},
 "CVE-2026-149556": {
 "affects": "VMware ESX and 4 more products",
 "cna_cvss": 9.3,
@@ -6624,6 +6661,41 @@
 "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "Halo Service Solutions"
 },
+"CVE-2026-161211": {
+"affects": "validator and 1 more product",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-29",
+"desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
+"disclosed": "2026-12-28",
+"due": "2027-01-01",
+"epss": 0.02955,
+"kev": true,
+"kev_added": "2026-12-29",
+"name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+"product_count": 2,
+"products": [
+{
+"affected": [
+"< 26.12.22"
+],
+"fixed": [],
+"name": "validator"
+},
+{
+"affected": [
+"< 26.12.22"
+],
+"fixed": [],
+"name": "vnu-jar"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "validator"
+},
 "CVE-2026-18351": {
 "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
 "cna_cvss": 9.8,
@@ -6990,6 +7062,34 @@
 "kev": true,
 "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
 "sev": "high"
+},
+"CVE-2026-52728": {
+"affects": "genericobject >= 2.12.0, < 2.14.15",
+"cna_cvss": 8.9,
+"cvss": 8.9,
+"date": "2026-12-29",
+"desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+"disclosed": "2026-12-23",
+"due": "2027-01-01",
+"epss": 0.00685,
+"kev": true,
+"kev_added": "2026-12-29",
+"name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 2.12.0, < 2.14.15"
+],
+"fixed": [],
+"name": "genericobject"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "pluginsGLPI"
 },
 "CVE-2026-52910": {
 "affects": "Linux 4.5 onwards",
@@ -7937,6 +8037,15 @@
 "sev": "info",
 "summary": "Academic and industry cryptographers have established the Cryptography Incident Review Group to review cryptanalysis advances and help organizations respond to potential encryption breaks. The 21-member group advises on disclosure, communication with affected parties, and cryptographic resilience planning. Members work in lattice-based cryptography, zero-knowledge proofs, and other areas. The initiative was announced by Steve Weis at Anthropic, who clarified it is independent. Formation comes amid concerns about AI potentially accelerating cryptographic research."
 },
+"0b1415a131": {
+"cves": [
+"CVE-2026-149358"
+],
+"date": "2026-12-29",
+"headline": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
+"sev": "high",
+"summary": "CISA added CVE-2026-149358, a use of weak credentials flaw in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog. A remote attacker with access to the web management interface can use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set points, schedules and alarms, potentially disrupting refrigeration and HVAC supervision. CISA's federal deadline is 2027-01-01."
+},
 "0bc09b4235": {
 "cves": [
 "CVE-2026-111357",
@@ -8182,6 +8291,15 @@
 "headline": "Android November 2026 updates patch 200+ vulnerabilities",
 "sev": "critical",
 "summary": "Google released security patches for Android addressing over 200 vulnerabilities in the November 2026 update. The most critical flaw affects the Framework component and enables remote code execution without user interaction. All Android devices should install the latest security patches immediately to mitigate exploitation risk."
+},
+"143d119f83": {
+"cves": [
+"CVE-2026-161211"
+],
+"date": "2026-12-29",
+"headline": "CISA adds CVE-2026-161211 (Validator Nu.Validator) to KEV catalog",
+"sev": "critical",
+"summary": "CISA added CVE-2026-161211, an improper code generation flaw in Validator Nu.Validator, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can supply a malicious schema to an affected checker web service, which can result in arbitrary command execution as the user running the checker service. CISA's federal deadline is 2027-01-01."
 },
 "14465fb702": {
 "cves": [
@@ -12135,6 +12253,15 @@
 "sev": "high",
 "summary": "Russian-linked threat actors conducted large-scale watering hole attacks targeting iOS and Android users through compromised websites and fake portals impersonating legitimate services. The attacks exploited n-day vulnerabilities in zero-click attack chains. Users visiting compromised or spoofed sites face infection risk. Defenders should implement network-based threat detection, educate users on phishing risks, and ensure devices run latest security patches."
 },
+"958ed86e79": {
+"cves": [
+"CVE-2020-15175"
+],
+"date": "2026-12-29",
+"headline": "CISA adds CVE-2020-15175 (GLPI Project / Teclib GLPI) to KEV catalog",
+"sev": "critical",
+"summary": "CISA added CVE-2020-15175, a Teclib GLPI flaw, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can submit crafted parameters in the pluginimage.send.php endpoint to remove the .htaccess file protecting GLPI's files directory. This can potentially expose logs and user sessions and enable theft of administrator session credentials. CISA's federal deadline is 2027-01-01."
+},
 "958f70a8eb": {
 "cves": [
 "CVE-2026-127148"
@@ -13373,6 +13500,15 @@
 "headline": "UK government considers software liability for cyber breaches",
 "sev": "info",
 "summary": "The UK government announced plans to examine whether software companies should be held legally liable for cyber breaches, marking a potential shift from the country's current reliance on voluntary security codes. This policy development signals growing pressure on vendors to take responsibility for security failures rather than placing burden solely on organizations."
+},
+"c04dea6c3f": {
+"cves": [
+"CVE-2026-52728"
+],
+"date": "2026-12-29",
+"headline": "CISA adds CVE-2026-52728 (pluginsGLPI GenericObject) to KEV catalog",
+"sev": "high",
+"summary": "CISA added CVE-2026-52728, an improper code generation flaw in the pluginsGLPI GenericObject plugin, to its Known Exploited Vulnerabilities catalog. An authenticated user with permission to update object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web server context. The flaw has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. CISA's federal deadline is 2027-01-01."
 },
 "c0a83b3421": {
 "cves": [],

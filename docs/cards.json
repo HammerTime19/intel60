@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:00:55Z",
+ "updated": "2026-12-29T18:31:31Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -7,17 +7,21 @@
    "CVE-2026-125615",
    "CVE-2024-37152",
    "CVE-2026-142383",
+   "CVE-2020-15175",
    "CVE-2026-145717",
    "CVE-2026-131524",
    "CVE-2026-147577",
    "CVE-2026-139968",
    "CVE-2026-138442",
    "CVE-2026-156441",
+   "CVE-2026-161211",
    "CVE-2026-152654",
    "CVE-2026-154269",
    "CVE-2026-131530",
    "CVE-2026-145459",
    "CVE-2026-155261",
+   "CVE-2026-52728",
+   "CVE-2026-149358",
    "CVE-2026-125812",
    "CVE-2026-155101",
    "CVE-2026-141110",
@@ -291,7 +295,8 @@
     "6076d782",
     "31d795cc"
    ],
-   "reason": "Undisclosed data collection from users' devices, now ended"
+   "reason": "Undisclosed data collection from users' devices, now ended",
+   "reread": true
   },
   {
    "id": "f6d0bd6af9",
@@ -2751,6 +2756,293 @@
    ],
    "timeline": [],
    "reread": true
+  },
+  {
+   "id": "0b1415a131",
+   "headline": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
+   "summary": "CISA added CVE-2026-149358, a use of weak credentials flaw in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog. A remote attacker with access to the web management interface can use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set points, schedules and alarms, potentially disrupting refrigeration and HVAC supervision. CISA's federal deadline is 2027-01-01.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-29T18:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
+   "reason": "Listed in KEV; potential disruption of refrigeration and HVAC supervision",
+   "thread": "CVE-2026-149358",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-149358": {
+     "kev": true,
+     "cvss": null,
+     "sev": null,
+     "rec_at": "2026-12-29T18:31:30Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T18:31:10Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "not scored yet"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
+    }
+   ]
+  },
+  {
+   "id": "958ed86e79",
+   "headline": "CISA adds CVE-2020-15175 (GLPI Project / Teclib GLPI) to KEV catalog",
+   "summary": "CISA added CVE-2020-15175, a Teclib GLPI flaw, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can submit crafted parameters in the pluginimage.send.php endpoint to remove the .htaccess file protecting GLPI's files directory. This can potentially expose logs and user sessions and enable theft of administrator session credentials. CISA's federal deadline is 2027-01-01.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2020-15175"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-29T18:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2020-15175 (GLPI Project / Teclib GLPI) to KEV catalog",
+   "reason": "Added to KEV; potential unauthenticated theft of admin session credentials",
+   "thread": "CVE-2020-15175",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ],
+   "cve_info": {
+    "CVE-2020-15175": {
+     "kev": true,
+     "epss": 0.69859,
+     "pct": 0.99401,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+     "disclosed": "2020-10-07",
+     "vendor": "glpi-project",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "glpi",
+       "affected": [
+        "< 9.5.2"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "glpi < 9.5.2",
+     "cna_cvss": 7.4,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-29T18:31:30Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T18:31:16Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.1",
+    "no login needed",
+    "70% exploit odds"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2020-10-07",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
+    }
+   ]
+  },
+  {
+   "id": "c04dea6c3f",
+   "headline": "CISA adds CVE-2026-52728 (pluginsGLPI GenericObject) to KEV catalog",
+   "summary": "CISA added CVE-2026-52728, an improper code generation flaw in the pluginsGLPI GenericObject plugin, to its Known Exploited Vulnerabilities catalog. An authenticated user with permission to update object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web server context. The flaw has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. CISA's federal deadline is 2027-01-01.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-52728"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-29T18:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2026-52728 (pluginsGLPI GenericObject) to KEV catalog",
+   "reason": "KEV listed; observed chained to unauthenticated RCE",
+   "thread": "CVE-2026-52728",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-52728": {
+     "kev": true,
+     "epss": 0.00685,
+     "pct": 0.54233,
+     "cvss": 8.9,
+     "sev": "high",
+     "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+     "disclosed": "2026-12-23",
+     "vendor": "pluginsGLPI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "genericobject",
+       "affected": [
+        ">= 2.12.0, < 2.14.15"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "genericobject >= 2.12.0, < 2.14.15",
+     "cna_cvss": 8.9,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-29T18:31:30Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T18:31:23Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 8.9"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-23",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
+    }
+   ]
+  },
+  {
+   "id": "143d119f83",
+   "headline": "CISA adds CVE-2026-161211 (Validator Nu.Validator) to KEV catalog",
+   "summary": "CISA added CVE-2026-161211, an improper code generation flaw in Validator Nu.Validator, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can supply a malicious schema to an affected checker web service, which can result in arbitrary command execution as the user running the checker service. CISA's federal deadline is 2027-01-01.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-161211"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-29T18:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2026-161211 (Validator Nu.Validator) to KEV catalog",
+   "reason": "Possible unauthenticated command execution; listed in KEV",
+   "thread": "CVE-2026-161211",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-161211": {
+     "kev": true,
+     "epss": 0.02955,
+     "pct": 0.87987,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
+     "disclosed": "2026-12-28",
+     "vendor": "validator",
+     "product_count": 2,
+     "products": [
+      {
+       "name": "validator",
+       "affected": [
+        "< 26.12.22"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "vnu-jar",
+       "affected": [
+        "< 26.12.22"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "validator and 1 more product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T18:31:30Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T18:31:30Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.8",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
+    }
+   ]
   },
   {
    "id": "d98d15f21a",
@@ -8263,7 +8555,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
-     "rec_at": "2026-12-29T06:30:39Z",
+     "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-09",
      "due": "2026-12-12",
      "ransomware": false,
@@ -8342,7 +8634,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T06:30:39Z",
+     "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -13644,7 +13936,7 @@
      "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T06:30:39Z",
+     "rec_at": "2026-12-29T18:31:30Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false
@@ -17019,31 +17311,6 @@
    "published": "2026-12-15T20:53:52Z",
    "added": "2026-12-15T21:00:40Z",
    "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "5707298eb3",
-   "headline": "MetLife employee benefits portal breached exposing data",
-   "summary": "MetLife confirmed a cyberattack exposed data on its US Group Benefits portals last month. The company took affected systems offline for several hours and they are now operational. Law enforcement was notified and forensic experts hired. MetLife said there was no operational impact and does not expect financial impact. No details on the scope or nature of exposed data were disclosed.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-   "published": "2026-12-15T18:26:00Z",
-   "added": "2026-12-15T19:01:02Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
-    }
-   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
