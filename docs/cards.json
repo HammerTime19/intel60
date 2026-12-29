@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:30:40Z",
+ "updated": "2026-12-29T16:00:46Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -67,7 +67,12 @@
    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
    "published": "2026-12-29T15:00:16Z",
    "added": "2026-12-29T15:01:05Z",
-   "also": [],
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    }
+   ],
    "proven": true,
    "source_title": "Google confirms hackers stole Gemini 4 AI model code in breach",
    "text_marks": [
@@ -219,6 +224,10 @@
     {
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
     }
    ],
    "attack": [
@@ -16714,123 +16723,6 @@
     }
    ],
    "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "af19ba0e8c",
-   "headline": "Trend Micro breached via Microsoft IIS NemesIIS flaw",
-   "summary": "Cybersecurity vendor Trend Micro confirmed a data breach after threat actors exploited CVE-2026-142748, a critical Microsoft IIS remote code execution vulnerability. Attackers stole partner portal data, including names, emails, usernames and login passwords. Trend Micro identified over 50,000 potentially impacted assets, reset affected passwords and detected no unauthorized logins. The NemesIIS flaw has been widely exploited since December 8 across thousands of organizations.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "published": "2026-12-15T16:00:30Z",
-   "added": "2026-12-15T16:00:43Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/trend-micro-nemesiis-breach"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-142748": {
-     "kev": true,
-     "epss": 0.9984,
-     "pct": 0.99961,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
-     "epss0": 0.99992,
-     "disclosed": "2026-12-08",
-     "vendor": "Microsoft",
-     "product_count": 7,
-     "products": [
-      {
-       "name": "Microsoft .NET Framework 3.5",
-       "affected": [
-        "3.5.0 to before 2.0.50727.9192"
-       ],
-       "fixed": [
-        "2.0.50727.9192"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
-       "affected": [
-        "3.0.0.0 to before 2.0.50727.8990 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.8990 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.7.2",
-       "affected": [
-        "4.7.0 to before 2.0.50727.9077 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8",
-       "affected": [
-        "4.8.0 to before 2.0.50727.9077 AND 4.8.4813.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.8.4813.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8.1",
-       "affected": [
-        "4.8.1 to before 2.0.50727.9192 AND 4.8.9366.0"
-       ],
-       "fixed": [
-        "2.0.50727.9192 AND 4.8.9366.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 4.8",
-       "affected": [
-        "4.8.0 to before 4.8.4813.0"
-       ],
-       "fixed": [
-        "4.8.4813.0"
-       ]
-      }
-     ],
-     "affects": "Microsoft .NET Framework 3.5 and 6 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": true
-    }
-   },
-   "cve_checked": "2026-12-15T16:00:44Z",
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
