@@ -11092,6 +11092,13 @@
 "sev": "high",
 "summary": "Jamf discovered LawfulRAT, a Rust-based macOS malware disguised as TradingView that steals browser credentials, cryptocurrencies, SSH keys, and other sensitive data. It creates invisible virtual displays to hide remote control activity from users and uses Chrome DevTools Protocol to manipulate Chromium browsers. The unsigned application requires explicit user approval to run, suggesting distribution via deceptive channels with detailed bypass instructions."
 },
+"748fd4c248": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+"sev": "info",
+"summary": "Sony changed its privacy policy on September 29 to say it can use PlayStation customers' personal data to develop and train AI and machine learning models. Users were not told until after Christmas, when Sony emailed a notice saying no action is needed. The policy offers no opt-out from model training and does not say which data is used or whether training has started."
+},
 "74d12e4423": {
 "cves": [],
 "date": "2026-11-18",

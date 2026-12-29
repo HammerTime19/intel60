@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:31:10Z",
+ "updated": "2026-12-29T20:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -58,6 +58,49 @@
   ]
  },
  "cards": [
+  {
+   "id": "748fd4c248",
+   "headline": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "summary": "Sony changed its privacy policy on September 29 to say it can use PlayStation customers' personal data to develop and train AI and machine learning models. Users were not told until after Christmas, when Sony emailed a notice saying no action is needed. The policy offers no opt-out from model training and does not say which data is used or whether training has started.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/playstation-privacy-policy-ai",
+   "published": "2026-12-29T19:45:00Z",
+   "added": "2026-12-29T20:00:51Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "text_marks": [
+    "24e9352d",
+    "caf57d93",
+    "870e9c15",
+    "330cdd06",
+    "03b6775f",
+    "b49a7d4d",
+    "6a110539",
+    "1e62a164",
+    "ebb30c39",
+    "23394bf6",
+    "ba2981d7",
+    "6e73b11d",
+    "fb819a4f",
+    "0c95dc98",
+    "804172c1",
+    "dd71dac8",
+    "035af39a"
+   ],
+   "reason": "Privacy policy change allowing personal data to be used for AI training",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Privacy policy change allowing personal data to be used for AI training"
+   ],
+   "timeline": []
+  },
   {
    "id": "3cefd144de",
    "headline": "Hackers made off with Google’s AI code, company says in SEC disclosure",
@@ -8092,7 +8135,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T08:00:44Z",
+     "rec_at": "2026-12-29T20:00:51Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -8135,7 +8178,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-29T08:00:44Z",
+     "rec_at": "2026-12-29T20:00:51Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -8178,7 +8221,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-29T08:00:44Z",
+     "rec_at": "2026-12-29T20:00:51Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -8215,7 +8258,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-29T08:00:44Z",
+     "rec_at": "2026-12-29T20:00:51Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
