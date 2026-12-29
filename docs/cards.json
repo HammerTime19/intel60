@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:01:14Z",
+ "updated": "2026-12-29T11:31:22Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -33,10 +33,14 @@
    "CVE-2026-160620"
   ],
   "older": [
+   "CVE-2025-53770",
    "CVE-2025-55182",
+   "CVE-2017-9791",
    "CVE-2026-42271",
    "CVE-2026-42208",
+   "CVE-2020-4429",
    "CVE-2026-0740",
+   "CVE-2025-53771",
    "CVE-2026-32475",
    "CVE-2022-0434",
    "CVE-2026-15748",
@@ -47,6 +51,291 @@
   ]
  },
  "cards": [
+  {
+   "id": "605100386d",
+   "headline": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "summary": "A SANS ISC diary reports a honeypot received SharePoint requests on all 32 days from 4 November to 5 December 2026, 519 in total, including 51 ToolShell exploit POSTs. Most requests checked for backdoors left by others sixteen months after the July 2025 attacks. Four senders sent the exploit attempts, and one, 220.235.41.138, sent payloads with an X-Nuclei header matching public nuclei ToolShell templates.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [
+    "CVE-2025-53770",
+    "CVE-2025-53771",
+    "CVE-2017-9791",
+    "CVE-2020-4429"
+   ],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33658",
+   "published": "2026-12-29T11:22:43Z",
+   "added": "2026-12-29T11:30:55Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "text_marks": [
+    "e452b54c",
+    "f6890608",
+    "4562b28f",
+    "0fbfeb6c",
+    "40a09710",
+    "f02f42fe",
+    "00bda9ad",
+    "ec06d37c",
+    "d89d8ef3",
+    "e6deea26",
+    "03e68c13",
+    "a7b9fabe",
+    "cf06af02",
+    "78b167aa",
+    "ac38f4b7",
+    "3147de98",
+    "e44b2b3c",
+    "bc73bfe0",
+    "fd3303fd",
+    "386f5509",
+    "6fac4127",
+    "52e2e92e",
+    "465542b2",
+    "f6a71b5f",
+    "be1a0664",
+    "731b718b",
+    "92a9c368",
+    "c9609276",
+    "0bd0c334",
+    "ba6ad981",
+    "dcbf21d9",
+    "ba69f280",
+    "5a04ae8b",
+    "b0f975d0",
+    "cc452518",
+    "35f8c443",
+    "09723d3b",
+    "249308c5",
+    "43e1920a",
+    "e25da52e",
+    "34bdd22c",
+    "7f9857bf",
+    "008b7d53",
+    "9b964369",
+    "ef05d460",
+    "9237cd81",
+    "2bfd14e5",
+    "d4a8fc86",
+    "f79fd0c0",
+    "25296cfa",
+    "2f3b24ed",
+    "6e20e53e",
+    "2a54e722",
+    "3536fa02",
+    "49095d53",
+    "2b2298a5",
+    "136322c2",
+    "415d2e68",
+    "3b51d586",
+    "9075af8e",
+    "248ae8a2",
+    "ba2333aa",
+    "452bc044",
+    "f5aafa00",
+    "732b7149",
+    "44697bf1",
+    "f48944a9",
+    "1b932106",
+    "36616859",
+    "1d94b951",
+    "cf245d37",
+    "8c89a0ce",
+    "c30f94e0",
+    "01a31e36",
+    "39e85650",
+    "46c410f8",
+    "24dc6e17",
+    "f99a8e06",
+    "d02618ef",
+    "8d501b78",
+    "b728dbf7",
+    "408d66a5",
+    "afdd9b69",
+    "4b662f19",
+    "1a6726ec",
+    "4892c1fe",
+    "64bc74c9",
+    "8dc93173",
+    "08daf8bf",
+    "287052e6",
+    "3bc55da5"
+   ],
+   "reason": "ToolShell exploit requests still hit a honeypot, though decoded sample payloads ",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    }
+   ],
+   "cve_info": {
+    "CVE-2025-53770": {
+     "kev": true,
+     "epss": 0.99999,
+     "pct": 0.99992,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "Deserialization of untrusted data in on-premises Microsoft SharePoint Server allows an unauthorized attacker to execute code over a network. Microsoft is aware that an exploit for CVE-2025-53770 exists in the wild. Microsoft is preparing and fully testing a comprehensive update to address this vulnerability. In the meantime, please make sure that the mitigation provided in this CVE documentation is in place so that you are protected from exploitation.",
+     "disclosed": "2025-07-20",
+     "vendor": "Microsoft",
+     "product_count": 3,
+     "products": [
+      {
+       "name": "Microsoft SharePoint Enterprise Server 2016",
+       "affected": [
+        "16.0.0 to before 16.0.5513.1001"
+       ],
+       "fixed": [
+        "16.0.5513.1001"
+       ]
+      },
+      {
+       "name": "Microsoft SharePoint Server 2019",
+       "affected": [
+        "16.0.0 to before 16.0.10417.20037"
+       ],
+       "fixed": [
+        "16.0.10417.20037"
+       ]
+      },
+      {
+       "name": "Microsoft SharePoint Server Subscription Edition",
+       "affected": [
+        "16.0.0 to before 16.0.18526.20508"
+       ],
+       "fixed": [
+        "16.0.18526.20508"
+       ]
+      }
+     ],
+     "affects": "Microsoft SharePoint Enterprise Server 2016 and 2 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53770",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:W/RC:C",
+     "rec_at": "2026-12-29T11:31:21Z",
+     "kev_added": "2025-07-20",
+     "due": "2025-07-21",
+     "ransomware": true
+    },
+    "CVE-2025-53771": {
+     "kev": false,
+     "epss": 0.99836,
+     "pct": 0.9996,
+     "cvss": 6.5,
+     "sev": "medium",
+     "desc": "Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network.",
+     "disclosed": "2025-07-20",
+     "vendor": "Microsoft",
+     "product_count": 3,
+     "products": [
+      {
+       "name": "Microsoft SharePoint Enterprise Server 2016",
+       "affected": [
+        "16.0.0 to before 16.0.5513.1001"
+       ],
+       "fixed": [
+        "16.0.5513.1001"
+       ]
+      },
+      {
+       "name": "Microsoft SharePoint Server 2019",
+       "affected": [
+        "16.0.0 to before 16.0.10417.20037"
+       ],
+       "fixed": [
+        "16.0.10417.20037"
+       ]
+      },
+      {
+       "name": "Microsoft SharePoint Server Subscription Edition",
+       "affected": [
+        "16.0.0 to before 16.0.18526.20508"
+       ],
+       "fixed": [
+        "16.0.18526.20508"
+       ]
+      }
+     ],
+     "affects": "Microsoft SharePoint Enterprise Server 2016 and 2 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53771",
+     "cna_cvss": 6.5,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",
+     "rec_at": "2026-12-29T11:31:21Z"
+    },
+    "CVE-2017-9791": {
+     "kev": true,
+     "epss": 0.98908,
+     "pct": 0.99929,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The Struts 1 plugin in Apache Struts 2.1.x and 2.3.x might allow remote code execution via a malicious field value passed in a raw message to the ActionMessage.",
+     "disclosed": "2017-07-10",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Struts",
+       "affected": [
+        "2.1.x series",
+        "2.3.x series"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Struts 2.1.x series, 2.3.x series",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T11:31:21Z",
+     "kev_added": "2022-02-10",
+     "due": "2022-08-10",
+     "ransomware": false
+    },
+    "CVE-2020-4429": {
+     "kev": false,
+     "epss": 0.71951,
+     "pct": 0.99453,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "IBM Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, and 2.0.6 contains a default password for an IDRM administrative account. A remote attacker could exploit this vulnerability to login and execute arbitrary code on the system with root privileges. IBM X-Force ID: 180534.",
+     "disclosed": "2020-05-07",
+     "vendor": "IBM",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Data Risk Manager",
+       "affected": [
+        "2.0.1",
+        "2.0.2",
+        "2.0.3",
+        "2.0.4",
+        "2.0.5",
+        "2.0.6"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4 and 2 more",
+     "advisory": "https://www.ibm.com/support/pages/node/6206875",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
+     "rec_at": "2026-12-29T11:31:21Z"
+    }
+   },
+   "cve_checked": "2026-12-29T11:31:21Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [],
+   "timeline": []
+  },
   {
    "id": "e710ebdcd3",
    "headline": "Microsoft Defender may fail to block malicious sites on iPhones",
@@ -235,7 +524,8 @@
     "6ed56c8b",
     "680bba32"
    ],
-   "reason": "Customer data stolen, secrets potentially compromised; affected count undisclose"
+   "reason": "Customer data stolen, secrets potentially compromised; affected count undisclose",
+   "reread": true
   },
   {
    "id": "935949db59",
@@ -16243,71 +16533,6 @@
    ],
    "rated_by": "rules",
    "timeline": []
-  },
-  {
-   "id": "82e3c5a66d",
-   "headline": "Woolworths reports A$180M sales hit after cyberattack",
-   "summary": "Australian retailer Woolworths reported about A$180 million (US$115 million) in lost sales after a cyberattack forced services offline. In an earlier breach, attackers accessed a database containing data of up to 14 million customers; financial information and credentials were not affected. A cybercriminal claiming responsibility seeks $100,000-$200,000 for data allegedly including names, emails and addresses. Woolworths is investigating with government agencies and external experts.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "published": "2026-12-10T14:10:00Z",
-   "added": "2026-12-10T14:30:54Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-10",
-     "type": "story",
-     "text": "Woolworths Australia takes systems offline after cyberattack",
-     "source": "The Record",
-     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "story",
-     "text": "Woolworths reports A$180M sales hit after cyberattack",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-10T14:10:00Z",
-     "id": "82e3c5a66d",
-     "headline": "Woolworths Australia takes systems offline after cyberattack",
-     "source": "The Record",
-     "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
-    },
-    {
-     "at": "2026-12-15T11:14:19Z",
-     "id": "c6540ec126",
-     "headline": "Woolworths reports A$180M sales hit after cyberattack",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-    }
-   ],
-   "merged": [
-    "c6540ec126"
-   ],
-   "text_at": "2026-12-15T11:14:19Z",
-   "updated": "2026-12-15T11:14:19Z"
   }
  ]
 }

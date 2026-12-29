@@ -37,6 +37,34 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
 "vendor": "Oracle Corporation"
 },
+"CVE-2017-9791": {
+"affects": "Apache Struts 2.1.x series, 2.3.x series",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-29",
+"desc": "The Struts 1 plugin in Apache Struts 2.1.x and 2.3.x might allow remote code execution via a malicious field value passed in a raw message to the ActionMessage.",
+"disclosed": "2017-07-10",
+"due": "2022-08-10",
+"epss": 0.98908,
+"kev": true,
+"kev_added": "2022-02-10",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.1.x series",
+"2.3.x series"
+],
+"fixed": [],
+"name": "Apache Struts"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2020-2555": {
 "affects": "WebCenter Portal and 1 more product",
 "cna_cvss": 9.8,
@@ -76,6 +104,36 @@
 "sev": "critical",
 "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Oracle Corporation"
+},
+"CVE-2020-4429": {
+"advisory": "https://www.ibm.com/support/pages/node/6206875",
+"affects": "Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4 and 2 more",
+"cna_cvss": 10.0,
+"cvss": 9.8,
+"date": "2026-12-29",
+"desc": "IBM Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, and 2.0.6 contains a default password for an IDRM administrative account. A remote attacker could exploit this vulnerability to login and execute arbitrary code on the system with root privileges. IBM X-Force ID: 180534.",
+"disclosed": "2020-05-07",
+"epss": 0.71951,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.0.1",
+"2.0.2",
+"2.0.3",
+"2.0.4",
+"2.0.5",
+"2.0.6"
+],
+"fixed": [],
+"name": "Data Risk Manager"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
+"vendor": "IBM"
 },
 "CVE-2022-0342": {
 "advisory": "https://www.zyxel.com/support/Zyxel-security-advisory-for-authentication-bypass-vulnerability-of-firewalls.shtml",
@@ -860,6 +918,101 @@
 "sev": "critical",
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:L",
 "vendor": "ADOdb"
+},
+"CVE-2025-53770": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53770",
+"affects": "Microsoft SharePoint Enterprise Server 2016 and 2 more products",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-29",
+"desc": "Deserialization of untrusted data in on-premises Microsoft SharePoint Server allows an unauthorized attacker to execute code over a network. Microsoft is aware that an exploit for CVE-2025-53770 exists in the wild. Microsoft is preparing and fully testing a comprehensive update to address this vulnerability. In the meantime, please make sure that the mitigation provided in this CVE documentation is in place so that you are protected from exploitation.",
+"disclosed": "2025-07-20",
+"due": "2025-07-21",
+"epss": 0.99999,
+"fixed_in": "Depends on the product",
+"kev": true,
+"kev_added": "2025-07-20",
+"product_count": 3,
+"products": [
+{
+"affected": [
+"16.0.0 to before 16.0.5513.1001"
+],
+"fixed": [
+"16.0.5513.1001"
+],
+"name": "Microsoft SharePoint Enterprise Server 2016"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.10417.20037"
+],
+"fixed": [
+"16.0.10417.20037"
+],
+"name": "Microsoft SharePoint Server 2019"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.18526.20508"
+],
+"fixed": [
+"16.0.18526.20508"
+],
+"name": "Microsoft SharePoint Server Subscription Edition"
+}
+],
+"ransomware": true,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:W/RC:C",
+"vendor": "Microsoft"
+},
+"CVE-2025-53771": {
+"advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-53771",
+"affects": "Microsoft SharePoint Enterprise Server 2016 and 2 more products",
+"cna_cvss": 6.5,
+"cvss": 6.5,
+"date": "2026-12-29",
+"desc": "Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network.",
+"disclosed": "2025-07-20",
+"epss": 0.99836,
+"fixed_in": "Depends on the product",
+"kev": false,
+"product_count": 3,
+"products": [
+{
+"affected": [
+"16.0.0 to before 16.0.5513.1001"
+],
+"fixed": [
+"16.0.5513.1001"
+],
+"name": "Microsoft SharePoint Enterprise Server 2016"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.10417.20037"
+],
+"fixed": [
+"16.0.10417.20037"
+],
+"name": "Microsoft SharePoint Server 2019"
+},
+{
+"affected": [
+"16.0.0 to before 16.0.18526.20508"
+],
+"fixed": [
+"16.0.18526.20508"
+],
+"name": "Microsoft SharePoint Server Subscription Edition"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N/E:P/RL:O/RC:C",
+"vendor": "Microsoft"
 },
 "CVE-2025-54249": {
 "advisory": "https://helpx.adobe.com/security/products/experience-manager/apsb25-90.html",
@@ -10084,6 +10237,18 @@
 "headline": "Turnitin discloses cyberattack on customer-facing systems",
 "sev": "high",
 "summary": "Turnitin, an academic integrity and plagiarism detection platform, confirmed it detected unauthorized access to certain customer-facing systems. The company detected the unauthorized activity during routine security monitoring. The scope and affected data remain unclear pending investigation. Customers should monitor account activity and change credentials if they suspect compromise."
+},
+"605100386d": {
+"cves": [
+"CVE-2025-53770",
+"CVE-2025-53771",
+"CVE-2017-9791",
+"CVE-2020-4429"
+],
+"date": "2026-12-29",
+"headline": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+"sev": "info",
+"summary": "A SANS ISC diary reports a honeypot received SharePoint requests on all 32 days from 4 November to 5 December 2026, 519 in total, including 51 ToolShell exploit POSTs. Most requests checked for backdoors left by others sixteen months after the July 2025 attacks. Four senders sent the exploit attempts, and one, 220.235.41.138, sent payloads with an X-Nuclei header matching public nuclei ToolShell templates."
 },
 "60ccd3ca4d": {
 "cves": [],
