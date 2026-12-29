@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:00:46Z",
+ "updated": "2026-12-29T16:30:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -16695,34 +16695,6 @@
     }
    ],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "9381a719dc",
-   "headline": "Bex supply chain attack dumps secrets into public GitHub Actions logs",
-   "summary": "Attackers pushed malicious commits to the bex-co/bex GitHub repository, modifying CI scripts to steal production credentials and patching the log redactor. Over nearly 2.5 hours, three stages targeted secrets: the first sent data to a remote server, the second printed encoded secrets to public build logs, and the third probably failed. Affected secrets should be treated as exposed; audit CI logs and treat them as an egress channel.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "published": "2026-12-15T16:22:43Z",
-   "added": "2026-12-15T17:30:50Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    },
-    {
-     "id": "T1041",
-     "name": "Exfiltration Over C2 Channel"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
