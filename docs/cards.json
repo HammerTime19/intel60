@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:30:55Z",
+ "updated": "2026-12-29T13:02:20Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -12,6 +12,7 @@
    "CVE-2026-147577",
    "CVE-2026-138442",
    "CVE-2026-156441",
+   "CVE-2026-139968",
    "CVE-2026-152654",
    "CVE-2026-154269",
    "CVE-2026-131530",
@@ -27,6 +28,7 @@
    "CVE-2026-160591",
    "CVE-2026-13403",
    "CVE-2026-159651",
+   "CVE-2026-157642",
    "CVE-2026-146388",
    "CVE-2026-160777",
    "CVE-2026-160619",
@@ -51,6 +53,190 @@
   ]
  },
  "cards": [
+  {
+   "id": "bed8313f9c",
+   "headline": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
+   "summary": "Ikotas Labs demonstrated BunkerBuster (CVE-2026-157642), a Linux kernel flaw that can let traffic from the public IPv6 internet reach an SSH service blocked by the server's firewall. The bypass does not remove SSH's own authentication, and no attacks using the flaw have been reported. Fixes are in kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, but Ubuntu, Debian, RHEL and Amazon Linux stable releases lack fixed kernels.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-157642",
+    "CVE-2026-139281"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "published": "2026-12-29T12:46:39Z",
+   "added": "2026-12-29T13:01:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "text_marks": [
+    "e04ac420",
+    "a383e001",
+    "f4078f7a",
+    "1e1b7e19",
+    "432d7c57",
+    "ef12602c",
+    "d97bf67b",
+    "0f81e114",
+    "d7c8dd6a",
+    "a090222b",
+    "3062580e",
+    "bc81e534",
+    "008d8854",
+    "90ad0e34",
+    "2ce70344",
+    "5e4271cc",
+    "7f8a982f",
+    "121e20d4",
+    "9d8c035f",
+    "e63d31e2",
+    "d4229dec",
+    "c39ae6d1",
+    "7f731fed",
+    "ac3b640d",
+    "0e72aa86",
+    "07b7ad6b",
+    "04b9e8de",
+    "6b01ca5f",
+    "8829b5d2",
+    "790519fb",
+    "8bc42eb0",
+    "0eaa5932",
+    "fafaba39",
+    "e6b0ec1b",
+    "2e6d56b0",
+    "815008cd"
+   ],
+   "reason": "Firewall bypass to SSH demonstrated; several major distributions haven't shipped",
+   "thread": "CVE-2026-157642",
+   "cve_info": {
+    "CVE-2026-157642": {
+     "kev": false,
+     "epss": 0.00295,
+     "pct": 0.23152,
+     "cvss": null,
+     "sev": null,
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
+     "disclosed": "2026-12-22",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "3.10.23 to before 3.11",
+        "3.12.4 to before 3.13",
+        "3.13 onwards"
+       ],
+       "fixed": [
+        "3.11",
+        "3.13",
+        "6.6.166",
+        "6.12.123",
+        "6.18.69",
+        "7.3.10"
+       ]
+      }
+     ],
+     "affects": "Linux 3.10.23 to before 3.11, 3.12.4 to before 3.13, 3.13 onwards",
+     "fixed_in": "3.11, 3.13, 6.6.166, 6.12.123 and 3 more",
+     "rec_at": "2026-12-29T13:02:16Z"
+    },
+    "CVE-2026-139281": {
+     "kev": false,
+     "epss": 0.01625,
+     "pct": 0.77621,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
+     "disclosed": "2026-11-30",
+     "vendor": "Linux",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Linux",
+       "affected": [
+        "2.6.15 onwards"
+       ],
+       "fixed": [
+        "5.10.275",
+        "5.15.226",
+        "6.1.193",
+        "6.6.163",
+        "6.12.119",
+        "6.18.65"
+       ]
+      }
+     ],
+     "affects": "Linux 2.6.15 onwards",
+     "fixed_in": "5.10.275, 5.15.226, 6.1.193, 6.6.163 and 4 more",
+     "cna_cvss": 9.1,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-29T13:02:16Z"
+    }
+   },
+   "cve_checked": "2026-12-29T13:01:30Z",
+   "ai_severity": "high",
+   "why": [
+    "no known attacks",
+    "not scored yet"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    }
+   ]
+  },
+  {
+   "id": "eae6832c99",
+   "headline": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "summary": "Livewire released version 4.4.14 to fix a critical flaw that could let unauthenticated attackers execute PHP code. An application is exposed if an attacker can reach any Livewire component using the WithPagination trait, including components behind open registration. Exploitation could expose the APP_KEY, configuration and database records. Users who suspect they were targeted before upgrading to 4.4.14 are recommended to rotate APP_KEY and other credentials stored in the configuration.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "published": "2026-12-29T12:31:15Z",
+   "added": "2026-12-29T13:01:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "text_marks": [
+    "5ff62d9a",
+    "fe30e8c4",
+    "2354bb1c",
+    "7cab45fd",
+    "fd611556",
+    "8a36acd4",
+    "e5910d5d",
+    "64fc76e4",
+    "0522acd4",
+    "20728e83",
+    "bdac7e59",
+    "711ae09f"
+   ],
+   "reason": "Critical flaw in Laravel framework Livewire could allow RCE; Livewire mentions n",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Critical flaw in Laravel framework Livewire could allow RCE; Livewire mentions n"
+   ],
+   "timeline": []
+  },
   {
    "id": "b6e5344697",
    "headline": "Red Hat takes Ansible Galaxy offline following security breach",
@@ -180,7 +366,181 @@
     "e9dca462"
    ],
    "reason": "Supply-chain registry breach, exposed credentials and malicious code",
-   "updated": "2026-12-29T12:28:42Z"
+   "updated": "2026-12-29T12:28:42Z",
+   "reread": true
+  },
+  {
+   "id": "5c20871dab",
+   "headline": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "summary": "CISA added three flaws to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation: an authentication bypass in SonicWall SMA 1000 appliances (CVE-2026-152654, CVSS 9.8), a code injection in Six Apart Movable Type (CVE-2026-139968, CVSS 9.3), and a missing authentication flaw in Rocket Terminal Emulator Web Edition (CVE-2026-155261). Rocket urges RTE Web customers to update to 10.3.1.5 and, upgraded or not, change mainframe credentials stored in RTE Web or WDM sessions.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-152654",
+    "CVE-2026-139968",
+    "CVE-2026-155261"
+   ],
+   "watch": [
+    "SonicWall"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "published": "2026-12-29T12:03:05Z",
+   "added": "2026-12-29T13:01:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "text_marks": [
+    "4acbca21",
+    "17c6ed9b",
+    "a3bf7cbc",
+    "63dae259",
+    "dda29cad",
+    "253ed3a2",
+    "52ee645a",
+    "2eda190e"
+   ],
+   "reason": "CISA cites active exploitation of appliance and CMS flaws, CVSS up to 9.8",
+   "roundup": true,
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-29T12:03:05Z",
+    "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-152654": {
+     "kev": true,
+     "epss": 0.01991,
+     "pct": 0.81857,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+     "disclosed": "2026-12-17",
+     "vendor": "SonicWall",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "SMA1000",
+       "affected": [
+        "12.4.3-03670 (platform-hotfix) and older versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
+     "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T13:02:16Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    },
+    "CVE-2026-139968": {
+     "kev": true,
+     "epss": 0.02231,
+     "pct": 0.83826,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T13:02:16Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    },
+    "CVE-2026-155261": {
+     "kev": true,
+     "epss": 0.00584,
+     "pct": 0.49252,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+     "disclosed": "2026-12-18",
+     "vendor": "Rocket Software",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
+       "affected": [
+        "10.0.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
+     "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "rec_at": "2026-12-29T13:02:16Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T13:01:50Z",
+   "ai_severity": "high",
+   "why": [
+    "CVE-2026-139968",
+    "exploited (CISA)",
+    "CVSS 9.3",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": []
   },
   {
    "id": "605100386d",
@@ -1833,7 +2193,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T08:03:10Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -3631,7 +3991,7 @@
      "pct": 0.21662
     }
    },
-   "cve_checked": "2026-12-29T07:01:06Z",
+   "cve_checked": "2026-12-29T13:02:16Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -3808,7 +4168,7 @@
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-29T08:00:44Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -5606,7 +5966,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T19:57:41Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "epss0": 0.01089,
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
@@ -5841,7 +6201,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T00:31:00Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -5867,7 +6227,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-29T00:31:00Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -5893,7 +6253,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-29T00:31:00Z",
+     "rec_at": "2026-12-29T13:02:16Z",
      "epss0": 0.00699
     }
    },
@@ -16354,130 +16714,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "3b9e5235c2",
-   "headline": "Deutz AG supply chain attack targets engine-diagnostic software customers",
-   "summary": "Hackers compromised the update service for Deutz AG's SerDia engine-diagnostic software, affecting an estimated 1,000+ devices across hundreds of enterprises with credential-stealing malware. Infections were observed from December 2. Malicious scripts harvested browser sessions, Windows credentials, SSH keys and cloud tokens. Microsoft says the attack was likely automated using the AOF agentic framework. Isolate affected devices, rotate credentials and block the updater pending vendor guidance.",
-   "severity": "critical",
-   "category": "Malware",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "published": "2026-12-15T12:54:33Z",
-   "added": "2026-12-15T13:00:45Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "62d3a9ee52",
-   "headline": "Suspected AI agent exploits Citrix NetScaler flaw, steals configs",
-   "summary": "A suspected AI agent exploited CVE-2026-141110 (CVSS 9.4) in Citrix NetScaler SVM to bypass authentication and steal configurations in a six-hour attack. The vulnerability affects NetScaler ADC, Gateway, and SVM versions 13.1 and 14.1. Citrix released patches last week. Organizations should apply updates immediately, restrict SVM management interface access, and isolate it from untrusted networks.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-141110"
-   ],
-   "watch": [
-    "Citrix"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "published": "2026-12-15T12:35:00Z",
-   "added": "2026-12-15T13:30:46Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-141110": {
-     "kev": false,
-     "epss": 0.08817,
-     "pct": 0.95458,
-     "cvss": 9.4,
-     "sev": "critical",
-     "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
-     "epss0": 0.00781,
-     "disclosed": "2026-12-10",
-     "vendor": "Citrix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NetScaler SVM",
-       "affected": [
-        "before 14.1-73.64",
-        "before 13.1-64.43"
-       ],
-       "fixed": [
-        "14.1-73.64",
-        "13.1-64.43"
-       ]
-      }
-     ],
-     "affects": "NetScaler SVM before 14.1-73.64, before 13.1-64.43",
-     "fixed_in": "14.1-73.64, 13.1-64.43",
-     "advisory": "https://support.citrix.com/support-home/kbsearch/article?articleNumber=CTX697390",
-     "cna_cvss": 9.4,
-     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-23T15:31:28Z"
-    }
-   },
-   "cve_checked": "2026-12-15T13:30:46Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-15T12:35:00Z",
-    "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-141110",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (reported by The Hacker News)",
-    "CVSS 9.4"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-10",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "exploited",
-     "text": "Suspected AI agent exploits Citrix NetScaler flaw, steals configs",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-    }
-   ]
   }
  ]
 }

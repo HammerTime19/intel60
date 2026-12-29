@@ -3653,13 +3653,37 @@
 "vendor": "ServiceNow"
 },
 "CVE-2026-139281": {
+"affects": "Linux 2.6.15 onwards",
+"cna_cvss": 9.1,
 "cvss": 9.1,
-"date": "2026-12-03",
+"date": "2026-12-29",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
+"disclosed": "2026-11-30",
 "epss": 0.01625,
 "epss0": 0.01045,
+"fixed_in": "5.10.275, 5.15.226, 6.1.193, 6.6.163 and 4 more",
 "kev": false,
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"2.6.15 onwards"
+],
+"fixed": [
+"5.10.275",
+"5.15.226",
+"6.1.193",
+"6.6.163",
+"6.12.119",
+"6.18.65"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+"vendor": "Linux"
 },
 "CVE-2026-139934": {
 "cvss": 9.8,
@@ -3676,7 +3700,7 @@
 "affects": "Movable Type and 3 more products",
 "cna_cvss": 9.8,
 "cvss": 9.3,
-"date": "2026-12-23",
+"date": "2026-12-29",
 "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
 "disclosed": "2026-12-23",
 "due": "2026-12-31",
@@ -5954,7 +5978,7 @@
 "affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
 "cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-12-18",
+"date": "2026-12-29",
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
 "disclosed": "2026-12-17",
 "due": "2026-12-31",
@@ -6092,7 +6116,7 @@
 "affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
 "cna_cvss": 7.2,
 "cvss": 7.2,
-"date": "2026-12-28",
+"date": "2026-12-29",
 "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
 "disclosed": "2026-12-18",
 "due": "2026-12-31",
@@ -6264,6 +6288,36 @@
 "6.18.69",
 "7.3.10",
 "7.4"
+],
+"name": "Linux"
+}
+],
+"rec_at": true,
+"vendor": "Linux"
+},
+"CVE-2026-157642": {
+"affects": "Linux 3.10.23 to before 3.11, 3.12.4 to before 3.13, 3.13 onwards",
+"date": "2026-12-29",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
+"disclosed": "2026-12-22",
+"epss": 0.00295,
+"fixed_in": "3.11, 3.13, 6.6.166, 6.12.123 and 3 more",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.10.23 to before 3.11",
+"3.12.4 to before 3.13",
+"3.13 onwards"
+],
+"fixed": [
+"3.11",
+"3.13",
+"6.6.166",
+"6.12.123",
+"6.18.69",
+"7.3.10"
 ],
 "name": "Linux"
 }
@@ -10112,6 +10166,17 @@
 "sev": "high",
 "summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has been attributed to more than 2,890 successful logins across 286 identities, Huntress says. Emails from compromised trusted contacts lead victims to a spoofed Microsoft sign-in page. In as little as 18 seconds after signing in, the kit enrolls an attacker-controlled authenticator, giving a path to business email compromise that survives password resets."
 },
+"5c20871dab": {
+"cves": [
+"CVE-2026-152654",
+"CVE-2026-139968",
+"CVE-2026-155261"
+],
+"date": "2026-12-29",
+"headline": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+"sev": "critical",
+"summary": "CISA added three flaws to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation: an authentication bypass in SonicWall SMA 1000 appliances (CVE-2026-152654, CVSS 9.8), a code injection in Six Apart Movable Type (CVE-2026-139968, CVSS 9.3), and a missing authentication flaw in Rocket Terminal Emulator Web Edition (CVE-2026-155261). Rocket urges RTE Web customers to update to 10.3.1.5 and, upgraded or not, change mainframe credentials stored in RTE Web or WDM sessions."
+},
 "5c6c31b6a9": {
 "cves": [],
 "date": "2026-11-03",
@@ -13172,6 +13237,16 @@
 "sev": "high",
 "summary": "BTCPay Server, an open-source cryptocurrency payment processor, warns that attackers are draining hot wallets on instances running older versions. The maintainer urges users to install the latest version immediately to mitigate theft risks. Defenders should update all BTCPay Server instances and review wallet security controls."
 },
+"bed8313f9c": {
+"cves": [
+"CVE-2026-157642",
+"CVE-2026-139281"
+],
+"date": "2026-12-29",
+"headline": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
+"sev": "high",
+"summary": "Ikotas Labs demonstrated BunkerBuster (CVE-2026-157642), a Linux kernel flaw that can let traffic from the public IPv6 internet reach an SSH service blocked by the server's firewall. The bypass does not remove SSH's own authentication, and no attacks using the flaw have been reported. Fixes are in kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, but Ubuntu, Debian, RHEL and Amazon Linux stable releases lack fixed kernels."
+},
 "bf2f6d03dd": {
 "cves": [],
 "date": "2026-12-08",
@@ -14330,6 +14405,13 @@
 "headline": "Microsoft patch fixes RCE bug in Windows Paint",
 "sev": "high",
 "summary": "Microsoft has released a patch for a remote code execution vulnerability in Microsoft Paint that was disclosed last month with unclear messaging about availability. The fix addresses a serious flaw in widely deployed software. Users should apply the patch promptly to mitigate exploitation risk."
+},
+"eae6832c99": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+"sev": "high",
+"summary": "Livewire released version 4.4.14 to fix a critical flaw that could let unauthenticated attackers execute PHP code. An application is exposed if an attacker can reach any Livewire component using the WithPagination trait, including components behind open registration. Exploitation could expose the APP_KEY, configuration and database records. Users who suspect they were targeted before upgrading to 4.4.14 are recommended to rotate APP_KEY and other credentials stored in the configuration."
 },
 "eb2a7f886e": {
 "cves": [],
