@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:30:47Z",
+ "updated": "2026-12-29T10:00:43Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -1246,7 +1246,8 @@
    "why": [
     "Active exploitation; the flaw can give access to every mailbox on a server"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "d98d15f21a",
@@ -16129,24 +16130,6 @@
    ],
    "text_at": "2026-12-15T11:14:19Z",
    "updated": "2026-12-15T11:14:19Z"
-  },
-  {
-   "id": "8a136bc71d",
-   "headline": "Microsoft: November updates may cause freezes without TPM 2.0",
-   "summary": "Microsoft warned that Windows 11 virtual desktop (VDI) devices without TPM 2.0, or with certain third-party virtual TPMs, may see high CPU usage, startup or sign-in delays and freezes after November 2026 security updates. Event Viewer might report KeyPreGenTask failures. Microsoft recommends enabling TPM 2.0 or temporarily using Known Issue Rollback. December update failures are also under investigation.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
-   "published": "2026-12-15T09:54:27Z",
-   "added": "2026-12-15T10:00:51Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
