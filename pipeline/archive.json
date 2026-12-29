@@ -10470,6 +10470,13 @@
 "sev": "high",
 "summary": "PHP patches CVE-2026-126714, a flaw in default file-based session storage that allows attackers to inject chosen objects by interrupting session writes. When combined with gadget chains in applications, the injected objects enable remote code execution. The vulnerability affects PHP's core session handling. Administrators should apply PHP patches immediately."
 },
+"64944d28a8": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+"sev": "info",
+"summary": "Russia's FSB said it arrested the head of a Russian cybersecurity company, accusing him of using client network access to help Ukrainian intelligence from 2025 to 2026. He faces up to life in prison for high treason. Authorities have not named him or the company, and did not say whether Ukraine obtained any data. Footage suggests the arrest may have happened months before the announcement."
+},
 "649e0d8b07": {
 "cves": [
 "CVE-2026-83844"
@@ -12997,9 +13004,9 @@
 "CVE-2026-159651"
 ],
 "date": "2026-12-29",
-"headline": "Red Hat takes Ansible Galaxy offline following security breach",
+"headline": "Red Hat Investigating Ansible Galaxy Hack",
 "sev": "high",
-"summary": "Red Hat has taken the Ansible Galaxy public registry offline while it investigates a breach reported by Lava on December 26. Lava says attackers exploited a zero-day in Galaxy's import worker on December 7, uploaded malicious collections and stole administrator credentials. Users who ever signed in with GitHub should rotate Galaxy API tokens and revoke the app; all users should audit downloads since December 7."
+"summary": "Red Hat is investigating a breach of Ansible Galaxy, offline since December 26. Lava traced the intrusion to a December 7 attack exploiting a zero-day in how Galaxy handled uploaded collections, with output leaking into public logs. Lava says self-hosted registries are also likely at risk; users are urged to check every collection downloaded since December 7."
 },
 "b80a24c893": {
 "cves": [],
