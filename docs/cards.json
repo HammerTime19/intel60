@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:30:36Z",
+ "updated": "2026-12-29T00:00:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -20,7 +20,6 @@
    "CVE-2026-155101",
    "CVE-2026-141110",
    "CVE-2026-149118",
-   "CVE-2026-127227",
    "CVE-2026-114015",
    "CVE-2026-142621",
    "CVE-2026-126983",
@@ -33,16 +32,13 @@
    "CVE-2025-55182",
    "CVE-2026-42271",
    "CVE-2026-42208",
-   "CVE-2025-43520",
    "CVE-2026-0740",
-   "CVE-2026-43284",
    "CVE-2026-32475",
    "CVE-2022-0434",
    "CVE-2026-15748",
    "CVE-2026-5718",
    "CVE-2026-13001",
-   "CVE-2026-18351",
-   "CVE-2026-43499"
+   "CVE-2026-18351"
   ]
  },
  "cards": [
@@ -513,7 +509,8 @@
    "why": [
     "Unauthorized access to event systems, no data theft found"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "7eaa7eb58a",
@@ -15233,268 +15230,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "135baa98ec",
-   "headline": "CISA adds VMware vCenter improper authentication flaw to KEV",
-   "summary": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in Directory Service (vmdir) that allows unauthenticated remote attackers to bypass authentication and perform privileged operations, including administrator account creation. No exploitation in the wild reported yet. CISA added CVE-2026-123903 to the KEV catalog with a federal patching deadline of December 18, 2026.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-123903"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
-   "published": "2026-12-15T00:00:00Z",
-   "added": "2026-12-15T18:00:44Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-123903": {
-     "kev": true,
-     "epss": 0.83139,
-     "pct": 0.99685,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
-     "epss0": 0.20709,
-     "jump": {
-      "from": 0.20709,
-      "at": "2026-12-16T17:00:52Z"
-     },
-     "disclosed": "2026-11-26",
-     "vendor": "VMware",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "VMware vCenter Server",
-       "affected": [
-        "9.1.x.x to before 9.1.2",
-        "9.0.x.x to before 9.0.2.0300",
-        "8.0 to before 8.0 U3m"
-       ],
-       "fixed": [
-        "9.1.2",
-        "9.0.2.0300",
-        "8.0 U3m"
-       ]
-      },
-      {
-       "name": "VMware Cloud Foundation",
-       "affected": [
-        "5.x to before 5.2.5"
-       ],
-       "fixed": [
-        "5.2.5"
-       ]
-      },
-      {
-       "name": "VMware Telco Cloud Platform",
-       "affected": [
-        "3.0",
-        "4.x",
-        "5.0.x",
-        "5.1.x",
-        "5.2"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "VMware Telco Cloud Infrastructure",
-       "affected": [
-        "3.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "VMware vCenter Server and 3 more products",
-     "fixed_in": "Depends on the product",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-15",
-     "due": "2026-12-18",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-15T18:00:44Z",
-   "thread": "CVE-2026-123903",
-   "stories": [
-    {
-     "at": "2026-12-15T00:00:00Z",
-     "id": "135baa98ec",
-     "headline": "CISA adds VMware vCenter improper authentication flaw to KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903"
-    },
-    {
-     "at": "2026-12-16T05:46:48Z",
-     "id": "7241a00f6f",
-     "headline": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    }
-   ],
-   "merged": [
-    "7241a00f6f"
-   ],
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "83% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-11-26",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 18"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "epss",
-     "text": "Exploit odds jumped from 21% to 83%"
-    }
-   ]
-  },
-  {
-   "id": "f515819608",
-   "headline": "CISA adds ONLYOFFICE Workspace RCE flaw to KEV catalog",
-   "summary": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments that allows unauthenticated remote attackers to execute arbitrary commands with service account privileges. The affected authentication page does not validate ViewState data integrity. CISA added CVE-2026-142119 to KEV with a federal patching deadline of December 18, 2026.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-142119"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
-   "published": "2026-12-15T00:00:00Z",
-   "added": "2026-12-15T18:00:44Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-142119": {
-     "kev": true,
-     "epss": 0.34091,
-     "pct": 0.98484,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "ONLYOFFICE Workspace versions 12.8 and earlier running on Mono do not validate the integrity of ViewState data on the affected authentication page. An unauthenticated remote attacker can exploit this weakness to execute arbitrary commands with the privileges of the ONLYOFFICE service account.",
-     "epss0": 0.05861,
-     "jump": {
-      "from": 0.05861,
-      "at": "2026-12-16T17:00:52Z"
-     },
-     "disclosed": "2026-12-07",
-     "vendor": "OnlyOffice",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "OnlyOffice Workspace",
-       "affected": [
-        "1.0 to 12.8.0"
-       ],
-       "fixed": [
-        "12.9.0"
-       ]
-      }
-     ],
-     "affects": "OnlyOffice Workspace 1.0 to 12.8.0",
-     "fixed_in": "12.9.0",
-     "solution": "Upgrade to ONLYOFFICE Workspace 12.9.0 or later.",
-     "advisory": "https://www.onlyoffice.com/blog/2026/11/onlyoffice-workspace-12-9",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-15",
-     "due": "2026-12-18",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-15T18:00:51Z",
-   "thread": "CVE-2026-142119",
-   "stories": [
-    {
-     "at": "2026-12-15T00:00:00Z",
-     "id": "f515819608",
-     "headline": "CISA adds ONLYOFFICE Workspace RCE flaw to KEV catalog",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119"
-    },
-    {
-     "at": "2026-12-16T05:46:48Z",
-     "id": "7241a00f6f",
-     "headline": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    }
-   ],
-   "merged": [
-    "7241a00f6f"
-   ],
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "34% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-07",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 18"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "VMware vCenter and ONLYOFFICE flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "epss",
-     "text": "Exploit odds jumped from 6% to 34%"
-    }
-   ]
   }
  ]
 }
