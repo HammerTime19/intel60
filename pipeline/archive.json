@@ -6068,11 +6068,11 @@
 "affects": "Anacron 2.3-46 to before 2.3-53.1",
 "cna_cvss": 7.0,
 "cvss": 7.0,
-"date": "2026-12-25",
-"desc": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+"date": "2026-12-29",
+"desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
 "disclosed": "2026-12-24",
 "epss": 0.00428,
-"epss0": 0.00176,
+"epss0": 0.00428,
 "fixed_in": "2.3-53.1",
 "kev": false,
 "product_count": 1,
@@ -6120,6 +6120,64 @@
 "sev": "high",
 "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "Vim"
+},
+"CVE-2026-160619": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "NG, MF before 26.0.8, before 25.0.15",
+"cna_cvss": 9.2,
+"cvss": 9.2,
+"date": "2026-12-24",
+"desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "NG, MF"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PaperCut"
+},
+"CVE-2026-160620": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
+"cna_cvss": 9.2,
+"cvss": 9.2,
+"date": "2026-12-24",
+"desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "PaperCut NG, PaperCut MF"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PaperCut"
 },
 "CVE-2026-18351": {
 "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
@@ -6924,19 +6982,38 @@
 "sev": "high"
 },
 "CVE-2026-90436": {
+"advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+"affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
+"cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-11-18",
+"date": "2026-12-29",
 "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
+"disclosed": "2026-11-06",
 "due": "2026-11-21",
-"epss": 0.6022,
-"epss0": 0.01128,
+"epss": 0.71864,
+"epss0": 0.71864,
 "jump": {
 "at": "2026-12-01T17:11:16Z",
 "from": 0.01128
 },
 "kev": true,
+"kev_added": "2026-11-18",
 "name": "Apache Axis Unsafe Reflection Vulnerability",
-"sev": "critical"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"1.4 and earlier"
+],
+"fixed": [],
+"name": "Apache Axis 1.x (EOL)"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-90817": {
 "cvss": 9.8,
@@ -11397,6 +11474,15 @@
 "sev": "high",
 "summary": "A flaw in glibc since November 2000 could allow local attackers to escalate privileges via setuid programs using the OUTPUT_CHARSET environment variable. CVE-2026-136270 (CVSS 7.8) affects glibc 2.2 through 2.44. Fixed packages are out for Ubuntu 26.10, 26.04 LTS, 24.04 LTS, 22.04 LTS and Debian 13 and 12. No public exploitation reported; rebooting is advised after patching."
 },
+"94b0dd7a8d": {
+"cves": [
+"CVE-2026-90436"
+],
+"date": "2026-12-29",
+"headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+"sev": "critical",
+"summary": "Citrix said an attacker broke into its cloud Endpoint Management service and copied customer data on December 24. Citrix advises all cloud customers to rotate every configured credential, including AD, Entra ID, Wi-Fi, VPN and Apple VPP/DEP secrets, renew APNs certificates, and expect phishing. Exploits hit unmitigated self-hosted XenMobile Server too; install the updated Hotfix versions, and confirm Rolling Patch 15 or 10 builds include the fix."
+},
 "94b0f5e33b": {
 "cves": [
 "CVE-2026-43499",
@@ -11965,11 +12051,14 @@
 "summary": "A threat actor breached ScyllaDB's Scylla Cloud platform between December 16 and 19, reading data from some customer clusters after moving from a zero-day and exposed Jenkins credentials to production. Eleven customers were affected and exfiltration was seen on a small set of clusters. Attackers accessed source code, Terraform state, and customer credentials. ScyllaDB rotated secrets and redeployed its build monitor."
 },
 "a6c398fd22": {
-"cves": [],
+"cves": [
+"CVE-2026-160619",
+"CVE-2026-160620"
+],
 "date": "2026-12-24",
-"headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-"sev": "high",
-"summary": "PaperCut warns that targeted attacks are exploiting unnamed zero-day flaws in internet-reachable PaperCut NG/MF servers, using multi-step chains that Anthropic's security researchers identified. Fixes are due December 28 at 23:00 UTC for versions 26.0.8 and 25.0.15, with no backports to version 24 or earlier. Customers on PaperCut NG/MF version 24 or earlier should upgrade to version 26 to receive the fixes."
+"headline": "PaperCut patches seven NG/MF flaws after chained attacks",
+"sev": "critical",
+"summary": "PaperCut released fixes in versions 26.0.8 and 25.0.15 for NG and MF print management software, covering seven vulnerabilities, two rated critical (CVSS 9.2 under CVSS 4.0): CVE-2026-160619 and CVE-2026-160620. Attackers chained up to four flaws to run code on internet-facing servers in a small number of targeted attacks. Patching does not remove existing compromise: check for unfamiliar admin-like accounts, unexpected .jar files in server/lib-ext, and outbound connections to 89.124.117.240, and rebuild if compromised. Sites on 24.x or earlier get no fix."
 },
 "a6d0e88b74": {
 "cves": [],
@@ -12387,6 +12476,15 @@
 "headline": "SonicWall Gen 6 firewalls receive no more security patches",
 "sev": "high",
 "summary": "SonicWall has ended security support for Generation 6 firewalls and urges customers to retire and replace them immediately. The devices will no longer receive patches even for critical vulnerabilities. With AI-assisted attacks accelerating exploitation of unsupported edge devices, internet-facing Gen 6 firewalls face imminent active targeting. Organizations must decommission these devices or accept elevated security risk."
+},
+"b6e5344697": {
+"cves": [
+"CVE-2026-159651"
+],
+"date": "2026-12-29",
+"headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+"sev": "high",
+"summary": "StepSecurity said attackers compromised Ansible Galaxy and uploaded credential-stealing collections, the last of which queries its database for users' GitHub OAuth tokens. The Ansible team took Galaxy offline Saturday and says it rotated credentials and ended every session; the site was still offline when reported. The team's notice doesn't say whether GitHub access was revoked; researchers advise anyone who ever signed in with GitHub to revoke it."
 },
 "b80a24c893": {
 "cves": [],
@@ -12818,6 +12916,13 @@
 "headline": "26,400 valid cloud AI credentials exposed Gitee repos",
 "sev": "high",
 "summary": "A researcher found 26,400 working developer credentials left in public code repositories on Gitee, a Chinese code-hosting platform. Scanning 7.25 million public repos revealed mostly cloud and AI service keys that attackers could abuse immediately. Anyone with access to these repositories could use the exposed credentials to compromise accounts and cloud infrastructure. Developers should rotate exposed credentials urgently and use secrets management tools to prevent similar leaks."
+},
+"c9f91b395d": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+"sev": "high",
+"summary": "Lantern still signs its direct-download Android APKs with a key exposed in its December breach, and a test build released Sunday carries that signature. There is no public evidence of misuse, but whoever holds the key can sign updates that installed direct-download apps would accept, though delivery is separate. Google Play uploads now use a new key, and the Linux repository and Spark signing keys were rotated."
 },
 "cb673b121b": {
 "cves": [
@@ -13435,9 +13540,9 @@
 "e0e651f89c": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+"headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
 "sev": "high",
-"summary": "Attackers are exploiting a critical, unauthenticated flaw, dubbed Halo2Shell, in unpatched self-hosted HaloPSA servers, after a public exploit chain appeared December 27. The bug can lead to remote code execution with SYSTEM privileges. Halo has taken its hosted platform offline briefly and says hosted instances are patched, but self-hosted customers must take instances offline and apply the published patch."
+"summary": "Halo confirmed limited exploitation of the Halo2Shell zero-day in unpatched self-hosted HaloPSA servers, after researcher Sean Bales published a proof of concept. The flaw, which has no CVE, grants administrator access and command execution on the Windows server; researcher Sean Bales says up to SYSTEM. Hosted instances were patched. Upgrade to 2.250.115 (stable) or 2.264.9 (beta) and check for compromise; upgrading does not remove an attacker who already got in."
 },
 "e12779d580": {
 "cves": [],

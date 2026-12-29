@@ -1,11 +1,12 @@
 {
- "updated": "2026-12-29T04:30:39Z",
+ "updated": "2026-12-29T04:36:18Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
    "CVE-2026-125615",
    "CVE-2024-37152",
    "CVE-2026-142383",
+   "CVE-2026-90436",
    "CVE-2026-145717",
    "CVE-2026-131524",
    "CVE-2026-147577",
@@ -26,7 +27,9 @@
    "CVE-2026-160591",
    "CVE-2026-13403",
    "CVE-2026-159651",
-   "CVE-2026-146388"
+   "CVE-2026-146388",
+   "CVE-2026-160619",
+   "CVE-2026-160620"
   ],
   "older": [
    "CVE-2025-55182",
@@ -42,6 +45,639 @@
   ]
  },
  "cards": [
+  {
+   "id": "a6c398fd22",
+   "headline": "PaperCut patches seven NG/MF flaws after chained attacks",
+   "summary": "PaperCut released fixes in versions 26.0.8 and 25.0.15 for NG and MF print management software, covering seven vulnerabilities, two rated critical (CVSS 9.2 under CVSS 4.0): CVE-2026-160619 and CVE-2026-160620. Attackers chained up to four flaws to run code on internet-facing servers in a small number of targeted attacks. Patching does not remove existing compromise: check for unfamiliar admin-like accounts, unexpected .jar files in server/lib-ext, and outbound connections to 89.124.117.240, and rebuild if compromised. Sites on 24.x or earlier get no fix.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+   "published": "2026-12-24T13:02:50Z",
+   "added": "2026-12-24T13:30:48Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    }
+   ],
+   "roundup": true,
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-24T13:02:50Z",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "rules",
+   "why": [
+    "CVE-2026-160619",
+    "exploited (reported by BleepingComputer)",
+    "CVSS 9.2",
+    "no login needed"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "exploited",
+     "text": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "PaperCut patches seven NG/MF flaws after chained attacks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-24T13:02:50Z",
+     "id": "a6c398fd22",
+     "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T16:02:30Z",
+     "id": "c56c5ab286",
+     "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "at": "2026-12-28T07:27:09Z",
+     "id": "e8b4068bee",
+     "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    },
+    {
+     "at": "2026-12-29T03:36:54Z",
+     "id": "fe77d07c53",
+     "headline": "PaperCut patches seven NG/MF flaws after chained attacks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+    }
+   ],
+   "merged": [
+    "c56c5ab286",
+    "e8b4068bee",
+    "fe77d07c53"
+   ],
+   "text_at": "2026-12-29T03:36:54Z",
+   "updated": "2026-12-29T04:36:16Z",
+   "cve_info": {
+    "CVE-2026-160619": {
+     "kev": false,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T04:36:10Z"
+    },
+    "CVE-2026-160620": {
+     "kev": false,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "PaperCut NG, PaperCut MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T04:36:10Z"
+    }
+   },
+   "proven": true,
+   "source_title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "text_marks": [
+    "ed288aaa",
+    "47ab1abb",
+    "00d91e88",
+    "f8698b9d",
+    "ee8a2b99",
+    "cc3eecae",
+    "0c153296",
+    "46234168",
+    "70d6e338",
+    "bf30d386",
+    "521ea0b7",
+    "ab9c8793",
+    "5bbbdfe3",
+    "47a12819",
+    "0d5cff66",
+    "86a995e3",
+    "b8409e62",
+    "09453d71",
+    "6199ca82",
+    "06df49da",
+    "e82bc07b",
+    "e517d654",
+    "4561c7bc",
+    "2c25df9b",
+    "1a7bb662",
+    "f1446a55",
+    "d4c72ecf",
+    "0f01c6fb",
+    "0490e6fb",
+    "415b736e",
+    "4aeb0ca9",
+    "84deaf3e",
+    "b9028d14",
+    "96eca496"
+   ],
+   "reason": "Active targeted attacks on internet-facing servers; critical flaws"
+  },
+  {
+   "id": "e0e651f89c",
+   "headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "summary": "Halo confirmed limited exploitation of the Halo2Shell zero-day in unpatched self-hosted HaloPSA servers, after researcher Sean Bales published a proof of concept. The flaw, which has no CVE, grants administrator access and command execution on the Windows server; researcher Sean Bales says up to SYSTEM. Hosted instances were patched. Upgrade to 2.250.115 (stable) or 2.264.9 (beta) and check for compromise; upgrading does not remove an attacker who already got in.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+   "published": "2026-12-28T03:49:24Z",
+   "added": "2026-12-28T05:31:20Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Exploited zero-day, public PoC, administrator access and command execution"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "exploited",
+     "text": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T03:49:24Z",
+     "id": "e0e651f89c",
+     "headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+     "at": "2026-12-28T19:59:35Z",
+     "id": "769f87ec4a",
+     "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-29T04:18:04Z",
+     "id": "e81137fbc7",
+     "headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    }
+   ],
+   "merged": [
+    "769f87ec4a",
+    "e81137fbc7"
+   ],
+   "exploited": {
+    "by": "BleepingComputer",
+    "at": "2026-12-28T19:59:35Z",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "state": "yes"
+   },
+   "text_at": "2026-12-29T04:18:04Z",
+   "updated": "2026-12-29T04:18:04Z",
+   "proven": true,
+   "source_title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "text_marks": [
+    "b6ec34e8",
+    "a2fd9804",
+    "d2cc8c86",
+    "eb55d929",
+    "efa8d5ae",
+    "28ae9df6",
+    "dcc09705",
+    "c7d839b7",
+    "e2531c27",
+    "d0105653",
+    "312dc2c7",
+    "3459b0e1",
+    "eed1682c",
+    "aaf0252c",
+    "0b985322",
+    "0c282b90",
+    "7337df23"
+   ],
+   "reason": "Exploited zero-day, public PoC, administrator access and command execution"
+  },
+  {
+   "id": "c9f91b395d",
+   "headline": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "summary": "Lantern still signs its direct-download Android APKs with a key exposed in its December breach, and a test build released Sunday carries that signature. There is no public evidence of misuse, but whoever holds the key can sign updates that installed direct-download apps would accept, though delivery is separate. Google Play uploads now use a new key, and the Linux repository and Spark signing keys were rotated.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+   "published": "2026-12-29T04:07:44Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "text_marks": [
+    "dda05be9",
+    "5b9f358c",
+    "ceeb76db",
+    "11dfc822",
+    "91fcee58",
+    "a68edd1b",
+    "c93872b5",
+    "e74dcbad",
+    "15928b3a",
+    "a7006548",
+    "25de62ec",
+    "81a224f7",
+    "d79aacbd",
+    "7a6a4482",
+    "ae0da988",
+    "6af32531",
+    "5e2e5a21",
+    "335cdcbb",
+    "6e9579d1",
+    "0634755d",
+    "e7e50fa2",
+    "5d88cda2",
+    "749fa302",
+    "25d1267c",
+    "e2a22f23",
+    "75525781",
+    "005deac8",
+    "2066caa0",
+    "f31620b3",
+    "2cf8f08d",
+    "610af9b4",
+    "fba737d7",
+    "ccee168b",
+    "b582fb1c",
+    "9ed5cfb7",
+    "1d8acb7c",
+    "7f4edbc5",
+    "8036171d",
+    "0b57672a",
+    "9214c19e",
+    "8b491cc4",
+    "e87de225",
+    "7c365840",
+    "766c892b",
+    "c406880b",
+    "421f1824",
+    "b5283f23",
+    "913eb548",
+    "788aa1dd",
+    "78613f7a"
+   ],
+   "reason": "Exposed signing key still in use; no misuse seen",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Exposed signing key still in use; no misuse seen"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "94b0dd7a8d",
+   "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "summary": "Citrix said an attacker broke into its cloud Endpoint Management service and copied customer data on December 24. Citrix advises all cloud customers to rotate every configured credential, including AD, Entra ID, Wi-Fi, VPN and Apple VPP/DEP secrets, renew APNs certificates, and expect phishing. Exploits hit unmitigated self-hosted XenMobile Server too; install the updated Hotfix versions, and confirm Rolling Patch 15 or 10 builds include the fix.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "watch": [
+    "Entra",
+    "Citrix"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+   "published": "2026-12-29T03:48:40Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "text_marks": [
+    "dd4803b5",
+    "1099501c",
+    "4cfd657e",
+    "e7de6d99",
+    "86ec73a0",
+    "d2367bee",
+    "c23530b0",
+    "c5005428",
+    "b0e2dd95",
+    "b81d5a94",
+    "c0a089f6",
+    "86dd5a4c",
+    "c98fcb16",
+    "86dbe42f",
+    "bb32466c",
+    "e41c6843",
+    "e08a206a",
+    "33e405e7",
+    "a89c76ab",
+    "cfca148b",
+    "8adf296a",
+    "20823c6f",
+    "2812ad68",
+    "de6dae66",
+    "fd09359e",
+    "a6072f59",
+    "fe284d68",
+    "ff12ec61",
+    "b9a6e46a",
+    "43f37c41",
+    "373e7359",
+    "69309c8f",
+    "2cd75c33"
+   ],
+   "reason": "Cloud service breach; secrets exposed; on-prem exploitation",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-90436": {
+     "kev": true,
+     "epss": 0.71864,
+     "pct": 0.99451,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
+     "disclosed": "2026-11-06",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Axis 1.x (EOL)",
+       "affected": [
+        "1.4 and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
+     "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T04:36:10Z",
+     "kev_added": "2026-11-18",
+     "due": "2026-11-21",
+     "ransomware": false,
+     "epss0": 0.71864
+    }
+   },
+   "cve_checked": "2026-12-29T04:35:22Z",
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Cloud service breach; secrets exposed; on-prem exploitation"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "b6e5344697",
+   "headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "summary": "StepSecurity said attackers compromised Ansible Galaxy and uploaded credential-stealing collections, the last of which queries its database for users' GitHub OAuth tokens. The Ansible team took Galaxy offline Saturday and says it rotated credentials and ended every session; the site was still offline when reported. The team's notice doesn't say whether GitHub access was revoked; researchers advise anyone who ever signed in with GitHub to revoke it.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+   "published": "2026-12-29T03:17:05Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "text_marks": [
+    "82a62b3d",
+    "959b4b74",
+    "6e9ae613",
+    "598d2db6",
+    "5a0c20fd",
+    "7ce2314c",
+    "2af0795a",
+    "bf8f84e2",
+    "8fd8bd27",
+    "c8e7b594",
+    "166fc872",
+    "d5a943af",
+    "225c4a35",
+    "a290050d",
+    "5920512e",
+    "47d70493",
+    "8409f6a2",
+    "52d8e016",
+    "9b4a07aa",
+    "82596e38",
+    "97584c02",
+    "2be0bf54",
+    "3c94fd50",
+    "db2e94a3",
+    "b8987859",
+    "5a3c65b6",
+    "db15b762",
+    "c851e7b8",
+    "828dd9bc",
+    "71625c44",
+    "80ea4cab",
+    "c8c39da2",
+    "5cb29d38",
+    "ffa88490",
+    "e9f6c7c4",
+    "ba9e51d9",
+    "eaaa2645",
+    "09bd4c13",
+    "9d9606a9",
+    "0fb6fef2",
+    "519e8db0",
+    "3bdc794c",
+    "edab2fa0",
+    "95ce3128",
+    "5fac2312",
+    "1ee10d58",
+    "8abca0fe",
+    "b7528c71",
+    "58213154",
+    "0b421358",
+    "ebbcd122",
+    "ed6ff4ca"
+   ],
+   "reason": "Registry compromise, credential theft code; no confirmed token theft",
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1528",
+     "name": "Steal Application Access Token"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-159651": {
+     "kev": false,
+     "epss": 0.00428,
+     "pct": 0.38518,
+     "cvss": 7.0,
+     "sev": "high",
+     "desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+     "disclosed": "2026-12-24",
+     "vendor": "itzur",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Anacron",
+       "affected": [
+        "2.3-46 to before 2.3-53.1"
+       ],
+       "fixed": [
+        "2.3-53.1"
+       ]
+      }
+     ],
+     "affects": "Anacron 2.3-46 to before 2.3-53.1",
+     "fixed_in": "2.3-53.1",
+     "cna_cvss": 7.0,
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T04:36:10Z",
+     "epss0": 0.00428
+    }
+   },
+   "cve_checked": "2026-12-29T04:35:43Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Registry compromise, credential theft code; no confirmed token theft"
+   ],
+   "timeline": []
+  },
   {
    "id": "02f577df06",
    "headline": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
@@ -155,116 +791,6 @@
     "About 300,000 people potentially affected, including national ID numbers of abou"
    ],
    "timeline": []
-  },
-  {
-   "id": "e0e651f89c",
-   "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "summary": "Attackers are exploiting a critical, unauthenticated flaw, dubbed Halo2Shell, in unpatched self-hosted HaloPSA servers, after a public exploit chain appeared December 27. The bug can lead to remote code execution with SYSTEM privileges. Halo has taken its hosted platform offline briefly and says hosted instances are patched, but self-hosted customers must take instances offline and apply the published patch.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "Microsoft 365"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-   "published": "2026-12-28T03:49:24Z",
-   "added": "2026-12-28T05:31:20Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    }
-   ],
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Active exploitation of a platform used by MSPs, no authentication"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-28",
-     "type": "story",
-     "text": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    },
-    {
-     "at": "2026-12-28",
-     "type": "exploited",
-     "text": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-28T03:49:24Z",
-     "id": "e0e651f89c",
-     "headline": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
-    },
-    {
-     "at": "2026-12-28T19:59:35Z",
-     "id": "769f87ec4a",
-     "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
-    }
-   ],
-   "merged": [
-    "769f87ec4a"
-   ],
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-28T19:59:35Z",
-    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "state": "yes"
-   },
-   "text_at": "2026-12-28T19:59:35Z",
-   "proven": true,
-   "source_title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "text_marks": [
-    "b58abec1",
-    "a06e56dd",
-    "3360f889",
-    "539c5543",
-    "a15adfda",
-    "139c76a6",
-    "069ec311",
-    "65fd9178",
-    "fe34d5fd",
-    "ecd197f3",
-    "239a9ee5",
-    "143cd765",
-    "ecc01ff2",
-    "d3f53d7b",
-    "658019fc",
-    "9ccec5cd",
-    "a9f14683",
-    "e2b6388d",
-    "391ec920",
-    "bcf69478",
-    "23b46285",
-    "276e23bb",
-    "711023ff",
-    "bd9551ea",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Active exploitation of a platform used by MSPs, no authentication",
-   "updated": "2026-12-28T20:01:10Z",
-   "reread": true
   },
   {
    "id": "7ad7d1ad5b",
@@ -1016,7 +1542,7 @@
      "affects": "react-server-dom-webpack and 2 more products",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-28T16:31:45Z",
+     "rec_at": "2026-12-29T04:36:10Z",
      "kev_added": "2025-12-05",
      "due": "2025-12-12",
      "ransomware": true,
@@ -1044,7 +1570,7 @@
      "affects": "litellm >= 1.81.16, < 1.83.7",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-28T16:31:45Z",
+     "rec_at": "2026-12-29T04:36:10Z",
      "kev_added": "2026-05-08",
      "due": "2026-05-11",
      "ransomware": false,
@@ -1072,7 +1598,7 @@
      "affects": "litellm >= 1.74.2, < 1.83.7",
      "cna_cvss": 8.7,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
-     "rec_at": "2026-12-28T16:31:45Z",
+     "rec_at": "2026-12-29T04:36:10Z",
      "kev_added": "2026-06-08",
      "due": "2026-06-22",
      "ransomware": false,
@@ -1746,123 +2272,6 @@
     "Court ruling on privacy, no attack activity"
    ],
    "timeline": []
-  },
-  {
-   "id": "a6c398fd22",
-   "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "summary": "PaperCut warns that targeted attacks are exploiting unnamed zero-day flaws in internet-reachable PaperCut NG/MF servers, using multi-step chains that Anthropic's security researchers identified. Fixes are due December 28 at 23:00 UTC for versions 26.0.8 and 25.0.15, with no backports to version 24 or earlier. Customers on PaperCut NG/MF version 24 or earlier should upgrade to version 26 to receive the fixes.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
-   "published": "2026-12-24T13:02:50Z",
-   "added": "2026-12-24T13:30:48Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    }
-   ],
-   "roundup": true,
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-24T13:02:50Z",
-    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Zero-days exploited against internet-facing servers, patches pending"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-24",
-     "type": "story",
-     "text": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-     "at": "2026-12-24",
-     "type": "exploited",
-     "text": "PaperCut warns of AI-assisted attacks on NG and MF servers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-28",
-     "type": "story",
-     "text": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-24T13:02:50Z",
-     "id": "a6c398fd22",
-     "headline": "PaperCut warns of AI-assisted attacks on NG and MF servers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24T16:02:30Z",
-     "id": "c56c5ab286",
-     "headline": "PaperCut warns of zero-day attacks on internet-facing NG/MF servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    },
-    {
-     "at": "2026-12-28T07:27:09Z",
-     "id": "e8b4068bee",
-     "headline": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
-    }
-   ],
-   "merged": [
-    "c56c5ab286",
-    "e8b4068bee"
-   ],
-   "text_at": "2026-12-28T07:27:09Z",
-   "updated": "2026-12-28T07:27:09Z",
-   "proven": true,
-   "source_title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "text_marks": [
-    "73013702",
-    "57a1bd19",
-    "0ec44d79",
-    "a54dedc9",
-    "d28097e6",
-    "55a93d8a",
-    "592ee83a",
-    "58f4f8ea",
-    "955d9f27",
-    "e99a72e5",
-    "fa7bb053",
-    "ecf2ca9d",
-    "4343de84",
-    "3930fdd6",
-    "062e4a34",
-    "8551094f",
-    "624802e0",
-    "f7d86da0",
-    "1498275f"
-   ],
-   "reason": "Zero-days exploited against internet-facing servers, patches pending"
   },
   {
    "id": "ebbd21dbb8",
@@ -3528,7 +3937,7 @@
      "fixed_in": "2.3-53.1",
      "cna_cvss": 7.0,
      "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-25T06:31:01Z",
+     "rec_at": "2026-12-29T04:36:10Z",
      "epss0": 0.00176,
      "epss": 0.00428,
      "pct": 0.38518
@@ -6313,7 +6722,7 @@
      "pct": 0.06999
     }
    },
-   "cve_checked": "2026-12-28T22:30:59Z",
+   "cve_checked": "2026-12-29T04:36:09Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
