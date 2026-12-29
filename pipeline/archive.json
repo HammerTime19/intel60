@@ -7146,6 +7146,13 @@
 "sev": "high",
 "summary": "MetLife, Athene and Allstate disclosed security incidents. MetLife said data in its US group benefits portals was exposed. Athene investigators suspect hackers accessed many individuals' personal information. Allstate believes its attacks were AI-driven; containment caused major outages, with agents still reporting problems. No evidence links the three incidents, though they appear part of a broader wave hitting insurers."
 },
+"02f577df06": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+"sev": "high",
+"summary": "Mailcow warns that attackers are exploiting a SOGo webmail flaw that lets anyone read container files without signing in, which can expose every mailbox on a server. Only mailcow 2026-12b fixes it; the 2026-12 and 2026-12a updates do not. After updating to 2026-12b, change any hand-set DOVECOT_MASTER_PASS; SOGo servers outside mailcow still have no fixed release from the maintainer."
+},
 "033b7c10af": {
 "cves": [],
 "date": "2026-11-17",

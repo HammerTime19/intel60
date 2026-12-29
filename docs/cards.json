@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:00:43Z",
+ "updated": "2026-12-29T03:30:51Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -42,6 +42,70 @@
   ]
  },
  "cards": [
+  {
+   "id": "02f577df06",
+   "headline": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "summary": "Mailcow warns that attackers are exploiting a SOGo webmail flaw that lets anyone read container files without signing in, which can expose every mailbox on a server. Only mailcow 2026-12b fixes it; the 2026-12 and 2026-12a updates do not. After updating to 2026-12b, change any hand-set DOVECOT_MASTER_PASS; SOGo servers outside mailcow still have no fixed release from the maintainer.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+   "published": "2026-12-29T03:01:25Z",
+   "added": "2026-12-29T03:30:50Z",
+   "also": [],
+   "proven": true,
+   "source_title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "text_marks": [
+    "14a0c3f0",
+    "c2947751",
+    "b7c3f21a",
+    "ebfcce19",
+    "33fb275b",
+    "b64ed02c",
+    "e70d4836",
+    "2c1ff41b",
+    "18cbaaa8",
+    "a86fe078",
+    "b05e41f9",
+    "cf185fd4",
+    "fc8456ec",
+    "12d8a0a7",
+    "d623a7b7",
+    "dbf86929",
+    "536b955d",
+    "e93f3fd6",
+    "502dab49",
+    "9a24049f",
+    "80234da6",
+    "1a1d852a",
+    "86819322",
+    "7540f446",
+    "eb6b6716",
+    "81717bc2"
+   ],
+   "reason": "Active exploitation; the flaw can give access to every mailbox on a server",
+   "roundup": true,
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-29T03:01:25Z",
+    "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active exploitation; the flaw can give access to every mailbox on a server"
+   ],
+   "timeline": []
+  },
   {
    "id": "d98d15f21a",
    "headline": "Japan suspends some online services after My Number Portal breach",
