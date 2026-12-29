@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:02:01Z",
+ "updated": "2026-12-29T17:30:49Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -54,6 +54,55 @@
   ]
  },
  "cards": [
+  {
+   "id": "f6d0bd6af9",
+   "headline": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "summary": "Two TU Wien students, Georg Felber and Johannes Berndorfer, found an unauthenticated remote code execution flaw in a second-hand Starlink dish and chained two vulnerabilities to take control of its operating system. The students say SpaceX patched the flaw within hours of their report last March; they earned a $100,000 bounty, which they are splitting. The attack required access to the dish's local network.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/starlink-hack-vienna-students",
+   "published": "2026-12-29T16:45:00Z",
+   "added": "2026-12-29T17:30:48Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "text_marks": [
+    "9785dd8c",
+    "d91e9630",
+    "4c44b238",
+    "62514a38",
+    "a12189c6",
+    "9e98aaf3",
+    "74132f70",
+    "6d95a67a",
+    "ccb8d442",
+    "5f488f84",
+    "8ea24f65",
+    "7d335fef",
+    "533ef0e8",
+    "9187aa8f",
+    "f4306b23",
+    "c7d4399c",
+    "f8ba97cd",
+    "4aa112a7",
+    "816e8c1d",
+    "ed0cb223",
+    "6d79f2a7",
+    "401f4293",
+    "57faed2f"
+   ],
+   "reason": "Patched research disclosure, no known exploitation",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Patched research disclosure, no known exploitation"
+   ],
+   "timeline": []
+  },
   {
    "id": "739dd3f235",
    "headline": "Wyoming declares state of emergency after flood of cyberattacks",
