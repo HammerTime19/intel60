@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:01:27Z",
+ "updated": "2026-12-29T14:30:42Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -226,7 +226,8 @@
     "401f4293",
     "57faed2f"
    ],
-   "reason": "Customer credentials and keys potentially exposed in Citrix cloud breach"
+   "reason": "Customer credentials and keys potentially exposed in Citrix cloud breach",
+   "reread": true
   },
   {
    "id": "2c91eb7e3b",
@@ -16741,121 +16742,6 @@
    },
    "cve_checked": "2026-12-15T16:00:44Z",
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "16cdedc1bf",
-   "headline": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
-   "summary": "Apple's iOS 27.3 reintroduces a bug that leaks users' real IP addresses through WebTransport despite iCloud Private Relay being enabled. The vulnerability, CVE-2026-65352, was previously fixed in iOS 26.6.1 in August. Security researchers identified that changes to WebTransport in WebKit may have reversed earlier fixes. Users can enable Lockdown Mode to disable WebTransport and mitigate the issue until Apple releases a patch.",
-   "severity": "info",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-65352"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "published": "2026-12-15T14:27:17Z",
-   "added": "2026-12-15T15:00:43Z",
-   "also": [],
-   "cve_info": {
-    "CVE-2026-65352": {
-     "kev": false,
-     "epss": 0.00247,
-     "pct": 0.1647,
-     "cvss": 4.3,
-     "sev": "medium",
-     "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in iOS 26.6.1 and iPadOS 26.6.1, macOS Tahoe 26.6.2, visionOS 26.6.1. A website may be able to determine a user's IP address with Private Relay turned on.",
-     "epss0": 0.00247,
-     "disclosed": "2026-09-14",
-     "vendor": "Apple",
-     "product_count": 3,
-     "products": [
-      {
-       "name": "iOS and iPadOS",
-       "affected": [
-        "before 26.6.1"
-       ],
-       "fixed": [
-        "26.6.1"
-       ]
-      },
-      {
-       "name": "macOS",
-       "affected": [
-        "before 26.6.2"
-       ],
-       "fixed": [
-        "26.6.2"
-       ]
-      },
-      {
-       "name": "visionOS",
-       "affected": [
-        "before 26.6.1"
-       ],
-       "fixed": [
-        "26.6.1"
-       ]
-      }
-     ],
-     "affects": "iOS and iPadOS and 2 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.apple.com/en-us/148281",
-     "cna_cvss": 4.3,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-15T15:00:43Z",
-   "thread": "CVE-2026-65352",
-   "ai_severity": "high",
-   "why": [
-    "CVSS 4.3",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-09-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-15",
-     "type": "story",
-     "text": "Apple iOS 27.3 reintroduces iCloud Private Relay IP leak",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
-    }
-   ]
-  },
-  {
-   "id": "170308b97a",
-   "headline": "Ukraine dismantles fraudulent call centers using deepfakes",
-   "summary": "Ukrainian authorities detained 42 people across two operations against fraudulent call centers that used dating websites, fake investment schemes and AI-generated deepfakes to steal money. One network offered dating-site users explicit photos, then posed as bank employees to harvest personal data. Another used deepfakes to impersonate government officials and persuade foreign victims to transfer savings. Authorities seized cash and devices. Suspects face up to 12 years in prison.",
-   "severity": "info",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
-   "published": "2026-12-15T14:05:00Z",
-   "added": "2026-12-15T14:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
-    }
-   ],
-   "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
    "timeline": []
