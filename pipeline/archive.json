@@ -5455,6 +5455,35 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
 "vendor": "VMware"
 },
+"CVE-2026-150054": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "NG, MF before 26.0.8, before 25.0.15",
+"cna_cvss": 6.3,
+"cvss": 6.3,
+"date": "2026-12-29",
+"desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "NG, MF"
+}
+],
+"rec_at": true,
+"sev": "medium",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+"vendor": "PaperCut"
+},
 "CVE-2026-150536": {
 "advisory": "https://lists.apache.org/thread/cdsdplz88jyroyxxtwsp0c5333tn5xh3",
 "affects": "Apache Traffic Server 9.0.0 to 9.2.16, 10.0.0 to 10.1.5, 10.2.0 to 10.2.1",
@@ -6145,12 +6174,70 @@
 "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "Vim"
 },
+"CVE-2026-160616": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "NG, MF before 26.0.8, before 25.0.15",
+"cna_cvss": 7.1,
+"cvss": 7.1,
+"date": "2026-12-29",
+"desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "NG, MF"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+"vendor": "PaperCut"
+},
+"CVE-2026-160617": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "NG, MF before 26.0.8, before 25.0.15",
+"cna_cvss": 7.1,
+"cvss": 7.1,
+"date": "2026-12-29",
+"desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "NG, MF"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
+"vendor": "PaperCut"
+},
 "CVE-2026-160619": {
 "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
 "affects": "NG, MF before 26.0.8, before 25.0.15",
 "cna_cvss": 9.2,
 "cvss": 9.2,
-"date": "2026-12-24",
+"date": "2026-12-29",
 "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
 "disclosed": "2026-12-28",
 "fixed_in": "26.0.8, 25.0.15",
@@ -6179,7 +6266,7 @@
 "affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
 "cna_cvss": 9.2,
 "cvss": 9.2,
-"date": "2026-12-24",
+"date": "2026-12-29",
 "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
 "disclosed": "2026-12-28",
 "fixed_in": "26.0.8, 25.0.15",
@@ -6201,6 +6288,35 @@
 "rec_at": true,
 "sev": "critical",
 "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "PaperCut"
+},
+"CVE-2026-160621": {
+"advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+"affects": "NG, MF before 26.0.8, before 25.0.15",
+"cna_cvss": 7.5,
+"cvss": 7.5,
+"date": "2026-12-29",
+"desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
+"disclosed": "2026-12-28",
+"fixed_in": "26.0.8, 25.0.15",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 26.0.8",
+"before 25.0.15"
+],
+"fixed": [
+"26.0.8",
+"25.0.15"
+],
+"name": "NG, MF"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "PaperCut"
 },
 "CVE-2026-18351": {
@@ -8684,6 +8800,20 @@
 "headline": "Israeli-Russian man pleads guilty to laundering Nomad Bridge heist funds",
 "sev": "info",
 "summary": "A dual Israeli-Russian citizen pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge cryptocurrency heist, which drained more than $190 million from the DeFi platform. Prosecutors say Gurevich withdrew about $2.89 million in tokens by exploiting a flaw that let the Replica contract accept messages without checking proofs. He then converted and moved the funds through OTC brokers, non-custodial exchanges and offshore accounts."
+},
+"365b839985": {
+"cves": [
+"CVE-2026-160619",
+"CVE-2026-160620",
+"CVE-2026-160621",
+"CVE-2026-160616",
+"CVE-2026-160617",
+"CVE-2026-150054"
+],
+"date": "2026-12-29",
+"headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+"sev": "critical",
+"summary": "PaperCut released fixes for seven vulnerabilities after attackers chained up to four bugs as zero-days to reach remote code execution in AI-assisted attacks on internet-facing NG/MF servers. The most severe, CVE-2026-160619 and CVE-2026-160620 (CVSS 9.2), enable unauthenticated RCE and admin takeover via Unicode handling. Upgrade PaperCut NG/MF to version 26.0.8 or 25.0.15 as soon as possible, and review the indicators of compromise even after upgrading."
 },
 "36b3d0baf9": {
 "cves": [],

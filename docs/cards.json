@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:31:37Z",
+ "updated": "2026-12-29T09:01:33Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -46,6 +46,263 @@
   ]
  },
  "cards": [
+  {
+   "id": "365b839985",
+   "headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "summary": "PaperCut released fixes for seven vulnerabilities after attackers chained up to four bugs as zero-days to reach remote code execution in AI-assisted attacks on internet-facing NG/MF servers. The most severe, CVE-2026-160619 and CVE-2026-160620 (CVSS 9.2), enable unauthenticated RCE and admin takeover via Unicode handling. Upgrade PaperCut NG/MF to version 26.0.8 or 25.0.15 as soon as possible, and review the indicators of compromise even after upgrading.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620",
+    "CVE-2026-160621",
+    "CVE-2026-160616",
+    "CVE-2026-160617",
+    "CVE-2026-150054"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+   "published": "2026-12-29T08:42:00Z",
+   "added": "2026-12-29T09:00:59Z",
+   "also": [],
+   "proven": true,
+   "source_title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "text_marks": [
+    "3b1b0f3c",
+    "11d72241",
+    "b5d255a1",
+    "cf887512",
+    "49ed4e8c",
+    "05268897",
+    "eee7ea9e",
+    "1c94d7d4",
+    "861ebaea",
+    "3be1ffdd",
+    "be36018a",
+    "3e3dc86f",
+    "3ca3819a",
+    "6bc3a868",
+    "005283c3",
+    "2eb19029",
+    "84a0efac",
+    "c36f1044",
+    "97697ada",
+    "a7ee074e",
+    "e5403f99",
+    "0121fee3",
+    "7257475e",
+    "9c74ef73",
+    "d5d556ce",
+    "25e4726b"
+   ],
+   "reason": "Exploited zero-days chained to RCE in PaperCut NG/MF servers",
+   "thread": "CVE-2026-160619",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-29T08:42:00Z",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-160619": {
+     "kev": false,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    },
+    "CVE-2026-160620": {
+     "kev": false,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "PaperCut NG, PaperCut MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    },
+    "CVE-2026-160621": {
+     "kev": false,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.5,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    },
+    "CVE-2026-160616": {
+     "kev": false,
+     "cvss": 7.1,
+     "sev": "high",
+     "desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.1,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    },
+    "CVE-2026-160617": {
+     "kev": false,
+     "cvss": 7.1,
+     "sev": "high",
+     "desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.1,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    },
+    "CVE-2026-150054": {
+     "kev": false,
+     "cvss": 6.3,
+     "sev": "medium",
+     "desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 6.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T09:01:32Z"
+    }
+   },
+   "cve_checked": "2026-12-29T09:01:32Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by SecurityWeek)",
+    "CVSS 9.2",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    }
+   ]
+  },
   {
    "id": "4d9908f3ea",
    "headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
@@ -537,7 +794,7 @@
      "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T04:36:10Z"
+     "rec_at": "2026-12-29T09:01:32Z"
     },
     "CVE-2026-160620": {
      "kev": false,
@@ -565,7 +822,7 @@
      "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T04:36:10Z"
+     "rec_at": "2026-12-29T09:01:32Z"
     }
    },
    "proven": true,
@@ -3173,7 +3430,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-28T21:00:53Z",
+     "rec_at": "2026-12-29T09:01:32Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -15886,52 +16143,6 @@
    "published": "2026-12-15T09:54:27Z",
    "added": "2026-12-15T10:00:51Z",
    "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "b45df9eb98",
-   "headline": "Microsoft hotpatch fixes startup failures on some enterprise devices",
-   "summary": "Microsoft is automatically installing out-of-band hotpatches on hotpatch-enrolled enterprise devices after December 2026 hotpatches (KB5135659, KB5143587, KB5143900) caused a limited number to fail to start with error 0xC0000428. Windows couldn't verify signatures of certain hotpatched drivers. Microsoft says the issue was observed only within its own environment, with no reports elsewhere.",
-   "severity": "info",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
-   "published": "2026-12-15T08:47:51Z",
-   "added": "2026-12-15T09:00:49Z",
-   "also": [],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "c3ab90fb3a",
-   "headline": "19 Firefox add-ons designed to steal Banco do Brasil logins",
-   "summary": "Researchers discovered 19 malicious Firefox add-ons on Mozilla's official site, posing as diagnostic tools and targeting Banco do Brasil corporate customers. Published from February to December 2026, they evolved from a login sniffer into a man-in-the-browser trojan able to harvest banking credentials, session cookies and one-time codes. The bank says criminals approach targets by email, SMS, WhatsApp or phone, posing as support.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "published": "2026-12-15T08:46:42Z",
-   "added": "2026-12-15T10:00:51Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
