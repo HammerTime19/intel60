@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:30:49Z",
+ "updated": "2026-12-29T18:00:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -54,6 +54,245 @@
   ]
  },
  "cards": [
+  {
+   "id": "3cefd144de",
+   "headline": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "summary": "Google told the SEC that hackers broke into its systems over the Christmas holiday and stole code from two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says the attacker exploited a vulnerability involving an employee credential to break in, and it blocked access to the testing environment.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/",
+   "published": "2026-12-29T15:00:16Z",
+   "added": "2026-12-29T15:01:05Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Code from two Google AI models stolen, access blocked"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T15:00:16Z",
+     "id": "3cefd144de",
+     "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "at": "2026-12-29T16:11:48Z",
+     "id": "248e80a20b",
+     "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "at": "2026-12-29T17:37:06Z",
+     "id": "a4ded9db91",
+     "headline": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    }
+   ],
+   "merged": [
+    "248e80a20b",
+    "a4ded9db91"
+   ],
+   "text_at": "2026-12-29T17:37:06Z",
+   "updated": "2026-12-29T17:37:06Z",
+   "proven": true,
+   "source_title": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+   "text_marks": [
+    "57546589",
+    "c7b05102",
+    "d0cc18c3",
+    "9c8df2a4",
+    "c1266efe",
+    "580a8a84",
+    "178c7e55",
+    "9ea4ac59",
+    "59b5382a",
+    "dbb7de38",
+    "eb4d5b29",
+    "ad334ebe",
+    "ab2507d0",
+    "f055be87",
+    "b4703280"
+   ],
+   "reason": "Code from two Google AI models stolen, access blocked"
+  },
+  {
+   "id": "90f9ffd6b6",
+   "headline": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "summary": "Anthropic removed a hidden, encrypted system fingerprinting check from its Claude apps after users discovered it. The company said it was an anti-fraud test aimed at account resellers and ran on fewer than 10% of accounts. Users reported it collected over 130 data points, including location, language and device details. Anthropic says it ended the test for everyone and is deleting the collected data.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/",
+   "published": "2026-12-28T15:23:54Z",
+   "added": "2026-12-28T15:31:05Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Undisclosed data collection from users' devices, now ended"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Anthropic removes Claude app system scanner after researcher's discovery",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Anthropic: Hidden Claude data collector affected under 10% of users",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T15:23:54Z",
+     "id": "90f9ffd6b6",
+     "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+     "at": "2026-12-29T14:43:10Z",
+     "id": "aa26a47e86",
+     "headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "at": "2026-12-29T16:11:45Z",
+     "id": "c8ea47fc72",
+     "headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+     "at": "2026-12-29T17:34:19Z",
+     "id": "3f0305e9e5",
+     "headline": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+    }
+   ],
+   "merged": [
+    "aa26a47e86",
+    "c8ea47fc72",
+    "3f0305e9e5"
+   ],
+   "text_at": "2026-12-29T17:34:19Z",
+   "updated": "2026-12-29T17:34:19Z",
+   "proven": true,
+   "source_title": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+   "text_marks": [
+    "83d48ea3",
+    "ac973481",
+    "024aa8a7",
+    "3163b786",
+    "483b9d5f",
+    "f10d44b5",
+    "9319135d",
+    "582237e2",
+    "d2a1c73d",
+    "087bd262",
+    "5aebb5da",
+    "87ded4fc",
+    "32376926",
+    "322cbfbe",
+    "9731f302",
+    "7ecb9361",
+    "ccfa9c1c",
+    "6076d782",
+    "31d795cc"
+   ],
+   "reason": "Undisclosed data collection from users' devices, now ended"
+  },
   {
    "id": "f6d0bd6af9",
    "headline": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
@@ -158,201 +397,6 @@
     "State government systems hit, personal data stolen"
    ],
    "timeline": []
-  },
-  {
-   "id": "3cefd144de",
-   "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "summary": "Google says an attacker used a flaw involving an employee credential to breach a standalone cloud testing environment on December 24 and 25, 2026, and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google has blocked the attacker's access and reports no signs of model tampering or access to customer, user or training data. It found no evidence that unreleased models were accessed.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-   "published": "2026-12-29T15:00:16Z",
-   "added": "2026-12-29T15:01:05Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/google-gemini-cyberattack-ai"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    }
-   ],
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Model code stolen; no signs of customer data access"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Google confirms hackers stole Gemini 4 AI model code in breach",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-29T15:00:16Z",
-     "id": "3cefd144de",
-     "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
-    },
-    {
-     "at": "2026-12-29T16:11:48Z",
-     "id": "248e80a20b",
-     "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
-    }
-   ],
-   "merged": [
-    "248e80a20b"
-   ],
-   "text_at": "2026-12-29T16:11:48Z",
-   "proven": true,
-   "source_title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-   "text_marks": [
-    "aab8711c",
-    "c5530b57",
-    "77d267e1",
-    "117394c5",
-    "8d9668f8",
-    "182efd0f",
-    "35c92223",
-    "50cfc260",
-    "4689d3ad",
-    "eabebdec",
-    "a3f9a2e5"
-   ],
-   "reason": "Model code stolen; no signs of customer data access",
-   "updated": "2026-12-29T16:11:48Z"
-  },
-  {
-   "id": "90f9ffd6b6",
-   "headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "summary": "Anthropic says it removed an intrusive module from Claude Desktop that ran a fraud-prevention test on under 10% of Free, Pro, Max and Ultra accounts between December 15 and 27, 2026. The module collected device identifiers, hardware, security settings, network and region data, and some installed tools. The test code is removed from Claude Desktop 20.3155.2 (stable), 20.9373.0 or higher (latest) and 19.39161.8 or higher (staggered).",
-   "severity": "info",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-   "published": "2026-12-28T15:23:54Z",
-   "added": "2026-12-28T15:31:05Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-    }
-   ],
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Privacy-sensitive collection, under 10% of Free, Pro, Max, Ultra accounts, stopp"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-28",
-     "type": "story",
-     "text": "Anthropic removes Claude app system scanner after researcher's discovery",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Anthropic: Hidden Claude data collector affected under 10% of users",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-28T15:23:54Z",
-     "id": "90f9ffd6b6",
-     "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-    },
-    {
-     "at": "2026-12-29T14:43:10Z",
-     "id": "aa26a47e86",
-     "headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
-    },
-    {
-     "at": "2026-12-29T16:11:45Z",
-     "id": "c8ea47fc72",
-     "headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
-    }
-   ],
-   "merged": [
-    "aa26a47e86",
-    "c8ea47fc72"
-   ],
-   "text_at": "2026-12-29T16:11:45Z",
-   "updated": "2026-12-29T16:11:45Z",
-   "proven": true,
-   "source_title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-   "text_marks": [
-    "3dbf9652",
-    "bf192985",
-    "9a5333b0",
-    "6d2ebf52",
-    "90206b81",
-    "cd803068",
-    "928b0a57",
-    "af8a2528",
-    "9c7a7dd7",
-    "f49ab0cd",
-    "95942b3e",
-    "a2833c62",
-    "1d589802",
-    "74dfbd21",
-    "2b3fb154",
-    "0c8615f8",
-    "464b6336",
-    "d056e18c",
-    "0ecf08d4",
-    "0e49d11a",
-    "08b79ae6"
-   ],
-   "reason": "Privacy-sensitive collection, under 10% of Free, Pro, Max, Ultra accounts, stopp"
   },
   {
    "id": "42c3c152ce",
@@ -17001,29 +17045,6 @@
     }
    ],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "647656fb94",
-   "headline": "DOJ and Treasury target Southeast Asia scam compound enablers",
-   "summary": "US Department of Justice and Treasury announced joint enforcement actions against individuals and companies accused of enabling Asian scam compounds that defraud Americans. DOJ unsealed charges against Wu Huagang for managing Laos Mobile, which allegedly provided connectivity and proxy services to Myanmar scammers. Treasury sanctioned five Cambodian security companies and two individuals. The action targets infrastructure supporting fraud operations.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/",
-   "published": "2026-12-15T17:51:08Z",
-   "added": "2026-12-15T18:00:44Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
-    }
-   ],
-   "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
    "timeline": []

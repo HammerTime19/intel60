@@ -9306,9 +9306,9 @@
 "3cefd144de": {
 "cves": [],
 "date": "2026-12-29",
-"headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+"headline": "Hackers made off with Google’s AI code, company says in SEC disclosure",
 "sev": "high",
-"summary": "Google says an attacker used a flaw involving an employee credential to breach a standalone cloud testing environment on December 24 and 25, 2026, and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google has blocked the attacker's access and reports no signs of model tampering or access to customer, user or training data. It found no evidence that unreleased models were accessed."
+"summary": "Google told the SEC that hackers broke into its systems over the Christmas holiday and stole code from two AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says the attacker exploited a vulnerability involving an employee credential to break in, and it blocked access to the testing environment."
 },
 "3d23258051": {
 "cves": [],
@@ -11959,9 +11959,9 @@
 "90f9ffd6b6": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-"sev": "info",
-"summary": "Anthropic says it removed an intrusive module from Claude Desktop that ran a fraud-prevention test on under 10% of Free, Pro, Max and Ultra accounts between December 15 and 27, 2026. The module collected device identifiers, hardware, security settings, network and region data, and some installed tools. The test code is removed from Claude Desktop 20.3155.2 (stable), 20.9373.0 or higher (latest) and 19.39161.8 or higher (staggered)."
+"headline": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+"sev": "high",
+"summary": "Anthropic removed a hidden, encrypted system fingerprinting check from its Claude apps after users discovered it. The company said it was an anti-fraud test aimed at account resellers and ran on fewer than 10% of accounts. Users reported it collected over 130 data points, including location, language and device details. Anthropic says it ended the test for everyone and is deleting the collected data."
 },
 "916629091c": {
 "cves": [],
