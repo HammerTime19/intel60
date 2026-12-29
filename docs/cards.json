@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:01:29Z",
+ "updated": "2026-12-29T21:31:00Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -58,6 +58,95 @@
   ]
  },
  "cards": [
+  {
+   "id": "739dd3f235",
+   "headline": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "summary": "Wyoming's governor declared a state of emergency after cyberattacks affecting state services, which began December 8 with suspicious activity at financial system vendor CGI. An official said the two most recent attacks were AI-assisted and attackers tried to steal machine keys; the governor confirmed some personal information was taken. The investigation is ongoing and still in discovery. The declaration calls for National Guard support and Homeland Security coordination.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks",
+   "published": "2026-12-29T16:32:43Z",
+   "added": "2026-12-29T17:01:20Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "State services affected, some personal information taken, ongoing investigation"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Wyoming declares state of emergency after flood of cyberattacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+     "source": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T16:32:43Z",
+     "id": "739dd3f235",
+     "headline": "Wyoming declares state of emergency after flood of cyberattacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "at": "2026-12-29T21:19:00Z",
+     "id": "0a99f45f02",
+     "headline": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+     "source": "The Record",
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    }
+   ],
+   "merged": [
+    "0a99f45f02"
+   ],
+   "text_at": "2026-12-29T21:19:00Z",
+   "proven": true,
+   "source_title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "text_marks": [
+    "b905cd68",
+    "0db5fdac",
+    "1c4e5395",
+    "d260ff1f",
+    "47b90f7c",
+    "e10ddb8f",
+    "bfe8c4e5",
+    "ab5035c2",
+    "617c5209",
+    "ed7b89c7",
+    "a6fe69db",
+    "ce61a6e6",
+    "52746ee9",
+    "c8f98b84",
+    "a42231f2",
+    "bb984318"
+   ],
+   "reason": "State services affected, some personal information taken, ongoing investigation",
+   "updated": "2026-12-29T21:19:00Z"
+  },
   {
    "id": "365b839985",
    "headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
@@ -357,7 +446,8 @@
     "47e8f836",
     "e9dca462"
    ],
-   "updated": "2026-12-29T20:36:45Z"
+   "updated": "2026-12-29T20:36:45Z",
+   "reread": true
   },
   {
    "id": "748fd4c248",
@@ -517,7 +607,8 @@
     "f055be87",
     "b4703280"
    ],
-   "reason": "Code from two Google AI models stolen, access blocked"
+   "reason": "Code from two Google AI models stolen, access blocked",
+   "reread": true
   },
   {
    "id": "90f9ffd6b6",
@@ -688,62 +779,6 @@
    "rated_by": "ai",
    "why": [
     "Patched research disclosure, no known exploitation"
-   ],
-   "timeline": []
-  },
-  {
-   "id": "739dd3f235",
-   "headline": "Wyoming declares state of emergency after flood of cyberattacks",
-   "summary": "Wyoming declared a state of emergency after a series of cyberattacks on state systems, including a Christmas Day attack exploiting web server and application flaws that stole personal information of state employees and citizens. Earlier, on December 8, CGI took systems offline after detecting suspicious activity, disrupting financial systems; a December 20 attack caused IT outages. Governor Gordon's order authorizes National Guard mobilization and mandates a security assessment.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
-   "published": "2026-12-29T16:32:43Z",
-   "added": "2026-12-29T17:01:20Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Wyoming declares state of emergency after flood of cyberattacks",
-   "text_marks": [
-    "03feaa89",
-    "305bcc9f",
-    "481dab6a",
-    "a2889bf9",
-    "f2229042",
-    "2311b5bf",
-    "e5bbaff9",
-    "dab169d8",
-    "42befa25",
-    "acd6f963",
-    "af5c46b8",
-    "9ab756c0",
-    "90673f17",
-    "c8aec877",
-    "3671c934",
-    "e834e446",
-    "bf73e3c1",
-    "97b11db4",
-    "33753dbb",
-    "9255bf73",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "State government systems hit, personal data stolen",
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "State government systems hit, personal data stolen"
    ],
    "timeline": []
   },
@@ -5252,7 +5287,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-29T09:01:32Z",
+     "rec_at": "2026-12-29T21:30:57Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
