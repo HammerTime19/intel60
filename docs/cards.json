@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:03:10Z",
+ "updated": "2026-12-29T08:31:37Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -41,10 +41,362 @@
    "CVE-2026-15748",
    "CVE-2026-5718",
    "CVE-2026-13001",
-   "CVE-2026-18351"
+   "CVE-2026-18351",
+   "CVE-2026-81735"
   ]
  },
  "cards": [
+  {
+   "id": "4d9908f3ea",
+   "headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "summary": "German industrial automation firm Phoenix Contact says a cyberattack led to data theft and business disruption. It took some IT systems offline to contain the intrusion and says that, based on current findings, the attack pattern indicates preparations for ransomware. The company says there is currently no evidence that critical business data was obtained, and the nature of the stolen data is still being assessed.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
+   "published": "2026-12-29T08:22:46Z",
+   "added": "2026-12-29T08:31:05Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "text_marks": [
+    "3a7765fb",
+    "4f446c1a",
+    "4c2bb499",
+    "ceeb369e",
+    "75841ecd",
+    "59f44270",
+    "7d9c0b19",
+    "c1fcfd68",
+    "6bedc6ab",
+    "01669c02",
+    "0c6fe33d",
+    "8d791f1a",
+    "3ae5d06e"
+   ],
+   "reason": "Data stolen, operations disrupted, likely ransomware preparation",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Data stolen, operations disrupted, likely ransomware preparation"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "94b0dd7a8d",
+   "headline": "Citrix discloses breach, urges customers to rotate credentials",
+   "summary": "Citrix says attackers breached its Endpoint Management cloud production environment on December 24, 2026, by exploiting Apache Axis flaw CVE-2026-90436. Exposed data includes credentials, tokens, certificates and keys, plus user contact details and device location history. Citrix advises CEM cloud customers to rotate access tokens and API keys, renew or replace certificates, and reset provisioned directory credentials and device-policy passwords.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "watch": [
+    "Entra",
+    "Citrix"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+   "published": "2026-12-29T03:48:40Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-90436": {
+     "kev": true,
+     "epss": 0.71864,
+     "pct": 0.99451,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
+     "disclosed": "2026-11-06",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Axis 1.x (EOL)",
+       "affected": [
+        "1.4 and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
+     "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T08:31:32Z",
+     "kev_added": "2026-11-18",
+     "due": "2026-11-21",
+     "ransomware": false,
+     "epss0": 0.71864
+    }
+   },
+   "cve_checked": "2026-12-29T04:35:22Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer data stolen; number of affected customers undisclosed"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Citrix discloses breach, urges customers to rotate credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T03:48:40Z",
+     "id": "94b0dd7a8d",
+     "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "at": "2026-12-29T08:14:58Z",
+     "id": "524da6f3b0",
+     "headline": "Citrix discloses breach, urges customers to rotate credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    }
+   ],
+   "merged": [
+    "524da6f3b0"
+   ],
+   "text_at": "2026-12-29T08:14:58Z",
+   "proven": true,
+   "source_title": "Citrix discloses breach, urges customers to rotate credentials",
+   "text_marks": [
+    "f8e30c22",
+    "9b1c0289",
+    "a1230669",
+    "5188dc70",
+    "fc9a50e5",
+    "5e181032",
+    "0eeac730",
+    "a30e9457",
+    "3c699dcf",
+    "8a7000d1",
+    "e12aad5d",
+    "f04197cb",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Customer data stolen; number of affected customers undisclosed",
+   "updated": "2026-12-29T08:14:58Z"
+  },
+  {
+   "id": "10b019e789",
+   "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "summary": "Attackers are actively exploiting CVE-2026-81735, a CVSS 10.0 missing-authentication flaw in ByteDance's UI-TARS AI agent that could allow arbitrary command execution. A second DNS rebinding flaw, GHSA-h392-jwjc-v348, could be exploited to run commands on localhost-only servers and remains unpatched. Users are advised to consider removing the project, pass \"--host 127.0.0.1,\" and set the host explicitly to stop DNS rebinding.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-81735",
+    "CVE-2026-95855",
+    "CVE-2026-77359",
+    "CVE-2025-66414"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "published": "2026-12-29T07:50:25Z",
+   "added": "2026-12-29T08:31:05Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "text_marks": [
+    "cd07fecf",
+    "ebe55015",
+    "2b1911c8",
+    "2867c535",
+    "4c930458",
+    "dedbfe57",
+    "ca68f51b",
+    "d4244cf0",
+    "edb07e6a",
+    "4e79fcc8",
+    "616366a2",
+    "494eaa56",
+    "10d910ab",
+    "2a17ce50",
+    "080c93ca",
+    "cfb0a469",
+    "98e1bb8f",
+    "785fbd9f",
+    "f6bddd65",
+    "8704b1c3",
+    "4ffececb",
+    "0756e94c",
+    "bacef266",
+    "39c43a6c",
+    "f39de616",
+    "3dcadd64",
+    "7722d418",
+    "3b1416bb"
+   ],
+   "reason": "CVSS 10.0 flaw exploited, npm packages still vulnerable",
+   "thread": "CVE-2026-81735",
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-29T07:50:25Z",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-81735": {
+     "kev": false,
+     "epss": 0.00534,
+     "pct": 0.46372,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
+     "disclosed": "2026-08-27",
+     "vendor": "bytedance",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "UI-TARS-desktop",
+       "affected": [],
+       "fixed": []
+      }
+     ],
+     "affects": "UI-TARS-desktop",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-29T08:31:32Z"
+    },
+    "CVE-2026-95855": {
+     "kev": false,
+     "epss": 0.004,
+     "pct": 0.3581,
+     "cvss": 9.0,
+     "sev": "critical",
+     "desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
+     "disclosed": "2026-12-09",
+     "vendor": "CircleCI-Public",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "mcp-server-circleci",
+       "affected": [
+        "< 0.17.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "mcp-server-circleci < 0.17.0",
+     "cna_cvss": 9.0,
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-29T08:31:32Z"
+    },
+    "CVE-2026-77359": {
+     "kev": false,
+     "epss": 0.01097,
+     "pct": 0.67449,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
+     "disclosed": "2026-11-19",
+     "vendor": "datalayer",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "jupyter-mcp-server",
+       "affected": [
+        "< 1.0.3"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "jupyter-mcp-server < 1.0.3",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-29T08:31:32Z"
+    },
+    "CVE-2025-66414": {
+     "kev": false,
+     "epss": 0.00544,
+     "pct": 0.46937,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
+     "disclosed": "2025-12-02",
+     "vendor": "modelcontextprotocol",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "typescript-sdk",
+       "affected": [
+        "< 1.24.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "typescript-sdk < 1.24.0",
+     "cna_cvss": 7.6,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T08:31:32Z"
+    }
+   },
+   "cve_checked": "2026-12-29T08:31:32Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by The Hacker News)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-08-27",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+   ]
+  },
   {
    "id": "a6c398fd22",
    "headline": "PaperCut patches seven NG/MF flaws after chained attacks",
@@ -450,111 +802,6 @@
    "rated_by": "ai",
    "why": [
     "Exposed signing key still in use; no misuse seen"
-   ],
-   "timeline": []
-  },
-  {
-   "id": "94b0dd7a8d",
-   "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "summary": "Citrix said an attacker broke into its cloud Endpoint Management service and copied customer data on December 24. Citrix advises all cloud customers to rotate every configured credential, including AD, Entra ID, Wi-Fi, VPN and Apple VPP/DEP secrets, renew APNs certificates, and expect phishing. Exploits hit unmitigated self-hosted XenMobile Server too; install the updated Hotfix versions, and confirm Rolling Patch 15 or 10 builds include the fix.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-90436"
-   ],
-   "watch": [
-    "Entra",
-    "Citrix"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-   "published": "2026-12-29T03:48:40Z",
-   "added": "2026-12-29T04:35:22Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-   "text_marks": [
-    "dd4803b5",
-    "1099501c",
-    "4cfd657e",
-    "e7de6d99",
-    "86ec73a0",
-    "d2367bee",
-    "c23530b0",
-    "c5005428",
-    "b0e2dd95",
-    "b81d5a94",
-    "c0a089f6",
-    "86dd5a4c",
-    "c98fcb16",
-    "86dbe42f",
-    "bb32466c",
-    "e41c6843",
-    "e08a206a",
-    "33e405e7",
-    "a89c76ab",
-    "cfca148b",
-    "8adf296a",
-    "20823c6f",
-    "2812ad68",
-    "de6dae66",
-    "fd09359e",
-    "a6072f59",
-    "fe284d68",
-    "ff12ec61",
-    "b9a6e46a",
-    "43f37c41",
-    "373e7359",
-    "69309c8f",
-    "2cd75c33"
-   ],
-   "reason": "Cloud service breach; secrets exposed; on-prem exploitation",
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-90436": {
-     "kev": true,
-     "epss": 0.71864,
-     "pct": 0.99451,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
-     "disclosed": "2026-11-06",
-     "vendor": "Apache Software Foundation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Apache Axis 1.x (EOL)",
-       "affected": [
-        "1.4 and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
-     "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T04:36:10Z",
-     "kev_added": "2026-11-18",
-     "due": "2026-11-21",
-     "ransomware": false,
-     "epss0": 0.71864
-    }
-   },
-   "cve_checked": "2026-12-29T04:35:22Z",
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [
-    "Cloud service breach; secrets exposed; on-prem exploitation"
    ],
    "timeline": []
   },

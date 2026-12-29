@@ -943,6 +943,30 @@
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
 "vendor": "Meta"
 },
+"CVE-2025-66414": {
+"affects": "typescript-sdk < 1.24.0",
+"cna_cvss": 7.6,
+"cvss": 8.1,
+"date": "2026-12-29",
+"desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
+"disclosed": "2025-12-02",
+"epss": 0.00544,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"< 1.24.0"
+],
+"fixed": [],
+"name": "typescript-sdk"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+"vendor": "modelcontextprotocol"
+},
 "CVE-2026-0342": {
 "advisory": "https://security.paloaltonetworks.com/CVE-2026-0342",
 "affects": "Cloud NGFW and 2 more products",
@@ -6878,6 +6902,30 @@
 "name": "Cisco Expressway Series Use of Hard-coded Credentials Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-77359": {
+"affects": "jupyter-mcp-server < 1.0.3",
+"cna_cvss": 9.3,
+"cvss": 9.3,
+"date": "2026-12-29",
+"desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
+"disclosed": "2026-11-19",
+"epss": 0.01097,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"< 1.0.3"
+],
+"fixed": [],
+"name": "jupyter-mcp-server"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "datalayer"
+},
 "CVE-2026-80325": {
 "cvss": 9.9,
 "date": "2026-12-05",
@@ -6910,6 +6958,28 @@
 "epss": 0.00498,
 "kev": false,
 "sev": "critical"
+},
+"CVE-2026-81735": {
+"affects": "UI-TARS-desktop",
+"cna_cvss": 10.0,
+"cvss": 10.0,
+"date": "2026-12-29",
+"desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
+"disclosed": "2026-08-27",
+"epss": 0.00534,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [],
+"fixed": [],
+"name": "UI-TARS-desktop"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "bytedance"
 },
 "CVE-2026-83844": {
 "cvss": 7.0,
@@ -7065,6 +7135,30 @@
 "epss0": 0.0059,
 "kev": false,
 "sev": "critical"
+},
+"CVE-2026-95855": {
+"affects": "mcp-server-circleci < 0.17.0",
+"cna_cvss": 9.0,
+"cvss": 9.0,
+"date": "2026-12-29",
+"desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
+"disclosed": "2026-12-09",
+"epss": 0.004,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"< 0.17.0"
+],
+"fixed": [],
+"name": "mcp-server-circleci"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+"vendor": "CircleCI-Public"
 },
 "CVE-2026-97229": {
 "cvss": 10.0,
@@ -7543,6 +7637,18 @@
 "headline": "Cisco SEG AsyncOS zero-day CVE-2026-131530 exploited",
 "sev": "high",
 "summary": "Cisco Secure Email Gateway devices face active exploitation of CVE-2026-131530, an AsyncOS vulnerability enabling unauthenticated attackers to execute arbitrary commands with root privileges via malicious SMTP headers. Affects Anti-Spam engine versions before 3.13.3-118. CISA added the flaw to its actively exploited vulnerabilities list; patch immediately."
+},
+"10b019e789": {
+"cves": [
+"CVE-2026-81735",
+"CVE-2026-95855",
+"CVE-2026-77359",
+"CVE-2025-66414"
+],
+"date": "2026-12-29",
+"headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"sev": "critical",
+"summary": "Attackers are actively exploiting CVE-2026-81735, a CVSS 10.0 missing-authentication flaw in ByteDance's UI-TARS AI agent that could allow arbitrary command execution. A second DNS rebinding flaw, GHSA-h392-jwjc-v348, could be exploited to run commands on localhost-only servers and remains unpatched. Users are advised to consider removing the project, pass \"--host 127.0.0.1,\" and set the host explicitly to stop DNS rebinding."
 },
 "1108d4cb65": {
 "cves": [
@@ -9244,6 +9350,13 @@
 "headline": "JetBrains TeamCity build agent takeover flaw added to KEV",
 "sev": "critical",
 "summary": "CISA added CVE-2026-136858 to its known exploited vulnerabilities catalog. The authorization bypass in TeamCity On-Premises build-agent registration allows unauthenticated attackers to impersonate and take over build agents, potentially intercepting builds and accessing secrets. Federal agencies must patch by December 13."
+},
+"4d9908f3ea": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+"sev": "high",
+"summary": "German industrial automation firm Phoenix Contact says a cyberattack led to data theft and business disruption. It took some IT systems offline to contain the intrusion and says that, based on current findings, the attack pattern indicates preparations for ransomware. The company says there is currently no evidence that critical business data was obtained, and the nature of the stolen data is still being assessed."
 },
 "4de0291cd7": {
 "cves": [],
@@ -11479,9 +11592,9 @@
 "CVE-2026-90436"
 ],
 "date": "2026-12-29",
-"headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-"sev": "critical",
-"summary": "Citrix said an attacker broke into its cloud Endpoint Management service and copied customer data on December 24. Citrix advises all cloud customers to rotate every configured credential, including AD, Entra ID, Wi-Fi, VPN and Apple VPP/DEP secrets, renew APNs certificates, and expect phishing. Exploits hit unmitigated self-hosted XenMobile Server too; install the updated Hotfix versions, and confirm Rolling Patch 15 or 10 builds include the fix."
+"headline": "Citrix discloses breach, urges customers to rotate credentials",
+"sev": "high",
+"summary": "Citrix says attackers breached its Endpoint Management cloud production environment on December 24, 2026, by exploiting Apache Axis flaw CVE-2026-90436. Exposed data includes credentials, tokens, certificates and keys, plus user contact details and device location history. Citrix advises CEM cloud customers to rotate access tokens and API keys, renew or replace certificates, and reset provisioned directory credentials and device-policy passwords."
 },
 "94b0f5e33b": {
 "cves": [
