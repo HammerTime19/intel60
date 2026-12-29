@@ -46,6 +46,7 @@
 "disclosed": "2017-07-10",
 "due": "2022-08-10",
 "epss": 0.98908,
+"epss0": 0.98908,
 "kev": true,
 "kev_added": "2022-02-10",
 "product_count": 1,
@@ -114,6 +115,7 @@
 "desc": "IBM Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, and 2.0.6 contains a default password for an IDRM administrative account. A remote attacker could exploit this vulnerability to login and execute arbitrary code on the system with root privileges. IBM X-Force ID: 180534.",
 "disclosed": "2020-05-07",
 "epss": 0.71951,
+"epss0": 0.71951,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -199,7 +201,7 @@
 "date": "2026-12-23",
 "desc": "The Page View Count WordPress plugin before 2.4.15 does not sanitise and escape the post_ids parameter before using it in a SQL statement via a REST endpoint, available to both unauthenticated and authenticated users. As a result, unauthenticated attackers could perform SQL injection attacks",
 "disclosed": "2022-03-07",
-"epss": 0.14783,
+"epss": 0.15593,
 "epss0": 0.14783,
 "fixed_in": "2.4.15",
 "kev": false,
@@ -929,6 +931,7 @@
 "disclosed": "2025-07-20",
 "due": "2025-07-21",
 "epss": 0.99999,
+"epss0": 0.99999,
 "fixed_in": "Depends on the product",
 "kev": true,
 "kev_added": "2025-07-20",
@@ -977,6 +980,7 @@
 "desc": "Improper authentication in Microsoft Office SharePoint allows an unauthorized attacker to perform spoofing over a network.",
 "disclosed": "2025-07-20",
 "epss": 0.99836,
+"epss0": 0.99836,
 "fixed_in": "Depends on the product",
 "kev": false,
 "product_count": 3,
@@ -3574,6 +3578,55 @@
 "rec_at": true,
 "vendor": "Apache Software Foundation"
 },
+"CVE-2026-137688": {
+"advisory": "https://access.redhat.com/security/cve/CVE-2026-137688",
+"affects": "Red Hat Enterprise Linux 10 and 7 more products",
+"cna_cvss": 8.2,
+"cvss": 8.2,
+"date": "2026-12-29",
+"desc": "A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.",
+"disclosed": "2026-12-22",
+"epss": 0.00303,
+"epss0": 0.00303,
+"kev": false,
+"product_count": 8,
+"products": [
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux 10"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux 6"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux 7"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux 8"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux 9"
+},
+{
+"affected": [],
+"fixed": [],
+"name": "Red Hat Enterprise Linux for NVIDIA 26"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Red Hat"
+},
 "CVE-2026-137827": {
 "advisory": "https://httpd.apache.org/security/vulnerabilities_24.html",
 "affects": "Apache HTTP Server 2.4.17 to 2.4.71",
@@ -3660,7 +3713,7 @@
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
 "disclosed": "2026-11-30",
 "epss": 0.01625,
-"epss0": 0.01045,
+"epss0": 0.01625,
 "fixed_in": "5.10.275, 5.15.226, 6.1.193, 6.6.163 and 4 more",
 "kev": false,
 "product_count": 1,
@@ -3704,8 +3757,8 @@
 "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
 "disclosed": "2026-12-23",
 "due": "2026-12-31",
-"epss": 0.02231,
-"epss0": 0.01089,
+"epss": 0.08812,
+"epss0": 0.02231,
 "fixed_in": "Depends on the product",
 "kev": true,
 "kev_added": "2026-12-28",
@@ -5171,7 +5224,7 @@
 "date": "2026-12-28",
 "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS…",
 "disclosed": "2026-12-27",
-"epss": 0.01752,
+"epss": 0.02457,
 "epss0": 0.01752,
 "fixed_in": "5.19.13, 6.4.1",
 "kev": false,
@@ -5641,6 +5694,8 @@
 "date": "2026-12-29",
 "desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
 "disclosed": "2026-12-28",
+"epss": 0.0036,
+"epss0": 0.0036,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -5982,8 +6037,8 @@
 "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
 "disclosed": "2026-12-17",
 "due": "2026-12-31",
-"epss": 0.01991,
-"epss0": 0.00361,
+"epss": 0.02665,
+"epss0": 0.01991,
 "kev": true,
 "kev_added": "2026-12-28",
 "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
@@ -6120,7 +6175,7 @@
 "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
 "disclosed": "2026-12-18",
 "due": "2026-12-31",
-"epss": 0.00584,
+"epss": 0.01396,
 "epss0": 0.00584,
 "kev": true,
 "kev_added": "2026-12-28",
@@ -6273,7 +6328,7 @@
 "date": "2026-12-23",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: tracing: Restrict perf filters that read kernel strings A task-bound, counting-only syscall tracepoint can be opened without permission to read raw kernel tracepoint data. Setting exclude_kernel does not prevent its filter from running: perf_syscall_enter() submits the saved user-mode registers. Pointer-string filters use FILTER_PRED_FN_PCHAR by default, which reads through strncpy_from_kernel_nofault(). For sys_enter_openat, for example, the filename field comes directly from a syscall argument. An unprivileged caller can…",
 "disclosed": "2026-12-22",
-"epss": 0.00177,
+"epss": 0.00222,
 "epss0": 0.00219,
 "fixed_in": "6.12.123, 6.18.69, 7.3.10, 7.4",
 "kev": false,
@@ -6301,6 +6356,7 @@
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
 "disclosed": "2026-12-22",
 "epss": 0.00295,
+"epss0": 0.00295,
 "fixed_in": "3.11, 3.13, 6.6.166, 6.12.123 and 3 more",
 "kev": false,
 "product_count": 1,
@@ -6361,7 +6417,7 @@
 "date": "2026-12-28",
 "desc": "Vim is an open source, command line text editor. Prior to 9.2.1608, a key code (t_xx or a name) can be set from a modeline or in the sandbox, even with 'modelinestrict', so a crafted file can turn the responses the terminal sends by itself into key presses and execute commands when the file is opened.",
 "disclosed": "2026-12-27",
-"epss": 0.00823,
+"epss": 0.01041,
 "epss0": 0.00823,
 "fixed_in": "9.2.1608",
 "kev": false,
@@ -6390,6 +6446,8 @@
 "date": "2026-12-29",
 "desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
 "disclosed": "2026-12-28",
+"epss": 0.0054,
+"epss0": 0.0054,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -6419,6 +6477,8 @@
 "date": "2026-12-29",
 "desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
 "disclosed": "2026-12-28",
+"epss": 0.0061,
+"epss0": 0.0061,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -6448,6 +6508,8 @@
 "date": "2026-12-29",
 "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
 "disclosed": "2026-12-28",
+"epss": 0.01247,
+"epss0": 0.01247,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -6477,6 +6539,8 @@
 "date": "2026-12-29",
 "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
 "disclosed": "2026-12-28",
+"epss": 0.00761,
+"epss0": 0.00761,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -6506,6 +6570,8 @@
 "date": "2026-12-29",
 "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
 "disclosed": "2026-12-28",
+"epss": 0.00844,
+"epss0": 0.00844,
 "fixed_in": "26.0.8, 25.0.15",
 "kev": false,
 "product_count": 1,
@@ -6535,6 +6601,8 @@
 "date": "2026-12-29",
 "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
 "disclosed": "2026-12-28",
+"epss": 0.00997,
+"epss0": 0.00997,
 "fixed_in": "2.250.115, 2.264.9",
 "kev": false,
 "product_count": 1,
@@ -7320,7 +7388,7 @@
 "date": "2026-12-29",
 "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
 "disclosed": "2026-08-27",
-"epss": 0.00534,
+"epss": 0.00547,
 "epss0": 0.00534,
 "kev": false,
 "product_count": 1,
@@ -7415,11 +7483,12 @@
 "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
 "disclosed": "2026-11-06",
 "due": "2026-11-21",
-"epss": 0.71864,
+"epss": 0.99476,
 "epss0": 0.71864,
 "jump": {
-"at": "2026-12-01T17:11:16Z",
-"from": 0.01128
+"at": "2026-12-29T17:01:55Z",
+"from": 0.71864,
+"to": 0.99476
 },
 "kev": true,
 "kev_added": "2026-11-18",
@@ -9237,9 +9306,9 @@
 "3cefd144de": {
 "cves": [],
 "date": "2026-12-29",
-"headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+"headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
 "sev": "high",
-"summary": "Google disclosed in an SEC Form 8-K filing that a threat actor breached a standalone cloud testing environment on December 24 and 25. The attacker used a vulnerability involving an employee credential and stole code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says access has been blocked and found no signs of model tampering or access to customer, user or training data."
+"summary": "Google says an attacker used a flaw involving an employee credential to breach a standalone cloud testing environment on December 24 and 25, 2026, and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon. Google has blocked the attacker's access and reports no signs of model tampering or access to customer, user or training data. It found no evidence that unreleased models were accessed."
 },
 "3d23258051": {
 "cves": [],
@@ -9423,6 +9492,15 @@
 "headline": "Adobe Campaign Classic eight critical code execution flaws patched",
 "sev": "critical",
 "summary": "Adobe released patches for eight critical vulnerabilities in Campaign Classic, including CVE-2026-104351 (CVSS 9.9) enabling arbitrary code execution, security bypass, and privilege escalation. No exploitation in the wild has been confirmed yet. Organizations running Campaign Classic should apply these patches immediately to prevent remote code execution attacks on email marketing infrastructure."
+},
+"42c3c152ce": {
+"cves": [
+"CVE-2026-137688"
+],
+"date": "2026-12-29",
+"headline": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+"sev": "high",
+"summary": "Hosting provider netcup is forcing customers to fully power off and restart virtual servers to apply a fix for high-severity QEMU flaw CVE-2026-137688. A guest admin could run code on the host, and a reboot from inside the VM does not apply the fix. netcup will power-cycle servers that miss its deadline. Red Hat has issued no fixed packages yet; its workaround moves untrusted VMs' virtio network cards off vhost-net."
 },
 "42c9ac6e16": {
 "cves": [
@@ -10866,6 +10944,13 @@
 "sev": "high",
 "summary": "Apache HTTP Server mod_rewrite contains an improper encoding vulnerability enabling attackers to execute scripts in protected directories or disclose CGI script source code, depending on rewrite rules and configuration. CISA added CVE-2024-38474 to its KEV catalog with December 19 patching deadline. Review and test rewrite rules before patching."
 },
+"739dd3f235": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Wyoming declares state of emergency after flood of cyberattacks",
+"sev": "high",
+"summary": "Wyoming declared a state of emergency after a series of cyberattacks on state systems, including a Christmas Day attack exploiting web server and application flaws that stole personal information of state employees and citizens. Earlier, on December 8, CGI took systems offline after detecting suspicious activity, disrupting financial systems; a December 20 attack caused IT outages. Governor Gordon's order authorizes National Guard mobilization and mandates a security assessment."
+},
 "73e090e83b": {
 "cves": [],
 "date": "2026-12-09",
@@ -11874,9 +11959,9 @@
 "90f9ffd6b6": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
-"sev": "high",
-"summary": "Anthropic confirmed a fraud-prevention test from December 15 to 27 that collected device fingerprints from less than 10% of Free, Pro, Max and Ultra users. The Umber Finch scanner gathered hardware IDs, serial numbers, security status, VPN use and country, but Anthropic says it did not read conversations or documents. Older versions still contain inactive scanning code; Claude Code version 20.3155.2 removes it, while mobile removal comes in upcoming updates."
+"headline": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+"sev": "info",
+"summary": "Anthropic says it removed an intrusive module from Claude Desktop that ran a fraud-prevention test on under 10% of Free, Pro, Max and Ultra accounts between December 15 and 27, 2026. The module collected device identifiers, hardware, security settings, network and region data, and some installed tools. The test code is removed from Claude Desktop 20.3155.2 (stable), 20.9373.0 or higher (latest) and 19.39161.8 or higher (staggered)."
 },
 "916629091c": {
 "cves": [],
