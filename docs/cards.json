@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:00:47Z",
+ "updated": "2026-12-29T12:30:55Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -51,6 +51,137 @@
   ]
  },
  "cards": [
+  {
+   "id": "b6e5344697",
+   "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+   "summary": "Red Hat has taken the Ansible Galaxy public registry offline while it investigates a breach reported by Lava on December 26. Lava says attackers exploited a zero-day in Galaxy's import worker on December 7, uploaded malicious collections and stole administrator credentials. Users who ever signed in with GitHub should rotate Galaxy API tokens and revoke the app; all users should audit downloads since December 7.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-159651"
+   ],
+   "watch": [
+    "AWS"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "published": "2026-12-29T03:17:05Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1528",
+     "name": "Steal Application Access Token"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-159651": {
+     "kev": false,
+     "epss": 0.00428,
+     "pct": 0.38518,
+     "cvss": 7.0,
+     "sev": "high",
+     "desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
+     "disclosed": "2026-12-24",
+     "vendor": "itzur",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Anacron",
+       "affected": [
+        "2.3-46 to before 2.3-53.1"
+       ],
+       "fixed": [
+        "2.3-53.1"
+       ]
+      }
+     ],
+     "affects": "Anacron 2.3-46 to before 2.3-53.1",
+     "fixed_in": "2.3-53.1",
+     "cna_cvss": 7.0,
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T04:36:10Z",
+     "epss0": 0.00428
+    }
+   },
+   "cve_checked": "2026-12-29T04:35:43Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Supply-chain registry breach, exposed credentials and malicious code"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Red Hat takes Ansible Galaxy offline following security breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T03:17:05Z",
+     "id": "b6e5344697",
+     "headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+     "at": "2026-12-29T12:28:42Z",
+     "id": "d7c09a6145",
+     "headline": "Red Hat takes Ansible Galaxy offline following security breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    }
+   ],
+   "merged": [
+    "d7c09a6145"
+   ],
+   "text_at": "2026-12-29T12:28:42Z",
+   "proven": true,
+   "source_title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "text_marks": [
+    "bad5f494",
+    "890f7c25",
+    "87d52d13",
+    "e9bd3b55",
+    "ae0d3ca1",
+    "e277c4d1",
+    "5c5c556b",
+    "76080c33",
+    "590f54db",
+    "b623551f",
+    "a1022ab5",
+    "8b41359a",
+    "6d4fd546",
+    "6ee56b99",
+    "56f7fcfb",
+    "3bd09329",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Supply-chain registry breach, exposed credentials and malicious code",
+   "updated": "2026-12-29T12:28:42Z"
+  },
   {
    "id": "605100386d",
    "headline": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
@@ -1525,129 +1656,6 @@
    "rated_by": "ai",
    "why": [
     "Exposed signing key still in use; no misuse seen"
-   ],
-   "timeline": [],
-   "reread": true
-  },
-  {
-   "id": "b6e5344697",
-   "headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "summary": "StepSecurity said attackers compromised Ansible Galaxy and uploaded credential-stealing collections, the last of which queries its database for users' GitHub OAuth tokens. The Ansible team took Galaxy offline Saturday and says it rotated credentials and ended every session; the site was still offline when reported. The team's notice doesn't say whether GitHub access was revoked; researchers advise anyone who ever signed in with GitHub to revoke it.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-159651"
-   ],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
-   "published": "2026-12-29T03:17:05Z",
-   "added": "2026-12-29T04:35:22Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-   "text_marks": [
-    "82a62b3d",
-    "959b4b74",
-    "6e9ae613",
-    "598d2db6",
-    "5a0c20fd",
-    "7ce2314c",
-    "2af0795a",
-    "bf8f84e2",
-    "8fd8bd27",
-    "c8e7b594",
-    "166fc872",
-    "d5a943af",
-    "225c4a35",
-    "a290050d",
-    "5920512e",
-    "47d70493",
-    "8409f6a2",
-    "52d8e016",
-    "9b4a07aa",
-    "82596e38",
-    "97584c02",
-    "2be0bf54",
-    "3c94fd50",
-    "db2e94a3",
-    "b8987859",
-    "5a3c65b6",
-    "db15b762",
-    "c851e7b8",
-    "828dd9bc",
-    "71625c44",
-    "80ea4cab",
-    "c8c39da2",
-    "5cb29d38",
-    "ffa88490",
-    "e9f6c7c4",
-    "ba9e51d9",
-    "eaaa2645",
-    "09bd4c13",
-    "9d9606a9",
-    "0fb6fef2",
-    "519e8db0",
-    "3bdc794c",
-    "edab2fa0",
-    "95ce3128",
-    "5fac2312",
-    "1ee10d58",
-    "8abca0fe",
-    "b7528c71",
-    "58213154",
-    "0b421358",
-    "ebbcd122",
-    "ed6ff4ca"
-   ],
-   "reason": "Registry compromise, credential theft code; no confirmed token theft",
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
-    },
-    {
-     "id": "T1528",
-     "name": "Steal Application Access Token"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-159651": {
-     "kev": false,
-     "epss": 0.00428,
-     "pct": 0.38518,
-     "cvss": 7.0,
-     "sev": "high",
-     "desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
-     "disclosed": "2026-12-24",
-     "vendor": "itzur",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Anacron",
-       "affected": [
-        "2.3-46 to before 2.3-53.1"
-       ],
-       "fixed": [
-        "2.3-53.1"
-       ]
-      }
-     ],
-     "affects": "Anacron 2.3-46 to before 2.3-53.1",
-     "fixed_in": "2.3-53.1",
-     "cna_cvss": 7.0,
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T04:36:10Z",
-     "epss0": 0.00428
-    }
-   },
-   "cve_checked": "2026-12-29T04:35:43Z",
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Registry compromise, credential theft code; no confirmed token theft"
    ],
    "timeline": [],
    "reread": true
@@ -16470,69 +16478,6 @@
      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
     }
    ]
-  },
-  {
-   "id": "fa5dc94dd9",
-   "headline": "Apple patches 347 vulnerabilities including exploited libxslt flaw",
-   "summary": "Apple released 10 security advisories fixing 347 unique vulnerabilities across iOS, iPadOS, macOS, visionOS, Safari and other products. CVE-2026-125350 in libxslt is known to have been exploited against Chrome users; Google patched Chrome in November. There appears to be no evidence of exploitation against Apple users. Two of the more serious macOS flaws, in OpenSSH and CUPS, could enable remote code execution. Users should update.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-125350"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "published": "2026-12-15T12:28:46Z",
-   "added": "2026-12-15T13:00:45Z",
-   "also": [
-    {
-     "source": "SANS ISC",
-     "url": "https://isc.sans.edu/diary/rss/33626"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-125350": {
-     "kev": true,
-     "epss": 0.06206,
-     "pct": 0.93901,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "Use after free in XML in Google Chrome prior to 157.0.8103.50 allowed a remote attacker to execute arbitrary code inside the sandbox via a crafted HTML page. (Chromium security severity: High)",
-     "epss0": 0.068,
-     "disclosed": "2026-11-10",
-     "vendor": "Google",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Chrome",
-       "affected": [
-        "before 157.0.8103.50"
-       ],
-       "fixed": [
-        "157.0.8103.50"
-       ]
-      }
-     ],
-     "affects": "Chrome before 157.0.8103.50",
-     "fixed_in": "157.0.8103.50",
-     "advisory": "https://chromereleases.googleblog.com/2026/11/stable-channel-update-for-desktop_018223192.html",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-11-10",
-     "due": "2026-11-24",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-15T13:00:46Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 8.8"
-   ],
-   "rated_by": "rules",
-   "timeline": []
   }
  ]
 }

@@ -12932,9 +12932,9 @@
 "CVE-2026-159651"
 ],
 "date": "2026-12-29",
-"headline": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+"headline": "Red Hat takes Ansible Galaxy offline following security breach",
 "sev": "high",
-"summary": "StepSecurity said attackers compromised Ansible Galaxy and uploaded credential-stealing collections, the last of which queries its database for users' GitHub OAuth tokens. The Ansible team took Galaxy offline Saturday and says it rotated credentials and ended every session; the site was still offline when reported. The team's notice doesn't say whether GitHub access was revoked; researchers advise anyone who ever signed in with GitHub to revoke it."
+"summary": "Red Hat has taken the Ansible Galaxy public registry offline while it investigates a breach reported by Lava on December 26. Lava says attackers exploited a zero-day in Galaxy's import worker on December 7, uploaded malicious collections and stole administrator credentials. Users who ever signed in with GitHub should rotate Galaxy API tokens and revoke the app; all users should audit downloads since December 7."
 },
 "b80a24c893": {
 "cves": [],
