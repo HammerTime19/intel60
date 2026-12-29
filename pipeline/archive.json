@@ -11764,9 +11764,9 @@
 "CVE-2026-90436"
 ],
 "date": "2026-12-29",
-"headline": "Citrix discloses breach, urges customers to rotate credentials",
+"headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
 "sev": "high",
-"summary": "Citrix says attackers breached its Endpoint Management cloud production environment on December 24, 2026, by exploiting Apache Axis flaw CVE-2026-90436. Exposed data includes credentials, tokens, certificates and keys, plus user contact details and device location history. Citrix advises CEM cloud customers to rotate access tokens and API keys, renew or replace certificates, and reset provisioned directory credentials and device-policy passwords."
+"summary": "Citrix says an attacker exploited the known Apache Axis 1.x flaw CVE-2026-90436 on December 24 to breach its Citrix Endpoint Management cloud service. The intruder reached customer databases, backups and service credentials. Citrix advises all CEM cloud customers to replace potentially compromised secrets; exploitation of unmitigated on-premises XenMobile Server has been observed, and updates are released."
 },
 "94b0f5e33b": {
 "cves": [
@@ -14041,6 +14041,13 @@
 "headline": "Fake Padre Terminal app steals $23K from Solana wallets",
 "sev": "high",
 "summary": "A fraudulent cryptocurrency trading app named Padre Terminal was distributed through the Apple App Store and targeted Solana wallet users. The malicious app resulted in approximately $23,000 in theft across 27 compromised wallets. Apple has since removed the application from its store. Users should verify app authenticity before installing and never grant wallet access to unverified applications."
+},
+"e710ebdcd3": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Microsoft Defender may fail to block malicious sites on iPhones",
+"sev": "high",
+"summary": "Microsoft warns that on iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open. Apple's Connectivity Assist feature can switch requests from Wi-Fi to cellular data, bypassing the block, so phishing or malicious sites may remain accessible. Microsoft has not given a fix timeline."
 },
 "e71bf5215f": {
 "cves": [],

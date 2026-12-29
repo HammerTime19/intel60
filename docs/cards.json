@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:44:35Z",
+ "updated": "2026-12-29T11:01:14Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -47,6 +47,196 @@
   ]
  },
  "cards": [
+  {
+   "id": "e710ebdcd3",
+   "headline": "Microsoft Defender may fail to block malicious sites on iPhones",
+   "summary": "Microsoft warns that on iOS 27, websites blocked by Microsoft Defender for Endpoint Web Protection may still open. Apple's Connectivity Assist feature can switch requests from Wi-Fi to cellular data, bypassing the block, so phishing or malicious sites may remain accessible. Microsoft has not given a fix timeline.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [
+    "Microsoft 365"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "published": "2026-12-29T10:56:50Z",
+   "added": "2026-12-29T11:01:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "text_marks": [
+    "71a6f8e2",
+    "3fcc7485",
+    "c68b768d",
+    "b62399f6",
+    "7e2f6ae9",
+    "cfcaa783",
+    "4e76b541",
+    "c5c1ca11",
+    "6ec4d9f6",
+    "fc39b6e3",
+    "e6323aae",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Security control bypass on iOS 27; no fix timeline yet",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Security control bypass on iOS 27; no fix timeline yet"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "94b0dd7a8d",
+   "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "summary": "Citrix says an attacker exploited the known Apache Axis 1.x flaw CVE-2026-90436 on December 24 to breach its Citrix Endpoint Management cloud service. The intruder reached customer databases, backups and service credentials. Citrix advises all CEM cloud customers to replace potentially compromised secrets; exploitation of unmitigated on-premises XenMobile Server has been observed, and updates are released.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-90436"
+   ],
+   "watch": [
+    "Entra",
+    "Citrix"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "published": "2026-12-29T03:48:40Z",
+   "added": "2026-12-29T04:35:22Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-90436": {
+     "kev": true,
+     "epss": 0.71864,
+     "pct": 0.99451,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
+     "disclosed": "2026-11-06",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Axis 1.x (EOL)",
+       "affected": [
+        "1.4 and earlier"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
+     "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-29T11:01:10Z",
+     "kev_added": "2026-11-18",
+     "due": "2026-11-21",
+     "ransomware": false,
+     "epss0": 0.71864
+    }
+   },
+   "cve_checked": "2026-12-29T04:35:22Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer data stolen, secrets potentially compromised; affected count undisclose"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Citrix discloses breach, urges customers to rotate credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T03:48:40Z",
+     "id": "94b0dd7a8d",
+     "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "at": "2026-12-29T08:14:58Z",
+     "id": "524da6f3b0",
+     "headline": "Citrix discloses breach, urges customers to rotate credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+     "at": "2026-12-29T10:50:00Z",
+     "id": "151ac202b4",
+     "headline": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    }
+   ],
+   "merged": [
+    "524da6f3b0",
+    "151ac202b4"
+   ],
+   "text_at": "2026-12-29T10:50:00Z",
+   "updated": "2026-12-29T10:50:00Z",
+   "proven": true,
+   "source_title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "text_marks": [
+    "cf7ea093",
+    "042b0b80",
+    "43711be0",
+    "c8257cef",
+    "f73757dd",
+    "863e126c",
+    "ac8905d2",
+    "6de5a14d",
+    "37e947b7",
+    "469cf713",
+    "afc83d87",
+    "f6ba6638",
+    "8718f1af",
+    "6ed56c8b",
+    "680bba32"
+   ],
+   "reason": "Customer data stolen, secrets potentially compromised; affected count undisclose"
+  },
   {
    "id": "935949db59",
    "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
@@ -452,136 +642,6 @@
     "Data stolen, operations disrupted, likely ransomware preparation"
    ],
    "timeline": []
-  },
-  {
-   "id": "94b0dd7a8d",
-   "headline": "Citrix discloses breach, urges customers to rotate credentials",
-   "summary": "Citrix says attackers breached its Endpoint Management cloud production environment on December 24, 2026, by exploiting Apache Axis flaw CVE-2026-90436. Exposed data includes credentials, tokens, certificates and keys, plus user contact details and device location history. Citrix advises CEM cloud customers to rotate access tokens and API keys, renew or replace certificates, and reset provisioned directory credentials and device-policy passwords.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-90436"
-   ],
-   "watch": [
-    "Entra",
-    "Citrix"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-   "published": "2026-12-29T03:48:40Z",
-   "added": "2026-12-29T04:35:22Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-90436": {
-     "kev": true,
-     "epss": 0.71864,
-     "pct": 0.99451,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "** UNSUPPORTED WHEN ASSIGNED ** Deserialization of an inbound SOAP fault in Apache Axis 1.x allows unauthenticated remote class instantiation. When a SOAP carries a element, Axis loads the named class and, if a String element is also present, instantiates it through its String constructor before checking that it is an AxisFault. Loading alone runs the class's static initializer. With a suitable class on the application's classpath this leads to remote code execution. The fault is parsed while the engine resolves the target service, before any per-service handler chain runs, so authentication…",
-     "disclosed": "2026-11-06",
-     "vendor": "Apache Software Foundation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Apache Axis 1.x (EOL)",
-       "affected": [
-        "1.4 and earlier"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Apache Axis 1.x (EOL) 1.4 and earlier",
-     "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T08:31:32Z",
-     "kev_added": "2026-11-18",
-     "due": "2026-11-21",
-     "ransomware": false,
-     "epss0": 0.71864
-    }
-   },
-   "cve_checked": "2026-12-29T04:35:22Z",
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Customer data stolen; number of affected customers undisclosed"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "Citrix discloses breach, urges customers to rotate credentials",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-29T03:48:40Z",
-     "id": "94b0dd7a8d",
-     "headline": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
-    },
-    {
-     "at": "2026-12-29T08:14:58Z",
-     "id": "524da6f3b0",
-     "headline": "Citrix discloses breach, urges customers to rotate credentials",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-    }
-   ],
-   "merged": [
-    "524da6f3b0"
-   ],
-   "text_at": "2026-12-29T08:14:58Z",
-   "proven": true,
-   "source_title": "Citrix discloses breach, urges customers to rotate credentials",
-   "text_marks": [
-    "f8e30c22",
-    "9b1c0289",
-    "a1230669",
-    "5188dc70",
-    "fc9a50e5",
-    "5e181032",
-    "0eeac730",
-    "a30e9457",
-    "3c699dcf",
-    "8a7000d1",
-    "e12aad5d",
-    "f04197cb",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Customer data stolen; number of affected customers undisclosed",
-   "updated": "2026-12-29T08:14:58Z",
-   "reread": true
   },
   {
    "id": "10b019e789",
