@@ -9247,9 +9247,9 @@
 "CVE-2026-150054"
 ],
 "date": "2026-12-29",
-"headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+"headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
 "sev": "critical",
-"summary": "PaperCut released fixes for seven vulnerabilities after attackers chained up to four bugs as zero-days to reach remote code execution in AI-assisted attacks on internet-facing NG/MF servers. The most severe, CVE-2026-160619 and CVE-2026-160620 (CVSS 9.2), enable unauthenticated RCE and admin takeover via Unicode handling. Upgrade PaperCut NG/MF to version 26.0.8 or 25.0.15 as soon as possible, and review the indicators of compromise even after upgrading."
+"summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some exploited in zero-day attacks against internet-exposed servers. Attackers chained up to four flaws to achieve remote code execution. Fixes are in versions 26.0.8 and 25.0.15; older versions get no fixes, so move to supported 25.x or 26.x branches."
 },
 "36b3d0baf9": {
 "cves": [],
