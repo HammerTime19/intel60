@@ -9234,6 +9234,13 @@
 "sev": "high",
 "summary": "Russia-aligned threat actor Gorbag is using WinRAR vulnerabilities to deploy information-stealing malware against Ukrainian organizations. Active since at least February 2025, the group targets law enforcement, justice entities, local administrations near the front line, and defense sector organizations. Defenders in targeted sectors should prioritize patching WinRAR and monitoring for suspicious data exfiltration activity."
 },
+"3cefd144de": {
+"cves": [],
+"date": "2026-12-29",
+"headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+"sev": "high",
+"summary": "Google disclosed in an SEC Form 8-K filing that a threat actor breached a standalone cloud testing environment on December 24 and 25. The attacker used a vulnerability involving an employee credential and stole code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says access has been blocked and found no signs of model tampering or access to customer, user or training data."
+},
 "3d23258051": {
 "cves": [],
 "date": "2026-11-04",
@@ -11867,9 +11874,9 @@
 "90f9ffd6b6": {
 "cves": [],
 "date": "2026-12-28",
-"headline": "Anthropic removes Claude app system scanner after researcher's discovery",
+"headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
 "sev": "high",
-"summary": "Anthropic disabled an undocumented device-fingerprinting module, Umber Finch, in Claude Desktop for Windows and macOS after a researcher found it. According to researcher Wild Variable, the component reported 136 data fields, including device identifiers, security software, IP and network settings, and usernames, and could be remotely controlled by Anthropic's servers. Claude Desktop 20.3155.2 for Windows and macOS no longer includes the Umber Finch module, the LiteLoaderCC project confirmed."
+"summary": "Anthropic confirmed a fraud-prevention test from December 15 to 27 that collected device fingerprints from less than 10% of Free, Pro, Max and Ultra users. The Umber Finch scanner gathered hardware IDs, serial numbers, security status, VPN use and country, but Anthropic says it did not read conversations or documents. Older versions still contain inactive scanning code; Claude Code version 20.3155.2 removes it, while mobile removal comes in upcoming updates."
 },
 "916629091c": {
 "cves": [],

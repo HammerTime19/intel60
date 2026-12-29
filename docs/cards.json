@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:30:42Z",
+ "updated": "2026-12-29T15:01:09Z",
  "patch": {
   "ranked": [
    "CVE-2026-132165",
@@ -53,6 +53,141 @@
   ]
  },
  "cards": [
+  {
+   "id": "3cefd144de",
+   "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "summary": "Google disclosed in an SEC Form 8-K filing that a threat actor breached a standalone cloud testing environment on December 24 and 25. The attacker used a vulnerability involving an employee credential and stole code from two publicly available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google says access has been blocked and found no signs of model tampering or access to customer, user or training data.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "published": "2026-12-29T15:00:16Z",
+   "added": "2026-12-29T15:01:05Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "text_marks": [
+    "5fd5de97",
+    "398345bb",
+    "a81a808f",
+    "0801729f",
+    "87362c10",
+    "7f86db42",
+    "ce29511b",
+    "73012dd7",
+    "23ed8cdf",
+    "d96d4f10",
+    "805dac1f",
+    "84fe36e4",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Model code stolen; Google reports no signs of unauthorized customer data access",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Model code stolen; Google reports no signs of unauthorized customer data access"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "90f9ffd6b6",
+   "headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
+   "summary": "Anthropic confirmed a fraud-prevention test from December 15 to 27 that collected device fingerprints from less than 10% of Free, Pro, Max and Ultra users. The Umber Finch scanner gathered hardware IDs, serial numbers, security status, VPN use and country, but Anthropic says it did not read conversations or documents. Older versions still contain inactive scanning code; Claude Code version 20.3155.2 removes it, while mobile removal comes in upcoming updates.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "published": "2026-12-28T15:23:54Z",
+   "added": "2026-12-28T15:31:05Z",
+   "also": [],
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Undisclosed device data collection from under 10% of users"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Anthropic removes Claude app system scanner after researcher's discovery",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "Anthropic: Hidden Claude data collector affected under 10% of users",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-28T15:23:54Z",
+     "id": "90f9ffd6b6",
+     "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+     "at": "2026-12-29T14:43:10Z",
+     "id": "aa26a47e86",
+     "headline": "Anthropic: Hidden Claude data collector affected under 10% of users",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    }
+   ],
+   "merged": [
+    "aa26a47e86"
+   ],
+   "text_at": "2026-12-29T14:43:10Z",
+   "proven": true,
+   "source_title": "Hidden Claude Code data collector used on less than 10% of users",
+   "text_marks": [
+    "5abc17ea",
+    "9cd47cff",
+    "c2c004c5",
+    "b6331ece",
+    "b2e88b1f",
+    "721b40f4",
+    "18900cbe",
+    "676a83f7",
+    "99a879f1",
+    "74ea54af",
+    "48274fc3",
+    "21fd9d6c",
+    "6182383f",
+    "2aa0212e",
+    "79e073ec",
+    "d1695409",
+    "1b0cb4c9",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Undisclosed device data collection from under 10% of users",
+   "updated": "2026-12-29T14:43:10Z"
+  },
   {
    "id": "94b0dd7a8d",
    "headline": "Citrix says breach potentially exposed customers’ device management credentials",
@@ -1529,7 +1664,8 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "4d9908f3ea",
@@ -1568,7 +1704,8 @@
    "why": [
     "Data stolen, operations disrupted, likely ransomware preparation"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "10b019e789",
@@ -1755,7 +1892,8 @@
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "a6c398fd22",
@@ -3230,56 +3368,6 @@
    "rated_by": "ai",
    "why": [
     "npm malware campaign delivering a RAT that can steal credentials"
-   ],
-   "timeline": [],
-   "reread": true
-  },
-  {
-   "id": "90f9ffd6b6",
-   "headline": "Anthropic removes Claude app system scanner after researcher's discovery",
-   "summary": "Anthropic disabled an undocumented device-fingerprinting module, Umber Finch, in Claude Desktop for Windows and macOS after a researcher found it. According to researcher Wild Variable, the component reported 136 data fields, including device identifiers, security software, IP and network settings, and usernames, and could be remotely controlled by Anthropic's servers. Claude Desktop 20.3155.2 for Windows and macOS no longer includes the Umber Finch module, the LiteLoaderCC project confirmed.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-   "published": "2026-12-28T15:23:54Z",
-   "added": "2026-12-28T15:31:05Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Anthropic removes Claude app system scanner after backlash",
-   "text_marks": [
-    "763945fd",
-    "6ce3169c",
-    "e94f2dab",
-    "7530ce1f",
-    "8b13ea63",
-    "f65ab06d",
-    "338d5779",
-    "8c5b6aee",
-    "a4b931fa",
-    "f153bfcc",
-    "425b1f33",
-    "53a92b24",
-    "94ba8468",
-    "9333dbda",
-    "a80c8cf0",
-    "f6ee9b38",
-    "111fe61d",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Undisclosed collection of device data from some accounts",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Undisclosed collection of device data from some accounts"
    ],
    "timeline": [],
    "reread": true
