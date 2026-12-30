@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:30:38Z",
+ "updated": "2026-12-30T19:00:48Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,65 @@
   ]
  },
  "cards": [
+  {
+   "id": "11bc0e57f9",
+   "headline": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "summary": "Action for AIDS Singapore said it received a ransom demand from a hacker claiming to have taken data from its testing registration systems. The nonprofit is working with authorities to assess whether the claims are valid and has begun notifying clients their data may have been exposed.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [
+    "Fortinet"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/singapore-cyberattacks-hiv-ai",
+   "published": "2026-12-30T18:30:00Z",
+   "added": "2026-12-30T19:00:47Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
+   "text_marks": [
+    "5f870705",
+    "dc6a275e",
+    "cb7026f5",
+    "2a4d1deb",
+    "ac467867",
+    "6397c386",
+    "a9486954",
+    "ddca87e7",
+    "9a9dbca8",
+    "2649f0eb",
+    "1ac01dd9",
+    "0a5b6bae",
+    "a9b9f1ad",
+    "9ff108ed",
+    "e192fac6",
+    "b9bee205",
+    "df099f46",
+    "2d9f7415",
+    "d01b9e0b",
+    "1306456e",
+    "66d94f13",
+    "0c95dc98",
+    "804172c1",
+    "dd71dac8",
+    "035af39a"
+   ],
+   "reason": "Ransom demand, data may be exposed, claims unverified",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Ransom demand, data may be exposed, claims unverified"
+   ],
+   "timeline": []
+  },
   {
    "id": "ac44a25a3f",
    "headline": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
