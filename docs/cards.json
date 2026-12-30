@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:00:36Z",
+ "updated": "2026-12-30T21:14:01Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,68 @@
   ]
  },
  "cards": [
+  {
+   "id": "9328bc3880",
+   "headline": "Snap agrees to pay $350 million in proposed child safety settlement",
+   "summary": "Snap Inc. has agreed to pay $350 million and make child safety changes under a proposed settlement with 39 state attorneys general, who alleged it broke consumer protection and child privacy laws. The deal still needs court approval, expected before its February 1 effective date.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+   "published": "2026-12-30T20:52:00Z",
+   "added": "2026-12-30T21:14:00Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+   "text_marks": [
+    "3ff3da49",
+    "f4d7a123",
+    "36abd1ba",
+    "1f58d157",
+    "af6ad972",
+    "5e9547cd",
+    "bd1a4bb0",
+    "33531d28",
+    "a1f40e74",
+    "c1c86544",
+    "72ce7776",
+    "c31131b7",
+    "b7956cdf",
+    "bc452650",
+    "a8955733",
+    "c6210bc3",
+    "846460c0",
+    "e51eca68",
+    "24204b26",
+    "e83411f3",
+    "c2b306cf",
+    "8c878491",
+    "0482982a",
+    "5d479a21",
+    "41ba5fcd",
+    "f420a178",
+    "85822b96",
+    "82150d02",
+    "c4be387d",
+    "abe4c580",
+    "47a7224a",
+    "90f3baf8",
+    "0c95dc98",
+    "804172c1",
+    "dd71dac8",
+    "035af39a"
+   ],
+   "reason": "Legal settlement over alleged child safety and privacy violations",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Legal settlement over alleged child safety and privacy violations"
+   ],
+   "timeline": []
+  },
   {
    "id": "a0d692c871",
    "headline": "Rhode Island cancels New Year court dates after cyberattack",
@@ -3453,7 +3515,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-30T15:00:57Z",
+   "cve_checked": "2026-12-30T21:14:01Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
