@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:00:58Z",
+ "updated": "2026-12-30T05:31:25Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -35,6 +35,7 @@
    "CVE-2026-160777",
    "CVE-2026-160620",
    "CVE-2026-13403",
+   "CVE-2026-46422",
    "CVE-2026-159651",
    "CVE-2026-137688",
    "CVE-2026-157642",
@@ -59,6 +60,263 @@
   ]
  },
  "cards": [
+  {
+   "id": "b0131a4859",
+   "headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog: Teclib GLPI (CVE-2020-15175), pluginsGLPI genericobject (CVE-2026-52728), CAREL boss supervisors (CVE-2026-149358) and Nu.Validator (CVE-2026-161211). CAREL said its flaw was exploited as a zero-day in November 2026, and the W3C breach involved the Nu.Validator flaw. Fixes exist: GLPI 9.5.2, genericobject 2.14.15, nu.validator 26.12.22, and CAREL Service Pack 1.15.0.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2020-15175",
+    "CVE-2026-52728",
+    "CVE-2026-149358",
+    "CVE-2026-161211",
+    "CVE-2026-46422"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "published": "2026-12-22T17:42:41Z",
+   "added": "2026-12-22T18:30:47Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "rules",
+   "why": [
+    "CVE-2020-15175",
+    "exploited (CISA)",
+    "CVSS 9.1",
+    "no login needed",
+    "70% exploit odds"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-22",
+     "type": "story",
+     "text": "W3C breached via critical validator flaw, password hashes copied",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "story",
+     "text": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "exploited",
+     "text": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-22T17:42:41Z",
+     "id": "b0131a4859",
+     "headline": "W3C breached via critical validator flaw, password hashes copied",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "at": "2026-12-23T18:33:14Z",
+     "id": "c14f20ea46",
+     "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+    },
+    {
+     "at": "2026-12-30T05:18:45Z",
+     "id": "0def7276f8",
+     "headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    }
+   ],
+   "merged": [
+    "c14f20ea46",
+    "0def7276f8"
+   ],
+   "text_at": "2026-12-30T05:18:45Z",
+   "updated": "2026-12-30T05:31:25Z",
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-30T05:18:45Z",
+    "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+    "state": "yes"
+   },
+   "cve_info": {
+    "CVE-2020-15175": {
+     "kev": true,
+     "epss": 0.69859,
+     "pct": 0.99401,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+     "disclosed": "2020-10-07",
+     "vendor": "glpi-project",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "glpi",
+       "affected": [
+        "< 9.5.2"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "glpi < 9.5.2",
+     "cna_cvss": 7.4,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-30T05:31:22Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-52728": {
+     "kev": true,
+     "epss": 0.00685,
+     "pct": 0.54233,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+     "disclosed": "2026-12-23",
+     "vendor": "pluginsGLPI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "genericobject",
+       "affected": [
+        ">= 2.12.0, < 2.14.15"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "genericobject >= 2.12.0, < 2.14.15",
+     "cna_cvss": 8.9,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T05:31:22Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-149358": {
+     "kev": true,
+     "rec_at": "2026-12-30T05:31:22Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-161211": {
+     "kev": true,
+     "epss": 0.02955,
+     "pct": 0.87987,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
+     "disclosed": "2026-12-28",
+     "vendor": "validator",
+     "product_count": 2,
+     "products": [
+      {
+       "name": "validator",
+       "affected": [
+        "< 26.12.22"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "vnu-jar",
+       "affected": [
+        "< 26.12.22"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "validator and 1 more product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T05:31:22Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-46422": {
+     "kev": false,
+     "epss": 0.00559,
+     "pct": 0.47843,
+     "cvss": 7.3,
+     "sev": "high",
+     "desc": "Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not including 2.13.11, the GLPI Formcreator plugin passes stored form metadata through its homepage wizard JSON and renders it without safe escaping. A user who can edit form metadata can store JavaScript that executes in the browser session of users who open the wizard, including Self-Service users. Write access comes from the form administration surface; viewing the wizard does not require administrator privileges. Version 2.13.11 fixes the issue.",
+     "disclosed": "2026-12-23",
+     "vendor": "pluginsGLPI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "formcreator",
+       "affected": [
+        ">= 2.9.0, < 2.13.11"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "formcreator >= 2.9.0, < 2.13.11",
+     "cna_cvss": 7.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-30T05:31:22Z"
+    }
+   },
+   "proven": true,
+   "source_title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "text_marks": [
+    "863bb165",
+    "a7024c5a",
+    "765a8135",
+    "ee8c3533",
+    "1c01ce8a",
+    "529ffada",
+    "2f1ed2ea",
+    "713c3af1",
+    "a34a5be3",
+    "abdb407d",
+    "4ead04ee",
+    "d93779e8",
+    "664a13ec",
+    "f53871e0",
+    "2498ecd4",
+    "ab5b5de9",
+    "dda3093b",
+    "766f9a3f",
+    "3773c82d",
+    "f5c61b73",
+    "c3136a1e",
+    "690b1308",
+    "d5aaf389",
+    "da815831",
+    "b1df15e7",
+    "6868e07e",
+    "877b414f",
+    "988b6543",
+    "e67d6541"
+   ],
+   "reason": "Four KEV flaws, one CVSS 9.8 exploited in W3C breach"
+  },
   {
    "id": "00f96adf43",
    "headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
@@ -1028,7 +1286,7 @@
      "advisory": "https://access.redhat.com/security/cve/CVE-2026-137688",
      "cna_cvss": 8.2,
      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T17:01:55Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "epss0": 0.00303
     }
    },
@@ -3057,7 +3315,7 @@
      "kev": true,
      "cvss": null,
      "sev": null,
-     "rec_at": "2026-12-29T18:31:30Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false
@@ -3130,7 +3388,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-29T18:31:30Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3207,7 +3465,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T18:31:30Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3289,7 +3547,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T18:31:30Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4118,7 +4376,7 @@
      "affects": "react-server-dom-webpack and 2 more products",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T17:01:55Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2025-12-05",
      "due": "2025-12-12",
      "ransomware": true,
@@ -4146,7 +4404,7 @@
      "affects": "litellm >= 1.81.16, < 1.83.7",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T17:01:55Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-05-08",
      "due": "2026-05-11",
      "ransomware": false,
@@ -4174,7 +4432,7 @@
      "affects": "litellm >= 1.74.2, < 1.83.7",
      "cna_cvss": 8.7,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
-     "rec_at": "2026-12-29T17:01:55Z",
+     "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-06-08",
      "due": "2026-06-22",
      "ransomware": false,
@@ -8023,78 +8281,6 @@
     "Industry guidance, no attack or incident reported"
    ],
    "timeline": []
-  },
-  {
-   "id": "b0131a4859",
-   "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
-   "summary": "The World Wide Web Consortium disclosed a breach in which an attacker exploited a critical remote code execution flaw in the Nu HTML Checker between December 19 and 20. The intruder used compromised SSH keys and passwords to move laterally, potentially accessing password hashes, member databases, staff emails, internal documents and source code. W3C says published specifications were not modified.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-   "published": "2026-12-22T17:42:41Z",
-   "added": "2026-12-22T18:30:47Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Standards body breach, exposed credentials and source code"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-22",
-     "type": "story",
-     "text": "W3C breached via critical validator flaw, password hashes copied",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "story",
-     "text": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-22T17:42:41Z",
-     "id": "b0131a4859",
-     "headline": "W3C breached via critical validator flaw, password hashes copied",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
-    },
-    {
-     "at": "2026-12-23T18:33:14Z",
-     "id": "c14f20ea46",
-     "headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
-    }
-   ],
-   "merged": [
-    "c14f20ea46"
-   ],
-   "text_at": "2026-12-23T18:33:14Z",
-   "reason": "Standards body breach, exposed credentials and source code",
-   "updated": "2026-12-23T18:33:14Z"
   },
   {
    "id": "00371fc741",

@@ -7112,10 +7112,34 @@
 "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
 "sev": "high"
 },
+"CVE-2026-46422": {
+"affects": "formcreator >= 2.9.0, < 2.13.11",
+"cna_cvss": 7.3,
+"cvss": 7.3,
+"date": "2026-12-22",
+"desc": "Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not including 2.13.11, the GLPI Formcreator plugin passes stored form metadata through its homepage wizard JSON and renders it without safe escaping. A user who can edit form metadata can store JavaScript that executes in the browser session of users who open the wizard, including Self-Service users. Write access comes from the form administration surface; viewing the wizard does not require administrator privileges. Version 2.13.11 fixes the issue.",
+"disclosed": "2026-12-23",
+"epss": 0.00559,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+">= 2.9.0, < 2.13.11"
+],
+"fixed": [],
+"name": "formcreator"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "pluginsGLPI"
+},
 "CVE-2026-52728": {
 "affects": "genericobject >= 2.12.0, < 2.14.15",
 "cna_cvss": 8.9,
-"cvss": 8.9,
+"cvss": 7.2,
 "date": "2026-12-29",
 "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
 "disclosed": "2026-12-23",
@@ -13155,11 +13179,17 @@
 "summary": "CISA added CVE-2026-155261, a missing authentication flaw in Rocket Software Rocket Terminal Emulator Web Edition, to its Known Exploited Vulnerabilities catalog. Apply mitigations per vendor instructions, or discontinue use of the product if mitigations are unavailable. A remote unauthenticated attacker could use the application as a proxy to open TCP connections to any address it can access, including otherwise unreachable networks."
 },
 "b0131a4859": {
-"cves": [],
+"cves": [
+"CVE-2020-15175",
+"CVE-2026-52728",
+"CVE-2026-149358",
+"CVE-2026-161211",
+"CVE-2026-46422"
+],
 "date": "2026-12-22",
-"headline": "W3C breached via Nu HTML Checker flaw, password hashes may be stolen",
-"sev": "high",
-"summary": "The World Wide Web Consortium disclosed a breach in which an attacker exploited a critical remote code execution flaw in the Nu HTML Checker between December 19 and 20. The intruder used compromised SSH keys and passwords to move laterally, potentially accessing password hashes, member databases, staff emails, internal documents and source code. W3C says published specifications were not modified."
+"headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+"sev": "critical",
+"summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities catalog: Teclib GLPI (CVE-2020-15175), pluginsGLPI genericobject (CVE-2026-52728), CAREL boss supervisors (CVE-2026-149358) and Nu.Validator (CVE-2026-161211). CAREL said its flaw was exploited as a zero-day in November 2026, and the W3C breach involved the Nu.Validator flaw. Fixes exist: GLPI 9.5.2, genericobject 2.14.15, nu.validator 26.12.22, and CAREL Service Pack 1.15.0."
 },
 "b05bf7cff1": {
 "cves": [],
