@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:00:47Z",
+ "updated": "2026-12-30T20:30:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,51 @@
   ]
  },
  "cards": [
+  {
+   "id": "a0d692c871",
+   "headline": "Rhode Island cancels New Year court dates after cyberattack",
+   "summary": "A cyberattack that began on Sunday, December 27 took down Rhode Island's state judiciary website, email platforms and e-filing systems. An executive order suspended court dates across the Supreme, Superior, Family, District and Workers' Compensation courts until January 6, though the Traffic Tribunal is not affected. The public court document portal and juror communication platform are also down.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+   "published": "2026-12-30T19:55:00Z",
+   "added": "2026-12-30T20:30:42Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Rhode Island cancels New Year court dates after cyberattack",
+   "text_marks": [
+    "7a15ceff",
+    "f3d4a2a7",
+    "43c5a03b",
+    "d0c8b49e",
+    "9c72d079",
+    "9833738f",
+    "c43b6b5c",
+    "163a3fcc",
+    "2b594b15",
+    "7318bc95",
+    "a0840ef0",
+    "2a429584",
+    "7a4e05ae",
+    "20ed7205",
+    "3dec340a",
+    "56f33f64",
+    "bb72d869",
+    "c436bad7",
+    "00f511d4"
+   ],
+   "reason": "Government courts disrupted, ransomware not confirmed",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Government courts disrupted, ransomware not confirmed"
+   ],
+   "timeline": []
+  },
   {
    "id": "11bc0e57f9",
    "headline": "Singapore grapples with wave of cyberattacks as HIV treatment provider discloses ransom demand",
