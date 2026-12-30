@@ -12229,9 +12229,9 @@
 "8eed2712fa": {
 "cves": [],
 "date": "2026-12-30",
-"headline": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+"headline": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
 "sev": "info",
-"summary": "US national security agencies urged faster post-quantum cryptography migration for several algorithms, including DSA, deprecated Diffie-Hellman groups, and prime-field elliptic curves other than P384 or P521. The first three must be mitigated immediately, the agencies said. The warning follows disclosures from frontier AI labs about novel cryptographic attacks, though officials said nothing since this month's earlier statement has made it more dire."
+"summary": "Five US federal agencies, including NSA, CISA and NIST, warn that mathematical discoveries by AI labs put some widely used public-key algorithms at risk. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are named as most vulnerable and should be mitigated immediately, while elliptic curves such as P-256 and Ed25519 also need a quick transition. Anthropic and OpenAI confirmed they found the weaknesses while testing unreleased models."
 },
 "8f64ba1416": {
 "cves": [],
