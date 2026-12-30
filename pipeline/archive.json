@@ -5461,6 +5461,33 @@
 "ransomware": false,
 "rec_at": true
 },
+"CVE-2026-149407": {
+"advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
+"affects": "Apache Syncope 3.0.0-M0 to 3.0.16, 4.0.0-M0 to 4.0.9, 4.1.0-M0 to 4.1.4",
+"cna_cvss": 7.2,
+"cvss": 7.2,
+"date": "2026-12-30",
+"desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
+"disclosed": "2026-12-21",
+"epss": 0.01011,
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.0.0-M0 to 3.0.16",
+"4.0.0-M0 to 4.0.9",
+"4.1.0-M0 to 4.1.4"
+],
+"fixed": [],
+"name": "Apache Syncope"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
+},
 "CVE-2026-149556": {
 "affects": "VMware ESX and 4 more products",
 "cna_cvss": 9.3,
@@ -7834,6 +7861,15 @@
 "headline": "Microsoft November updates cause authentication issues",
 "sev": "high",
 "summary": "Microsoft confirmed that customers may experience authentication issues after installing November security updates that address a high-severity remote code execution vulnerability. The issue affects systems that have deployed the patches. Microsoft is investigating the problem. Affected users should monitor their authentication systems and consider delaying updates until a resolution is confirmed."
+},
+"00f96adf43": {
+"cves": [
+"CVE-2026-149407"
+],
+"date": "2026-12-30",
+"headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
+"sev": "high",
+"summary": "The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407)."
 },
 "00ffb54b36": {
 "cves": [

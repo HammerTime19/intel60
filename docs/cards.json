@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:00:47Z",
+ "updated": "2026-12-30T03:30:57Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -31,6 +31,7 @@
    "CVE-2026-160619",
    "CVE-2026-126983",
    "CVE-2026-160591",
+   "CVE-2026-149407",
    "CVE-2026-160777",
    "CVE-2026-160620",
    "CVE-2026-13403",
@@ -58,6 +59,86 @@
   ]
  },
  "cards": [
+  {
+   "id": "00f96adf43",
+   "headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
+   "summary": "The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407).",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-149407"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "published": "2026-12-30T02:38:42Z",
+   "added": "2026-12-30T03:30:55Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "text_marks": [
+    "8ba0ec67",
+    "eeb65990",
+    "84bdbfad",
+    "00b56667",
+    "d577302f",
+    "2ca6aa2f",
+    "bb02f723",
+    "4a7f61af",
+    "6a559089",
+    "c5624c53",
+    "829504fa",
+    "edc4732c",
+    "a9656416"
+   ],
+   "reason": "Internal systems and credentials breached; data copying unknown",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-149407": {
+     "kev": false,
+     "epss": 0.01011,
+     "pct": 0.6503,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
+     "disclosed": "2026-12-21",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Syncope",
+       "affected": [
+        "3.0.0-M0 to 3.0.16",
+        "4.0.0-M0 to 4.0.9",
+        "4.1.0-M0 to 4.1.4"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Syncope 3.0.0-M0 to 3.0.16, 4.0.0-M0 to 4.0.9, 4.1.0-M0 to 4.1.4",
+     "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T03:30:55Z"
+    }
+   },
+   "cve_checked": "2026-12-30T03:30:55Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Internal systems and credentials breached; data copying unknown"
+   ],
+   "timeline": []
+  },
   {
    "id": "46ddb5d571",
    "headline": "Happy 17th Birthday to KrebsOnSecurity.com",
