@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:30:44Z",
+ "updated": "2026-12-30T21:00:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1773,7 +1773,7 @@
      "affects": "UI-TARS-desktop",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.00534
     },
     "CVE-2026-95855": {
@@ -1798,7 +1798,7 @@
      "affects": "mcp-server-circleci < 0.17.0",
      "cna_cvss": 9.0,
      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.004
     },
     "CVE-2026-77359": {
@@ -1823,7 +1823,7 @@
      "affects": "jupyter-mcp-server < 1.0.3",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.01097
     },
     "CVE-2025-66414": {
@@ -1848,7 +1848,7 @@
      "affects": "typescript-sdk < 1.24.0",
      "cna_cvss": 7.6,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.00544
     }
    },
@@ -7420,7 +7420,7 @@
      "affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.63992
     },
     "CVE-2026-5718": {
@@ -7445,7 +7445,7 @@
      "affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.05288
     },
     "CVE-2026-13001": {
@@ -7470,7 +7470,7 @@
      "affects": "Podlove Podcast Publisher 4.5.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.03771
     },
     "CVE-2026-18351": {
@@ -7495,7 +7495,7 @@
      "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.03734
     },
     "CVE-2026-15748": {
@@ -7520,7 +7520,7 @@
      "affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T08:32:09Z",
+     "rec_at": "2026-12-30T21:00:36Z",
      "epss0": 0.06138
     },
     "CVE-2026-32475": {
@@ -16231,427 +16231,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "134cf6f58f",
-   "headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
-   "summary": "CVE-2026-142748 in Microsoft IIS is being mass exploited, including by ransomware actors using Weaxor and Sorry. Researchers documented one attack going from intrusion to ransomware deployment in 57 seconds. CISA added the flaw to KEV with a ransomware tag. Huntress reports exploitation on at least 3,700 servers across about 3,300 organizations, mostly small and mid-sized businesses. No authentication is needed; patching doesn't remove attackers already inside.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-142748"
-   ],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
-   "published": "2026-12-09T06:42:54Z",
-   "added": "2026-12-09T07:30:38Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
-    },
-    {
-     "source": "SANS ISC",
-     "url": "https://isc.sans.edu/diary/rss/33592"
-    },
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-142748": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
-     "epss0": 0.09176,
-     "epss": 0.9984,
-     "pct": 0.99961,
-     "jump": {
-      "from": 0.09176,
-      "at": "2026-12-10T15:00:53Z"
-     },
-     "disclosed": "2026-12-08",
-     "vendor": "Microsoft",
-     "product_count": 7,
-     "products": [
-      {
-       "name": "Microsoft .NET Framework 3.5",
-       "affected": [
-        "3.5.0 to before 2.0.50727.9192"
-       ],
-       "fixed": [
-        "2.0.50727.9192"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
-       "affected": [
-        "3.0.0.0 to before 2.0.50727.8990 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.8990 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.7.2",
-       "affected": [
-        "4.7.0 to before 2.0.50727.9077 AND 4.7.4152.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.7.4152.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8",
-       "affected": [
-        "4.8.0 to before 2.0.50727.9077 AND 4.8.4813.0"
-       ],
-       "fixed": [
-        "2.0.50727.9077 AND 4.8.4813.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 3.5 AND 4.8.1",
-       "affected": [
-        "4.8.1 to before 2.0.50727.9192 AND 4.8.9366.0"
-       ],
-       "fixed": [
-        "2.0.50727.9192 AND 4.8.9366.0"
-       ]
-      },
-      {
-       "name": "Microsoft .NET Framework 4.8",
-       "affected": [
-        "4.8.0 to before 4.8.4813.0"
-       ],
-       "fixed": [
-        "4.8.4813.0"
-       ]
-      }
-     ],
-     "affects": "Microsoft .NET Framework 3.5 and 6 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142748",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-09",
-     "due": "2026-12-12",
-     "ransomware": true
-    }
-   },
-   "cve_checked": "2026-12-09T07:30:45Z",
-   "thread": "CVE-2026-142748",
-   "stories": [
-    {
-     "at": "2026-12-09T06:42:54Z",
-     "id": "134cf6f58f",
-     "headline": "Microsoft ASP.NET NemesIIS flaw CVE-2026-142748 enables unauthenticated RCE",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-     "at": "2026-12-11T13:37:18Z",
-     "id": "84420e3b9d",
-     "headline": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "at": "2026-12-12T10:10:06Z",
-     "id": "a998381d83",
-     "headline": "NemesIIS attackers use ARTEX AI to steal ASP.NET machine keys",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    },
-    {
-     "at": "2026-12-14T15:37:39Z",
-     "id": "3992292084",
-     "headline": "Microsoft IIS zero-day and critical flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-    },
-    {
-     "at": "2026-12-16T20:52:00Z",
-     "id": "ab60c85c03",
-     "headline": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
-     "source": "The Record",
-     "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
-    }
-   ],
-   "merged": [
-    "84420e3b9d",
-    "a998381d83",
-    "3992292084",
-    "ab60c85c03"
-   ],
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-12T10:10:06Z",
-    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-    "state": "yes"
-   },
-   "text_at": "2026-12-16T20:52:00Z",
-   "updated": "2026-12-16T20:52:00Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "used in ransomware",
-    "CVSS 9.8",
-    "no login needed",
-    "100% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-08",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "story",
-     "text": "Microsoft ASP.NET NemesIIS flaw CVE-2026-142748 enables unauthenticated RCE",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
-    },
-    {
-     "at": "2026-12-09",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 12"
-    },
-    {
-     "at": "2026-12-10",
-     "type": "epss",
-     "text": "Exploit odds jumped from 9% to 100%"
-    },
-    {
-     "at": "2026-12-11",
-     "type": "story",
-     "text": "Microsoft IIS2Bleed probed; NemesIIS hits 3,247 servers",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-    },
-    {
-     "at": "2026-12-12",
-     "type": "exploited",
-     "text": "NemesIIS attackers use ARTEX AI to steal ASP.NET machine keys",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-    },
-    {
-     "at": "2026-12-14",
-     "type": "story",
-     "text": "Microsoft IIS zero-day and critical flaws exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "Microsoft IIS NemesIIS vulnerability exploited by ransomware gangs",
-     "source": "The Record",
-     "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
-    }
-   ]
-  },
-  {
-   "id": "15568c30b1",
-   "headline": "Resy restaurant reservation platform offline after security incident",
-   "summary": "Resy, the American Express-owned restaurant booking service with 25,000 venues, went offline for over seven hours on December 16 after detecting suspicious activity. The Resy app, website, ResyOS restaurant management software, and third-party integrations including Google Reserve were affected. Status: investigating; Tock services unaffected. Customer impact ongoing.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "published": "2026-12-16T20:46:03Z",
-   "added": "2026-12-16T21:01:11Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "c267cac1c7",
-   "headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
-   "summary": "CVE-2026-142383 (CVSS 9.8), a path traversal flaw in FortiWeb's management GUI, allows unauthenticated attackers to bypass authentication and execute admin operations. Exploitation began December 15, with attackers creating backdoor admin accounts, stealing device configs and TLS keys. Patched systems remain vulnerable to accounts created before updates. Admins must audit for rogue accounts and rotate credentials.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "watch": [
-    "Fortinet",
-    "FortiGate"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "published": "2026-12-16T14:22:28Z",
-   "added": "2026-12-16T14:30:42Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1133",
-     "name": "External Remote Services"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-142383": {
-     "kev": true,
-     "epss": 0.78185,
-     "pct": 0.99594,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
-     "epss0": 0.02469,
-     "jump": {
-      "from": 0.02469,
-      "at": "2026-12-18T18:30:43Z"
-     },
-     "disclosed": "2026-12-09",
-     "vendor": "Fortinet",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "FortiWeb",
-       "affected": [
-        "8.0.2 to 8.0.5",
-        "7.6.5 to 7.6.9",
-        "7.4.10 to 7.4.13",
-        "7.2.12"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "FortiWeb 8.0.2 to 8.0.5, 7.6.5 to 7.6.9, 7.4.10 to 7.4.13, 7.2.12",
-     "solution": "Upgrade to FortiWeb version 8.0.6 or above; Upgrade to FortiWeb version 7.6.10 or above; Upgrade to FortiWeb version 7.4.14 or above; Upgrade to FortiWeb version 7.2.13 or above",
-     "advisory": "https://fortiguard.fortinet.com/psirt/#7607",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:H/RL:O/RC:C",
-     "rec_at": "2026-12-23T15:31:28Z",
-     "kev_added": "2026-12-16",
-     "due": "2026-12-19",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-16T14:30:42Z",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-16T14:22:28Z",
-    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-142383",
-   "stories": [
-    {
-     "at": "2026-12-16T14:22:28Z",
-     "id": "c267cac1c7",
-     "headline": "FortiWeb WAF path traversal exploited in wild",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-    },
-    {
-     "at": "2026-12-16T20:42:34Z",
-     "id": "05223b703a",
-     "headline": "Fortinet FortiWeb authentication bypass actively exploited in wild",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-    }
-   ],
-   "merged": [
-    "05223b703a"
-   ],
-   "text_at": "2026-12-16T20:42:34Z",
-   "updated": "2026-12-16T20:42:34Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed",
-    "78% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-09",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "Fortinet FortiWeb authentication bypass actively exploited in wild",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "exploited",
-     "text": "FortiWeb WAF path traversal exploited in wild",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 19"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "epss",
-     "text": "Exploit odds jumped from 2% to 78%"
-    }
-   ]
   }
  ]
 }
