@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:30:40Z",
+ "updated": "2026-12-30T22:00:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1113,7 +1113,8 @@
    "why": [
     "Confirmed intrusions with large data theft, no victim count"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "00f96adf43",
@@ -7129,7 +7130,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-30T09:31:00Z",
+     "rec_at": "2026-12-30T22:00:44Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
@@ -16263,30 +16264,6 @@
     {
      "id": "T1195",
      "name": "Supply Chain Compromise"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "0e570f4b2e",
-   "headline": "Hostelworld data breach exposes guest booking details",
-   "summary": "Online booking platform Hostelworld suffered a December 10 breach in which attackers exploited a vulnerability to access guest booking information. Names, emails, phone numbers, booking dates and properties may have been exposed, but not passwords or payment details. The vulnerability was resolved within hours. Users report suspicious WhatsApp messages with trip details seeking payment information. Anyone who entered card or bank data should contact their bank immediately.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "published": "2026-12-16T21:37:40Z",
-   "added": "2026-12-16T22:00:41Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
     }
    ],
    "ai_severity": "high",
