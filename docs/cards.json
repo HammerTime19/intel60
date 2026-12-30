@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:07:14Z",
+ "updated": "2026-12-30T07:31:04Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -60,6 +60,41 @@
   ]
  },
  "cards": [
+  {
+   "id": "984e0f749f",
+   "headline": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "summary": "US online tax preparer ezTaxReturn suffered a data breach affecting about 2.6 million customers, according to Oregon and Wisconsin state listings. State listings indicate the breach occurred December 10; Wisconsin's listing says the public was notified December 21. Exposed data reportedly includes names, Social Security numbers, W-2 wage details and other tax documents.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+   "published": "2026-12-30T07:23:20Z",
+   "added": "2026-12-30T07:31:02Z",
+   "also": [],
+   "proven": true,
+   "source_title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "text_marks": [
+    "1b22c09e",
+    "04de5da0",
+    "e8574bc2",
+    "14e675f7",
+    "24abd6de",
+    "97666deb",
+    "4c07c2f5",
+    "ba4c36e5",
+    "78470eaf"
+   ],
+   "reason": "About 2.6 million people, SSNs and W-2 data",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "About 2.6 million people, SSNs and W-2 data"
+   ],
+   "timeline": []
+  },
   {
    "id": "b0131a4859",
    "headline": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -16270,43 +16305,6 @@
      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
     }
    ]
-  },
-  {
-   "id": "c8ae270527",
-   "headline": "RandReaper UEFI wiper targets Israeli defense-linked firm",
-   "summary": "An Iran-aligned threat activity ESET tracks as Rusty Boots targeted an Israeli construction and device manufacturing company with defense ties in March 2026, using RandReaper, a Rust-based UEFI wiper. It is designed to overwrite disks with random data. Delivery and execution methods are unknown; there are no signs of a Secure Boot bypass. Hebrew messages suggest possible ideological motivation. Despite implementation flaws, it might still succeed under the right circumstances.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-   "published": "2026-12-16T07:14:09Z",
-   "added": "2026-12-16T08:31:01Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/"
-    },
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1485",
-     "name": "Data Destruction"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }

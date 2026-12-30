@@ -12449,6 +12449,13 @@
 "sev": "high",
 "summary": "Researcher Abhinav Agarwal found three ways to bypass client certificate authentication in wolfSSL, a TLS library used by servers and embedded devices. In nginx tests with client verification enabled, a rejected client could later get through, a server-chain certificate was trusted, and a TLS 1.3 resumed session accepted a client identity without key proof."
 },
+"984e0f749f": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+"sev": "high",
+"summary": "US online tax preparer ezTaxReturn suffered a data breach affecting about 2.6 million customers, according to Oregon and Wisconsin state listings. State listings indicate the breach occurred December 10; Wisconsin's listing says the public was notified December 21. Exposed data reportedly includes names, Social Security numbers, W-2 wage details and other tax documents."
+},
 "988b46d175": {
 "cves": [
 "CVE-2026-126325"
