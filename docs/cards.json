@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:30:41Z",
+ "updated": "2026-12-30T18:01:48Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -20,9 +20,9 @@
    "CVE-2026-13403",
    "CVE-2026-154269",
    "CVE-2026-131530",
+   "CVE-2026-52728",
    "CVE-2026-145459",
    "CVE-2026-155261",
-   "CVE-2026-52728",
    "CVE-2026-149358",
    "CVE-2026-125812",
    "CVE-2026-155101",
@@ -61,6 +61,275 @@
   ]
  },
  "cards": [
+  {
+   "id": "ac44a25a3f",
+   "headline": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "summary": "CISA added seven bugs to its Known Exploited Vulnerabilities (KEV) catalog this week. Movable Type (CVE-2026-139968, CVSS 9.3) allows unauthenticated remote Perl code execution and is exploited in the wild. SonicWall SMA 1000 (CVE-2026-152654, CVSS 9.8) has an authentication bypass exposing device configurations, fixed December 17 amid suspected exploitation attempts. Carel fixed its flaw in Service Pack 1.15.0 (boss mini: hotfix 20260501); Nu.Validator version 26.12.22 contains fixes.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-152654",
+    "CVE-2026-155261",
+    "CVE-2020-15175",
+    "CVE-2026-52728",
+    "CVE-2026-149358"
+   ],
+   "watch": [
+    "SonicWall"
+   ],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+   "published": "2026-12-30T17:34:33Z",
+   "added": "2026-12-30T18:01:04Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "text_marks": [
+    "2938ccf6",
+    "afb5051b",
+    "f68b6c1e",
+    "a65a3d5d",
+    "4cf358e2",
+    "7d5dfbee",
+    "dee21178",
+    "10e1ef82",
+    "93d670f8",
+    "d175bd03",
+    "b01f7669",
+    "45590afa",
+    "50884aa3",
+    "52fa1c6a",
+    "8ab44a81",
+    "c88e5300",
+    "9387c09d",
+    "a8503abc",
+    "920ebefa",
+    "2dd52000",
+    "2e57f0f9",
+    "e68c4adc",
+    "c047e770",
+    "436f357f",
+    "76f31f28"
+   ],
+   "reason": "Multiple actively exploited flaws, several CVSS 9+",
+   "roundup": true,
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-30T17:34:33Z",
+    "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-139968": {
+     "kev": true,
+     "epss": 0.09362,
+     "pct": 0.95677,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+     "disclosed": "2026-12-23",
+     "vendor": "Six Apart Ltd.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Movable Type",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Advanced",
+       "affected": [],
+       "fixed": [
+        "9.3.3",
+        "9.0.13",
+        "8.8.9"
+       ]
+      },
+      {
+       "name": "Movable Type Premium",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      },
+      {
+       "name": "Movable Type Premium Advanced Edition",
+       "affected": [
+        "2.21 onwards"
+       ],
+       "fixed": [
+        "9.3.3",
+        "9.0.13"
+       ]
+      }
+     ],
+     "affects": "Movable Type and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    },
+    "CVE-2026-152654": {
+     "kev": true,
+     "epss": 0.02702,
+     "pct": 0.86853,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+     "disclosed": "2026-12-17",
+     "vendor": "SonicWall",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "SMA1000",
+       "affected": [
+        "12.4.3-03670 (platform-hotfix) and older versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "SMA1000 12.4.3-03670 (platform-hotfix) and older versions",
+     "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    },
+    "CVE-2026-155261": {
+     "kev": true,
+     "epss": 0.01601,
+     "pct": 0.77337,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
+     "disclosed": "2026-12-18",
+     "vendor": "Rocket Software",
+     "product_count": 2,
+     "products": [
+      {
+       "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
+       "affected": [
+        "10 to before 10.3.1.5"
+       ],
+       "fixed": [
+        "10.3.1.5"
+       ]
+      },
+      {
+       "name": "Rocket Web Deployment Manager (WDM)",
+       "affected": [
+        "10 to before 10.3.1.5"
+       ],
+       "fixed": [
+        "10.3.1.5"
+       ]
+      }
+     ],
+     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) and 1 more product",
+     "fixed_in": "10.3.1.5",
+     "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-28",
+     "due": "2026-12-31",
+     "ransomware": false
+    },
+    "CVE-2020-15175": {
+     "kev": true,
+     "epss": 0.69753,
+     "pct": 0.994,
+     "cvss": 9.1,
+     "sev": "critical",
+     "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
+     "disclosed": "2020-10-07",
+     "vendor": "glpi-project",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "glpi",
+       "affected": [
+        "< 9.5.2"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "glpi < 9.5.2",
+     "cna_cvss": 7.4,
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-52728": {
+     "kev": true,
+     "epss": 0.02113,
+     "pct": 0.82953,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+     "disclosed": "2026-12-23",
+     "vendor": "pluginsGLPI",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "genericobject",
+       "affected": [
+        ">= 2.12.0, < 2.14.15"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "genericobject >= 2.12.0, < 2.14.15",
+     "cna_cvss": 8.9,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    },
+    "CVE-2026-149358": {
+     "kev": true,
+     "cvss": null,
+     "sev": null,
+     "rec_at": "2026-12-30T18:01:43Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-30T18:01:42Z",
+   "ai_severity": "high",
+   "why": [
+    "CVE-2020-15175",
+    "exploited (CISA)",
+    "CVSS 9.1",
+    "no login needed",
+    "70% exploit odds"
+   ],
+   "rated_by": "rules",
+   "timeline": []
+  },
   {
    "id": "78977cfc8b",
    "headline": "Princess Cruises phishing emails use real customer booking data",
@@ -1071,7 +1340,8 @@
    "why": [
     "macOS stealer with credential theft and remote access"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "000cce3b65",
@@ -1786,7 +2056,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -1814,7 +2084,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -1822,7 +2092,7 @@
     },
     "CVE-2026-149358": {
      "kev": true,
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -1858,7 +2128,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -1886,7 +2156,7 @@
      "affects": "formcreator >= 2.9.0, < 2.13.11",
      "cna_cvss": 7.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "epss0": 0.00559
     }
    },
@@ -2517,7 +2787,7 @@
      "advisory": "https://access.redhat.com/security/cve/CVE-2026-137688",
      "cna_cvss": 8.2,
      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "epss0": 0.00303
     }
    },
@@ -3249,7 +3519,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T13:31:00Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -3309,7 +3579,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -3349,7 +3619,7 @@
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -4369,7 +4639,7 @@
      "kev": true,
      "cvss": null,
      "sev": null,
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false
@@ -4442,7 +4712,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4519,7 +4789,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4601,7 +4871,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4737,7 +5007,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T13:31:00Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -5330,7 +5600,7 @@
      "affects": "react-server-dom-webpack and 2 more products",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2025-12-05",
      "due": "2025-12-12",
      "ransomware": true,
@@ -5358,7 +5628,7 @@
      "affects": "litellm >= 1.81.16, < 1.83.7",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-05-08",
      "due": "2026-05-11",
      "ransomware": false,
@@ -5386,7 +5656,7 @@
      "affects": "litellm >= 1.74.2, < 1.83.7",
      "cna_cvss": 8.7,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
-     "rec_at": "2026-12-30T05:31:22Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-06-08",
      "due": "2026-06-22",
      "ransomware": false,
@@ -6573,7 +6843,7 @@
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -8372,7 +8642,7 @@
      "fixed_in": "Depends on the product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T18:01:43Z",
      "epss0": 0.01089,
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
