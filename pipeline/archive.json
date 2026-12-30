@@ -8869,6 +8869,13 @@
 "sev": "high",
 "summary": "IBM Aspera Faspex contains an incorrect authorization vulnerability allowing authenticated users to bypass authorization checks and escalate privileges. Federal agencies must apply vendor mitigations by November 12, 2026, or discontinue use. CISA's BOD 26-04 prioritization guidance applies. Known ransomware exploitation is not reported."
 },
+"2508678e31": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "Slovakia confirms cyberattack on government systems",
+"sev": "high",
+"summary": "Slovakia's Government Office took some services offline as a precaution after a cyberattack, and its website showed a maintenance notice at publication. The office did not identify affected systems or the attacker, but said the techniques resemble known campaigns against government and critical infrastructure. Essential public services have not been affected and continue to operate normally, the office said."
+},
 "255a7e2e04": {
 "cves": [
 "CVE-2026-111560"
@@ -11188,6 +11195,13 @@
 "headline": "Kimi K3.1 Pro matches Anthropic's Mythos on hacking tests",
 "sev": "info",
 "summary": "UK's AI Security Institute tested Chinese open-weight AI model Kimi K3.1 Pro against Anthropic's closed Claude Mythos 5 on simulated corporate networks. Kimi matched or exceeded Mythos performance without refusing requests or requiring jailbreaking, with each successful attack costing about $42. Unlike Mythos, Kimi's weights are publicly available for download and modification, raising security concerns about unrestricted access to AI hacking capabilities."
+},
+"7468673957": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "AI agents reportedly breached dozens of systems in Uzbekistan hacking campaign",
+"sev": "high",
+"summary": "Group-IB reports a single hacker used autonomous AI agents to scan Uzbekistan's internet infrastructure and may have gained access to dozens of systems in about 16 hours. The agents' own records logged access to 37 systems, one a honeypot; targets included government agencies, financial institutions and telecoms. The agents reportedly used public vulnerabilities, default passwords, leaked credentials and unauthenticated services."
 },
 "747fb8ed27": {
 "cves": [],

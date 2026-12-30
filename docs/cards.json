@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:01:10Z",
+ "updated": "2026-12-30T13:31:00Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,117 @@
   ]
  },
  "cards": [
+  {
+   "id": "2508678e31",
+   "headline": "Slovakia confirms cyberattack on government systems",
+   "summary": "Slovakia's Government Office took some services offline as a precaution after a cyberattack, and its website showed a maintenance notice at publication. The office did not identify affected systems or the attacker, but said the techniques resemble known campaigns against government and critical infrastructure. Essential public services have not been affected and continue to operate normally, the office said.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/slovakia-cyberattack-government-office",
+   "published": "2026-12-30T13:15:00Z",
+   "added": "2026-12-30T13:30:59Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Slovakia confirms cyberattack on government systems",
+   "text_marks": [
+    "6e54601e",
+    "490106fb",
+    "b59a740a",
+    "b775f24b",
+    "bb844fd3",
+    "d914399f",
+    "1e245fa6",
+    "2434f312",
+    "6f528522",
+    "7f54d452",
+    "faa32634",
+    "1073ab2a",
+    "a7dc5382",
+    "4caa9802",
+    "c498fb6a",
+    "463c2577",
+    "ac65f17e",
+    "b18a3602"
+   ],
+   "reason": "Some Government Office services offline; attacker and affected systems not ident",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Some Government Office services offline; attacker and affected systems not ident"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "7468673957",
+   "headline": "AI agents reportedly breached dozens of systems in Uzbekistan hacking campaign",
+   "summary": "Group-IB reports a single hacker used autonomous AI agents to scan Uzbekistan's internet infrastructure and may have gained access to dozens of systems in about 16 hours. The agents' own records logged access to 37 systems, one a honeypot; targets included government agencies, financial institutions and telecoms. The agents reportedly used public vulnerabilities, default passwords, leaked credentials and unauthenticated services.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
+   "published": "2026-12-30T13:00:00Z",
+   "added": "2026-12-30T13:30:59Z",
+   "also": [],
+   "proven": true,
+   "source_title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "text_marks": [
+    "946f45b3",
+    "15898270",
+    "a21bcb54",
+    "5c684724",
+    "5d1ce420",
+    "0444d617",
+    "8b0ed71d",
+    "0d1e015a",
+    "fe16f91f",
+    "a1d6cb59",
+    "fc6a0a18",
+    "2071ed2f",
+    "663b326b",
+    "64de058c",
+    "5c350e76",
+    "1f928cd5",
+    "bd0022f2",
+    "93305efa",
+    "a94461a3",
+    "1afd9fcb",
+    "a421fd04",
+    "0ede17c6",
+    "08f587af",
+    "f700e82b",
+    "73f59e19",
+    "c498fb6a",
+    "463c2577",
+    "ac65f17e",
+    "b18a3602"
+   ],
+   "reason": "Dozens of systems reportedly breached; government, finance and telecom organizat",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1595",
+     "name": "Active Scanning"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Dozens of systems reportedly breached; government, finance and telecom organizat"
+   ],
+   "timeline": []
+  },
   {
    "id": "c054d64565",
    "headline": "26-year-old Linux glibc flaw gives local attackers root on major distros",
@@ -2777,7 +2888,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T13:31:00Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -3900,7 +4011,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-30T07:07:14Z",
+   "cve_checked": "2026-12-30T13:30:59Z",
    "ai_severity": "high",
    "why": [
     "exploited (CISA)",
@@ -4262,7 +4373,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T13:31:00Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -8132,7 +8243,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T13:31:00Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -8158,7 +8269,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T13:31:00Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -8184,7 +8295,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-30T01:30:34Z",
+     "rec_at": "2026-12-30T13:31:00Z",
      "epss0": 0.00699
     }
    },
@@ -16312,131 +16423,6 @@
    ],
    "text_at": "2026-12-16T14:45:00Z",
    "updated": "2026-12-16T14:45:00Z"
-  },
-  {
-   "id": "358afb00df",
-   "headline": "NHS Dumfries Galloway fined for ransomware breach",
-   "summary": "Britain's data protection regulator fined NHS Dumfries and Galloway £102,900 for negligent security failings behind a 2024 ransomware attack affecting at least 474,741 people. Failings included weak passwords, missing multifactor authentication and poor monitoring. Stolen data included mental health records, genetic test results and other sensitive personal information spanning two decades.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-   "published": "2026-12-16T13:30:00Z",
-   "added": "2026-12-16T14:00:48Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "49379f800c",
-   "headline": "Oracle releases 305 security patches in December update",
-   "summary": "Oracle released 305 security patches in its December 2026 Critical Security Patch Update; SecurityWeek counted 797 unique CVEs listed in the advisory. Over 160 patches fix remotely exploitable, unauthenticated flaws. CVE-2026-127507 (CVSS 9.8), a 24-year-old flaw in Oracle Database's XDB HTTP Authorization parser, could allow unauthenticated remote code execution. An unverified exploit has reportedly appeared on GitHub. Apply patches promptly.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-98432",
-    "CVE-2026-127507"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-   "published": "2026-12-16T13:05:45Z",
-   "added": "2026-12-16T13:30:40Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-98432": {
-     "kev": false,
-     "epss": 0.84795,
-     "pct": 0.99715,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
-     "epss0": 0.86655,
-     "disclosed": "2026-10-15",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "4.4 onwards"
-       ],
-       "fixed": [
-        "5.10.272",
-        "5.15.223",
-        "6.1.190",
-        "6.6.159",
-        "6.12.113",
-        "6.18.56"
-       ]
-      }
-     ],
-     "affects": "Linux 4.4 onwards",
-     "fixed_in": "5.10.272, 5.15.223, 6.1.190, 6.6.159 and 4 more",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-127507": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Vulnerability in the XML Database component of Oracle Database Server. Supported versions that are affected are 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3. Easily exploitable vulnerability allows unauthenticated attacker with network access via HTTPS to compromise XML Database. Successful attacks of this vulnerability can result in takeover of XML Database. CVSS 3.1 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
-     "epss0": 0.00923,
-     "epss": 0.50645,
-     "pct": 0.98978,
-     "jump": {
-      "from": 0.00923,
-      "at": "2026-12-22T16:01:02Z"
-     },
-     "disclosed": "2026-12-15",
-     "vendor": "Oracle Corporation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Oracle Database Server",
-       "affected": [
-        "19.3 to 19.32",
-        "21.3 to 21.24",
-        "23.4.0 to 23.26.3"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Oracle Database Server 19.3 to 19.32, 21.3 to 21.24, 23.4.0 to 23.26.3",
-     "advisory": "https://www.oracle.com/security-alerts/cspudec2026.html",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-23T10:00:42Z"
-    }
-   },
-   "cve_checked": "2026-12-16T13:30:48Z",
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-98432",
-    "CVSS 9.8",
-    "no login needed",
-    "85% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": []
   }
  ]
 }
