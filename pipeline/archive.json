@@ -8725,6 +8725,13 @@
 "sev": "high",
 "summary": "Blockchain analysis firm Chainalysis confirmed a cybersecurity incident where an external actor accessed non-sensitive customer identity data. The breach did not compromise investigation content, authentication credentials, or session tokens. The company detected the intrusion this month and is investigating the scope. Customers should monitor for identity-related issues and await further disclosure from Chainalysis."
 },
+"1f9dbd873b": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+"sev": "high",
+"summary": "Jamf Threat Labs disclosed RPG Stealer, a macOS infostealer disguised as a Google Chrome updater and delivered via a ClickFix lure. Its loader carried a valid Apple Developer ID, which Apple has since revoked. The malware can steal browser passwords, cookies, Keychain data, crypto wallets, developer secrets including AI coding tool credentials and 2FA backup codes, and adds a remote shell, SOCKS5 proxy and hidden browser sessions."
+},
 "1fb003b9e7": {
 "cves": [],
 "date": "2026-12-17",

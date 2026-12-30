@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:30:44Z",
+ "updated": "2026-12-30T12:01:01Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -60,6 +60,73 @@
   ]
  },
  "cards": [
+  {
+   "id": "1f9dbd873b",
+   "headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "summary": "Jamf Threat Labs disclosed RPG Stealer, a macOS infostealer disguised as a Google Chrome updater and delivered via a ClickFix lure. Its loader carried a valid Apple Developer ID, which Apple has since revoked. The malware can steal browser passwords, cookies, Keychain data, crypto wallets, developer secrets including AI coding tool credentials and 2FA backup codes, and adds a remote shell, SOCKS5 proxy and hidden browser sessions.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+   "published": "2026-12-30T11:42:48Z",
+   "added": "2026-12-30T12:00:58Z",
+   "also": [],
+   "proven": true,
+   "source_title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "text_marks": [
+    "1e26e8bf",
+    "3b4d3d3b",
+    "4cf68c25",
+    "fc435b1d",
+    "d16715fa",
+    "662f6b14",
+    "caab4cfa",
+    "294eff08",
+    "2e6f56e1",
+    "9f6a636d",
+    "dcd86c35",
+    "27b299b3",
+    "537175fa",
+    "56568573",
+    "26f0beb3",
+    "56f05190",
+    "6c5c35f1",
+    "d0c0871b",
+    "d615ed61",
+    "c62bbd65",
+    "c5eb2b80",
+    "da2fa9f5",
+    "32bde748",
+    "33863728",
+    "30dc4e5d",
+    "00fbe948",
+    "6a254ae3",
+    "36329f4f",
+    "cc3d8ec7"
+   ],
+   "reason": "macOS stealer with credential theft and remote access",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    },
+    {
+     "id": "T1555",
+     "name": "Credentials from Password Stores"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "macOS stealer with credential theft and remote access"
+   ],
+   "timeline": []
+  },
   {
    "id": "000cce3b65",
    "headline": "How AI can help federal cyber defenders outpace adversaries",
@@ -2982,7 +3049,7 @@
      "affects": "Apache Struts 2.1.x series, 2.3.x series",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T23:31:22Z",
+     "rec_at": "2026-12-30T12:00:59Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": false,
@@ -3016,7 +3083,7 @@
      "advisory": "https://www.ibm.com/support/pages/node/6206875",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
-     "rec_at": "2026-12-29T23:31:22Z",
+     "rec_at": "2026-12-30T12:00:59Z",
      "epss0": 0.71951
     }
    },
@@ -16276,24 +16343,6 @@
     "no known attacks"
    ],
    "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "022f09b65b",
-   "headline": "MetLife, Athene, Allstate disclose cyberattacks amid insurance wave",
-   "summary": "MetLife, Athene and Allstate disclosed security incidents. MetLife said data in its US group benefits portals was exposed. Athene investigators suspect hackers accessed many individuals' personal information. Allstate believes its attacks were AI-driven; containment caused major outages, with agents still reporting problems. No evidence links the three incidents, though they appear part of a broader wave hitting insurers.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/",
-   "published": "2026-12-16T11:31:30Z",
-   "added": "2026-12-16T12:00:48Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
    "timeline": []
   }
  ]
