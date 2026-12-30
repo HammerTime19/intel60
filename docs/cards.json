@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:00:44Z",
+ "updated": "2026-12-30T22:30:54Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,60 @@
   ]
  },
  "cards": [
+  {
+   "id": "8eed2712fa",
+   "headline": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+   "summary": "US national security agencies urged faster post-quantum cryptography migration for several algorithms, including DSA, deprecated Diffie-Hellman groups, and prime-field elliptic curves other than P384 or P521. The first three must be mitigated immediately, the agencies said. The warning follows disclosures from frontier AI labs about novel cryptographic attacks, though officials said nothing since this month's earlier statement has made it more dire.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/",
+   "published": "2026-12-30T22:00:00Z",
+   "added": "2026-12-30T22:30:54Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    }
+   ],
+   "proven": true,
+   "source_title": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+   "text_marks": [
+    "beb985c3",
+    "e07c0bee",
+    "53f53154",
+    "413a3447",
+    "1b3e0220",
+    "a9400a28",
+    "1777f365",
+    "d54b2d56",
+    "69da5279",
+    "3f353ceb",
+    "02c83519",
+    "d42f2a2d",
+    "b2b24752",
+    "e0851189",
+    "2a59e76f",
+    "522f9b74",
+    "7e169b52",
+    "45f96918",
+    "521cb146",
+    "4b68626f",
+    "11b602cc",
+    "6144f40f",
+    "65284e7e"
+   ],
+   "reason": "Government guidance urging faster migration",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Government guidance urging faster migration"
+   ],
+   "timeline": []
+  },
   {
    "id": "9328bc3880",
    "headline": "Snap agrees to pay $350 million in proposed child safety settlement",
