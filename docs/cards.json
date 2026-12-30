@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:00:38Z",
+ "updated": "2026-12-30T09:31:05Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -60,6 +60,170 @@
   ]
  },
  "cards": [
+  {
+   "id": "89c144aa73",
+   "headline": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "summary": "Coinbase says attackers exploited a bug in how it processes Solana deposits, stealing an estimated $87.5 million in corporate funds on Christmas Day. The attackers tricked the platform into crediting hundreds of fake deposits across 54 accounts. Coinbase says no customer funds were affected and no unauthorized access to its systems occurred.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
+   "published": "2026-12-25T17:19:21Z",
+   "added": "2026-12-25T18:01:04Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    }
+   ],
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1657",
+     "name": "Financial Theft"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Coinbase says estimated $87.5 million corporate funds stolen, no customer funds"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-25",
+     "type": "story",
+     "text": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "at": "2026-12-28",
+     "type": "story",
+     "text": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+     "source": "The Record",
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-25T17:19:21Z",
+     "id": "89c144aa73",
+     "headline": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "at": "2026-12-28T16:45:00Z",
+     "id": "d9a283849d",
+     "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+     "source": "The Record",
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+     "at": "2026-12-30T09:16:32Z",
+     "id": "b31abb4108",
+     "headline": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    }
+   ],
+   "merged": [
+    "d9a283849d",
+    "b31abb4108"
+   ],
+   "text_at": "2026-12-30T09:16:32Z",
+   "updated": "2026-12-30T09:16:32Z",
+   "proven": true,
+   "source_title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "text_marks": [
+    "5644cfbc",
+    "45e0dc3a",
+    "f2cc909a",
+    "26ce39ad",
+    "8ae88771",
+    "f3ad7a67",
+    "aa2f9cc6",
+    "c1c8dacf",
+    "5177eea1",
+    "c4d8970c",
+    "a399f839",
+    "d06c1e30",
+    "399f127c",
+    "4997d1e2",
+    "7cca96ac",
+    "14313ac5",
+    "ee0825d2",
+    "360e0d30",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Coinbase says estimated $87.5 million corporate funds stolen, no customer funds"
+  },
+  {
+   "id": "dcb2e3b1a5",
+   "headline": "Oscar Health Data Breaches Reportedly Impact 8.1 Million People",
+   "summary": "Health insurer Oscar Health disclosed three data breaches reportedly affecting more than 8.1 million people. Attackers used a compromised employee account, fraudulent provider portal registrations, and credentials obtained from outside sources to access member data. Exposed information can include names, Social Security numbers, diagnosis and claims details. In some cases, fake insurance claims were filed, since reversed.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+   "published": "2026-12-30T09:06:43Z",
+   "added": "2026-12-30T09:30:59Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "text_marks": [
+    "0ce96c5e",
+    "53a81671",
+    "645ebf15",
+    "c08af595",
+    "39328d47",
+    "53cfda9b",
+    "f289f1d2",
+    "89df23f2",
+    "3cc7fc2a",
+    "f03166f2",
+    "ffb5bbe5",
+    "2813ea91",
+    "f712a730",
+    "ca854860",
+    "9e878075",
+    "058b178b"
+   ],
+   "reason": "Reportedly 8.1 million people affected; SSNs and clinical data exposed",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Reportedly 8.1 million people affected; SSNs and clinical data exposed"
+   ],
+   "timeline": []
+  },
   {
    "id": "10b019e789",
    "headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
@@ -735,7 +899,8 @@
    "why": [
     "Internal systems and credentials breached; data copying unknown"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "46ddb5d571",
@@ -817,6 +982,10 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
     }
    ],
    "roundup": true,
@@ -2247,7 +2416,8 @@
     "9868e69b",
     "47e8f836",
     "e9dca462"
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "eae6832c99",
@@ -4333,106 +4503,6 @@
    "updated": "2026-12-28T16:59:13Z"
   },
   {
-   "id": "89c144aa73",
-   "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-   "summary": "Coinbase confirmed a security incident after blockchain analysts saw $84.11 million withdrawn from its hot wallets to 38 outside wallets on Christmas Day. Coinbase's CISO said a deposit processing bug was exploited to take corporate cash, that the bug has been patched, and that customer funds were not affected. Coinbase says it is pursuing those responsible and working to recover funds.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack",
-   "published": "2026-12-25T17:19:21Z",
-   "added": "2026-12-25T18:01:04Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    }
-   ],
-   "roundup": true,
-   "attack": [
-    {
-     "id": "T1657",
-     "name": "Financial Theft"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "$84 million crypto theft, exploited platform bug"
-   ],
-   "timeline": [
-    {
-     "at": "2026-12-25",
-     "type": "story",
-     "text": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-     "at": "2026-12-28",
-     "type": "story",
-     "text": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-     "source": "The Record",
-     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-25T17:19:21Z",
-     "id": "89c144aa73",
-     "headline": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    },
-    {
-     "at": "2026-12-28T16:45:00Z",
-     "id": "d9a283849d",
-     "headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-     "source": "The Record",
-     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
-    }
-   ],
-   "merged": [
-    "d9a283849d"
-   ],
-   "text_at": "2026-12-28T16:45:00Z",
-   "proven": true,
-   "source_title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
-   "text_marks": [
-    "00946cf8",
-    "9220a70f",
-    "7b9b156e",
-    "05585444",
-    "4163b663",
-    "f766823a",
-    "1e75daae",
-    "f443e9a1",
-    "508c2ab7",
-    "ca9f8d08",
-    "0da0bc66",
-    "530ba547",
-    "2bed5279",
-    "95b3e015",
-    "5d8e5b63",
-    "e1d6225b",
-    "0952b4e7",
-    "56f33f64",
-    "bb72d869",
-    "c436bad7",
-    "00f511d4"
-   ],
-   "reason": "$84 million crypto theft, exploited platform bug",
-   "updated": "2026-12-28T16:45:00Z"
-  },
-  {
    "id": "9a1e48027e",
    "headline": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
    "summary": "Broadcom observed one IP address sending 267 requests to an AI gateway honeypot between October 10 and 16, 2026, attempting MCP code injection, SQL injection and cloud metadata theft, all unsuccessful. Lupovis documented two LiteLLM compromises: one used React2Shell (CVE-2025-55182) to steal a master key and mint a virtual key with a $1,000,000 budget, and another exploited the patched SQL injection CVE-2026-42208.",
@@ -5878,7 +5948,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-29T21:30:57Z",
+     "rec_at": "2026-12-30T09:31:00Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,

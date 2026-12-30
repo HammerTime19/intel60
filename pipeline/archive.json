@@ -11995,9 +11995,9 @@
 "89c144aa73": {
 "cves": [],
 "date": "2026-12-25",
-"headline": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+"headline": "Coinbase says Christmas Day hack didn't affect customer funds",
 "sev": "high",
-"summary": "Coinbase confirmed a security incident after blockchain analysts saw $84.11 million withdrawn from its hot wallets to 38 outside wallets on Christmas Day. Coinbase's CISO said a deposit processing bug was exploited to take corporate cash, that the bug has been patched, and that customer funds were not affected. Coinbase says it is pursuing those responsible and working to recover funds."
+"summary": "Coinbase says attackers exploited a bug in how it processes Solana deposits, stealing an estimated $87.5 million in corporate funds on Christmas Day. The attackers tricked the platform into crediting hundreds of fake deposits across 54 accounts. Coinbase says no customer funds were affected and no unauthorized access to its systems occurred."
 },
 "8a136bc71d": {
 "cves": [],
@@ -14277,6 +14277,13 @@
 "headline": "FIFA breach exposes personal and business information",
 "sev": "high",
 "summary": "FIFA, soccer's international governing body, confirmed that hackers accessed a limited set of personal and business information. The organization is working with authorities and law enforcement to investigate the incident. No details were provided about the number of affected individuals, data types accessed, or the attackers' identity. FIFA urged stakeholders to monitor for suspicious activity and offered guidance on account security."
+},
+"dcb2e3b1a5": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "Oscar Health Data Breaches Reportedly Impact 8.1 Million People",
+"sev": "critical",
+"summary": "Health insurer Oscar Health disclosed three data breaches reportedly affecting more than 8.1 million people. Attackers used a compromised employee account, fraudulent provider portal registrations, and credentials obtained from outside sources to access member data. Exposed information can include names, Social Security numbers, diagnosis and claims details. In some cases, fake insurance claims were filed, since reversed."
 },
 "dd1c518d70": {
 "cves": [],
