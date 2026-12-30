@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:00:41Z",
+ "updated": "2026-12-30T08:32:11Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -60,6 +60,302 @@
   ]
  },
  "cards": [
+  {
+   "id": "10b019e789",
+   "headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "summary": "Threat actors are exploiting CVE-2026-81735, a CVSS 10 missing-authentication flaw in ByteDance's open source UI-TARS AI agent that could lead to unauthenticated command execution. The fix was merged to GitHub but never pushed to npm, so packages such as mcp-http-server 1.2.4 may still serve the vulnerable version. Pluto says even patched deployments are exposed to DNS rebinding; the localhost fix reaches only GitHub source users, not NPM downloads.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-81735",
+    "CVE-2026-95855",
+    "CVE-2026-77359",
+    "CVE-2025-66414"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+   "published": "2026-12-29T07:50:25Z",
+   "added": "2026-12-29T08:31:05Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+   ],
+   "reason": "CVSS 10.0 flaw exploited, npm packages still vulnerable",
+   "thread": "CVE-2026-81735",
+   "exploited": {
+    "by": "The Hacker News",
+    "at": "2026-12-29T07:50:25Z",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-81735": {
+     "kev": false,
+     "epss": 0.00547,
+     "pct": 0.47142,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
+     "disclosed": "2026-08-27",
+     "vendor": "bytedance",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "UI-TARS-desktop",
+       "affected": [],
+       "fixed": []
+      }
+     ],
+     "affects": "UI-TARS-desktop",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T08:32:09Z",
+     "epss0": 0.00534
+    },
+    "CVE-2026-95855": {
+     "kev": false,
+     "epss": 0.004,
+     "pct": 0.35789,
+     "cvss": 9.0,
+     "sev": "critical",
+     "desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
+     "disclosed": "2026-12-09",
+     "vendor": "CircleCI-Public",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "mcp-server-circleci",
+       "affected": [
+        "< 0.17.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "mcp-server-circleci < 0.17.0",
+     "cna_cvss": 9.0,
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T08:32:09Z",
+     "epss0": 0.004
+    },
+    "CVE-2026-77359": {
+     "kev": false,
+     "epss": 0.01097,
+     "pct": 0.67473,
+     "cvss": 9.3,
+     "sev": "critical",
+     "desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
+     "disclosed": "2026-11-19",
+     "vendor": "datalayer",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "jupyter-mcp-server",
+       "affected": [
+        "< 1.0.3"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "jupyter-mcp-server < 1.0.3",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T08:32:09Z",
+     "epss0": 0.01097
+    },
+    "CVE-2025-66414": {
+     "kev": false,
+     "epss": 0.00544,
+     "pct": 0.46928,
+     "cvss": 8.1,
+     "sev": "high",
+     "desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
+     "disclosed": "2025-12-02",
+     "vendor": "modelcontextprotocol",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "typescript-sdk",
+       "affected": [
+        "< 1.24.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "typescript-sdk < 1.24.0",
+     "cna_cvss": 7.6,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-30T08:32:09Z",
+     "epss0": 0.00544
+    }
+   },
+   "cve_checked": "2026-12-29T08:31:32Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by The Hacker News)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-08-27",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T07:50:25Z",
+     "id": "10b019e789",
+     "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+     "at": "2026-12-30T08:22:42Z",
+     "id": "1974534ce2",
+     "headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    }
+   ],
+   "merged": [
+    "1974534ce2"
+   ],
+   "text_at": "2026-12-30T08:22:42Z",
+   "proven": true,
+   "source_title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "text_marks": [
+    "9a3cdbf7",
+    "8e14e506",
+    "2a6974ac",
+    "3c84d7ba",
+    "45eea880",
+    "fb0a57dc",
+    "b3447e2e",
+    "87dd021e",
+    "f5ccbf53",
+    "f6dcd9e0",
+    "76e93051",
+    "c6e5fd2c",
+    "9c36e4c7",
+    "8c5f1001",
+    "50004d5e",
+    "f551b688",
+    "1b58386e",
+    "a34eab96",
+    "6cd4344f",
+    "48b8d8a9",
+    "c8faf6c2",
+    "0836e141",
+    "05356a62",
+    "dd6cc2d5",
+    "dfb33a92",
+    "b9e1db06",
+    "ffa8f4e5",
+    "98375429",
+    "d066209d"
+   ],
+   "updated": "2026-12-30T08:22:42Z"
+  },
+  {
+   "id": "4881809690",
+   "headline": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "summary": "An active campaign uses a stealer called P7 that has infected thousands of iPhones in more than 90 countries. It hides command-and-control server lists inside Nike, Facebook and Telegram logos stored in 25 cloud buckets on AWS, Alibaba and Tencent. Buckets on Alibaba or Tencent remain online; older-iOS users are advised to update to iOS 27.3.1, or 18.7.13 if iOS 27 is unsupported.",
+   "severity": "critical",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "AWS"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+   "published": "2026-12-30T07:57:59Z",
+   "added": "2026-12-30T08:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "text_marks": [
+    "2de22a8c",
+    "81efe41d",
+    "b884d9c3",
+    "9654e64f",
+    "0a53dff7",
+    "accfa2f0",
+    "c6be64c8",
+    "fd1974ca",
+    "69f7c9b0",
+    "7a947dcc",
+    "4687c199",
+    "a931e0c0",
+    "5c6f30d2",
+    "ab44c144",
+    "39223eab",
+    "5f97dcf5",
+    "50091fd1",
+    "70f9314f",
+    "c622e626",
+    "a0c390fc",
+    "5040895b",
+    "29969be1",
+    "664db35d",
+    "1c8bea26",
+    "4b443c38",
+    "9b8d9502",
+    "8d1bee77",
+    "9ec66818",
+    "cc9e6b68",
+    "89968f2c",
+    "dc0afc26",
+    "bd1ad9b1",
+    "c9cbc7e1"
+   ],
+   "reason": "Thousands of iPhones infected across 90+ countries",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1059",
+     "name": "Command and Scripting Interpreter"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Thousands of iPhones infected across 90+ countries"
+   ],
+   "timeline": []
+  },
   {
    "id": "984e0f749f",
    "headline": "ezTaxReturn Data Breach Impacts 2.6 Million People",
@@ -1793,8 +2089,8 @@
   },
   {
    "id": "bed8313f9c",
-   "headline": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
-   "summary": "Ikotas Labs demonstrated BunkerBuster (CVE-2026-157642), a Linux kernel flaw that can let traffic from the public IPv6 internet reach an SSH service blocked by the server's firewall. The bypass does not remove SSH's own authentication, and no attacks using the flaw have been reported. Fixes are in kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, but Ubuntu, Debian, RHEL and Amazon Linux stable releases lack fixed kernels.",
+   "headline": "New BunkerBuster Linux kernel flaw can let attackers bypass firewalls",
+   "summary": "A 12-year-old Linux kernel flaw, dubbed BunkerBuster and tracked as CVE-2026-157642, may let remote attackers bypass host-based IPv6 firewall rules and reach blocked services such as SSH. Fixed kernels are available in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, and distributions are expected to backport the fix. Until patched, disabling IPv6 packet handling mitigates it, but that breaks IPv6 networking.",
    "severity": "high",
    "category": "Vulnerability",
    "cves": [
@@ -1802,50 +2098,15 @@
     "CVE-2026-139281"
    ],
    "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
    "published": "2026-12-29T12:46:39Z",
    "added": "2026-12-29T13:01:22Z",
-   "also": [],
-   "proven": true,
-   "source_title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-   "text_marks": [
-    "e04ac420",
-    "a383e001",
-    "f4078f7a",
-    "1e1b7e19",
-    "432d7c57",
-    "ef12602c",
-    "d97bf67b",
-    "0f81e114",
-    "d7c8dd6a",
-    "a090222b",
-    "3062580e",
-    "bc81e534",
-    "008d8854",
-    "90ad0e34",
-    "2ce70344",
-    "5e4271cc",
-    "7f8a982f",
-    "121e20d4",
-    "9d8c035f",
-    "e63d31e2",
-    "d4229dec",
-    "c39ae6d1",
-    "7f731fed",
-    "ac3b640d",
-    "0e72aa86",
-    "07b7ad6b",
-    "04b9e8de",
-    "6b01ca5f",
-    "8829b5d2",
-    "790519fb",
-    "8bc42eb0",
-    "0eaa5932",
-    "fafaba39",
-    "e6b0ec1b",
-    "2e6d56b0",
-    "815008cd"
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    }
    ],
    "reason": "Firewall bypass to SSH demonstrated; several major distributions haven't shipped",
    "thread": "CVE-2026-157642",
@@ -1880,7 +2141,7 @@
      ],
      "affects": "Linux 3.10.23 to before 3.11, 3.12.4 to before 3.13, 3.13 onwards",
      "fixed_in": "3.11, 3.13, 6.6.166, 6.12.123 and 3 more",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.00295
     },
     "CVE-2026-139281": {
@@ -1913,11 +2174,11 @@
      "fixed_in": "5.10.275, 5.15.226, 6.1.193, 6.6.163 and 4 more",
      "cna_cvss": 9.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-30T02:00:50Z",
+   "cve_checked": "2026-12-30T08:32:09Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -1936,9 +2197,56 @@
      "text": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "New BunkerBuster Linux kernel flaw can let attackers bypass firewalls",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     }
    ],
-   "reread": true
+   "stories": [
+    {
+     "at": "2026-12-29T12:46:39Z",
+     "id": "bed8313f9c",
+     "headline": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+     "at": "2026-12-30T08:14:11Z",
+     "id": "cd451cd077",
+     "headline": "New BunkerBuster Linux kernel flaw can let attackers bypass firewalls",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    }
+   ],
+   "merged": [
+    "cd451cd077"
+   ],
+   "text_at": "2026-12-30T08:14:11Z",
+   "proven": true,
+   "source_title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "text_marks": [
+    "c015eeda",
+    "35ff4c70",
+    "72fbd5f5",
+    "57e5f7c8",
+    "c2544009",
+    "e1f4d4cc",
+    "275f1e95",
+    "52f522c5",
+    "2096da23",
+    "637635e4",
+    "08345248",
+    "07e034f8",
+    "9a66d62d",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ]
   },
   {
    "id": "eae6832c99",
@@ -2653,199 +2961,6 @@
     "Data stolen, operations disrupted, likely ransomware preparation"
    ],
    "timeline": [],
-   "reread": true
-  },
-  {
-   "id": "10b019e789",
-   "headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "summary": "Attackers are actively exploiting CVE-2026-81735, a CVSS 10.0 missing-authentication flaw in ByteDance's UI-TARS AI agent that could allow arbitrary command execution. A second DNS rebinding flaw, GHSA-h392-jwjc-v348, could be exploited to run commands on localhost-only servers and remains unpatched. Users are advised to consider removing the project, pass \"--host 127.0.0.1,\" and set the host explicitly to stop DNS rebinding.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-81735",
-    "CVE-2026-95855",
-    "CVE-2026-77359",
-    "CVE-2025-66414"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-   "published": "2026-12-29T07:50:25Z",
-   "added": "2026-12-29T08:31:05Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-    }
-   ],
-   "proven": true,
-   "source_title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "text_marks": [
-    "cd07fecf",
-    "ebe55015",
-    "2b1911c8",
-    "2867c535",
-    "4c930458",
-    "dedbfe57",
-    "ca68f51b",
-    "d4244cf0",
-    "edb07e6a",
-    "4e79fcc8",
-    "616366a2",
-    "494eaa56",
-    "10d910ab",
-    "2a17ce50",
-    "080c93ca",
-    "cfb0a469",
-    "98e1bb8f",
-    "785fbd9f",
-    "f6bddd65",
-    "8704b1c3",
-    "4ffececb",
-    "0756e94c",
-    "bacef266",
-    "39c43a6c",
-    "f39de616",
-    "3dcadd64",
-    "7722d418",
-    "3b1416bb"
-   ],
-   "reason": "CVSS 10.0 flaw exploited, npm packages still vulnerable",
-   "thread": "CVE-2026-81735",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-29T07:50:25Z",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-81735": {
-     "kev": false,
-     "epss": 0.00547,
-     "pct": 0.47142,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
-     "disclosed": "2026-08-27",
-     "vendor": "bytedance",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "UI-TARS-desktop",
-       "affected": [],
-       "fixed": []
-      }
-     ],
-     "affects": "UI-TARS-desktop",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.00534
-    },
-    "CVE-2026-95855": {
-     "kev": false,
-     "epss": 0.004,
-     "pct": 0.35789,
-     "cvss": 9.0,
-     "sev": "critical",
-     "desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
-     "disclosed": "2026-12-09",
-     "vendor": "CircleCI-Public",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "mcp-server-circleci",
-       "affected": [
-        "< 0.17.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "mcp-server-circleci < 0.17.0",
-     "cna_cvss": 9.0,
-     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.004
-    },
-    "CVE-2026-77359": {
-     "kev": false,
-     "epss": 0.01097,
-     "pct": 0.67473,
-     "cvss": 9.3,
-     "sev": "critical",
-     "desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
-     "disclosed": "2026-11-19",
-     "vendor": "datalayer",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "jupyter-mcp-server",
-       "affected": [
-        "< 1.0.3"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "jupyter-mcp-server < 1.0.3",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.01097
-    },
-    "CVE-2025-66414": {
-     "kev": false,
-     "epss": 0.00544,
-     "pct": 0.46928,
-     "cvss": 8.1,
-     "sev": "high",
-     "desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
-     "disclosed": "2025-12-02",
-     "vendor": "modelcontextprotocol",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "typescript-sdk",
-       "affected": [
-        "< 1.24.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "typescript-sdk < 1.24.0",
-     "cna_cvss": 7.6,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.00544
-    }
-   },
-   "cve_checked": "2026-12-29T08:31:32Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by The Hacker News)",
-    "CVSS 10.0",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-08-27",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "exploited",
-     "text": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    }
-   ],
    "reread": true
   },
   {
@@ -6115,7 +6230,7 @@
      "affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T20:30:34Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.63992
     },
     "CVE-2026-5718": {
@@ -6140,7 +6255,7 @@
      "affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T20:30:34Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.05288
     },
     "CVE-2026-13001": {
@@ -6165,7 +6280,7 @@
      "affects": "Podlove Podcast Publisher 4.5.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T20:30:34Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.03771
     },
     "CVE-2026-18351": {
@@ -6190,7 +6305,7 @@
      "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T20:30:34Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.03734
     },
     "CVE-2026-15748": {
@@ -6215,7 +6330,7 @@
      "affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T20:30:34Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.06138
     },
     "CVE-2026-32475": {
@@ -8598,7 +8713,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-142621",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T20:00:51Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.0041
     },
     "CVE-2026-130389": {
@@ -8641,7 +8756,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130389",
      "cna_cvss": 7.6,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:L",
-     "rec_at": "2026-12-29T20:00:51Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.00309
     },
     "CVE-2026-130388": {
@@ -8684,7 +8799,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-130388",
      "cna_cvss": 7.1,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
-     "rec_at": "2026-12-29T20:00:51Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.00278
     },
     "CVE-2026-107509": {
@@ -8721,7 +8836,7 @@
      "advisory": "https://grafana.com/security/security-advisories/cve-2026-107509",
      "cna_cvss": 6.5,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
-     "rec_at": "2026-12-29T20:00:51Z",
+     "rec_at": "2026-12-30T08:32:09Z",
      "epss0": 0.00413
     },
     "CVE-2026-111006": {
@@ -16219,92 +16334,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "cebddd228a",
-   "headline": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
-   "summary": "CISA warned that ransomware groups now actively exploit CVE-2023-20867, a VMware Tools authentication bypass in the vgauth module requiring ESXi root access. Patched in June 2023 and previously exploited by Chinese espionage hackers, the flaw affects guest VM confidentiality and integrity on compromised ESXi hosts. CISA added it to KEV in June 2023 and has now marked it as used in ransomware campaigns, without giving details.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2023-20867"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-   "published": "2026-12-16T08:29:14Z",
-   "added": "2026-12-16T08:31:01Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2023-20867": {
-     "kev": true,
-     "epss": 0.16345,
-     "pct": 0.97148,
-     "cvss": 3.9,
-     "sev": "low",
-     "desc": "A fully compromised ESXi host can force VMware Tools to fail to authenticate host-to-guest operations, impacting the confidentiality and integrity of the guest virtual machine.",
-     "epss0": 0.13638,
-     "disclosed": "2023-06-13",
-     "vendor": "VMware",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "VMware Tools",
-       "affected": [],
-       "fixed": []
-      }
-     ],
-     "affects": "VMware Tools",
-     "advisory": "https://www.vmware.com/security/advisories/VMSA-2023-0013.html",
-     "cna_cvss": 3.9,
-     "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2023-06-23",
-     "due": "2023-07-14",
-     "ransomware": true
-    }
-   },
-   "cve_checked": "2026-12-16T08:31:02Z",
-   "exploited": {
-    "by": "BleepingComputer",
-    "at": "2026-12-16T08:29:14Z",
-    "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-    "state": "yes"
-   },
-   "thread": "CVE-2023-20867",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "used in ransomware",
-    "CVSS 3.9",
-    "16% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2023-06-13",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2023-06-23",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Jul 14"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "exploited",
-     "text": "CISA: Ransomware gangs exploit VMware vgauth bypass flaw",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-    }
-   ]
   }
  ]
 }

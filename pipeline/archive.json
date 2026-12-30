@@ -8265,9 +8265,9 @@
 "CVE-2025-66414"
 ],
 "date": "2026-12-29",
-"headline": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+"headline": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
 "sev": "critical",
-"summary": "Attackers are actively exploiting CVE-2026-81735, a CVSS 10.0 missing-authentication flaw in ByteDance's UI-TARS AI agent that could allow arbitrary command execution. A second DNS rebinding flaw, GHSA-h392-jwjc-v348, could be exploited to run commands on localhost-only servers and remains unpatched. Users are advised to consider removing the project, pass \"--host 127.0.0.1,\" and set the host explicitly to stop DNS rebinding."
+"summary": "Threat actors are exploiting CVE-2026-81735, a CVSS 10 missing-authentication flaw in ByteDance's open source UI-TARS AI agent that could lead to unauthenticated command execution. The fix was merged to GitHub but never pushed to npm, so packages such as mcp-http-server 1.2.4 may still serve the vulnerable version. Pluto says even patched deployments are exposed to DNS rebinding; the localhost fix reaches only GitHub source users, not NPM downloads."
 },
 "1108d4cb65": {
 "cves": [
@@ -9871,6 +9871,13 @@
 "headline": "CISA adds Ivanti Connect Secure auth bypass to KEV",
 "sev": "critical",
 "summary": "CISA added CVE-2026-111357 to its Known Exploited Vulnerabilities catalog. The missing authentication flaw in Ivanti Connect Secure allows authenticated attackers to escalate privileges and can be chained with two other vulnerabilities. Federal agencies must apply mitigations by November 2, 2026, following BOD 26-04 guidance or discontinue use if patches are unavailable."
+},
+"4881809690": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+"sev": "critical",
+"summary": "An active campaign uses a stealer called P7 that has infected thousands of iPhones in more than 90 countries. It hides command-and-control server lists inside Nike, Facebook and Telegram logos stored in 25 cloud buckets on AWS, Alibaba and Tencent. Buckets on Alibaba or Tencent remain online; older-iOS users are advised to update to iOS 27.3.1, or 18.7.13 if iOS 27 is unsupported."
 },
 "4893b7f645": {
 "cves": [],
@@ -13588,9 +13595,9 @@
 "CVE-2026-139281"
 ],
 "date": "2026-12-29",
-"headline": "New \"BunkerBuster\" Linux Kernel Flaw Can Let Attackers Bypass IPv6 Firewall Rules",
+"headline": "New BunkerBuster Linux kernel flaw can let attackers bypass firewalls",
 "sev": "high",
-"summary": "Ikotas Labs demonstrated BunkerBuster (CVE-2026-157642), a Linux kernel flaw that can let traffic from the public IPv6 internet reach an SSH service blocked by the server's firewall. The bypass does not remove SSH's own authentication, and no attacks using the flaw have been reported. Fixes are in kernels 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, but Ubuntu, Debian, RHEL and Amazon Linux stable releases lack fixed kernels."
+"summary": "A 12-year-old Linux kernel flaw, dubbed BunkerBuster and tracked as CVE-2026-157642, may let remote attackers bypass host-based IPv6 firewall rules and reach blocked services such as SSH. Fixed kernels are available in 6.6.166, 6.12.123, 6.18.69, 7.3.10 and 7.4, and distributions are expected to backport the fix. Until patched, disabling IPv6 packet handling mitigates it, but that breaks IPv6 networking."
 },
 "bf2f6d03dd": {
 "cves": [],
