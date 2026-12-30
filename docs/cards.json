@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:31:25Z",
+ "updated": "2026-12-30T06:01:23Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -187,7 +187,8 @@
      "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.69859
     },
     "CVE-2026-52728": {
      "kev": true,
@@ -214,14 +215,17 @@
      "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.00685
     },
     "CVE-2026-149358": {
      "kev": true,
      "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "cvss": null,
+     "sev": null
     },
     "CVE-2026-161211": {
      "kev": true,
@@ -255,7 +259,8 @@
      "rec_at": "2026-12-30T05:31:22Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "epss0": 0.02955
     },
     "CVE-2026-46422": {
      "kev": false,
@@ -279,7 +284,8 @@
      "affects": "formcreator >= 2.9.0, < 2.13.11",
      "cna_cvss": 7.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-30T05:31:22Z"
+     "rec_at": "2026-12-30T05:31:22Z",
+     "epss0": 0.00559
     }
    },
    "proven": true,
@@ -315,7 +321,8 @@
     "988b6543",
     "e67d6541"
    ],
-   "reason": "Four KEV flaws, one CVSS 9.8 exploited in W3C breach"
+   "reason": "Four KEV flaws, one CVSS 9.8 exploited in W3C breach",
+   "cve_checked": "2026-12-30T06:01:23Z"
   },
   {
    "id": "00f96adf43",
@@ -386,7 +393,8 @@
      "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T03:30:55Z"
+     "rec_at": "2026-12-30T03:30:55Z",
+     "epss0": 0.01011
     }
    },
    "cve_checked": "2026-12-30T03:30:55Z",
@@ -9446,7 +9454,7 @@
      "pct": 0.12972
     }
    },
-   "cve_checked": "2026-12-29T23:31:22Z",
+   "cve_checked": "2026-12-30T06:01:15Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",

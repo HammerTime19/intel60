@@ -5470,6 +5470,7 @@
 "desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
 "disclosed": "2026-12-21",
 "epss": 0.01011,
+"epss0": 0.01011,
 "kev": false,
 "product_count": 1,
 "products": [
@@ -7120,6 +7121,7 @@
 "desc": "Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not including 2.13.11, the GLPI Formcreator plugin passes stored form metadata through its homepage wizard JSON and renders it without safe escaping. A user who can edit form metadata can store JavaScript that executes in the browser session of users who open the wizard, including Self-Service users. Write access comes from the form administration surface; viewing the wizard does not require administrator privileges. Version 2.13.11 fixes the issue.",
 "disclosed": "2026-12-23",
 "epss": 0.00559,
+"epss0": 0.00559,
 "kev": false,
 "product_count": 1,
 "products": [
