@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:30:52Z",
+ "updated": "2026-12-30T16:01:02Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -16,6 +16,8 @@
    "CVE-2026-156441",
    "CVE-2026-161211",
    "CVE-2026-152654",
+   "CVE-2026-160619",
+   "CVE-2026-13403",
    "CVE-2026-154269",
    "CVE-2026-131530",
    "CVE-2026-145459",
@@ -28,14 +30,12 @@
    "CVE-2026-149118",
    "CVE-2026-114015",
    "CVE-2026-142621",
-   "CVE-2026-160619",
    "CVE-2026-126983",
    "CVE-2026-160591",
    "CVE-2026-149407",
    "CVE-2026-160777",
    "CVE-2026-157642",
    "CVE-2026-160620",
-   "CVE-2026-13403",
    "CVE-2026-46422",
    "CVE-2026-159651",
    "CVE-2026-137688",
@@ -61,6 +61,500 @@
   ]
  },
  "cards": [
+  {
+   "id": "8e0376cbfe",
+   "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+   "summary": "Trellix HX appliances are under active exploitation, according to European cybersecurity agencies. Three critical flaws are affected: CVE-2026-13403 (CVSS 10.0, SSRF enabling command execution on the HX Console), CVE-2026-107105 and CVE-2026-107101 (CVSS 9.2, authentication bypasses). All can be exploited without authentication. Trellix confirmed zero-day exploitation on December 5, cited reports from a small number of customers, and released patches.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "published": "2026-12-23T06:47:22Z",
+   "added": "2026-12-23T07:00:54Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ],
+   "reason": "Critical flaws exploited in the wild on security appliances",
+   "thread": "CVE-2026-13403",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T06:47:22Z",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-13403": {
+     "kev": true,
+     "epss": 0.00679,
+     "pct": 0.53995,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-30T13:31:00Z",
+     "epss0": 0.00679,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-107105": {
+     "kev": true,
+     "epss": 0.00798,
+     "pct": 0.5838,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-30T13:31:00Z",
+     "epss0": 0.00702,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-107101": {
+     "kev": true,
+     "epss": 0.00808,
+     "pct": 0.58687,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-30T13:31:00Z",
+     "epss0": 0.00699,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T07:01:07Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "exploited",
+     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 2"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T06:47:22Z",
+     "id": "8e0376cbfe",
+     "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T09:24:16Z",
+     "id": "d888781c5a",
+     "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    }
+   ],
+   "merged": [
+    "d888781c5a"
+   ],
+   "text_at": "2026-12-24T09:24:16Z",
+   "updated": "2026-12-30T16:01:02Z"
+  },
+  {
+   "id": "365b839985",
+   "headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
+   "summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some exploited in zero-day attacks against internet-exposed servers. Attackers chained up to four flaws to achieve remote code execution. Fixes are in versions 26.0.8 and 25.0.15; older versions get no fixes, so move to supported 25.x or 26.x branches.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160619",
+    "CVE-2026-160620",
+    "CVE-2026-160621",
+    "CVE-2026-160616",
+    "CVE-2026-160617",
+    "CVE-2026-150054"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "published": "2026-12-29T08:42:00Z",
+   "added": "2026-12-29T09:00:59Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    }
+   ],
+   "reason": "Exploited zero-days chained to RCE in PaperCut NG/MF servers",
+   "thread": "CVE-2026-160619",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-29T08:42:00Z",
+    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-160619": {
+     "kev": true,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.01247,
+     "epss": 0.01247,
+     "pct": 0.71065,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-160620": {
+     "kev": false,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "PaperCut NG, PaperCut MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.00761,
+     "epss": 0.00761,
+     "pct": 0.57105
+    },
+    "CVE-2026-160621": {
+     "kev": false,
+     "cvss": 7.5,
+     "sev": "high",
+     "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.5,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.00844,
+     "epss": 0.00844,
+     "pct": 0.59865
+    },
+    "CVE-2026-160616": {
+     "kev": true,
+     "cvss": 7.1,
+     "sev": "high",
+     "desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.1,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.0054,
+     "epss": 0.0054,
+     "pct": 0.46738,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-13",
+     "ransomware": false
+    },
+    "CVE-2026-160617": {
+     "kev": false,
+     "cvss": 7.1,
+     "sev": "high",
+     "desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 7.1,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.0061,
+     "epss": 0.0061,
+     "pct": 0.50617
+    },
+    "CVE-2026-150054": {
+     "kev": false,
+     "cvss": 6.3,
+     "sev": "medium",
+     "desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
+     "disclosed": "2026-12-28",
+     "vendor": "PaperCut",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "NG, MF",
+       "affected": [
+        "before 26.0.8",
+        "before 25.0.15"
+       ],
+       "fixed": [
+        "26.0.8",
+        "25.0.15"
+       ]
+      }
+     ],
+     "affects": "NG, MF before 26.0.8, before 25.0.15",
+     "fixed_in": "26.0.8, 25.0.15",
+     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
+     "cna_cvss": 6.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-29T21:01:29Z",
+     "epss0": 0.0036,
+     "epss": 0.0036,
+     "pct": 0.31127
+    }
+   },
+   "cve_checked": "2026-12-29T09:01:32Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.2",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "story",
+     "text": "PaperCut patches seven flaws, some exploited in zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 2"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-29T08:42:00Z",
+     "id": "365b839985",
+     "headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    },
+    {
+     "at": "2026-12-29T20:36:45Z",
+     "id": "d93ab8ba10",
+     "headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    }
+   ],
+   "merged": [
+    "d93ab8ba10"
+   ],
+   "text_at": "2026-12-29T20:36:45Z",
+   "proven": true,
+   "source_title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "text_marks": [
+    "2f171627",
+    "2f0c38fb",
+    "7d3fcdfc",
+    "57989d52",
+    "ea45a81b",
+    "32dd5eed",
+    "a389a201",
+    "2029ec9a",
+    "b94ab442",
+    "f84cd45c",
+    "6269be92",
+    "d64fcb05",
+    "0dab1bad",
+    "41119d52",
+    "884df763",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "updated": "2026-12-30T16:01:02Z",
+   "reread": true
+  },
   {
    "id": "4002a00eb6",
    "headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
@@ -773,7 +1267,8 @@
    "why": [
     "Reportedly 8.1 million people affected; SSNs and clinical data exposed"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "10b019e789",
@@ -1529,308 +2024,6 @@
    ],
    "reason": "State services affected, some personal information taken, ongoing investigation",
    "updated": "2026-12-29T21:19:00Z",
-   "reread": true
-  },
-  {
-   "id": "365b839985",
-   "headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
-   "summary": "PaperCut released emergency updates for its NG and MF print management software, fixing seven flaws, some exploited in zero-day attacks against internet-exposed servers. Attackers chained up to four flaws to achieve remote code execution. Fixes are in versions 26.0.8 and 25.0.15; older versions get no fixes, so move to supported 25.x or 26.x branches.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-160619",
-    "CVE-2026-160620",
-    "CVE-2026-160621",
-    "CVE-2026-160616",
-    "CVE-2026-160617",
-    "CVE-2026-150054"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-   "published": "2026-12-29T08:42:00Z",
-   "added": "2026-12-29T09:00:59Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
-    }
-   ],
-   "reason": "Exploited zero-days chained to RCE in PaperCut NG/MF servers",
-   "thread": "CVE-2026-160619",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-29T08:42:00Z",
-    "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-160619": {
-     "kev": false,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NG, MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "NG, MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.01247,
-     "epss": 0.01247,
-     "pct": 0.71065
-    },
-    "CVE-2026-160620": {
-     "kev": false,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "PaperCut MF/NG determines a user's access rights from a normalized form of their username rather than from the authenticated account. This allows an attacker to register a user, whose name normalizes to that of an administrator.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PaperCut NG, PaperCut MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "PaperCut NG, PaperCut MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.00761,
-     "epss": 0.00761,
-     "pct": 0.57105
-    },
-    "CVE-2026-160621": {
-     "kev": false,
-     "cvss": 7.5,
-     "sev": "high",
-     "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NG, MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "NG, MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 7.5,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.00844,
-     "epss": 0.00844,
-     "pct": 0.59865
-    },
-    "CVE-2026-160616": {
-     "kev": false,
-     "cvss": 7.1,
-     "sev": "high",
-     "desc": "An external API in PaperCut MF/NG doesn’t enforce all permission checks. This can allow an authenticated, non-privileged attacker with network access to the API to modify restricted configuration and integration settings as well as remove security controls.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NG, MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "NG, MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 7.1,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.0054,
-     "epss": 0.0054,
-     "pct": 0.46738
-    },
-    "CVE-2026-160617": {
-     "kev": false,
-     "cvss": 7.1,
-     "sev": "high",
-     "desc": "An external API in PaperCut MF uses an incomplete deny list to restrict which configuration values can be read, and applies it before the requested name is normalized. This allows an authenticated attacker with network access to the API from an allowed address to retrieve sensitive values.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NG, MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "NG, MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 7.1,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:L/SI:L/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.0061,
-     "epss": 0.0061,
-     "pct": 0.50617
-    },
-    "CVE-2026-150054": {
-     "kev": false,
-     "cvss": 6.3,
-     "sev": "medium",
-     "desc": "An authentication token is generated without sufficient randomness, and relies on client-supplied authorization attributes. This allows an unauthenticated attacker to obtain a token during initialization where the release station interface is network-reachable. This allows an attacker to bypass station-level authorization checks to interact with held print jobs and register unauthorized internal users, when user management is enabled.",
-     "disclosed": "2026-12-28",
-     "vendor": "PaperCut",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "NG, MF",
-       "affected": [
-        "before 26.0.8",
-        "before 25.0.15"
-       ],
-       "fixed": [
-        "26.0.8",
-        "25.0.15"
-       ]
-      }
-     ],
-     "affects": "NG, MF before 26.0.8, before 25.0.15",
-     "fixed_in": "26.0.8, 25.0.15",
-     "advisory": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/",
-     "cna_cvss": 6.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-29T21:01:29Z",
-     "epss0": 0.0036,
-     "epss": 0.0036,
-     "pct": 0.31127
-    }
-   },
-   "cve_checked": "2026-12-29T09:01:32Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by SecurityWeek)",
-    "CVSS 9.2",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-28",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "story",
-     "text": "PaperCut patches seven flaws, some exploited in zero-day attacks",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "exploited",
-     "text": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-29T08:42:00Z",
-     "id": "365b839985",
-     "headline": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
-    },
-    {
-     "at": "2026-12-29T20:36:45Z",
-     "id": "d93ab8ba10",
-     "headline": "PaperCut patches seven flaws, some exploited in zero-day attacks",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
-    }
-   ],
-   "merged": [
-    "d93ab8ba10"
-   ],
-   "text_at": "2026-12-29T20:36:45Z",
-   "proven": true,
-   "source_title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "text_marks": [
-    "2f171627",
-    "2f0c38fb",
-    "7d3fcdfc",
-    "57989d52",
-    "ea45a81b",
-    "32dd5eed",
-    "a389a201",
-    "2029ec9a",
-    "b94ab442",
-    "f84cd45c",
-    "6269be92",
-    "d64fcb05",
-    "0dab1bad",
-    "41119d52",
-    "884df763",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "updated": "2026-12-29T20:36:45Z",
    "reread": true
   },
   {
@@ -3647,7 +3840,7 @@
    "rated_by": "rules",
    "why": [
     "CVE-2026-160619",
-    "exploited (reported by BleepingComputer)",
+    "exploited (CISA)",
     "CVSS 9.2",
     "no login needed"
    ],
@@ -3720,7 +3913,7 @@
    "updated": "2026-12-29T04:36:16Z",
    "cve_info": {
     "CVE-2026-160619": {
-     "kev": false,
+     "kev": true,
      "cvss": 9.2,
      "sev": "critical",
      "desc": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary code with the privileges of the application server.",
@@ -3748,7 +3941,10 @@
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.01247,
      "epss": 0.01247,
-     "pct": 0.71065
+     "pct": 0.71065,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
     },
     "CVE-2026-160620": {
      "kev": false,
@@ -8292,173 +8488,6 @@
     "Suspected targeting of AI infrastructure, compromise unconfirmed"
    ],
    "timeline": []
-  },
-  {
-   "id": "8e0376cbfe",
-   "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-   "summary": "Trellix HX appliances are under active exploitation, according to European cybersecurity agencies. Three critical flaws are affected: CVE-2026-13403 (CVSS 10.0, SSRF enabling command execution on the HX Console), CVE-2026-107105 and CVE-2026-107101 (CVSS 9.2, authentication bypasses). All can be exploited without authentication. Trellix confirmed zero-day exploitation on December 5, cited reports from a small number of customers, and released patches.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-13403",
-    "CVE-2026-107105",
-    "CVE-2026-107101"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published": "2026-12-23T06:47:22Z",
-   "added": "2026-12-23T07:00:54Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    }
-   ],
-   "reason": "Critical flaws exploited in the wild on security appliances",
-   "thread": "CVE-2026-13403",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-23T06:47:22Z",
-    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-13403": {
-     "kev": false,
-     "epss": 0.00679,
-     "pct": 0.53995,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T13:31:00Z",
-     "epss0": 0.00679
-    },
-    "CVE-2026-107105": {
-     "kev": false,
-     "epss": 0.00798,
-     "pct": 0.5838,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-30T13:31:00Z",
-     "epss0": 0.00702
-    },
-    "CVE-2026-107101": {
-     "kev": false,
-     "epss": 0.00808,
-     "pct": 0.58687,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-30T13:31:00Z",
-     "epss0": 0.00699
-    }
-   },
-   "cve_checked": "2026-12-23T07:01:07Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by SecurityWeek)",
-    "CVSS 10.0",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "exploited",
-     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24",
-     "type": "story",
-     "text": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-23T06:47:22Z",
-     "id": "8e0376cbfe",
-     "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24T09:24:16Z",
-     "id": "d888781c5a",
-     "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    }
-   ],
-   "merged": [
-    "d888781c5a"
-   ],
-   "text_at": "2026-12-24T09:24:16Z",
-   "updated": "2026-12-24T09:24:16Z"
   },
   {
    "id": "98d411f550",
@@ -16329,34 +16358,6 @@
     }
    ],
    "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "e4df2e47d5",
-   "headline": "Operation Fake Badge targets Israelis for remote takeover",
-   "summary": "A phishing campaign dubbed Operation Fake Badge targets Israeli users with fake police alerts to deliver a remote management tool, enabling remote system access. Attackers use legitimate RMM software as payload to blend into typical enterprise operations. No specific victims disclosed yet. Organizations should deploy email security controls, disable unnecessary RMM tools, and implement multi-factor authentication to defend against this campaign.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "published": "2026-12-16T15:48:55Z",
-   "added": "2026-12-16T16:30:38Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1219",
-     "name": "Remote Access Tools"
-    }
-   ],
-   "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
    "timeline": []
