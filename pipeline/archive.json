@@ -9635,6 +9635,13 @@
 "sev": "info",
 "summary": "Authorities arrested 354 suspects across multiple countries in a joint operation targeting vendors and buyers on dark web marketplaces including Archetyp, Nemesis, Tor2Door, Bohemia, and Kingdom. The operation focused on illegal goods and services trafficking on these platforms. No further details on specific charges or recovery amounts were disclosed."
 },
+"4002a00eb6": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+"sev": "high",
+"summary": "Palo Alto Networks' Unit 42 observed the SynkLoader backdoor used in fake IT support campaigns between November 20 and December 10. Attackers contacted employees by external chat and voice calls, tricking them into running remote support tools and malicious installers. At one organization, an attacker uploaded about 43.8 GB of data to Azure storage in about 80 minutes."
+},
 "403e4bdfae": {
 "cves": [],
 "date": "2026-11-14",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:02:19Z",
+ "updated": "2026-12-30T15:30:52Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,68 @@
   ]
  },
  "cards": [
+  {
+   "id": "4002a00eb6",
+   "headline": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "summary": "Palo Alto Networks' Unit 42 observed the SynkLoader backdoor used in fake IT support campaigns between November 20 and December 10. Attackers contacted employees by external chat and voice calls, tricking them into running remote support tools and malicious installers. At one organization, an attacker uploaded about 43.8 GB of data to Azure storage in about 80 minutes.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+   "published": "2026-12-30T15:26:18Z",
+   "added": "2026-12-30T15:30:51Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "text_marks": [
+    "928d0c7b",
+    "138115a4",
+    "607973f8",
+    "9fdcfd13",
+    "20d92f51",
+    "24e16a34",
+    "e06190a2",
+    "d85eb426",
+    "e197b72b",
+    "5d3742cd",
+    "219045d4",
+    "673e1470",
+    "466ab525",
+    "71baa58a",
+    "69cc3f58",
+    "e5dc9ad9",
+    "46e9225e",
+    "edfce46c",
+    "bf2c07d5",
+    "ce65da2f",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Confirmed intrusions with large data theft, no victim count",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Confirmed intrusions with large data theft, no victim count"
+   ],
+   "timeline": []
+  },
   {
    "id": "00f96adf43",
    "headline": "Apache Software Foundation discloses breach, resets credentials",
@@ -16294,110 +16356,6 @@
      "name": "Remote Access Tools"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "e6870311d6",
-   "headline": "Pendlock Rust backdoor locks implants to approved machines",
-   "summary": "Bitdefender discovered Pendlock, a Rust-based backdoor deployed against UK and Italian organizations, which uses environmental keying to lock its main payload to specific computers by computer name. The malware uses an approval gate mechanism to evade sandboxes and defeats hash-based detection. It's a Rust rewrite of OpsAgent, linked to AuditTeam extortion group, and was suspected deployed via Ahsay Cloud Backup Suite vulnerabilities.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [
-    "CVE-2026-105133",
-    "CVE-2026-105134"
-   ],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "published": "2026-12-16T15:16:11Z",
-   "added": "2026-12-16T17:00:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    },
-    {
-     "id": "T1548",
-     "name": "Abuse Elevation Control Mechanism"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-105133": {
-     "kev": true,
-     "epss": 0.84478,
-     "pct": 0.99708,
-     "cvss": 7.3,
-     "sev": "high",
-     "desc": "A vulnerability was detected in Ahsay AhsayCBS up to 9.15.2.69/10.3.4.44. This affects the function checkSysPwd of the file com/ahsay/obs/api/ApiStructsAction.java of the component API. Performing a manipulation of the argument random results in improper authentication. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 9.15.2.70 and 10.3.4.45 is able to mitigate this issue. It is recommended to upgrade the affected component. The initial patch did not fix the security vulnerability properly. An update of the CVE entry to reflect…",
-     "epss0": 0.84478,
-     "disclosed": "2026-10-04",
-     "vendor": "Ahsay",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "AhsayCBS",
-       "affected": [
-        "9.15.2.0",
-        "9.15.2.1",
-        "9.15.2.2",
-        "9.15.2.3",
-        "9.15.2.4",
-        "9.15.2.5"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "AhsayCBS 9.15.2.0, 9.15.2.1, 9.15.2.2, 9.15.2.3 and 111 more",
-     "advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
-     "cna_cvss": 6.9,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:A",
-     "rec_at": "2026-12-23T10:00:42Z",
-     "kev_added": "2026-10-14",
-     "due": "2026-10-17",
-     "ransomware": false
-    },
-    "CVE-2026-105134": {
-     "kev": true,
-     "epss": 0.88124,
-     "pct": 0.99771,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "A flaw has been found in Ahsay AhsayCBS up to 9.15.2.69/10.3.4.44. This vulnerability affects unknown code of the file /rps/api/json/UpdateReceivers.do of the component Replication Receiver. Executing a manipulation of the argument random can lead to os command injection. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 9.15.2.70 and 10.3.4.45 is able to resolve this issue. Upgrading the affected component is advised. The initial patch did not fix the security vulnerability properly. An update of the CVE entry to reflect this…",
-     "epss0": 0.87443,
-     "disclosed": "2026-10-04",
-     "vendor": "Ahsay",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "AhsayCBS",
-       "affected": [
-        "9.15.2.0",
-        "9.15.2.1",
-        "9.15.2.2",
-        "9.15.2.3",
-        "9.15.2.4",
-        "9.15.2.5"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "AhsayCBS 9.15.2.0, 9.15.2.1, 9.15.2.2, 9.15.2.3 and 111 more",
-     "advisory": "https://www.ahsay.com/en/company/announcements/patch-cve-105133-105134-update",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:A",
-     "rec_at": "2026-12-23T10:00:42Z",
-     "kev_added": "2026-10-14",
-     "due": "2026-10-17",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-16T17:00:52Z",
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
