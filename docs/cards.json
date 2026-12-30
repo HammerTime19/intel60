@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:00:40Z",
+ "updated": "2026-12-30T11:30:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -60,6 +60,96 @@
   ]
  },
  "cards": [
+  {
+   "id": "000cce3b65",
+   "headline": "How AI can help federal cyber defenders outpace adversaries",
+   "summary": "An opinion piece argues purpose-built AI systems can help federal security teams investigate intrusions faster without first consolidating their data. The author cites a threat-hunting plan that fell from eight operators working 8 to 10 hours each to one operator under two hours. The piece describes AI systems that retain environment knowledge and map attack paths.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/ai-federal-cyber-defenders-outpace-adversaries-crogl-op-ed/",
+   "published": "2026-12-30T11:00:00Z",
+   "added": "2026-12-30T11:30:44Z",
+   "also": [],
+   "proven": true,
+   "source_title": "How AI can help federal cyber defenders outpace adversaries",
+   "text_marks": [
+    "9ba0c771",
+    "60d0d0d2",
+    "9bdc62c3",
+    "ad63718c",
+    "32371643",
+    "b0828710",
+    "8b3344fd",
+    "d0d1f995",
+    "7123fa47",
+    "5c58e694",
+    "9109a6fa",
+    "ae304f55",
+    "2ffcb983",
+    "678375ca",
+    "7781a2c6",
+    "4f4e9141",
+    "9619f80f",
+    "76a57ec7",
+    "fe151ace",
+    "a6bc2c3f",
+    "95d816b2",
+    "893a2ba5",
+    "af9342ea",
+    "e5fc77f5",
+    "e9923c12",
+    "ad8b583f",
+    "410d5c85",
+    "2d41f228",
+    "69224fdc",
+    "79bc52dc",
+    "a6af2980",
+    "4c8b888c",
+    "7abec559",
+    "726893f4",
+    "62f7f611",
+    "833fbf7f",
+    "6a352d87",
+    "d5a6e9d3",
+    "e208068d",
+    "166f7f3e",
+    "28dc9088",
+    "cead050a",
+    "532bc99d",
+    "d1ed36e8",
+    "3890361f",
+    "b63a20a0",
+    "7ccbc36c",
+    "d9ec0c04",
+    "b9c67617",
+    "b74d716b",
+    "061a41f2",
+    "b817fa47",
+    "348526b0",
+    "588d326b",
+    "7db1c47f",
+    "3fe3928b",
+    "c3344e97",
+    "d58e22f9",
+    "58f2a925",
+    "d5254656",
+    "4e0d48bf",
+    "6869dc5d",
+    "75ba14e6",
+    "cb24d0ef"
+   ],
+   "reason": "Opinion piece, no new incident or vulnerability",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Opinion piece, no new incident or vulnerability"
+   ],
+   "timeline": []
+  },
   {
    "id": "89c144aa73",
    "headline": "Coinbase says Christmas Day hack didn't affect customer funds",
@@ -16205,186 +16295,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "bcce8936e7",
-   "headline": "GitLab patches critical ExifTool code execution flaw",
-   "summary": "GitLab released patches for CVE-2026-151084, a critical flaw in ExifTool versions 13.20 before 13.68 that can evaluate Perl code from crafted image metadata. In GitLab CE/EE 18.7.0 through 19.6.3, this could under certain conditions result in code execution. Update to 19.4.13, 19.5.11 or 19.6.4 as soon as possible. Self-compiled installations also need ExifTool 13.68 or later.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-151084"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-   "published": "2026-12-16T11:24:34Z",
-   "added": "2026-12-16T12:00:48Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-151084": {
-     "kev": false,
-     "epss": 0.11291,
-     "pct": 0.96212,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags. Image::ExifTool reads and writes meta information. GetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF…",
-     "epss0": 0.0042,
-     "disclosed": "2026-12-13",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Image-ExifTool",
-       "affected": [
-        "13.20 to before 13.68"
-       ],
-       "fixed": [
-        "13.68"
-       ]
-      }
-     ],
-     "affects": "Image-ExifTool 13.20 to before 13.68",
-     "fixed_in": "13.68",
-     "solution": "Upgrade to Image-ExifTool 13.68 or later.",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-16T18:01:13Z",
-   "thread": "CVE-2026-151084",
-   "ai_severity": "critical",
-   "why": [
-    "CVSS 9.8",
-    "no login needed",
-    "11% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-13",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "GitLab patches critical ExifTool code execution flaw",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-    }
-   ]
-  },
-  {
-   "id": "dfdd22e584",
-   "headline": "SAP NetWeaver SAML authentication bypass exploited in wild",
-   "summary": "Threat actors are exploiting CVE-2026-120017, a maximum-severity SAP NetWeaver flaw that, in certain SAML 2.0 configurations, lets unauthenticated attackers forge responses and impersonate users, including privileged ones. Onapsis observed automated exploitation attempts a month after patches arrived but mentions no successful logons. Organizations should patch immediately, secure standard accounts and check logs for suspicious SAML activity and metadata downloads.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-120017"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-   "published": "2026-12-16T11:18:31Z",
-   "added": "2026-12-16T11:30:41Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-    },
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-120017": {
-     "kev": true,
-     "epss": 0.01286,
-     "pct": 0.71871,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations. An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system. This results in a high impact on confidentiality, integrity, and availability of the application.",
-     "epss0": 0.0044,
-     "disclosed": "2026-11-10",
-     "vendor": "SAP_SE",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider)",
-       "affected": [
-        "SAP_BASIS 702",
-        "SAP_BASIS 731",
-        "SAP_BASIS 740",
-        "SAP_BASIS 750",
-        "SAP_BASIS 751",
-        "SAP_BASIS 752"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "SAP NetWeaver AS ABAP and ABAP Platform (SAML2 Service Provider) SAP_BASIS 702, SAP_BASIS 731, SAP_BASIS 740, SAP_BASIS 750 and 12 more",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-23T10:00:42Z",
-     "kev_added": "2026-12-16",
-     "due": "2026-12-19",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-16T11:30:41Z",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-16T11:18:31Z",
-    "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-120017",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 10.0",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-11-10",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "exploited",
-     "text": "SAP NetWeaver SAML authentication bypass exploited in wild",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 19"
-    }
-   ]
   }
  ]
 }
