@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:30:34Z",
+ "updated": "2026-12-30T02:01:19Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1535,7 +1535,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-29T19:30:43Z",
+   "cve_checked": "2026-12-30T02:00:50Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -4988,8 +4988,8 @@
     },
     "CVE-2026-149146": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 6.5,
+     "sev": "medium",
      "desc": "Apache ActiveMQ Classic can fail to enforce a topic’s read permissions when attaching a newly created topic to a wildcard durable subscription or when reactivating an existing wildcard durable subscription. As a result, an authenticated subscriber can receive messages from topics it is not authorized to read. This issue affects Apache ActiveMQ Broker: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ All: before 5.19.13, from 6.0.0 before 6.4.1; Apache ActiveMQ: before 5.19.13, from 6.0.0 before 6.4.1. Fix and mitigation: Users are recommended to upgrade to version 5.19.13 or 6.4.1.…",
      "disclosed": "2026-12-27",
      "vendor": "Apache Software Foundation",
@@ -5039,8 +5039,8 @@
     },
     "CVE-2026-137445": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's…",
      "disclosed": "2026-12-27",
      "vendor": "Apache Software Foundation",
@@ -5066,8 +5066,8 @@
     },
     "CVE-2026-146890": {
      "kev": false,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.8,
+     "sev": "critical",
      "desc": "The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings \"managedkafka\" and \"cloud.goog\", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the…",
      "disclosed": "2026-12-27",
      "vendor": "Apache Software Foundation",
@@ -5092,7 +5092,7 @@
      "pct": 0.21631
     }
    },
-   "cve_checked": "2026-12-29T19:31:10Z",
+   "cve_checked": "2026-12-30T02:01:19Z",
    "ai_severity": "high",
    "why": [
     "CVSS 8.1",
