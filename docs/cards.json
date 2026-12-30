@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:01:02Z",
+ "updated": "2026-12-30T01:30:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1666,7 +1666,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -1741,25 +1741,37 @@
      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
      "disclosed": "2026-12-18",
      "vendor": "Rocket Software",
-     "product_count": 1,
+     "product_count": 2,
      "products": [
       {
        "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
        "affected": [
-        "10.0.0"
+        "10 to before 10.3.1.5"
        ],
-       "fixed": []
+       "fixed": [
+        "10.3.1.5"
+       ]
+      },
+      {
+       "name": "Rocket Web Deployment Manager (WDM)",
+       "affected": [
+        "10 to before 10.3.1.5"
+       ],
+       "fixed": [
+        "10.3.1.5"
+       ]
       }
      ],
-     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
+     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) and 1 more product",
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
-     "epss0": 0.00584
+     "epss0": 0.00584,
+     "fixed_in": "10.3.1.5"
     }
    },
    "cve_checked": "2026-12-29T13:01:50Z",
@@ -3332,7 +3344,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -5243,25 +5255,37 @@
      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
      "disclosed": "2026-12-18",
      "vendor": "Rocket Software",
-     "product_count": 1,
+     "product_count": 2,
      "products": [
       {
        "name": "Rocket Terminal Emulator Web Edition (RTE Web)",
        "affected": [
-        "10.0.0"
+        "10 to before 10.3.1.5"
        ],
-       "fixed": []
+       "fixed": [
+        "10.3.1.5"
+       ]
+      },
+      {
+       "name": "Rocket Web Deployment Manager (WDM)",
+       "affected": [
+        "10 to before 10.3.1.5"
+       ],
+       "fixed": [
+        "10.3.1.5"
+       ]
       }
      ],
-     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) 10.0.0",
+     "affects": "Rocket Terminal Emulator Web Edition (RTE Web) and 1 more product",
      "advisory": "https://community.rocketsoftware.com/rocket-host-access-24/rocket-te-web-rte-web-and-rocket-web-deployment-manager-wdm-security-vulnerability-36712",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
-     "epss0": 0.00584
+     "epss0": 0.00584,
+     "fixed_in": "10.3.1.5"
     }
    },
    "cve_checked": "2026-12-28T19:57:34Z",
@@ -7290,7 +7314,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "epss0": 0.00679
     },
     "CVE-2026-107105": {
@@ -7316,7 +7340,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "epss0": 0.00702
     },
     "CVE-2026-107101": {
@@ -7342,7 +7366,7 @@
      "advisory": "https://support.trellix.com/s/article/000015975",
      "cna_cvss": 9.2,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-29T13:02:16Z",
+     "rec_at": "2026-12-30T01:30:34Z",
      "epss0": 0.00699
     }
    },
