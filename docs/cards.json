@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:30:35Z",
+ "updated": "2026-12-30T13:01:10Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -39,7 +39,8 @@
    "CVE-2026-159651",
    "CVE-2026-137688",
    "CVE-2026-157642",
-   "CVE-2026-146388"
+   "CVE-2026-146388",
+   "CVE-2026-136270"
   ],
   "older": [
    "CVE-2025-53770",
@@ -60,6 +61,98 @@
   ]
  },
  "cards": [
+  {
+   "id": "c054d64565",
+   "headline": "26-year-old Linux glibc flaw gives local attackers root on major distros",
+   "summary": "A 26-year-old local privilege escalation flaw, CVE-2026-136270 dubbed glib*hit, lets unprivileged local users gain root on default installs of tested versions of Debian, Ubuntu Desktop, RHEL 8 and 9, Fedora, Amazon Linux 2023, openSUSE and Arch. Alpine and most standard container images are not affected. glibc released an official patch on December 8; administrators should update glibc immediately through their Linux distribution's package manager.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-136270"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+   "published": "2026-12-30T12:51:52Z",
+   "added": "2026-12-30T13:01:02Z",
+   "also": [],
+   "proven": true,
+   "source_title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "text_marks": [
+    "81c6b448",
+    "ab31343a",
+    "1c4d8bab",
+    "4dc3face",
+    "5ea64c37",
+    "6ddfbeda",
+    "a13e9e7d",
+    "3e4050b6",
+    "ddb648b8",
+    "ebb4660e",
+    "037b275c",
+    "33a74f1f",
+    "90ece755",
+    "7b1f192b",
+    "29196bd3",
+    "bec0f9a3",
+    "eb514e17",
+    "51f1cd4b",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Local root on major distros; proof-of-concept exploit not yet released",
+   "thread": "CVE-2026-136270",
+   "cve_info": {
+    "CVE-2026-136270": {
+     "kev": false,
+     "epss": 0.00229,
+     "pct": 0.13941,
+     "cvss": 7.8,
+     "sev": "high",
+     "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
+     "disclosed": "2026-12-08",
+     "vendor": "The GNU C Library",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "glibc",
+       "affected": [
+        "2.2 to 2.44"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "glibc 2.2 to 2.44",
+     "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
+     "cna_cvss": 7.8,
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T13:01:09Z"
+    }
+   },
+   "cve_checked": "2026-12-30T13:01:04Z",
+   "ai_severity": "high",
+   "why": [
+    "CVSS 7.8",
+    "no known attacks"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-08",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "26-year-old Linux glibc flaw gives local attackers root on major distros",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    }
+   ]
+  },
   {
    "id": "1f9dbd873b",
    "headline": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",

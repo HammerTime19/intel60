@@ -3515,10 +3515,10 @@
 "affects": "glibc 2.2 to 2.44",
 "cna_cvss": 7.8,
 "cvss": 7.8,
-"date": "2026-12-09",
+"date": "2026-12-30",
 "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
 "disclosed": "2026-12-08",
-"epss": 0.00238,
+"epss": 0.00229,
 "epss0": 0.00144,
 "kev": false,
 "product_count": 1,
@@ -13642,6 +13642,15 @@
 "headline": "CISA adds CVE-2026-52728 (pluginsGLPI GenericObject) to KEV catalog",
 "sev": "high",
 "summary": "CISA added CVE-2026-52728, an improper code generation flaw in the pluginsGLPI GenericObject plugin, to its Known Exploited Vulnerabilities catalog. An authenticated user with permission to update object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web server context. The flaw has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution. CISA's federal deadline is 2027-01-01."
+},
+"c054d64565": {
+"cves": [
+"CVE-2026-136270"
+],
+"date": "2026-12-30",
+"headline": "26-year-old Linux glibc flaw gives local attackers root on major distros",
+"sev": "high",
+"summary": "A 26-year-old local privilege escalation flaw, CVE-2026-136270 dubbed glib*hit, lets unprivileged local users gain root on default installs of tested versions of Debian, Ubuntu Desktop, RHEL 8 and 9, Fedora, Amazon Linux 2023, openSUSE and Arch. Alpine and most standard container images are not affected. glibc released an official patch on December 8; administrators should update glibc immediately through their Linux distribution's package manager."
 },
 "c0a83b3421": {
 "cves": [],
