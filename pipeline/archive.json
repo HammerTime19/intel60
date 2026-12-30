@@ -11399,6 +11399,13 @@
 "sev": "high",
 "summary": "The Kyiv Independent, a leading English-language news outlet in Ukraine, was hit by a suspected Russian cyberattack that disrupted its website. The attack occurred amid ongoing tensions between Russia and Ukraine. No details were provided about the attack method, infrastructure damage, or restoration timeline. Organizations in conflict zones should maintain robust backups and DDoS mitigation strategies."
 },
+"78977cfc8b": {
+"cves": [],
+"date": "2026-12-30",
+"headline": "Princess Cruises phishing emails use real customer booking data",
+"sev": "high",
+"summary": "Phishing emails impersonating Princess Cruises are targeting guests with accurate reservation details, including names, booking references, sailing dates, cabin numbers and prices. The messages claim payment is incomplete and warn trips will be cancelled unless payment details are updated. They were sent from the princesscruises.com domain and passed SPF, DKIM and DMARC, which may mean attackers gained access to authorized email infrastructure. The fake site has been taken down."
+},
 "78de6ffe4e": {
 "cves": [],
 "date": "2026-11-04",

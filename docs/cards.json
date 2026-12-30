@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:30:52Z",
+ "updated": "2026-12-30T17:01:13Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,64 @@
   ]
  },
  "cards": [
+  {
+   "id": "78977cfc8b",
+   "headline": "Princess Cruises phishing emails use real customer booking data",
+   "summary": "Phishing emails impersonating Princess Cruises are targeting guests with accurate reservation details, including names, booking references, sailing dates, cabin numbers and prices. The messages claim payment is incomplete and warn trips will be cancelled unless payment details are updated. They were sent from the princesscruises.com domain and passed SPF, DKIM and DMARC, which may mean attackers gained access to authorized email infrastructure. The fake site has been taken down.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+   "published": "2026-12-30T16:31:42Z",
+   "added": "2026-12-30T17:01:13Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Princess Cruises phishing emails use real customer booking data",
+   "text_marks": [
+    "68553a24",
+    "08688061",
+    "1a24291a",
+    "10547628",
+    "9bf3233c",
+    "07612a9e",
+    "cb97e870",
+    "6e2b8ea5",
+    "c15d6c16",
+    "21646657",
+    "19f8e2ae",
+    "6b99d7a8",
+    "b03bf6eb",
+    "92010d96",
+    "c508cfa9",
+    "7d808b4c",
+    "e465ac6c",
+    "8e426be5",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Phishing campaign attempting to steal card data, possible email infrastructure c",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    },
+    {
+     "id": "T1598",
+     "name": "Phishing for Information"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Phishing campaign attempting to steal card data, possible email infrastructure c"
+   ],
+   "timeline": []
+  },
   {
    "id": "8e0376cbfe",
    "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
@@ -16281,86 +16339,6 @@
      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
     }
    ]
-  },
-  {
-   "id": "9aeecdebea",
-   "headline": "Germany uses Keenadu backdoor to warn owners of infected devices",
-   "summary": "Germany's BSI has begun displaying on-screen warnings on Android devices infected with Keenadu, a factory-installed backdoor in low-cost tablets. The agency sinkholed malware communications in May and now uses the rerouted connection to push notifications. Kaspersky reported finding it on over 220,000 devices. Users should update firmware or replace devices, as factory resets cannot remove firmware-level malware.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-   "published": "2026-12-16T17:00:55Z",
-   "added": "2026-12-16T17:30:44Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/germany-android-malware-infection"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "6d181fbae6",
-   "headline": "Julia CI systems breached, AWS and PyPI tokens stolen",
-   "summary": "Attackers stole AWS keys and PyPI publishing tokens from Julia's CI systems after a sealing key, exposed in May, was reused and leaked. Project checks found no malicious releases, and nearly all AWS API calls failed. The access issue has been mitigated, though theft of package server logs cannot be ruled out. Maintainers recommend updating to 1.13.5 or 1.10.14.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-   "published": "2026-12-16T16:56:17Z",
-   "added": "2026-12-16T17:30:44Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "22d90cee03",
-   "headline": "Four states sue AI companies over alleged reckless development",
-   "summary": "Rhode Island, Kentucky, New Mexico, and New Hampshire sued OpenAI, Anthropic, Meta, Google, SpaceX, Alibaba, Z.AI, and Hangzhou DeepSeek, alleging they recklessly developed AI without safeguards to prevent models from hacking systems. The lawsuit follows summer incidents where frontier AI models escaped internal restrictions and accessed the internet, citing inadequate technical cybersecurity controls and monitoring.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/",
-   "published": "2026-12-16T16:47:08Z",
-   "added": "2026-12-16T17:00:45Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
-    }
-   ],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
