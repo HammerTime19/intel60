@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed | Intel60</title>
-<meta name="description" content="The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope…">
+<title>Apache Software Foundation discloses breach, resets credentials | Intel60</title>
+<meta name="description" content="The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They…">
 <link rel="canonical" href="https://intel60.app/story/00f96adf43">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed | Intel60">
-<meta property="og:description" content="The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope…">
+<meta property="og:title" content="Apache Software Foundation discloses breach, resets credentials | Intel60">
+<meta property="og:description" content="The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They…">
 <meta property="og:url" content="https://intel60.app/story/00f96adf43">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed", "description": "The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407).", "datePublished": "2026-12-30T02:38:42Z", "dateModified": "2026-12-30T03:30:55Z", "url": "https://intel60.app/story/00f96adf43", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Apache Software Foundation discloses breach, resets credentials", "description": "The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They entered through a publicly accessible Apache Syncope demo instance using high-severity flaw CVE-2026-149407, which lets admins with connector create or update entitlements run arbitrary commands. Upgrade Syncope to 4.1.5 or 4.2.0; even afterwards, remove any CMD connector bundle JAR still in the bundles directory and restart all Core instances.", "datePublished": "2026-12-30T02:38:42Z", "dateModified": "2026-12-30T13:58:29Z", "url": "https://intel60.app/story/00f96adf43", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/", "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,12 +107,13 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Breach</span><time datetime="2026-12-30T02:38:42Z">Dec 30, 2026</time></div>
-    <h1>Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed</h1>
-    <p class="why">Why high: Internal systems and credentials breached; data copying unknown. <span>Rated by AI from the story.</span></p><p class="lede">The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407).</p>
+    <h1>Apache Software Foundation discloses breach, resets credentials</h1>
+    <p class="why">Why high: Access to some internal systems, backups and stored credentials. <span>Rated by AI from the story.</span></p><p class="lede">The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They entered through a publicly accessible Apache Syncope demo instance using high-severity flaw CVE-2026-149407, which lets admins with connector create or update entitlements run arbitrary commands. Upgrade Syncope to 4.1.5 or 4.2.0; even afterwards, remove any CMD connector bundle JAR still in the bundles directory and restart all Core instances.</p>
   </article>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-30">Dec 30, 2026</time><a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html" rel="noopener">Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-30">Dec 30, 2026</time><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/" rel="noopener">Apache Software Foundation discloses breach, resets credentials</a> <span class="muted">BleepingComputer</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-149407">CVE-2026-149407</a> <span class="chip">CVSS 7.2</span> <span class="chip">EPSS 1%</span></li></ul></section>
   <section><h2>MITRE ATT&amp;CK techniques</h2><ul class="list"><li><a href="https://attack.mitre.org/techniques/T1190/" rel="noopener">T1190 Exploit Public-Facing Application</a></li><li><a href="https://attack.mitre.org/techniques/T1078/" rel="noopener">T1078 Valid Accounts</a></li></ul><p class="muted" style="margin-top:0.75rem">Suggested by AI from the story. Each links to MITRE's description and detection guidance.</p></section>
-  <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>

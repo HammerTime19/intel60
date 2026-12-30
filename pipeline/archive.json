@@ -7900,9 +7900,9 @@
 "CVE-2026-149407"
 ],
 "date": "2026-12-30",
-"headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
+"headline": "Apache Software Foundation discloses breach, resets credentials",
 "sev": "high",
-"summary": "The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407)."
+"summary": "The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They entered through a publicly accessible Apache Syncope demo instance using high-severity flaw CVE-2026-149407, which lets admins with connector create or update entitlements run arbitrary commands. Upgrade Syncope to 4.1.5 or 4.2.0; even afterwards, remove any CMD connector bundle JAR still in the bundles directory and restart all Core instances."
 },
 "00ffb54b36": {
 "cves": [

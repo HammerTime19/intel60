@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:31:00Z",
+ "updated": "2026-12-30T14:01:12Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -61,6 +61,133 @@
   ]
  },
  "cards": [
+  {
+   "id": "00f96adf43",
+   "headline": "Apache Software Foundation discloses breach, resets credentials",
+   "summary": "The Apache Software Foundation disclosed that attackers gained access to internal systems and backups in early December, discovered December 8. They entered through a publicly accessible Apache Syncope demo instance using high-severity flaw CVE-2026-149407, which lets admins with connector create or update entitlements run arbitrary commands. Upgrade Syncope to 4.1.5 or 4.2.0; even afterwards, remove any CMD connector bundle JAR still in the bundles directory and restart all Core instances.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [
+    "CVE-2026-149407"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+   "published": "2026-12-30T02:38:42Z",
+   "added": "2026-12-30T03:30:55Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    }
+   ],
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    },
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-149407": {
+     "kev": false,
+     "epss": 0.01011,
+     "pct": 0.6503,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
+     "disclosed": "2026-12-21",
+     "vendor": "Apache Software Foundation",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Apache Syncope",
+       "affected": [
+        "3.0.0-M0 to 3.0.16",
+        "4.0.0-M0 to 4.0.9",
+        "4.1.0-M0 to 4.1.4"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Apache Syncope 3.0.0-M0 to 3.0.16, 4.0.0-M0 to 4.0.9, 4.1.0-M0 to 4.1.4",
+     "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-30T14:01:09Z",
+     "epss0": 0.01011
+    }
+   },
+   "cve_checked": "2026-12-30T03:30:55Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Access to some internal systems, backups and stored credentials"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "Apache Software Foundation discloses breach, resets credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-30T02:38:42Z",
+     "id": "00f96adf43",
+     "headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+     "at": "2026-12-30T13:58:29Z",
+     "id": "27f49003dd",
+     "headline": "Apache Software Foundation discloses breach, resets credentials",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    }
+   ],
+   "merged": [
+    "27f49003dd"
+   ],
+   "text_at": "2026-12-30T13:58:29Z",
+   "proven": true,
+   "source_title": "Apache Software Foundation discloses breach, resets credentials",
+   "text_marks": [
+    "488c1881",
+    "4b83d1b5",
+    "834a7235",
+    "0f9dbb90",
+    "cc53f90a",
+    "df03d4bf",
+    "7f6e2559",
+    "71a9602a",
+    "55ffcf7f",
+    "2ca8c001",
+    "20227eb8",
+    "6636d693",
+    "ebb6ffc1",
+    "88f9c164",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Access to some internal systems, backups and stored credentials",
+   "updated": "2026-12-30T13:58:29Z"
+  },
   {
    "id": "2508678e31",
    "headline": "Slovakia confirms cyberattack on government systems",
@@ -915,7 +1042,8 @@
    "why": [
     "About 2.6 million people, SSNs and W-2 data"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "b0131a4859",
@@ -1180,88 +1308,6 @@
    ],
    "reason": "Four KEV flaws, one CVSS 9.8 exploited in W3C breach",
    "cve_checked": "2026-12-30T06:01:23Z"
-  },
-  {
-   "id": "00f96adf43",
-   "headline": "Apache Software Foundation Breached via Public Syncope Demo, Backups and Credentials Accessed",
-   "summary": "The Apache Software Foundation says an intruder reached internal systems, backups and stored credentials through a public demo of its Apache Syncope identity software, identified December 8. The demo gave visitors administrator credentials, and a default connector in affected Syncope versions lets admins run server commands (CVE-2026-149407).",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [
-    "CVE-2026-149407"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-   "published": "2026-12-30T02:38:42Z",
-   "added": "2026-12-30T03:30:55Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-   "text_marks": [
-    "8ba0ec67",
-    "eeb65990",
-    "84bdbfad",
-    "00b56667",
-    "d577302f",
-    "2ca6aa2f",
-    "bb02f723",
-    "4a7f61af",
-    "6a559089",
-    "c5624c53",
-    "829504fa",
-    "edc4732c",
-    "a9656416"
-   ],
-   "reason": "Internal systems and credentials breached; data copying unknown",
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-149407": {
-     "kev": false,
-     "epss": 0.01011,
-     "pct": 0.6503,
-     "cvss": 7.2,
-     "sev": "high",
-     "desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
-     "disclosed": "2026-12-21",
-     "vendor": "Apache Software Foundation",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Apache Syncope",
-       "affected": [
-        "3.0.0-M0 to 3.0.16",
-        "4.0.0-M0 to 4.0.9",
-        "4.1.0-M0 to 4.1.4"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Apache Syncope 3.0.0-M0 to 3.0.16, 4.0.0-M0 to 4.0.9, 4.1.0-M0 to 4.1.4",
-     "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
-     "cna_cvss": 7.2,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T03:30:55Z",
-     "epss0": 0.01011
-    }
-   },
-   "cve_checked": "2026-12-30T03:30:55Z",
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Internal systems and credentials breached; data copying unknown"
-   ],
-   "timeline": [],
-   "reread": true
   },
   {
    "id": "46ddb5d571",
