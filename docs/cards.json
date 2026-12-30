@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:00:48Z",
+ "updated": "2026-12-30T19:30:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -1338,7 +1338,8 @@
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "1f9dbd873b",
@@ -16602,87 +16603,6 @@
      "at": "2026-12-18",
      "type": "epss",
      "text": "Exploit odds jumped from 2% to 78%"
-    }
-   ]
-  },
-  {
-   "id": "69f115acb1",
-   "headline": "Linux Dirty Wrap privilege escalation impacts major distributions",
-   "summary": "CVE-2026-145930, a kernel flaw in kTLS since December 2018, allows unprivileged local users to gain root on affected systems. A researcher also reported container escape under certain conditions. A public exploit is available. Ubuntu, Debian, RHEL, and Fedora are affected. No attacks reported. Workaround involves disabling kTLS; patching via stable kernel updates is recommended.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-145930"
-   ],
-   "watch": [
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "published": "2026-12-16T19:26:51Z",
-   "added": "2026-12-16T20:00:46Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1068",
-     "name": "Exploitation for Privilege Escalation"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-145930": {
-     "kev": false,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: tls: set the copy cursor before cloning plaintext tls_sw_sendmsg_locked() copies into the open record by cloning space with tls_clone_plaintext_msg() and filling it with sk_msg_memcopy_from_iter(), which starts at sg.curr and sg.copybreak as left by whatever last added to the record. The copy trusts other paths to leave that cursor in the right state, and they have not. Since commit d829e9c4112b (\"tls: convert to generic sk_msg interface\"), the path that adds the caller's own pages (sendpage, later splice) did not move…",
-     "epss": 0.00631,
-     "pct": 0.51746,
-     "epss0": 0.00887,
-     "disclosed": "2026-12-16",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "4.20 onwards"
-       ],
-       "fixed": [
-        "6.1.195",
-        "6.6.165",
-        "6.12.122",
-        "6.18.68",
-        "7.3.9",
-        "7.4"
-       ]
-      }
-     ],
-     "affects": "Linux 4.20 onwards",
-     "fixed_in": "6.1.195, 6.6.165, 6.12.122, 6.18.68 and 2 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-17T21:30:41Z",
-   "thread": "CVE-2026-145930",
-   "ai_severity": "high",
-   "why": [
-    "CVSS 7.8",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-16",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "Linux Dirty Wrap privilege escalation impacts major distributions",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
     }
    ]
   }
