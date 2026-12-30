@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:30:37Z",
+ "updated": "2026-12-30T15:00:57Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -33,12 +33,12 @@
    "CVE-2026-160591",
    "CVE-2026-149407",
    "CVE-2026-160777",
+   "CVE-2026-157642",
    "CVE-2026-160620",
    "CVE-2026-13403",
    "CVE-2026-46422",
    "CVE-2026-159651",
    "CVE-2026-137688",
-   "CVE-2026-157642",
    "CVE-2026-146388",
    "CVE-2026-136270"
   ],
@@ -1008,7 +1008,8 @@
    "why": [
     "Thousands of iPhones infected across 90+ countries"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "984e0f749f",
@@ -2300,7 +2301,7 @@
      "advisory": "https://lists.apache.org/thread.html/8slf0j9gz35z56t0glt5h0ncwlbn4bdz",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T02:30:38Z",
+     "rec_at": "2026-12-30T15:00:57Z",
      "kev_added": "2026-11-18",
      "due": "2026-11-21",
      "ransomware": false,
@@ -2691,8 +2692,8 @@
    "cve_info": {
     "CVE-2026-157642": {
      "kev": false,
-     "epss": 0.00295,
-     "pct": 0.23117,
+     "epss": 0.00835,
+     "pct": 0.59619,
      "cvss": null,
      "sev": null,
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
@@ -2725,7 +2726,7 @@
     "CVE-2026-139281": {
      "kev": false,
      "epss": 0.01625,
-     "pct": 0.77643,
+     "pct": 0.77682,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
@@ -2756,7 +2757,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-30T08:32:09Z",
+   "cve_checked": "2026-12-30T15:00:57Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -16401,75 +16402,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "f77d132eb6",
-   "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
-   "summary": "Czech authorities disconnected the Interior Ministry's network after attackers gained access through an internet-facing application belonging to an independent police trade union. The attackers exploited an account whose password was unchanged since 2014. Services including passport and license issuance were disrupted; recovery may take months. Officials warned the attack could have affected banking. A previous breach, undetected from October 2023, may be related.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/czech-republic-cyberattack-babis",
-   "published": "2026-12-11T00:00:00Z",
-   "added": "2026-12-11T12:00:52Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-11",
-     "type": "story",
-     "text": "Czech Interior Ministry cyberattack disrupts government services",
-     "source": "The Record",
-     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "story",
-     "text": "Czech Interior Ministry suffers major cyberattack, services disrupted",
-     "source": "The Record",
-     "url": "https://therecord.media/czech-republic-cyberattack-babis"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-11T00:00:00Z",
-     "id": "f77d132eb6",
-     "headline": "Czech Interior Ministry cyberattack disrupts government services",
-     "source": "The Record",
-     "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
-    },
-    {
-     "at": "2026-12-16T14:45:00Z",
-     "id": "077d449a00",
-     "headline": "Czech Interior Ministry suffers major cyberattack, services disrupted",
-     "source": "The Record",
-     "url": "https://therecord.media/czech-republic-cyberattack-babis"
-    }
-   ],
-   "merged": [
-    "077d449a00"
-   ],
-   "attack": [
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    },
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "text_at": "2026-12-16T14:45:00Z",
-   "updated": "2026-12-16T14:45:00Z"
   }
  ]
 }

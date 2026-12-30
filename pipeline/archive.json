@@ -6441,7 +6441,7 @@
 "date": "2026-12-29",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
 "disclosed": "2026-12-22",
-"epss": 0.00295,
+"epss": 0.00835,
 "epss0": 0.00295,
 "fixed_in": "3.11, 3.13, 6.6.166, 6.12.123 and 3 more",
 "kev": false,
