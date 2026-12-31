@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:00:43Z",
+ "updated": "2026-12-31T12:30:52Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -53,6 +53,43 @@
   ]
  },
  "cards": [
+  {
+   "id": "c925fe82a2",
+   "headline": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "summary": "GitHub said it acted immediately after learning of a potential security issue that could let a threat actor compromise some Actions workflows, the CI/CD automation platform. GitHub said the flaw was in the control plane and required no user action. Actions experienced reduced availability while GitHub deployed a full fix, and it now says the patching process is complete and Actions is operating normally.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "published": "2026-12-31T11:54:01Z",
+   "added": "2026-12-31T12:30:50Z",
+   "also": [],
+   "proven": true,
+   "source_title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "text_marks": [
+    "b4d5dd99",
+    "697a7a0c",
+    "ec22d840",
+    "b499cfa0",
+    "e147d069",
+    "03e59277",
+    "a9b8dc03",
+    "d6c58610",
+    "83d75785",
+    "f7e18b66",
+    "345db094"
+   ],
+   "reason": "Widely used CI/CD platform; fix deployed, no exploitation reported",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Widely used CI/CD platform; fix deployed, no exploitation reported"
+   ],
+   "timeline": []
+  },
   {
    "id": "372ca35634",
    "headline": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
@@ -5049,7 +5086,7 @@
      "affects": "Apache Struts 2.1.x series, 2.3.x series",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T00:30:38Z",
+     "rec_at": "2026-12-31T12:30:50Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": false,
@@ -5083,7 +5120,7 @@
      "advisory": "https://www.ibm.com/support/pages/node/6206875",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
-     "rec_at": "2026-12-31T00:30:38Z",
+     "rec_at": "2026-12-31T12:30:50Z",
      "epss0": 0.71951
     }
    },
@@ -16256,24 +16293,6 @@
     }
    ],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d38ef77397",
-   "headline": "Microsoft: failed December update may require reinstalling Windows",
-   "summary": "Microsoft acknowledged that KB5135566, the December 2026 security update for Windows 11 24H2 and later, fails to install with error 0x800f081f on some devices, sometimes after reaching 99 percent completion. The company initially suggested automatic repair through Windows Update, but some users may need to reinstall Windows to resolve the issue. Microsoft plans a fix in a future update with no timeline provided.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-   "published": "2026-12-17T12:21:42Z",
-   "added": "2026-12-17T12:30:35Z",
-   "also": [],
-   "ai_severity": "info",
    "rated_by": "ai",
    "why": [],
    "timeline": []

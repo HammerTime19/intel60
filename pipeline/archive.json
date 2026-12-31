@@ -14143,6 +14143,13 @@
 "sev": "critical",
 "summary": "Google and Anthropic AI models independently discovered CVE-2026-97631, an 18-year-old critical flaw in EDK II's network-boot code that allows attackers on the network during system boot to execute code before the OS loads, bypassing Secure Boot. The vulnerability was disclosed in October. Organizations should apply available patches to UEFI firmware immediately to prevent pre-boot exploitation."
 },
+"c925fe82a2": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+"sev": "high",
+"summary": "GitHub said it acted immediately after learning of a potential security issue that could let a threat actor compromise some Actions workflows, the CI/CD automation platform. GitHub said the flaw was in the control plane and required no user action. Actions experienced reduced availability while GitHub deployed a full fix, and it now says the patching process is complete and Actions is operating normally."
+},
 "c9d200a425": {
 "cves": [],
 "date": "2026-11-10",
