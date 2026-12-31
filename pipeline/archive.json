@@ -3810,7 +3810,7 @@
 "date": "2026-12-29",
 "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
 "disclosed": "2026-11-30",
-"epss": 0.01625,
+"epss": 0.01743,
 "epss0": 0.01625,
 "fixed_in": "5.10.275, 5.15.226, 6.1.193, 6.6.163 and 4 more",
 "kev": false,
@@ -9198,6 +9198,13 @@
 "sev": "critical",
 "summary": "Hackers have compromised the US Air Force's Cloud One computing platform in what appears to be part of a broader campaign targeting US government agencies. The breach follows recent attacks on the FBI, CIA, and Treasury Department systems. Details on the scope of the compromise and affected data remain limited. Organizations should monitor official government advisories for incident details and recommended mitigations."
 },
+"278b500f7d": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "Vail Resorts data breach exposed 8.9 million unique email addresses",
+"sev": "high",
+"summary": "Nearly 9 million email addresses from Vail Resorts were leaked after the Inception extortion gang published stolen data, according to Have I Been Pwned, which counted 8.9 million unique addresses. Leaked records include names, contact details, dates of birth, survey responses, Epic Pass purchases and partial credit card details, and some guest records include estimated income ranges."
+},
 "27b11b6379": {
 "cves": [],
 "date": "2026-11-03",
@@ -12737,6 +12744,13 @@
 "headline": "Chrome to untrust P-256 certificates amid post-quantum concerns",
 "sev": "high",
 "summary": "Google will display full-page security warnings on websites using P-256 elliptic-curve certificates starting March 15, 2026, following NSA guidance on accelerating post-quantum cryptography adoption. Bruce Schneier reports unconfirmed speculation that P-256 may be cryptographically broken, though officials stress no immediate threat exists. Website operators must replace affected certificates before the deadline; users should keep software updated."
+},
+"96396d344e": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+"sev": "high",
+"summary": "ZeroTier disclosed unauthorized access to its systems between December 18 and 22, 2026, exploiting a suspected zero-day in its Legacy Central platform. Internal networks, databases, limited billing data and potentially code repositories were targeted. Attackers could have accessed ZeroTier-hosted controller keys and could use them to add unauthorized devices, though ZeroTier has no evidence of access."
 },
 "96515b09df": {
 "cves": [],
