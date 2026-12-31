@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:00:46Z",
+ "updated": "2026-12-31T20:30:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -16300,30 +16300,6 @@
    ],
    "text_at": "2026-12-17T22:55:02Z",
    "updated": "2026-12-17T22:55:02Z"
-  },
-  {
-   "id": "03ae1b5cd9",
-   "headline": "Booking.com third-party breach exposes ID verification data",
-   "summary": "Booking.com disclosed a breach at a third-party identity verification service provider that exposed personal information from identification documents and verification images. Booking.com's own systems were not compromised. The specific provider name, number of affected individuals, and breach timeline remain undisclosed. The company warns of phishing and fraud risks and recommends reviewing financial statements and using unique passwords.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "published": "2026-12-17T20:19:23Z",
-   "added": "2026-12-17T20:30:44Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
