@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:00:40Z",
+ "updated": "2026-12-31T18:30:54Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -664,7 +664,8 @@
    "why": [
     "Widely used CI/CD platform; fix deployed, no exploitation reported"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "372ca35634",
@@ -2126,7 +2127,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -2195,7 +2196,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -2223,7 +2224,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -2233,7 +2234,7 @@
      "kev": true,
      "cvss": null,
      "sev": null,
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false
@@ -3803,7 +3804,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3831,7 +3832,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3839,7 +3840,7 @@
     },
     "CVE-2026-149358": {
      "kev": true,
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3875,7 +3876,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -3903,7 +3904,7 @@
      "affects": "formcreator >= 2.9.0, < 2.13.11",
      "cna_cvss": 7.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "epss0": 0.00559
     }
    },
@@ -4534,7 +4535,7 @@
      "advisory": "https://access.redhat.com/security/cve/CVE-2026-137688",
      "cna_cvss": 8.2,
      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "epss0": 0.00303
     }
    },
@@ -5266,7 +5267,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -6272,7 +6273,7 @@
      "kev": true,
      "cvss": null,
      "sev": null,
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false
@@ -6345,7 +6346,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -6422,7 +6423,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -6504,7 +6505,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -6640,7 +6641,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -7233,7 +7234,7 @@
      "affects": "react-server-dom-webpack and 2 more products",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2025-12-05",
      "due": "2025-12-12",
      "ransomware": true,
@@ -7261,7 +7262,7 @@
      "affects": "litellm >= 1.81.16, < 1.83.7",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-05-08",
      "due": "2026-05-11",
      "ransomware": false,
@@ -7289,7 +7290,7 @@
      "affects": "litellm >= 1.74.2, < 1.83.7",
      "cna_cvss": 8.7,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
-     "rec_at": "2026-12-31T06:30:35Z",
+     "rec_at": "2026-12-31T18:30:54Z",
      "kev_added": "2026-06-08",
      "due": "2026-06-22",
      "ransomware": false,
