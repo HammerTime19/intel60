@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:30:54Z",
+ "updated": "2026-12-31T19:00:51Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -29,6 +29,7 @@
    "CVE-2026-160620",
    "CVE-2026-160621",
    "CVE-2026-157642",
+   "CVE-2026-132519",
    "CVE-2026-46422",
    "CVE-2026-159651",
    "CVE-2026-137688",
@@ -53,6 +54,152 @@
   ]
  },
  "cards": [
+  {
+   "id": "d489a311f6",
+   "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "summary": "Attackers are actively using a new exploit kit, d0wnp0ur, against iOS 27 Safari, according to iVerify. It targets the flaw CVE-2026-132519, which Apple patched in iOS 27.3 two weeks before the exploit code was published. The kit loads from sites including Turkish-language streaming and Arabic adult sites, some possibly compromised, and checks the iOS version; attackers are interested in data theft, especially cookies.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "watch": [],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+   "published": "2026-12-31T18:34:16Z",
+   "added": "2026-12-31T19:00:50Z",
+   "also": [],
+   "proven": true,
+   "source_title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+   "text_marks": [
+    "4088daa6",
+    "de5b67ea",
+    "384b6909",
+    "89f0cccc",
+    "d482ffec",
+    "f9ed01ff",
+    "0747cc4c",
+    "d72c7ea5",
+    "7d55c15a",
+    "fc00ed1a",
+    "0d196dd9",
+    "53cd3c50",
+    "eec17eb5",
+    "c1d65490",
+    "95228b68",
+    "d5520109",
+    "4cf6bcbd",
+    "d87349db",
+    "74187429",
+    "240f8097",
+    "89a06d92",
+    "add49796",
+    "caa159b4",
+    "02fffe9e",
+    "781372aa"
+   ],
+   "reason": "Exploited in the wild; in November, about one in three iPhones ran the iOS versi",
+   "thread": "CVE-2026-132519",
+   "exploited": {
+    "by": "CyberScoop",
+    "at": "2026-12-31T18:34:16Z",
+    "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-132519": {
+     "kev": false,
+     "epss": 0.00778,
+     "pct": 0.57714,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+     "disclosed": "2026-12-14",
+     "vendor": "Apple",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iPadOS",
+       "affected": [
+        "before 26.7.4"
+       ],
+       "fixed": [
+        "26.7.4"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "visionOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      }
+     ],
+     "affects": "Safari and 4 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://support.apple.com/en-us/150141",
+     "cna_cvss": 8.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-31T19:00:51Z"
+    }
+   },
+   "cve_checked": "2026-12-31T19:00:51Z",
+   "ai_severity": "critical",
+   "why": [
+    "exploited (reported by CyberScoop)",
+    "CVSS 8.8"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "exploited",
+     "text": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    }
+   ]
+  },
   {
    "id": "935949db59",
    "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
@@ -16285,78 +16432,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "5ba57fb401",
-   "headline": "Phishing kit hijacks accounts in as little as 18 seconds",
-   "summary": "Hostile Harbor, an adversary-in-the-middle phishing kit, has been attributed to more than 2,890 successful logins across 286 identities, Huntress says. Emails from compromised trusted contacts lead victims to a spoofed Microsoft sign-in page. In as little as 18 seconds after signing in, the kit enrolls an attacker-controlled authenticator, giving a path to business email compromise that survives password resets.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [
-    "Microsoft 365",
-    "AWS"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "published": "2026-12-15T16:18:25Z",
-   "added": "2026-12-15T16:30:47Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1557",
-     "name": "Adversary-in-the-Middle"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-15",
-     "type": "story",
-     "text": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "story",
-     "text": "Phishing kit hijacks accounts in as little as 18 seconds",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-15T16:18:25Z",
-     "id": "5ba57fb401",
-     "headline": "Hostile Harbor kit behind over 2,800 Microsoft 365 takeovers",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/"
-    },
-    {
-     "at": "2026-12-17T18:55:47Z",
-     "id": "dc804eb1f5",
-     "headline": "Phishing kit hijacks accounts in as little as 18 seconds",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-    }
-   ],
-   "merged": [
-    "dc804eb1f5"
-   ],
-   "text_at": "2026-12-17T18:55:47Z",
-   "updated": "2026-12-17T18:55:47Z"
   }
  ]
 }

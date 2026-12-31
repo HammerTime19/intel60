@@ -3264,6 +3264,70 @@
 "name": "Optimizely Web Experimentation External Control of Critical State Data Vulnerability",
 "sev": "high"
 },
+"CVE-2026-132519": {
+"advisory": "https://support.apple.com/en-us/150141",
+"affects": "Safari and 4 more products",
+"cna_cvss": 8.8,
+"cvss": 8.8,
+"date": "2026-12-31",
+"desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+"disclosed": "2026-12-14",
+"epss": 0.00778,
+"fixed_in": "Depends on the product",
+"kev": false,
+"product_count": 5,
+"products": [
+{
+"affected": [
+"before 27.3"
+],
+"fixed": [
+"27.3"
+],
+"name": "Safari"
+},
+{
+"affected": [
+"before 27.3"
+],
+"fixed": [
+"27.3"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 26.7.4"
+],
+"fixed": [
+"26.7.4"
+],
+"name": "iPadOS"
+},
+{
+"affected": [
+"before 27.3"
+],
+"fixed": [
+"27.3"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 27.3"
+],
+"fixed": [
+"27.3"
+],
+"name": "visionOS"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "Apple"
+},
 "CVE-2026-133146": {
 "advisory": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
 "affects": "PingAM 8.1.0 to 8.1.1, 8.0.0 to 8.0.2, 7.5.0 to 7.5.3, 7.4.0 to 7.4.2 and 4 more",
@@ -14495,6 +14559,15 @@
 "headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
 "sev": "critical",
 "summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19."
+},
+"d489a311f6": {
+"cves": [
+"CVE-2026-132519"
+],
+"date": "2026-12-31",
+"headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+"sev": "high",
+"summary": "Attackers are actively using a new exploit kit, d0wnp0ur, against iOS 27 Safari, according to iVerify. It targets the flaw CVE-2026-132519, which Apple patched in iOS 27.3 two weeks before the exploit code was published. The kit loads from sites including Turkish-language streaming and Arabic adult sites, some possibly compromised, and checks the iOS version; attackers are interested in data theft, especially cookies."
 },
 "d51a92f2bc": {
 "cves": [],
