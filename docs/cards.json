@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:30:45Z",
+ "updated": "2026-12-31T11:01:02Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -17,6 +17,7 @@
    "CVE-2026-52728",
    "CVE-2026-145459",
    "CVE-2026-155261",
+   "CVE-2026-149566",
    "CVE-2026-149358",
    "CVE-2026-149118",
    "CVE-2026-149407",
@@ -52,6 +53,251 @@
   ]
  },
  "cards": [
+  {
+   "id": "d3b684888d",
+   "headline": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "summary": "CISA added CVE-2026-149566, an authenticated command injection flaw in vCenter's sendmail workflow, to its Known Exploited Vulnerabilities catalog on December 30, urging federal agencies to patch it by January 2, 2027. Exploitation requires network access and administrative privileges. Broadcom patched the flaw in vCenter versions 9.1.2.0100, 9.0.2.0400 and 8.0 U3n, and a separate asynchronous patch covers Cloud Foundation 5.x.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-149566",
+    "CVE-2026-123890",
+    "CVE-2026-123903"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "published": "2026-12-31T10:30:44Z",
+   "added": "2026-12-31T11:00:47Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "text_marks": [
+    "d430b57b",
+    "b3db6980",
+    "50f5130c",
+    "d635058f",
+    "26878f2e",
+    "c1094165",
+    "88f5df7e",
+    "31c2e95f",
+    "55d3e3eb",
+    "82bc930b",
+    "8e94873f",
+    "a1ba7f4f",
+    "5ca1c6fc",
+    "bfab4744"
+   ],
+   "reason": "Exploited in the wild; privileged access required, patch available",
+   "thread": "CVE-2026-149566",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-31T10:30:44Z",
+    "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "state": "yes"
+   },
+   "cve_info": {
+    "CVE-2026-149566": {
+     "kev": true,
+     "epss": 0.01263,
+     "pct": 0.71444,
+     "cvss": 7.2,
+     "sev": "high",
+     "desc": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…",
+     "disclosed": "2026-12-17",
+     "vendor": "VMware",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "VMware vCenter",
+       "affected": [
+        "9.1.x.x to before 9.1.2.0100",
+        "9.0.x.x",
+        "8.0 to before 8.0 U3n"
+       ],
+       "fixed": [
+        "9.1.2.0100",
+        "8.0 U3n"
+       ]
+      },
+      {
+       "name": "VMware Cloud Foundation (vCenter)",
+       "affected": [
+        "5.x"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "VMware Telco Cloud Platform (vCenter)",
+       "affected": [
+        "3.0",
+        "4.x",
+        "5.0.x",
+        "5.1.x",
+        "5.2"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "VMware Telco Cloud Infrastructure (vCenter)",
+       "affected": [
+        "3.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "VMware vCenter and 3 more products",
+     "fixed_in": "9.1.2.0100, 8.0 U3n",
+     "cna_cvss": 7.2,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-31T11:01:01Z",
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-123890": {
+     "kev": true,
+     "epss": 0.74637,
+     "pct": 0.99518,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5). Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+     "disclosed": "2026-11-19",
+     "vendor": "VMware",
+     "product_count": 3,
+     "products": [
+      {
+       "name": "VMware vCenter",
+       "affected": [
+        "9.1.x to before 9.1.1.0200",
+        "9.0.x to before 9.0.2.0200",
+        "8.0 to before 8.0 U3m",
+        "5.x to before 5.2.5"
+       ],
+       "fixed": [
+        "9.1.1.0200",
+        "9.0.2.0200",
+        "8.0 U3m",
+        "5.2.5"
+       ]
+      },
+      {
+       "name": "Telco Cloud Platform",
+       "affected": [
+        "3.0",
+        "4.x",
+        "5.0.x",
+        "5.1.x",
+        "5.2"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "Telco Cloud Infrastructure",
+       "affected": [
+        "3.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "VMware vCenter and 2 more products",
+     "fixed_in": "9.1.1.0200, 9.0.2.0200, 8.0 U3m, 5.2.5",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-31T11:01:01Z",
+     "kev_added": "2026-11-20",
+     "due": "2026-11-23",
+     "ransomware": false
+    },
+    "CVE-2026-123903": {
+     "kev": true,
+     "epss": 0.83139,
+     "pct": 0.99686,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
+     "disclosed": "2026-11-26",
+     "vendor": "VMware",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "VMware vCenter Server",
+       "affected": [
+        "9.1.x.x to before 9.1.2",
+        "9.0.x.x to before 9.0.2.0300",
+        "8.0 to before 8.0 U3m"
+       ],
+       "fixed": [
+        "9.1.2",
+        "9.0.2.0300",
+        "8.0 U3m"
+       ]
+      },
+      {
+       "name": "VMware Cloud Foundation",
+       "affected": [
+        "5.x to before 5.2.5"
+       ],
+       "fixed": [
+        "5.2.5"
+       ]
+      },
+      {
+       "name": "VMware Telco Cloud Platform",
+       "affected": [
+        "3.0",
+        "4.x",
+        "5.0.x",
+        "5.1.x",
+        "5.2"
+       ],
+       "fixed": []
+      },
+      {
+       "name": "VMware Telco Cloud Infrastructure",
+       "affected": [
+        "3.0"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "VMware vCenter Server and 3 more products",
+     "fixed_in": "Depends on the product",
+     "cna_cvss": 9.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "rec_at": "2026-12-31T11:01:01Z",
+     "kev_added": "2026-12-15",
+     "due": "2026-12-18",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-31T11:01:01Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 7.2"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-17",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 2"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "exploited",
+     "text": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    }
+   ]
+  },
   {
    "id": "e18599940c",
    "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
@@ -16233,172 +16479,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "8d05e35d6b",
-   "headline": "Abbott data breach reportedly impacts 14.5 million people",
-   "summary": "A cyberattack Abbott disclosed in July on its Cancer Diagnostics business reportedly affected nearly 14.5 million individuals. Hackers gained access on or around June 19 using voice phishing; exposed data includes names, Social Security numbers, dates of birth, financial information, and medical records. The ShinyHunters extortion group claimed responsibility and leaked the allegedly stolen data. Abbott's other businesses were unaffected.",
-   "severity": "critical",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-   "published": "2026-12-17T10:54:33Z",
-   "added": "2026-12-17T11:00:47Z",
-   "also": [
-    {
-     "source": "Dark Reading",
-     "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    }
-   ],
-   "ai_severity": "critical",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d4855f4b06",
-   "headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
-   "summary": "Cisco disclosed CVE-2026-131524, a critical remote code execution vulnerability in Secure Firewall ASA and FTD devices exploited in the wild. The CVSS 10.0 flaw affects devices with IKEv2 remote access VPN or SSL VPN enabled. Cisco fixed the issue in September 2026. CISA added it to the Known Exploited Vulnerabilities catalog; federal agencies must patch by December 19.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "watch": [
-    "Cisco"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-   "published": "2026-12-16T00:00:00Z",
-   "added": "2026-12-16T18:51:13Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-131524": {
-     "kev": true,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
-     "epss0": 0.09441,
-     "epss": 0.15465,
-     "pct": 0.97002,
-     "disclosed": "2026-12-16",
-     "vendor": "Cisco",
-     "product_count": 2,
-     "products": [
-      {
-       "name": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software",
-       "affected": [
-        "9.16.1",
-        "9.16.1.28",
-        "9.16.2",
-        "9.16.2.3",
-        "9.16.2.7",
-        "9.16.2.11"
-       ],
-       "fixed": []
-      },
-      {
-       "name": "Cisco Secure Firewall Threat Defense (FTD) Software",
-       "affected": [
-        "7.0.0",
-        "7.0.0.1",
-        "7.0.1",
-        "7.0.1.1",
-        "7.0.2",
-        "7.2.0"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and 1 more product",
-     "advisory": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T07:00:51Z",
-     "kev_added": "2026-12-16",
-     "due": "2026-12-19",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-16T18:51:44Z",
-   "thread": "CVE-2026-131524",
-   "stories": [
-    {
-     "at": "2026-12-16T00:00:00Z",
-     "id": "d4855f4b06",
-     "headline": "Cisco ASA heap overflow added to CISA KEV",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524"
-    },
-    {
-     "at": "2026-12-17T10:37:49Z",
-     "id": "399e2435fe",
-     "headline": "Cisco Secure Firewall ASA RCE exploited in active attacks",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-    }
-   ],
-   "merged": [
-    "399e2435fe"
-   ],
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-17T10:37:49Z",
-    "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-    "state": "yes"
-   },
-   "text_at": "2026-12-17T10:37:49Z",
-   "updated": "2026-12-17T10:37:49Z",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 10.0",
-    "no login needed",
-    "15% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-16",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-16",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 19"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "exploited",
-     "text": "Cisco Secure Firewall ASA RCE exploited in active attacks",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
-    }
-   ]
   }
  ]
 }

@@ -2190,11 +2190,65 @@
 "name": "IBM Aspera Faspex Incorrect Authorization Vulnerability",
 "sev": "critical"
 },
+"CVE-2026-123890": {
+"affects": "VMware vCenter and 2 more products",
+"cna_cvss": 9.8,
+"cvss": 9.8,
+"date": "2026-12-31",
+"desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5). Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+"disclosed": "2026-11-19",
+"due": "2026-11-23",
+"epss": 0.74637,
+"fixed_in": "9.1.1.0200, 9.0.2.0200, 8.0 U3m, 5.2.5",
+"kev": true,
+"kev_added": "2026-11-20",
+"product_count": 3,
+"products": [
+{
+"affected": [
+"9.1.x to before 9.1.1.0200",
+"9.0.x to before 9.0.2.0200",
+"8.0 to before 8.0 U3m",
+"5.x to before 5.2.5"
+],
+"fixed": [
+"9.1.1.0200",
+"9.0.2.0200",
+"8.0 U3m",
+"5.2.5"
+],
+"name": "VMware vCenter"
+},
+{
+"affected": [
+"3.0",
+"4.x",
+"5.0.x",
+"5.1.x",
+"5.2"
+],
+"fixed": [],
+"name": "Telco Cloud Platform"
+},
+{
+"affected": [
+"3.0"
+],
+"fixed": [],
+"name": "Telco Cloud Infrastructure"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "VMware"
+},
 "CVE-2026-123903": {
 "affects": "VMware vCenter Server and 3 more products",
 "cna_cvss": 9.8,
 "cvss": 9.8,
-"date": "2026-12-16",
+"date": "2026-12-31",
 "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
 "disclosed": "2026-11-26",
 "due": "2026-12-18",
@@ -5731,6 +5785,65 @@
 "rec_at": true,
 "sev": "high",
 "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+"vendor": "VMware"
+},
+"CVE-2026-149566": {
+"affects": "VMware vCenter and 3 more products",
+"cna_cvss": 7.2,
+"cvss": 7.2,
+"date": "2026-12-31",
+"desc": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…",
+"disclosed": "2026-12-17",
+"due": "2027-01-02",
+"epss": 0.01263,
+"fixed_in": "9.1.2.0100, 8.0 U3n",
+"kev": true,
+"kev_added": "2026-12-30",
+"name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+"product_count": 4,
+"products": [
+{
+"affected": [
+"9.1.x.x to before 9.1.2.0100",
+"9.0.x.x",
+"8.0 to before 8.0 U3n"
+],
+"fixed": [
+"9.1.2.0100",
+"8.0 U3n"
+],
+"name": "VMware vCenter"
+},
+{
+"affected": [
+"5.x"
+],
+"fixed": [],
+"name": "VMware Cloud Foundation (vCenter)"
+},
+{
+"affected": [
+"3.0",
+"4.x",
+"5.0.x",
+"5.1.x",
+"5.2"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Platform (vCenter)"
+},
+{
+"affected": [
+"3.0"
+],
+"fixed": [],
+"name": "VMware Telco Cloud Infrastructure (vCenter)"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "VMware"
 },
 "CVE-2026-149568": {
@@ -14291,6 +14404,17 @@
 "headline": "EVE Online breach links players' identities to in-game characters",
 "sev": "high",
 "summary": "Fenris Creations, developer of EVE Online, disclosed a breach. A threat actor obtained an internal login service credential on December 5 and collected account information until it was replaced December 9. Exposed data mostly includes email addresses, usernames and character names; some records also had full names or birth dates. Passwords and payment information weren't exposed, but players' real identities can be linked to their characters, including secret alts."
+},
+"d3b684888d": {
+"cves": [
+"CVE-2026-149566",
+"CVE-2026-123890",
+"CVE-2026-123903"
+],
+"date": "2026-12-31",
+"headline": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+"sev": "high",
+"summary": "CISA added CVE-2026-149566, an authenticated command injection flaw in vCenter's sendmail workflow, to its Known Exploited Vulnerabilities catalog on December 30, urging federal agencies to patch it by January 2, 2027. Exploitation requires network access and administrative privileges. Broadcom patched the flaw in vCenter versions 9.1.2.0100, 9.0.2.0400 and 8.0 U3n, and a separate asynchronous patch covers Cloud Foundation 5.x."
 },
 "d4042f8de1": {
 "cves": [
