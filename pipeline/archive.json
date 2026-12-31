@@ -12316,9 +12316,9 @@
 "8eed2712fa": {
 "cves": [],
 "date": "2026-12-30",
-"headline": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
+"headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
 "sev": "info",
-"summary": "Five US federal agencies, including NSA, CISA and NIST, warn that mathematical discoveries by AI labs put some widely used public-key algorithms at risk. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are named as most vulnerable and should be mitigated immediately, while elliptic curves such as P-256 and Ed25519 also need a quick transition. Anthropic and OpenAI confirmed they found the weaknesses while testing unreleased models."
+"summary": "NIST has deprecated P-256 and Ed25519 and will disallow them for new signatures and key establishment after December 31, 2027, eight years earlier than its October plan. Five US agencies say DSA, deprecated Diffie-Hellman groups and elliptic-curve pairing cryptography should be mitigated immediately. The statement cites discoveries by US AI labs as a risk, but names no labs or findings and documents no attack on a deployed system."
 },
 "8f64ba1416": {
 "cves": [],
@@ -15312,6 +15312,13 @@
 "headline": "ThreatBook shuts CyberStrikeAI open-source penetration tool",
 "sev": "info",
 "summary": "ThreatBook, a China-based cybersecurity company, has permanently removed CyberStrikeAI, an open-source AI penetration testing platform it acquired in September 2026, from GitHub and other open-source communities. The shutdown follows threat actors' abuse of the tool to automate cyberattacks. The company did not disclose specific attacks or attribution."
+},
+"f4e48ab6d4": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+"sev": "high",
+"summary": "Zoho says attackers took over work accounts of two employees through social engineering and used one to copy customer records. Exposed data may include names, job titles, emails, phone numbers, company addresses, subscription, invoice, payment and contract details, and support interactions. Copied billing details may make fraudulent payment requests look more credible; Zoho urges customers to verify payment requests before paying."
 },
 "f515819608": {
 "cves": [

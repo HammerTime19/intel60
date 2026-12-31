@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:00:41Z",
+ "updated": "2026-12-31T02:31:03Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -52,6 +52,180 @@
   ]
  },
  "cards": [
+  {
+   "id": "8eed2712fa",
+   "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "summary": "NIST has deprecated P-256 and Ed25519 and will disallow them for new signatures and key establishment after December 31, 2027, eight years earlier than its October plan. Five US agencies say DSA, deprecated Diffie-Hellman groups and elliptic-curve pairing cryptography should be mitigated immediately. The statement cites discoveries by US AI labs as a risk, but names no labs or findings and documents no attack on a deployed system.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "published": "2026-12-30T22:00:00Z",
+   "added": "2026-12-30T22:30:54Z",
+   "also": [
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Policy guidance; no attack on deployed systems is documented"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "story",
+     "text": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-30T22:00:00Z",
+     "id": "8eed2712fa",
+     "headline": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+    },
+    {
+     "at": "2026-12-30T22:47:28Z",
+     "id": "22494c23da",
+     "headline": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+     "at": "2026-12-31T02:17:50Z",
+     "id": "d5dcffe004",
+     "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    }
+   ],
+   "merged": [
+    "22494c23da",
+    "d5dcffe004"
+   ],
+   "text_at": "2026-12-31T02:17:50Z",
+   "updated": "2026-12-31T02:17:50Z",
+   "proven": true,
+   "source_title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "text_marks": [
+    "fd705e52",
+    "03af352e",
+    "2fb90088",
+    "a2399bd9",
+    "3a566d4e",
+    "be725cf1",
+    "019c3982",
+    "a2287d5a",
+    "be197f7f",
+    "994d6bb5",
+    "d5466382",
+    "bd705b50",
+    "2bb915d7",
+    "d7e40300",
+    "91caa704",
+    "f802f2f6",
+    "ff9bf4de",
+    "cee057d4",
+    "89870833",
+    "5d72f554",
+    "bb81d626",
+    "743888a2",
+    "8c61b70f",
+    "750bc4e5",
+    "3e2aa07e",
+    "2a26ffea",
+    "7dc2b6b0",
+    "5020be00",
+    "39f71977",
+    "e560fb8d",
+    "1ee256b4",
+    "ea14d69a",
+    "c14b9b50"
+   ],
+   "reason": "Policy guidance; no attack on deployed systems is documented"
+  },
+  {
+   "id": "f4e48ab6d4",
+   "headline": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "summary": "Zoho says attackers took over work accounts of two employees through social engineering and used one to copy customer records. Exposed data may include names, job titles, emails, phone numbers, company addresses, subscription, invoice, payment and contract details, and support interactions. Copied billing details may make fraudulent payment requests look more credible; Zoho urges customers to verify payment requests before paying.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+   "published": "2026-12-31T01:18:44Z",
+   "added": "2026-12-31T02:30:59Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "text_marks": [
+    "0c781159",
+    "c3ff925b",
+    "8765a718",
+    "18fb0517",
+    "10cc3c1e",
+    "90cd6cff",
+    "78b3cf7b",
+    "4b015a4a",
+    "295abb04",
+    "50ba71dd",
+    "71676a66",
+    "386feb6c",
+    "dca6359b",
+    "d1c9294d",
+    "8c4c1f47",
+    "1aa372c5",
+    "425d0f4d"
+   ],
+   "reason": "Customer contact data and billing details may be exposed, count undisclosed",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer contact data and billing details may be exposed, count undisclosed"
+   ],
+   "timeline": []
+  },
   {
    "id": "928245ecb2",
    "headline": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
@@ -339,101 +513,6 @@
    "timeline": []
   },
   {
-   "id": "8eed2712fa",
-   "headline": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
-   "summary": "Five US federal agencies, including NSA, CISA and NIST, warn that mathematical discoveries by AI labs put some widely used public-key algorithms at risk. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography are named as most vulnerable and should be mitigated immediately, while elliptic curves such as P-256 and Ed25519 also need a quick transition. Anthropic and OpenAI confirmed they found the weaknesses while testing unreleased models.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-   "published": "2026-12-30T22:00:00Z",
-   "added": "2026-12-30T22:30:54Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
-    }
-   ],
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-30",
-     "type": "story",
-     "text": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
-    },
-    {
-     "at": "2026-12-30",
-     "type": "story",
-     "text": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-30T22:00:00Z",
-     "id": "8eed2712fa",
-     "headline": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
-    },
-    {
-     "at": "2026-12-30T22:47:28Z",
-     "id": "22494c23da",
-     "headline": "NSA warns of risks to some ECC, DSA, and Diffie-Hellman cryptography",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
-    }
-   ],
-   "merged": [
-    "22494c23da"
-   ],
-   "text_at": "2026-12-30T22:47:28Z",
-   "proven": true,
-   "source_title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-   "text_marks": [
-    "29c2d4f1",
-    "0967cfec",
-    "2f38e0ee",
-    "ddbfdbe9",
-    "8e3911e8",
-    "f2e6a01a",
-    "e947c65b",
-    "2117f45d",
-    "413d8902",
-    "d4f72754",
-    "3ffd2e1c",
-    "2f7a03d5",
-    "7b9fbc7d",
-    "427c89b0",
-    "b4ee68eb",
-    "eb86977c",
-    "391f6b01",
-    "5decfc22",
-    "6071ed54",
-    "cc943ab8",
-    "fea5e9cf",
-    "5bc2db8c",
-    "88a96622",
-    "9868e69b",
-    "47e8f836",
-    "e9dca462"
-   ],
-   "reason": "Risk to widely used cryptography; the agencies' statement reports no exploitatio",
-   "updated": "2026-12-30T22:47:28Z"
-  },
-  {
    "id": "9328bc3880",
    "headline": "Snap agrees to pay $350 million in proposed child safety settlement",
    "summary": "Snap Inc. has agreed to pay $350 million and make child safety changes under a proposed settlement with 39 state attorneys general, who alleged it broke consumer protection and child privacy laws. The deal still needs court approval, expected before its February 1 effective date.",
@@ -538,7 +617,8 @@
    "why": [
     "Government courts disrupted, ransomware not confirmed"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "11bc0e57f9",
@@ -1547,7 +1627,7 @@
      "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T14:01:09Z",
+     "rec_at": "2026-12-31T02:31:00Z",
      "epss0": 0.01011
     }
    },
@@ -5196,7 +5276,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-30T20:00:47Z",
+   "cve_checked": "2026-12-31T02:30:59Z",
    "ai_severity": "high",
    "why": [
     "exploited (CISA)",
