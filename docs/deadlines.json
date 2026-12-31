@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-31T16:31:14Z",
+ "updated": "2026-12-31T17:00:56Z",
  "items": [
+  {
+   "cve": "CVE-2026-160777",
+   "vendor": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "added": "2026-12-31",
+   "due": "2027-01-03",
+   "ransomware": false,
+   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
+   "card": "935949db59"
+  },
   {
    "cve": "CVE-2026-160616",
    "vendor": "PaperCut",

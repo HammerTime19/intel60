@@ -6829,10 +6829,13 @@
 "date": "2026-12-31",
 "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
 "disclosed": "2026-12-28",
+"due": "2027-01-03",
 "epss": 0.01446,
-"epss0": 0.01446,
+"epss0": 0.00997,
 "fixed_in": "2.250.115, 2.264.9",
-"kev": false,
+"kev": true,
+"kev_added": "2026-12-31",
+"name": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
 "product_count": 1,
 "products": [
 {
@@ -6847,6 +6850,7 @@
 "name": "HaloPSA"
 }
 ],
+"ransomware": false,
 "rec_at": true,
 "sev": "critical",
 "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",

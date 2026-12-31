@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:31:14Z",
+ "updated": "2026-12-31T17:00:56Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -12,6 +12,7 @@
    "CVE-2026-156441",
    "CVE-2026-152654",
    "CVE-2026-160619",
+   "CVE-2026-160777",
    "CVE-2026-13403",
    "CVE-2026-154269",
    "CVE-2026-52728",
@@ -22,7 +23,6 @@
    "CVE-2026-149118",
    "CVE-2026-149407",
    "CVE-2026-114015",
-   "CVE-2026-160777",
    "CVE-2026-126983",
    "CVE-2026-160778",
    "CVE-2026-160591",
@@ -53,6 +53,129 @@
   ]
  },
  "cards": [
+  {
+   "id": "935949db59",
+   "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "watch": [],
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "published": "2026-12-29T10:25:43Z",
+   "added": "2026-12-29T10:30:47Z",
+   "also": [],
+   "proven": true,
+   "source_title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "text_marks": [
+    "09c42ec3",
+    "1de89d71",
+    "6be292a2",
+    "5409bb27",
+    "a2108779",
+    "8bd1268c",
+    "32af7147",
+    "6cd70a9e",
+    "4e73757a",
+    "06821658",
+    "e4be270c",
+    "947b625a",
+    "bfd55a93",
+    "b0ece278",
+    "efddce1b",
+    "b85a4cc6",
+    "082728c8",
+    "f1bd127f",
+    "fc0f065d",
+    "96823f93",
+    "b36c62e4",
+    "83bc5713",
+    "2b1a7c18",
+    "b0fcd235"
+   ],
+   "reason": "Exploited in the wild; self-hosted instances need patching",
+   "thread": "CVE-2026-160777",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-29T10:25:43Z",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-160777": {
+     "kev": true,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+     "disclosed": "2026-12-28",
+     "vendor": "Halo Service Solutions",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "HaloPSA",
+       "affected": [
+        "before 2.250.115",
+        "2.251.0 to before 2.264.9"
+       ],
+       "fixed": [
+        "2.250.115",
+        "2.264.9"
+       ]
+      }
+     ],
+     "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
+     "fixed_in": "2.250.115, 2.264.9",
+     "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2026-12-31T01:31:19Z",
+     "epss0": 0.00997,
+     "epss": 0.01446,
+     "pct": 0.74932,
+     "kev_added": "2026-12-31",
+     "due": "2027-01-03",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T10:30:47Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.8",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 3"
+    }
+   ],
+   "reread": true,
+   "updated": "2026-12-31T17:00:56Z"
+  },
   {
    "id": "e18599940c",
    "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -873,7 +996,8 @@
      "source": "SecurityWeek",
      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
     }
-   ]
+   ],
+   "reread": true
   },
   {
    "id": "8e0376cbfe",
@@ -1386,7 +1510,7 @@
    ],
    "cve_info": {
     "CVE-2026-160777": {
-     "kev": false,
+     "kev": true,
      "epss": 0.01446,
      "pct": 0.74932,
      "cvss": 9.8,
@@ -1414,7 +1538,10 @@
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.01446
+     "epss0": 0.01446,
+     "kev_added": "2026-12-31",
+     "due": "2027-01-03",
+     "ransomware": false
     },
     "CVE-2026-160778": {
      "kev": false,
@@ -5590,120 +5717,6 @@
     "Security control bypass on iOS 27; no fix timeline yet"
    ],
    "timeline": [],
-   "reread": true
-  },
-  {
-   "id": "935949db59",
-   "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-160777"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "published": "2026-12-29T10:25:43Z",
-   "added": "2026-12-29T10:30:47Z",
-   "also": [],
-   "proven": true,
-   "source_title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "text_marks": [
-    "09c42ec3",
-    "1de89d71",
-    "6be292a2",
-    "5409bb27",
-    "a2108779",
-    "8bd1268c",
-    "32af7147",
-    "6cd70a9e",
-    "4e73757a",
-    "06821658",
-    "e4be270c",
-    "947b625a",
-    "bfd55a93",
-    "b0ece278",
-    "efddce1b",
-    "b85a4cc6",
-    "082728c8",
-    "f1bd127f",
-    "fc0f065d",
-    "96823f93",
-    "b36c62e4",
-    "83bc5713",
-    "2b1a7c18",
-    "b0fcd235"
-   ],
-   "reason": "Exploited in the wild; self-hosted instances need patching",
-   "thread": "CVE-2026-160777",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-29T10:25:43Z",
-    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-160777": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
-     "disclosed": "2026-12-28",
-     "vendor": "Halo Service Solutions",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "HaloPSA",
-       "affected": [
-        "before 2.250.115",
-        "2.251.0 to before 2.264.9"
-       ],
-       "fixed": [
-        "2.250.115",
-        "2.264.9"
-       ]
-      }
-     ],
-     "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
-     "fixed_in": "2.250.115, 2.264.9",
-     "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.00997,
-     "epss": 0.01446,
-     "pct": 0.74932
-    }
-   },
-   "cve_checked": "2026-12-29T10:30:47Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by SecurityWeek)",
-    "CVSS 9.8",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-28",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "exploited",
-     "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
-    }
-   ],
    "reread": true
   },
   {
@@ -16361,237 +16374,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "7852360d63",
-   "headline": "PHP patches critical RCE flaws in Apache mod_php",
-   "summary": "PHP development team released security updates fixing two critical remote code execution vulnerabilities in Apache mod_php. CVE-2026-151113 is a use-after-free flaw triggered via malformed HTTP requests; CVE-2026-150630 affects virtual() function and SSI usage. Both have CVSS 9.2 scores, exist for over 20 years, and require specific configurations. Administrators should upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1 immediately.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-115560",
-    "CVE-2026-129289",
-    "CVE-2026-151113",
-    "CVE-2026-150630"
-   ],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "published": "2026-12-17T08:47:35Z",
-   "added": "2026-12-17T09:31:02Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
-    },
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    },
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-115560": {
-     "kev": false,
-     "epss": 0.88119,
-     "pct": 0.99771,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "Session serializer mismatch can lead to remote code execution. Session upload progress, when enabled, can store attacker-controlled data in a session key using the php_binary or php_serialize session serializer. If the same session is later read with the php serializer, because session.serialize_handler is changed at runtime or differs between applications sharing a session store, bytes inside the key can be passed to the unserializer. A remote attacker able to submit a multipart upload can inject objects, which may lead to code execution when the reading application contains a suitable…",
-     "epss0": 0.88119,
-     "disclosed": "2026-11-19",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.36",
-        "8.3.0 to before 8.3.37",
-        "8.4.0 to before 8.4.28",
-        "8.5.0 to before 8.5.13"
-       ],
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
-     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-658j-r8rw-q6mx",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-129289": {
-     "kev": false,
-     "epss": 0.52915,
-     "pct": 0.99032,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "PHP-FPM request smuggling through an unread HTTP request body. PHP does not discard the unread part of an HTTP request body at request shutdown when the application has opened php://input without reading it to the end. When the front end reuses backend connections, which is not the default in nginx or Apache (for example nginx with fastcgi_keep_conn on, or Apache mod_proxy_fcgi with enablereuse=on), PHP-FPM can parse the leftover bytes as a new FastCGI request. An unauthenticated remote attacker can use a single crafted multipart/form-data request to forge a backend request with chosen…",
-     "epss0": 0.51133,
-     "disclosed": "2026-11-19",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.36",
-        "8.3.0 to before 8.3.37",
-        "8.4.0 to before 8.4.28",
-        "8.5.0 to before 8.5.13"
-       ],
-       "fixed": [
-        "8.2.36",
-        "8.3.37",
-        "8.4.28",
-        "8.5.13"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.36, 8.3.0 to before 8.3.37, 8.4.0 to before 8.4.28, 8.5.0 to before 8.5.13",
-     "fixed_in": "8.2.36, 8.3.37, 8.4.28, 8.5.13",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-qc49-hpvq-g2w6",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-151113": {
-     "kev": false,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "PHP Apache module use-after-free during internal redirects. PHP running as an Apache module (apache2handler) can start and shut down a second PHP request when Apache internally redirects a request that PHP is still handling. The nested shutdown frees memory and request state that the first request continues to use. When a local ErrorDocument 400 is handled by PHP, an unauthenticated remote attacker can trigger this with a chunked multipart request with malformed framing sent to any PHP script, which can crash the worker and may allow arbitrary code execution. Other internal redirects, such as…",
-     "epss0": 0.00533,
-     "epss": 0.07437,
-     "pct": 0.94783,
-     "disclosed": "2026-12-17",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.37",
-        "8.3.0 to before 8.3.38",
-        "8.4.0 to before 8.4.29",
-        "8.5.0 to before 8.5.14",
-        "8.6.0 to before 8.6.1"
-       ],
-       "fixed": [
-        "8.2.37",
-        "8.3.38",
-        "8.4.29",
-        "8.5.14",
-        "8.6.1"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.37, 8.3.0 to before 8.3.38, 8.4.0 to before 8.4.29, 8.5.0 to before 8.5.14 and 1 more",
-     "fixed_in": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 1 more",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-6mvj-rw88-vq2q",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    },
-    "CVE-2026-150630": {
-     "kev": false,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "PHP Apache module memory corruption after an included script is aborted. PHP running as an Apache module (apache2handler) continues executing a script after a PHP script that it included through virtual() or a server-side include was aborted by a fatal error, an exceeded execution time limit or, unless ignore_user_abort is enabled, a closed client connection. The aborted include leaves shared variables and the VM stack in an invalid state, so the including script can access freed values or write out of bounds. A remote attacker who can abort such an include may crash the worker, disclose…",
-     "epss0": 0.00513,
-     "epss": 0.03416,
-     "pct": 0.89613,
-     "disclosed": "2026-12-17",
-     "vendor": "PHP Group",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PHP",
-       "affected": [
-        "before 8.2.37",
-        "8.3.0 to before 8.3.38",
-        "8.4.0 to before 8.4.29",
-        "8.5.0 to before 8.5.14",
-        "8.6.0 to before 8.6.1"
-       ],
-       "fixed": [
-        "8.2.37",
-        "8.3.38",
-        "8.4.29",
-        "8.5.14",
-        "8.6.1"
-       ]
-      }
-     ],
-     "affects": "PHP before 8.2.37, 8.3.0 to before 8.3.38, 8.4.0 to before 8.4.29, 8.5.0 to before 8.5.14 and 1 more",
-     "fixed_in": "8.2.37, 8.3.38, 8.4.29, 8.5.14 and 1 more",
-     "advisory": "https://github.com/php/php-src/security/advisories/GHSA-q3c8-9r63-7m6r",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-17T09:31:09Z",
-   "ai_severity": "critical",
-   "why": [
-    "CVE-2026-115560",
-    "CVSS 9.2",
-    "no login needed",
-    "88% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "story",
-     "text": "PHP Foundation schedules critical security release December 17",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "story",
-     "text": "PHP patches critical RCE flaws in Apache mod_php",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-17T08:47:35Z",
-     "id": "7852360d63",
-     "headline": "PHP Foundation schedules critical security release December 17",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-    },
-    {
-     "at": "2026-12-17T16:38:25Z",
-     "id": "4c405e0a3b",
-     "headline": "PHP patches critical RCE flaws in Apache mod_php",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/"
-    }
-   ],
-   "merged": [
-    "4c405e0a3b"
-   ],
-   "text_at": "2026-12-17T16:38:25Z",
-   "updated": "2026-12-17T16:38:25Z"
   }
  ]
 }
