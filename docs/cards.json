@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:00:51Z",
+ "updated": "2026-12-31T19:30:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -8,17 +8,17 @@
    "CVE-2024-37152",
    "CVE-2020-15175",
    "CVE-2026-139968",
-   "CVE-2026-161211",
-   "CVE-2026-156441",
    "CVE-2026-152654",
+   "CVE-2026-161211",
    "CVE-2026-160619",
-   "CVE-2026-160777",
+   "CVE-2026-156441",
    "CVE-2026-13403",
+   "CVE-2026-160777",
    "CVE-2026-154269",
+   "CVE-2026-149566",
    "CVE-2026-52728",
    "CVE-2026-145459",
    "CVE-2026-155261",
-   "CVE-2026-149566",
    "CVE-2026-149358",
    "CVE-2026-149118",
    "CVE-2026-149407",
@@ -31,8 +31,8 @@
    "CVE-2026-157642",
    "CVE-2026-132519",
    "CVE-2026-46422",
-   "CVE-2026-159651",
    "CVE-2026-137688",
+   "CVE-2026-159651",
    "CVE-2026-136270"
   ],
   "older": [
@@ -175,7 +175,8 @@
      "advisory": "https://support.apple.com/en-us/150141",
      "cna_cvss": 8.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T19:00:51Z"
+     "rec_at": "2026-12-31T19:00:51Z",
+     "epss0": 0.00778
     }
    },
    "cve_checked": "2026-12-31T19:00:51Z",
@@ -287,7 +288,7 @@
      "rec_at": "2026-12-31T01:31:19Z",
      "epss0": 0.00997,
      "epss": 0.01446,
-     "pct": 0.74932,
+     "pct": 0.74947,
      "kev_added": "2026-12-31",
      "due": "2027-01-03",
      "ransomware": false
@@ -944,8 +945,8 @@
    "cve_info": {
     "CVE-2026-149566": {
      "kev": true,
-     "epss": 0.01263,
-     "pct": 0.71444,
+     "epss": 0.02206,
+     "pct": 0.83692,
      "cvss": 7.2,
      "sev": "high",
      "desc": "VMware vCenter contains an authenticated command-injection vulnerability in the sendmail workflow. A malicious actor with network access to vCenter and administrative privileges may be able to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…",
@@ -1004,7 +1005,7 @@
     "CVE-2026-123890": {
      "kev": true,
      "epss": 0.74637,
-     "pct": 0.99518,
+     "pct": 0.99519,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Affected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5). Telco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
@@ -1059,7 +1060,7 @@
     "CVE-2026-123903": {
      "kev": true,
      "epss": 0.83139,
-     "pct": 0.99686,
+     "pct": 0.99687,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8. Affected versions: VMware vCenter Server 9.1.x.x: fixed in 9.1.2 VMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300 VMware vCenter Server 8.0: fixed in 8.0 U3m VMware Cloud Foundation 5.x: fixed in 5.2.5 VMware Telco Cloud Platform 3.0: fixed in KB463501 VMware Telco Cloud Platform 4.x: fixed in KB463501 VMware Telco Cloud Platform 5.0.x: fixed in KB463501 VMware Telco…",
@@ -1186,8 +1187,8 @@
    "cve_info": {
     "CVE-2026-13403": {
      "kev": true,
-     "epss": 0.00679,
-     "pct": 0.54019,
+     "epss": 0.0167,
+     "pct": 0.78287,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
@@ -1215,8 +1216,8 @@
     },
     "CVE-2026-107105": {
      "kev": true,
-     "epss": 0.00798,
-     "pct": 0.58412,
+     "epss": 0.01399,
+     "pct": 0.74177,
      "cvss": 9.2,
      "sev": "critical",
      "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
@@ -1244,8 +1245,8 @@
     },
     "CVE-2026-107101": {
      "kev": true,
-     "epss": 0.00808,
-     "pct": 0.58717,
+     "epss": 0.01346,
+     "pct": 0.73158,
      "cvss": 9.2,
      "sev": "critical",
      "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
@@ -1660,7 +1661,7 @@
     "CVE-2026-160777": {
      "kev": true,
      "epss": 0.01446,
-     "pct": 0.74932,
+     "pct": 0.74947,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
@@ -1694,7 +1695,7 @@
     "CVE-2026-160778": {
      "kev": false,
      "epss": 0.01049,
-     "pct": 0.66142,
+     "pct": 0.66153,
      "cvss": 8.1,
      "sev": "high",
      "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.",
@@ -1725,7 +1726,7 @@
     "CVE-2026-160621": {
      "kev": false,
      "epss": 0.00844,
-     "pct": 0.59906,
+     "pct": 0.59921,
      "cvss": 7.5,
      "sev": "high",
      "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
@@ -1812,7 +1813,7 @@
     "CVE-2026-149118": {
      "kev": false,
      "epss": 0.29311,
-     "pct": 0.98279,
+     "pct": 0.9828,
      "cvss": 8.1,
      "sev": "high",
      "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS…",
@@ -2194,7 +2195,7 @@
     "CVE-2026-139968": {
      "kev": true,
      "epss": 0.09362,
-     "pct": 0.95677,
+     "pct": 0.9568,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
@@ -2253,8 +2254,8 @@
     },
     "CVE-2026-152654": {
      "kev": true,
-     "epss": 0.02702,
-     "pct": 0.86853,
+     "epss": 0.0739,
+     "pct": 0.94767,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
@@ -2283,7 +2284,7 @@
     "CVE-2026-155261": {
      "kev": true,
      "epss": 0.01601,
-     "pct": 0.77337,
+     "pct": 0.7735,
      "cvss": 7.2,
      "sev": "high",
      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) and Rocket Web Deployment Manager (WDM) allow a remote, unauthenticated attacker to proxy WebSocket TCP connections to any addresses and ports accessible by a vulnerable system. In 10.3.x, addresses and ports are restricted to pre-existing connection profiles, however, an attacker may be able to modify these profiles by exploiting other vulnerabilities. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. Fixed in 10.3.1.5.",
@@ -2324,7 +2325,7 @@
     "CVE-2020-15175": {
      "kev": true,
      "epss": 0.69753,
-     "pct": 0.994,
+     "pct": 0.99401,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
@@ -2352,7 +2353,7 @@
     "CVE-2026-52728": {
      "kev": true,
      "epss": 0.02113,
-     "pct": 0.82953,
+     "pct": 0.82962,
      "cvss": 7.2,
      "sev": "high",
      "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
@@ -2387,7 +2388,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-31T13:00:55Z",
+   "cve_checked": "2026-12-31T19:30:36Z",
    "ai_severity": "high",
    "why": [
     "CVE-2020-15175",
@@ -2527,8 +2528,8 @@
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.01247,
-     "epss": 0.01479,
-     "pct": 0.75516,
+     "epss": 0.03891,
+     "pct": 0.90877,
      "kev_added": "2026-12-30",
      "due": "2027-01-02",
      "ransomware": false
@@ -2562,7 +2563,7 @@
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.00761,
      "epss": 0.01004,
-     "pct": 0.64881
+     "pct": 0.64898
     },
     "CVE-2026-160621": {
      "kev": false,
@@ -2593,7 +2594,7 @@
      "rec_at": "2026-12-31T01:31:19Z",
      "epss0": 0.00844,
      "epss": 0.00844,
-     "pct": 0.59906
+     "pct": 0.59921
     },
     "CVE-2026-160616": {
      "kev": true,
@@ -2623,8 +2624,8 @@
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N",
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.0054,
-     "epss": 0.0054,
-     "pct": 0.46749,
+     "epss": 0.00983,
+     "pct": 0.6426,
      "kev_added": "2026-12-30",
      "due": "2027-01-13",
      "ransomware": false
@@ -2658,7 +2659,7 @@
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.0061,
      "epss": 0.0061,
-     "pct": 0.50629
+     "pct": 0.5062
     },
     "CVE-2026-150054": {
      "kev": false,
@@ -2689,7 +2690,7 @@
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.0036,
      "epss": 0.00452,
-     "pct": 0.40552
+     "pct": 0.40525
     }
    },
    "cve_checked": "2026-12-29T09:01:32Z",
@@ -2869,7 +2870,7 @@
     "CVE-2026-149407": {
      "kev": false,
      "epss": 0.14625,
-     "pct": 0.96864,
+     "pct": 0.96868,
      "cvss": 7.2,
      "sev": "high",
      "desc": "Improper isolation or compartmentalization vulnerability in Apache Syncope. Apache Syncope includes the ConnId CMD connector bundle by default. This bundle executes operating-system commands taken from the connector configuration. An administrator with entitlements to create or update connectors can have such a configuration tested without saving it, and so can execute arbitrary commands with the privileges of the Syncope Core process. This issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4. Users are recommended to upgrade to…",
@@ -3122,8 +3123,8 @@
    "cve_info": {
     "CVE-2026-136270": {
      "kev": false,
-     "epss": 0.00251,
-     "pct": 0.16958,
+     "epss": 0.00272,
+     "pct": 0.20025,
      "cvss": 7.8,
      "sev": "high",
      "desc": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influence the environment on the target system to exploit this, and must also have access to execute standard setuid programs on that system.",
@@ -3538,7 +3539,7 @@
     "CVE-2026-81735": {
      "kev": false,
      "epss": 0.00558,
-     "pct": 0.47802,
+     "pct": 0.47788,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a…",
@@ -3561,7 +3562,7 @@
     "CVE-2026-95855": {
      "kev": false,
      "epss": 0.004,
-     "pct": 0.35797,
+     "pct": 0.3576,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "CircleCI MCP Server enables MCP-compatible clients to interact with CircleCI. Prior to 0.17.0, the local HTTP transport does not validate Host and Origin headers, allowing a malicious webpage to use DNS rebinding to reach a victim local MCP endpoint and invoke tools with the server-held CircleCI Personal Access Token after the victim visits the page. The attacker can run pipelines, rerun workflows, or initiate rollbacks with the victim token permissions. This issue is fixed in version 0.17.0.",
@@ -3586,7 +3587,7 @@
     "CVE-2026-77359": {
      "kev": false,
      "epss": 0.01097,
-     "pct": 0.67514,
+     "pct": 0.6753,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Jupyter MCP Server is a Model Context Protocol server for Jupyter. Prior to 1.0.3, standalone streamable-http mode validates Host and Origin values for /mcp but does not apply the same browser-origin controls to the state-changing /api/connect and /api/stop management routes. A malicious website can use DNS rebinding so that its hostname resolves to a loopback, LAN, VPN, or published-container MCP listener, then send a browser-shaped request that /api/connect accepts to replace runtime_url and document_url values and start a kernel client against attacker-controlled infrastructure. The…",
@@ -3611,7 +3612,7 @@
     "CVE-2025-66414": {
      "kev": false,
      "epss": 0.00544,
-     "pct": 0.4694,
+     "pct": 0.46926,
      "cvss": 8.1,
      "sev": "high",
      "desc": "MCP TypeScript SDK is the official TypeScript SDK for Model Context Protocol servers and clients. Prior to 1.24.0, The Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPServerTransport or SSEServerTransport and has not enabled enableDnsRebindingProtection, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or…",
@@ -3932,7 +3933,7 @@
     "CVE-2020-15175": {
      "kev": true,
      "epss": 0.69753,
-     "pct": 0.994,
+     "pct": 0.99401,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
@@ -3960,7 +3961,7 @@
     "CVE-2026-52728": {
      "kev": true,
      "epss": 0.02113,
-     "pct": 0.82953,
+     "pct": 0.82962,
      "cvss": 7.2,
      "sev": "high",
      "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
@@ -3997,7 +3998,7 @@
     "CVE-2026-161211": {
      "kev": true,
      "epss": 0.06258,
-     "pct": 0.9396,
+     "pct": 0.93966,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
@@ -4032,7 +4033,7 @@
     "CVE-2026-46422": {
      "kev": false,
      "epss": 0.00559,
-     "pct": 0.47851,
+     "pct": 0.47837,
      "cvss": 7.3,
      "sev": "high",
      "desc": "Formcreator is a GLPI plugin that facilitates creation of custom forms and tickets. In versions 2.9.0 up to but not including 2.13.11, the GLPI Formcreator plugin passes stored form metadata through its homepage wizard JSON and renders it without safe escaping. A user who can edit form metadata can store JavaScript that executes in the browser session of users who open the wizard, including Self-Service users. Write access comes from the form administration surface; viewing the wizard does not require administrator privileges. Version 2.13.11 fixes the issue.",
@@ -4638,8 +4639,8 @@
    "cve_info": {
     "CVE-2026-137688": {
      "kev": false,
-     "epss": 0.00303,
-     "pct": 0.24061,
+     "epss": 0.00429,
+     "pct": 0.38583,
      "cvss": 8.2,
      "sev": "high",
      "desc": "A flaw was found in QEMU's vhost-net implementation. A guest with a virtio-net device on the vhost-net data path can re-arm a virtqueue whose rings QEMU has already freed, causing the host kernel's vhost worker to write used-ring entries into freed QEMU heap memory, including a guest-chosen buffer index and length. This could lead to a denial of service or host code execution.",
@@ -4982,7 +4983,7 @@
     "CVE-2026-159651": {
      "kev": false,
      "epss": 0.00428,
-     "pct": 0.38499,
+     "pct": 0.38472,
      "cvss": 7.0,
      "sev": "high",
      "desc": "anacron 2.3-46 through 2.3-53, including 2.3 before 2.3-50ubuntu1.1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executed by default, as root, in a current production non-LTS Linux desktop distribution (on initial release; later patched). A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version.",
@@ -5393,8 +5394,8 @@
    "cve_info": {
     "CVE-2026-152654": {
      "kev": true,
-     "epss": 0.02702,
-     "pct": 0.86853,
+     "epss": 0.0739,
+     "pct": 0.94767,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
@@ -5423,7 +5424,7 @@
     "CVE-2026-139968": {
      "kev": true,
      "epss": 0.09362,
-     "pct": 0.95677,
+     "pct": 0.9568,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
@@ -5483,7 +5484,7 @@
     "CVE-2026-155261": {
      "kev": true,
      "epss": 0.01601,
-     "pct": 0.77337,
+     "pct": 0.7735,
      "cvss": 7.2,
      "sev": "high",
      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
@@ -5759,7 +5760,7 @@
     "CVE-2017-9791": {
      "kev": true,
      "epss": 0.98908,
-     "pct": 0.99929,
+     "pct": 0.9993,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Struts 1 plugin in Apache Struts 2.1.x and 2.3.x might allow remote code execution via a malicious field value passed in a raw message to the ActionMessage.",
@@ -5788,7 +5789,7 @@
     "CVE-2020-4429": {
      "kev": false,
      "epss": 0.71951,
-     "pct": 0.99454,
+     "pct": 0.99455,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "IBM Data Risk Manager 2.0.1, 2.0.2, 2.0.3, 2.0.4, 2.0.5, and 2.0.6 contains a default password for an IDRM administrative account. A remote attacker could exploit this vulnerability to login and execute arbitrary code on the system with root privileges. IBM X-Force ID: 180534.",
@@ -6049,8 +6050,8 @@
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.01247,
-     "epss": 0.01479,
-     "pct": 0.75516,
+     "epss": 0.03891,
+     "pct": 0.90877,
      "kev_added": "2026-12-30",
      "due": "2027-01-02",
      "ransomware": false
@@ -6084,7 +6085,7 @@
      "rec_at": "2026-12-29T21:01:29Z",
      "epss0": 0.00761,
      "epss": 0.01004,
-     "pct": 0.64881
+     "pct": 0.64898
     }
    },
    "proven": true,
@@ -6474,7 +6475,7 @@
     "CVE-2020-15175": {
      "kev": true,
      "epss": 0.69753,
-     "pct": 0.994,
+     "pct": 0.99401,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In GLPI before version 9.5.2, the `​pluginimage.send.php​` endpoint allows a user to specify an image from a plugin. The parameters can be maliciously crafted to instead delete the .htaccess file for the files directory. Any user becomes able to read all the files and folders contained in “/files/”. Some of the sensitive information that is compromised are the user sessions, logs, and more. An attacker would be able to get the Administrators session token and use that to authenticate. The issue is patched in version 9.5.2.",
@@ -6551,7 +6552,7 @@
     "CVE-2026-52728": {
      "kev": true,
      "epss": 0.02113,
-     "pct": 0.82953,
+     "pct": 0.82962,
      "cvss": 8.9,
      "sev": "high",
      "desc": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
@@ -6626,7 +6627,7 @@
     "CVE-2026-161211": {
      "kev": true,
      "epss": 0.06258,
-     "pct": 0.9396,
+     "pct": 0.93966,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account’s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared…",
@@ -6769,8 +6770,8 @@
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
-     "epss": 0.02702,
-     "pct": 0.86853,
+     "epss": 0.0739,
+     "pct": 0.94767,
      "epss0": 0.00361,
      "disclosed": "2026-12-17",
      "vendor": "SonicWall",
@@ -7157,7 +7158,7 @@
     "CVE-2026-145459": {
      "kev": true,
      "epss": 0.01835,
-     "pct": 0.80265,
+     "pct": 0.80275,
      "cvss": 7.0,
      "sev": "high",
      "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
@@ -8328,7 +8329,7 @@
      "rec_at": "2026-12-31T01:31:19Z",
      "epss0": 0.01752,
      "epss": 0.29311,
-     "pct": 0.98279,
+     "pct": 0.9828,
      "jump": {
       "from": 0.01752,
       "to": 0.29311,
@@ -8386,7 +8387,7 @@
      "rec_at": "2026-12-28T05:31:41Z",
      "epss0": 0.00259,
      "epss": 0.00522,
-     "pct": 0.45605
+     "pct": 0.45591
     },
     "CVE-2026-137445": {
      "kev": false,
@@ -8413,7 +8414,7 @@
      "rec_at": "2026-12-28T05:31:41Z",
      "epss0": 0.00227,
      "epss": 0.0069,
-     "pct": 0.54502
+     "pct": 0.54501
     },
     "CVE-2026-146890": {
      "kev": false,
@@ -8440,7 +8441,7 @@
      "rec_at": "2026-12-28T05:31:41Z",
      "epss0": 0.00283,
      "epss": 0.00606,
-     "pct": 0.50408
+     "pct": 0.504
     }
    },
    "cve_checked": "2026-12-30T02:01:19Z",
@@ -8523,7 +8524,7 @@
      "rec_at": "2026-12-31T08:31:14Z",
      "epss0": 0.00823,
      "epss": 0.01041,
-     "pct": 0.65915
+     "pct": 0.65927
     }
    },
    "cve_checked": "2026-12-28T03:30:53Z",
@@ -8631,7 +8632,7 @@
     "CVE-2026-155261": {
      "kev": true,
      "epss": 0.01601,
-     "pct": 0.77337,
+     "pct": 0.7735,
      "cvss": 7.2,
      "sev": "high",
      "desc": "Rocket Terminal Emulator Web Edition (RTE Web) allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
@@ -9096,7 +9097,7 @@
     "CVE-2026-0740": {
      "kev": false,
      "epss": 0.63147,
-     "pct": 0.99247,
+     "pct": 0.99248,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Ninja Forms - File Uploads plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'NF_FU_AJAX_Controllers_Uploads::handle_upload' function in all versions up to, and including, 3.3.26. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible. Note: The vulnerability was partially patched in version 3.3.25 and fully patched in version 3.3.27.",
@@ -9121,7 +9122,7 @@
     "CVE-2026-5718": {
      "kev": false,
      "epss": 0.05288,
-     "pct": 0.9304,
+     "pct": 0.93046,
      "cvss": 8.1,
      "sev": "high",
      "desc": "The Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress is vulnerable to arbitrary file upload in versions up to, and including, 1.3.9.7. This is due to insufficient file type validation that occurs when custom blacklist types are configured, which replaces the default dangerous extension denylist instead of merging with it, and the wpcf7_antiscript_file_name() sanitization function being bypassed for filenames containing non-ASCII characters. This makes it possible for unauthenticated attackers to upload arbitrary files, such as PHP files, to the server, which can be…",
@@ -9146,7 +9147,7 @@
     "CVE-2026-13001": {
      "kev": false,
      "epss": 0.03845,
-     "pct": 0.90762,
+     "pct": 0.9077,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Podlove Podcast Publisher plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the 'podlove_handle_cache_files' function in all versions up to, and including, 4.5.1. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible.",
@@ -9171,7 +9172,7 @@
     "CVE-2026-18351": {
      "kev": false,
      "epss": 0.03734,
-     "pct": 0.90496,
+     "pct": 0.90505,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Drag and Drop File Upload for Elementor Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.6.0 via the elementor_file_upload function. This is due to insufficient file type validation in the is_file_type_valid() function, which uses the attacker-controlled 'type' parameter as regex keys in the MIME allowlist, allowing blacklist bypass via a crafted extension that sanitize_file_name() later normalizes to a PHP extension. This makes it possible for unauthenticated attackers to upload files that may be executable, which makes remote code…",
@@ -9196,7 +9197,7 @@
     "CVE-2026-15748": {
      "kev": false,
      "epss": 0.06138,
-     "pct": 0.93862,
+     "pct": 0.93868,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Forminator Forms plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 1.56.1 via the handle_file_upload function. This is due to insufficient file type validation in handle_file_upload, where the dangerous-extension blocklist performs exact-key matching that is bypassed by pipe-alternative MIME type keys, combined with a public submission handler that trusts attacker-controlled upload field configuration injected via a forged Select field value. This makes it possible for unauthenticated attackers to upload files that may be executable, which…",
@@ -9221,7 +9222,7 @@
     "CVE-2026-32475": {
      "kev": false,
      "epss": 0.40821,
-     "pct": 0.98736,
+     "pct": 0.98738,
      "cvss": 9.0,
      "sev": "critical",
      "desc": "Unrestricted Upload of File with Dangerous Type vulnerability in Elementor Elementor Pro allows Using Malicious Files. This issue affects Elementor Pro: from n/a through 4.2.1.",
@@ -9524,7 +9525,7 @@
     "CVE-2026-114015": {
      "kev": false,
      "epss": 0.01527,
-     "pct": 0.76284,
+     "pct": 0.76299,
      "cvss": 8.1,
      "sev": "high",
      "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
@@ -9779,7 +9780,7 @@
      "rec_at": "2026-12-29T04:36:10Z",
      "epss0": 0.00176,
      "epss": 0.00428,
-     "pct": 0.38499
+     "pct": 0.38472
     }
    },
    "cve_checked": "2026-12-25T06:31:01Z",
@@ -10112,7 +10113,7 @@
     "CVE-2026-156441": {
      "kev": true,
      "epss": 0.03033,
-     "pct": 0.88307,
+     "pct": 0.88316,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "Quantum CatDV Server before 10.8.1 does not properly restrict creation of user accounts. A remote attacker can create an account (e.g., an administrator user account) and use it to obtain authenticated access to the application, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
@@ -10145,7 +10146,7 @@
     "CVE-2026-156442": {
      "kev": true,
      "epss": 0.02174,
-     "pct": 0.8344,
+     "pct": 0.8345,
      "cvss": 8.1,
      "sev": "high",
      "desc": "Quantum CatDV Server before 10.8.1 allows authenticated users to degrade confidentiality and integrity via the network, as exploited in the wild in December 2026. This product was formerly named Square Box (aka Squarebox) CatDV.",
@@ -10276,7 +10277,7 @@
     "CVE-2026-125615": {
      "kev": true,
      "epss": 0.8246,
-     "pct": 0.99675,
+     "pct": 0.99676,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Movable Type and PowerCMS contain an OS command injection vulnerability. If a remote unauthenticated attacker sends a specially crafted request to mt-wizard.cgi, an arbitrary OS command may be executed.",
@@ -10350,7 +10351,7 @@
     "CVE-2026-144980": {
      "kev": true,
      "epss": 0.01298,
-     "pct": 0.72168,
+     "pct": 0.72184,
      "cvss": 8.7,
      "sev": "high",
      "desc": "Movable Type contains an observable discrepancy vulnerability, which may allow a remote unauthenticated attacker to obtain sensitive information.",
@@ -10410,7 +10411,7 @@
     "CVE-2026-139968": {
      "kev": true,
      "epss": 0.09362,
-     "pct": 0.95677,
+     "pct": 0.9568,
      "cvss": 9.3,
      "sev": "critical",
      "desc": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
@@ -10720,7 +10721,7 @@
     "CVE-2026-126983": {
      "kev": false,
      "epss": 0.01244,
-     "pct": 0.71046,
+     "pct": 0.71057,
      "cvss": 7.4,
      "sev": "high",
      "desc": "A **nonce reuse** flaw has been found in the smb2_signing_calc_signature() function in libcli/smb/smb2_signing.c of SMB3 signing in the **Samba** package. AES-128-GMAC builds its signature nonce from the SMB message id. Those ids are unique on one connection and start again when the session is bound to another connection, while the binding exchange stays on the existing session's signing key. The server also signs the error reply to a session-setup request that carries an invalid signature, using the signing key of the session named in the request and the message id from that request. A…",
@@ -10911,7 +10912,7 @@
     "CVE-2026-154269": {
      "kev": true,
      "epss": 0.23955,
-     "pct": 0.9796,
+     "pct": 0.97963,
      "cvss": 5.3,
      "sev": "medium",
      "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
@@ -11292,7 +11293,7 @@
     "CVE-2026-155101": {
      "kev": false,
      "epss": 0.08832,
-     "pct": 0.95485,
+     "pct": 0.95491,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user.",
@@ -11396,7 +11397,7 @@
     "CVE-2026-142621": {
      "kev": false,
      "epss": 0.01357,
-     "pct": 0.73371,
+     "pct": 0.73387,
      "cvss": 9.2,
      "sev": "critical",
      "desc": "A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions…",
@@ -11437,7 +11438,7 @@
     "CVE-2026-130389": {
      "kev": false,
      "epss": 0.00463,
-     "pct": 0.41418,
+     "pct": 0.41398,
      "cvss": 7.6,
      "sev": "high",
      "desc": "An attacker without a Grafana account can craft an Explore link that runs JavaScript in the browser session of any signed-in user with Explore access who opens it, by placing markup in a Node Graph node icon (cross-site scripting).",
@@ -11480,7 +11481,7 @@
     "CVE-2026-130388": {
      "kev": false,
      "epss": 0.00421,
-     "pct": 0.37875,
+     "pct": 0.37843,
      "cvss": 7.1,
      "sev": "high",
      "desc": "A user with the Editor role who can edit a dashboard can move it into a folder they administer, gain Admin on it and grant themselves lasting permission to manage it, even after moving it back (improper privilege management).",
@@ -11523,7 +11524,7 @@
     "CVE-2026-107509": {
      "kev": false,
      "epss": 0.00413,
-     "pct": 0.37142,
+     "pct": 0.3711,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "A user with the Viewer role can make Grafana allocate an unbounded amount of memory, and crash it, with a single SQL Expression query that casts a value to a very large BINARY length (memory allocation with excessive size value).",
@@ -11560,7 +11561,7 @@
     "CVE-2026-111006": {
      "kev": false,
      "epss": 0.0064,
-     "pct": 0.5219,
+     "pct": 0.52185,
      "cvss": 5.9,
      "sev": "medium",
      "desc": "Grafana OSS and Grafana Enterprise include the full download URL of each plugin configured for installation at startup (through [plugins] preinstall, preinstall_sync or the GF_INSTALL_PLUGINS environment variable) in the frontend settings served to unauthenticated visitors. Anyone who can reach the server can therefore read any credential or token embedded in such a URL, such as basic-auth credentials for a private plugin repository (exposure of sensitive information to an unauthorized actor).",
@@ -11669,7 +11670,7 @@
     "CVE-2026-125812": {
      "kev": false,
      "epss": 0.51606,
-     "pct": 0.99003,
+     "pct": 0.99005,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in WP Media WP Rocket wp-rocket allows Path Traversal.This issue affects WP Rocket: from n/a before 3.24.2.",
@@ -11698,7 +11699,7 @@
     "CVE-2022-0434": {
      "kev": false,
      "epss": 0.15593,
-     "pct": 0.97032,
+     "pct": 0.97035,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "The Page View Count WordPress plugin before 2.4.15 does not sanitise and escape the post_ids parameter before using it in a SQL statement via a REST endpoint, available to both unauthenticated and authenticated users. As a result, unauthenticated attackers could perform SQL injection attacks",
@@ -11788,7 +11789,7 @@
     "CVE-2026-147577": {
      "kev": true,
      "epss": 0.12421,
-     "pct": 0.96455,
+     "pct": 0.96459,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 through 8.0.2, FortiManager Cloud 7.6.8 may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests.",
@@ -11843,7 +11844,7 @@
     "CVE-2026-145717": {
      "kev": true,
      "epss": 0.21494,
-     "pct": 0.97751,
+     "pct": 0.97753,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). Impact: An unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only. Note: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
@@ -11877,7 +11878,7 @@
     "CVE-2026-131530": {
      "kev": true,
      "epss": 0.11921,
-     "pct": 0.96354,
+     "pct": 0.96358,
      "cvss": 6.5,
      "sev": "medium",
      "desc": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system. This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to…",
@@ -11911,7 +11912,7 @@
     "CVE-2026-142383": {
      "kev": true,
      "epss": 0.78185,
-     "pct": 0.99594,
+     "pct": 0.99595,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.13, FortiWeb 7.2.12 may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an administrator.",
@@ -11944,7 +11945,7 @@
     "CVE-2026-131524": {
      "kev": true,
      "epss": 0.15465,
-     "pct": 0.97002,
+     "pct": 0.97005,
      "cvss": 10.0,
      "sev": "critical",
      "desc": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly…",
@@ -11990,7 +11991,7 @@
     "CVE-2026-141110": {
      "kev": false,
      "epss": 0.08817,
-     "pct": 0.95478,
+     "pct": 0.95483,
      "cvss": 9.4,
      "sev": "critical",
      "desc": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
@@ -12223,7 +12224,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.0027,
-     "pct": 0.19668
+     "pct": 0.19645
     },
     "CVE-2026-146391": {
      "kev": false,
@@ -12254,7 +12255,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00173,
-     "pct": 0.06449
+     "pct": 0.06451
     },
     "CVE-2026-157425": {
      "kev": false,
@@ -12290,7 +12291,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00215,
      "epss": 0.00392,
-     "pct": 0.34883
+     "pct": 0.34845
     },
     "CVE-2026-157519": {
      "kev": false,
@@ -12319,7 +12320,7 @@
      "rec_at": "2026-12-23T13:31:17Z",
      "epss0": 0.00219,
      "epss": 0.00222,
-     "pct": 0.12933
+     "pct": 0.12917
     }
    },
    "cve_checked": "2026-12-30T06:01:15Z",
@@ -12615,7 +12616,7 @@
      "desc": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected instance. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly. We recommend customers promptly apply appropriate updates or upgrade to a patched…",
      "epss0": 0.00624,
      "epss": 0.03327,
-     "pct": 0.89343,
+     "pct": 0.89353,
      "disclosed": "2026-12-17",
      "vendor": "ServiceNow",
      "product_count": 1,
@@ -12657,7 +12658,7 @@
      "desc": "ServiceNow has remediated an access control security issue that was identified in the ServiceNow AI Platform. This security issue could enable an unauthenticated user, in certain circumstances, to create, modify, or delete instance data beyond what was intended. ServiceNow deployed an update to hosted instances, and provided the update to our partners and self-hosted customers. Further, the vulnerability is addressed in the listed patches and hot fixes.",
      "epss0": 0.00419,
      "epss": 0.01005,
-     "pct": 0.64909,
+     "pct": 0.64923,
      "disclosed": "2026-12-17",
      "vendor": "ServiceNow",
      "product_count": 1,
@@ -12696,7 +12697,7 @@
      "desc": "ServiceNow has addressed a cross-site scripting security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user, in certain circumstances, to cause script content to execute in the browser of another user who visits an affected page. ServiceNow deployed an update to hosted instances and provided the update to our partners and self-hosted customers. Further, the issue is addressed in the listed patches and hot fixes.",
      "epss0": 0.00497,
      "epss": 0.01036,
-     "pct": 0.65786,
+     "pct": 0.65798,
      "disclosed": "2026-12-17",
      "vendor": "ServiceNow",
      "product_count": 1,
@@ -13446,7 +13447,7 @@
      "desc": "The issue was addressed by restricting folders where SQLite databases are processed during backup. This issue is fixed in iOS 27.3.1 and iPadOS 27.3.1. Processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3.",
      "epss0": 0.00355,
      "epss": 0.01835,
-     "pct": 0.80265,
+     "pct": 0.80275,
      "disclosed": "2026-12-21",
      "vendor": "Apple",
      "product_count": 1,
@@ -13478,7 +13479,7 @@
      "desc": "An information disclosure issue was addressed with improved state management. This issue is fixed in HomeView Software Version 27.3.1, Safari 27.3.1, iOS 27.3.1 and iPadOS 27.3.1, macOS Golden Gate 27.3.1, visionOS 27.3.1. A website may be able to determine a user's IP address with Private Relay turned on.",
      "epss0": 0.00732,
      "epss": 0.01067,
-     "pct": 0.66722,
+     "pct": 0.66735,
      "disclosed": "2026-12-21",
      "vendor": "Apple",
      "product_count": 5,
@@ -13543,7 +13544,7 @@
      "desc": "A certificate validation issue was addressed with improved certificate validation. This issue is fixed in HomePod Software Version 27.3.1, HomeView Software Version 27.3.1, Safari 27.3.1, iOS 18.7.13 and iPadOS 18.7.13, iOS 27.3.1 and iPadOS 27.3.1, iPadOS 17.7.12, iPadOS 26.7.5, macOS Golden Gate 27.3.1, macOS Sequoia 15.8.5, macOS Sonoma 14.8.10, macOS Tahoe 26.7.5, tvOS 27.3.1, visionOS 27.3.1, watchOS 26.6.2, watchOS 27.3.1. An attacker in a privileged network position may be able to intercept network traffic.",
      "epss0": 0.00885,
      "epss": 0.01527,
-     "pct": 0.76284,
+     "pct": 0.76299,
      "disclosed": "2026-12-21",
      "vendor": "Apple",
      "product_count": 9,
@@ -14180,7 +14181,7 @@
     "CVE-2026-43499": {
      "kev": false,
      "epss": 0.01754,
-     "pct": 0.79323,
+     "pct": 0.79336,
      "cvss": 7.8,
      "sev": "high",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: rtmutex: Use waiter::task instead of current in remove_waiter() remove_waiter() is used by the slowlock paths, but it is also used for proxy-lock rollback in rt_mutex_start_proxy_lock() when invoked from futex_requeue(). In the latter case waiter::task is not current, but remove_waiter() operates on current for the dequeue operation. That results in several problems: 1) the rbtree dequeue happens without waiter::task::pi_lock being held 2) the waiter task's pi_blocked_on state is not cleared, which leaves a dangling pointer…",
@@ -14246,7 +14247,7 @@
     "CVE-2025-43520": {
      "kev": true,
      "epss": 0.00469,
-     "pct": 0.41911,
+     "pct": 0.4189,
      "cvss": 5.5,
      "sev": "medium",
      "desc": "A memory corruption issue was addressed with improved memory handling. This issue is fixed in iOS 18.7.2 and iPadOS 18.7.2, iOS 26.1 and iPadOS 26.1, macOS Sequoia 15.7.2, macOS Sonoma 14.8.2, macOS Tahoe 26.1, tvOS 26.1, visionOS 26.1, watchOS 26.1. A malicious application may be able to cause unexpected system termination or write kernel memory.",
@@ -14419,7 +14420,7 @@
     "CVE-2026-127227": {
      "kev": false,
      "epss": 0.01541,
-     "pct": 0.76505,
+     "pct": 0.7652,
      "cvss": 9.6,
      "sev": "critical",
      "desc": "A flaw was found in Keycloak. When completing an identity provider broker login flow, Keycloak records that the flow was finished in the authentication session without tracking which user completed it. A remote attacker with a valid brokered account can manipulate the active user in the session to bypass authentication, allowing them to log in as any local user—including realm administrators—without requiring the victim's password or multi-factor authentication (MFA).",
@@ -14604,7 +14605,7 @@
     "CVE-2026-98432": {
      "kev": false,
      "epss": 0.84795,
-     "pct": 0.99715,
+     "pct": 0.99716,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
@@ -14836,7 +14837,7 @@
     "CVE-2026-133275": {
      "kev": true,
      "epss": 0.01021,
-     "pct": 0.65346,
+     "pct": 0.65359,
      "cvss": 5.3,
      "sev": "medium",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
@@ -14865,7 +14866,7 @@
     "CVE-2026-133303": {
      "kev": true,
      "epss": 0.01864,
-     "pct": 0.80602,
+     "pct": 0.80613,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to insufficient parameter validation. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1862.",
@@ -14894,7 +14895,7 @@
     "CVE-2026-133311": {
      "kev": true,
      "epss": 0.01275,
-     "pct": 0.71693,
+     "pct": 0.71706,
      "cvss": 5.9,
      "sev": "medium",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker, with knowledge of a specific system-generated random identifier or pre-staged content, to conduct an unauthorized access attack due to improper authentication mechanisms. A successful exploit could allow an attacker to obtain sensitive information. The vulnerability is limited to the affected functionality and does not provide unrestricted access to arbitrary files elsewhere on the system. This is MTLVULN-1863.",
@@ -14923,7 +14924,7 @@
     "CVE-2026-133323": {
      "kev": true,
      "epss": 0.14033,
-     "pct": 0.96773,
+     "pct": 0.96777,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitization. A successful exploit could allow an attacker to execute arbitrary commands within the context of the system. This is MTLVULN-1864.",
@@ -14952,7 +14953,7 @@
     "CVE-2026-133324": {
      "kev": true,
      "epss": 0.01101,
-     "pct": 0.67595,
+     "pct": 0.6761,
      "cvss": 5.3,
      "sev": "medium",
      "desc": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an authentication bypass attack due to improper handling of authentication. A successful exploit could allow an attacker to bypass authentication and perform unauthorized actions within the context of the application. This is MTLVULN-1877.",
@@ -14985,7 +14986,7 @@
      "desc": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
      "epss0": 0.03068,
      "epss": 0.03843,
-     "pct": 0.90757,
+     "pct": 0.90764,
      "disclosed": "2026-12-18",
      "vendor": "Mitel",
      "product_count": 1,
@@ -15150,7 +15151,7 @@
     "CVE-2020-2555": {
      "kev": true,
      "epss": 0.97116,
-     "pct": 0.99892,
+     "pct": 0.99893,
      "cvss": 9.8,
      "sev": "critical",
      "desc": "Vulnerability in the Oracle Coherence product of Oracle Fusion Middleware (component: Caching,CacheStore,Invocation). Supported versions that are affected are 3.7.1.0, 12.1.3.0.0, 12.2.1.3.0 and 12.2.1.4.0. Easily exploitable vulnerability allows unauthenticated attacker with network access via T3 to compromise Oracle Coherence. Successful attacks of this vulnerability can result in takeover of Oracle Coherence. CVSS 3.0 Base Score 9.8 (Confidentiality, Integrity and Availability impacts). CVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H).",
@@ -15306,7 +15307,7 @@
     "CVE-2026-126533": {
      "kev": false,
      "epss": 0.00958,
-     "pct": 0.63446,
+     "pct": 0.63464,
      "cvss": 8.8,
      "sev": "high",
      "desc": "A security issue was discovered in Kubernetes where an authenticated user who can create resources and control Services, Pods, or Nodes may be able to obtain the kube-controller-manager garbage collector's service account token. The garbage collector can get, list, watch, update, patch, and delete any resource in the cluster, including Secrets in every namespace. The issue is triggered by a crafted owner reference on an object the user creates; setting owner references requires no permission beyond creating the object. The garbage collector looks up the owner named in that reference through…",
@@ -15564,7 +15565,7 @@
      "desc": "Apache Traffic Server treats a request with two Transfer-Encoding: chunked field lines as bodyless, so the body is parsed as further requests on the same connection. This issue affects Apache Traffic Server: from 9.2.15 through 9.2.16, from 10.1.4 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
      "epss0": 0.00427,
      "epss": 0.00971,
-     "pct": 0.63882,
+     "pct": 0.63898,
      "disclosed": "2026-12-17",
      "vendor": "Apache Software Foundation",
      "product_count": 1,
@@ -15592,7 +15593,7 @@
      "desc": "Apache Traffic Server skips IP-based remap ACL rules, allowing access to protected resources, when proxy.config.acl.subjects selects PLUGIN and no plugin has set a verified client address. This issue affects Apache Traffic Server: from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 10.2.2, which fix the issue.",
      "epss0": 0.00404,
      "epss": 0.00812,
-     "pct": 0.58869,
+     "pct": 0.58879,
      "disclosed": "2026-12-17",
      "vendor": "Apache Software Foundation",
      "product_count": 1,
@@ -15618,7 +15619,7 @@
      "desc": "Apache Traffic Server treats a header name that collides with a well-known header's FNV-1a hash and length as that header, allowing request smuggling. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
      "epss0": 0.00339,
      "epss": 0.0068,
-     "pct": 0.54064,
+     "pct": 0.54058,
      "disclosed": "2026-12-17",
      "vendor": "Apache Software Foundation",
      "product_count": 1,
@@ -15646,7 +15647,7 @@
      "desc": "Apache Traffic Server's ip_allow method ACLs can be bypassed: denied methods sent in lower or mixed case, nonstandard methods under deny-only or deny-all rules, and well-known non-method tokens sent as the method can reach the origin despite the configured deny or allow list. This issue affects Apache Traffic Server: from 9.0.0 through 9.2.16, from 10.0.0 through 10.1.5, from 10.2.0 through 10.2.1. Users are recommended to upgrade to version 9.2.17 or 10.2.2, which fix the issue.",
      "epss0": 0.00387,
      "epss": 0.00742,
-     "pct": 0.56468,
+     "pct": 0.56474,
      "disclosed": "2026-12-17",
      "vendor": "Apache Software Foundation",
      "product_count": 1,
@@ -15814,7 +15815,7 @@
      "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "epss0": 0.0014,
      "epss": 0.00916,
-     "pct": 0.62127,
+     "pct": 0.62139,
      "disclosed": "2026-12-17",
      "vendor": "Acronis",
      "product_count": 1,
@@ -15846,7 +15847,7 @@
      "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
      "epss0": 0.00818,
      "epss": 0.03171,
-     "pct": 0.88812,
+     "pct": 0.88822,
      "disclosed": "2026-12-17",
      "vendor": "Acronis",
      "product_count": 1,
@@ -15922,7 +15923,7 @@
      "desc": "VMware ESX, Workstation, and Fusion contain a heap out-of-bounds memory access vulnerability in the SVGA device. A malicious actor with administrative privileges on a virtual machine with 3D acceleration enabled may be able to exploit this issue to execute code on the host. VMware ESX 9.1.x.x: fixed in ESXi-9.1.2.0-25946735 VMware ESX 9.0.x.x: fixed in ESXi-9.0.2.0200-25953133 VMware ESX 8.0: fixed in ESXi80U3m-25926933 VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Cloud Foundation (ESX) 5.x: fixed in 5.2.5 VMware Telco Cloud Platform (ESX) 5.0.x: affected…",
      "epss0": 0.00192,
      "epss": 0.00476,
-     "pct": 0.42364,
+     "pct": 0.42343,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 5,
@@ -15989,7 +15990,7 @@
      "desc": "VMware Workstation and Fusion contain a heap-overflow vulnerability in the 9PFS shared folders feature. A malicious actor with administrative privileges on a guest virtual machine with shared folders enabled may be able to exploit this issue to execute code on the host. 9PFS is disabled by default. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
      "epss0": 0.00192,
      "epss": 0.00446,
-     "pct": 0.40042,
+     "pct": 0.40015,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 2,
@@ -16026,7 +16027,7 @@
      "desc": "VMware Workstation and Fusion contain an out-of-bounds write vulnerability in the VMXNET3 virtual network adapter. A malicious actor with administrative privileges on a virtual machine with a VMXNET3 adapter may be able to exploit this issue to execute code on the host. Virtual machines using other network adapter types are not affected. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2",
      "epss0": 0.00192,
      "epss": 0.00464,
-     "pct": 0.41545,
+     "pct": 0.41526,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 2,
@@ -16063,7 +16064,7 @@
      "desc": "VMware Workstation, Fusion, and Remote Console contain an out-of-bounds write vulnerability. A malicious actor who convinces a user to open a crafted link may be able to execute code on the host. VMware Workstation 26H1: fixed in 26H2 VMware Fusion 26H1: fixed in 26H2 VMware Remote Console 13.x: fixed in 13.1.2",
      "epss0": 0.00527,
      "epss": 0.01162,
-     "pct": 0.69094,
+     "pct": 0.6911,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 3,
@@ -16109,7 +16110,7 @@
      "desc": "VMware Workstation for Windows contains a reparse point abuse vulnerability in the HGFS shared folders feature. A malicious actor with non-administrative access to a virtual machine with a writable shared folder may be able to read, write, create or delete files on the host outside the shared folder. VMware Workstation 26H1: fixed in 26H2",
      "epss0": 0.00158,
      "epss": 0.00406,
-     "pct": 0.36407,
+     "pct": 0.3637,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 1,
@@ -16137,7 +16138,7 @@
      "desc": "VMware vCenter contains a command-injection vulnerability in the SMB workflow. A malicious actor with write access to the file-based backup repository may be able to tamper with backup data to run arbitrary commands on vCenter. VMware vCenter 9.1.x.x: fixed in 9.1.2.0100 VMware vCenter 9.0.x.x: affected (see advisory for remediation) VMware vCenter 8.0: fixed in 8.0 U3n VMware Cloud Foundation (vCenter) 5.x: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 3.0: affected (see advisory for remediation) VMware Telco Cloud Platform (vCenter) 4.x: affected (see…",
      "epss0": 0.0045,
      "epss": 0.0089,
-     "pct": 0.61301,
+     "pct": 0.61312,
      "disclosed": "2026-12-17",
      "vendor": "VMware",
      "product_count": 4,
@@ -16352,7 +16353,7 @@
      "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
      "epss0": 0.01224,
      "epss": 0.17705,
-     "pct": 0.97333,
+     "pct": 0.97337,
      "disclosed": "2026-12-17",
      "vendor": "nodejs",
      "product_count": 1,
