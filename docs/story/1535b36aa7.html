@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks | Intel60</title>
-<meta name="description" content="A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like…">
+<title>Vim flaw lets a crafted text file run commands when opened | Intel60</title>
+<meta name="description" content="A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked…">
 <link rel="canonical" href="https://intel60.app/story/1535b36aa7">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Intel60">
-<meta property="og:title" content="Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks | Intel60">
-<meta property="og:description" content="A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like…">
+<meta property="og:title" content="Vim flaw lets a crafted text file run commands when opened | Intel60">
+<meta property="og:description" content="A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked…">
 <meta property="og:url" content="https://intel60.app/story/1535b36aa7">
 <meta property="og:image" content="https://intel60.app/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,7 +97,7 @@ h2 { font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.14em; text-transf
 footer { border-top: 1px solid var(--rule); padding: 1.5rem 0 2.5rem; font-size: 0.875rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks", "description": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated.", "datePublished": "2026-12-28T03:04:29Z", "dateModified": "2026-12-28T03:30:53Z", "url": "https://intel60.app/story/1535b36aa7", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Vim flaw lets a crafted text file run commands when opened", "description": "A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked as CVE-2026-160591 (severity score 8.5), it bypasses modelinestrict protection, on by default for non-root users, and affects terminal Vim before 9.2.1608. Users are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.", "datePublished": "2026-12-28T03:04:29Z", "dateModified": "2026-12-28T03:30:53Z", "url": "https://intel60.app/story/1535b36aa7", "image": "https://intel60.app/og-image.png?v=2", "isBasedOn": ["https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/", "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"], "publisher": {"@type": "Organization", "name": "Intel60", "url": "https://intel60.app"}}</script>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -107,13 +107,13 @@ footer a { margin-right: 1rem; }
 <main><div class="wrap">
   <article>
     <div class="meta"><span class="sev" data-sev="high">High</span><span>Vulnerability</span><time datetime="2026-12-28T03:04:29Z">Dec 28, 2026</time></div>
-    <h1>Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</h1>
-    <p class="why">Why high: CVSS 8.5, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects&#x27; tags files until updated.</p>
+    <h1>Vim flaw lets a crafted text file run commands when opened</h1>
+    <p class="why">Why high: CVSS 8.5, no known attacks. <span>Rated by fixed rules, not AI.</span></p><p class="lede">A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked as CVE-2026-160591 (severity score 8.5), it bypasses modelinestrict protection, on by default for non-root users, and affects terminal Vim before 9.2.1608. Users are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.</p>
   </article>
 <section><h2>Does this affect me?</h2><table class="fixes"><tr><th>Product</th><th>Affected</th><th>Fixed in</th></tr><tr><td>Vim</td><td>before 9.2.1608</td><td>9.2.1608</td></tr></table><p style="margin-top:1rem"><a class="btn primary" href="https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" rel="noopener">Open the vendor advisory</a></p><p class="muted" style="margin-top:0.75rem">From the CVE.org record, not AI. Confirm with the vendor before you patch.</p></section>
-<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-27">Dec 27, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-28">Dec 28, 2026</time><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" rel="noopener">Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</a> <span class="muted">The Hacker News</span></li></ol></section>
+<section><h2>How it unfolded</h2><ol class="tl"><li><time datetime="2026-12-27">Dec 27, 2026</time><b>CVE published</b></li><li><time datetime="2026-12-28">Dec 28, 2026</time><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" rel="noopener">Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks</a> <span class="muted">The Hacker News</span></li><li><time datetime="2026-12-31">Dec 31, 2026</time><a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/" rel="noopener">Vim flaw lets a crafted text file run commands when opened</a> <span class="muted">BleepingComputer</span></li></ol></section>
   <section><h2>Vulnerabilities</h2><ul class="list"><li><a href="/cve/CVE-2026-160591">CVE-2026-160591</a> <span class="chip">CVSS 8.5</span> <span class="chip">EPSS 1%</span></li></ul></section>
-  <section><h2>Source</h2><ul class="list"><li><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
+  <section><h2>Sources</h2><ul class="list"><li><a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/" rel="noopener">BleepingComputer</a><span class="muted">Read the original article</span></li><li><a href="https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html" rel="noopener">The Hacker News</a><span class="muted">Read the original article</span></li></ul><p class="muted" style="margin-top:0.75rem">AI-written summary. Check the original reporting before acting.</p></section>
   <aside class="cta">
     <b>Every security story, in 60 words.</b>
     <p>Intel60 turns news from 8 trusted outlets and CISA into severity-rated briefs every 30 minutes. Free, no sign-up, no ads.</p>

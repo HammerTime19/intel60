@@ -8570,9 +8570,9 @@
 "CVE-2026-160591"
 ],
 "date": "2026-12-28",
-"headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+"headline": "Vim flaw lets a crafted text file run commands when opened",
 "sev": "high",
-"summary": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated."
+"summary": "A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked as CVE-2026-160591 (severity score 8.5), it bypasses modelinestrict protection, on by default for non-root users, and affects terminal Vim before 9.2.1608. Users are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix."
 },
 "15568c30b1": {
 "cves": [],

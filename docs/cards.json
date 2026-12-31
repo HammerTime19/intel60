@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:00:40Z",
+ "updated": "2026-12-31T08:31:14Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -224,7 +224,8 @@
    "why": [
     "Customer contact data and billing details may be exposed, count undisclosed"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "928245ecb2",
@@ -5282,7 +5283,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-31T02:30:59Z",
+   "cve_checked": "2026-12-31T08:31:14Z",
    "ai_severity": "high",
    "why": [
     "exploited (CISA)",
@@ -7331,52 +7332,23 @@
   },
   {
    "id": "1535b36aa7",
-   "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "summary": "A flaw tracked as CVE-2026-160591 lets a crafted text file run OS commands with the privileges of the user who opens it in terminal Vim on Unix-like systems. Patch 9.2.1608 fixes it; 9.2.1611 or later includes the full batch of six fixes. Modeline protections are not a complete defense: a crafted tags file can still run commands with modelines disabled, so avoid untrusted files and projects' tags files until updated.",
+   "headline": "Vim flaw lets a crafted text file run commands when opened",
+   "summary": "A vulnerability in terminal Vim on Linux and other Unix-like systems lets attackers run OS commands when users open a specially crafted text file. Tracked as CVE-2026-160591 (severity score 8.5), it bypasses modelinestrict protection, on by default for non-root users, and affects terminal Vim before 9.2.1608. Users are strongly advised to upgrade to Vim 9.2.1608 or later, or install a distribution-provided version containing the security fix.",
    "severity": "high",
    "category": "Vulnerability",
    "cves": [
     "CVE-2026-160591"
    ],
    "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "published": "2026-12-28T03:04:29Z",
    "added": "2026-12-28T03:30:53Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-   "text_marks": [
-    "573f2ce3",
-    "d5a615a8",
-    "6f27a7af",
-    "c05894c2",
-    "a12c7f41",
-    "2e9c75d1",
-    "2bbac2b1",
-    "b3f7fa41",
-    "a47c7092",
-    "a0b6c346",
-    "b275cfd0",
-    "a845af35",
-    "d3583027",
-    "dce44561",
-    "86851a35",
-    "a14402db",
-    "4f24d8a2",
-    "de3bf901",
-    "ef4271e2",
-    "83e874a5",
-    "8c059163",
-    "17f22554",
-    "3fde8014",
-    "b1aa25b8",
-    "f0fa1f7d",
-    "26fc2fda",
-    "4424579c",
-    "d4fa94c3",
-    "0f8e3694",
-    "b8d1b3ca"
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    }
    ],
    "reason": "CVSS 8.5 flaw, user opens file, no attacks reported",
    "thread": "CVE-2026-160591",
@@ -7405,7 +7377,7 @@
      "advisory": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
      "cna_cvss": 8.5,
      "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-28T03:30:53Z",
+     "rec_at": "2026-12-31T08:31:14Z",
      "epss0": 0.00823,
      "epss": 0.01041,
      "pct": 0.65915
@@ -7430,9 +7402,62 @@
      "text": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "Vim flaw lets a crafted text file run commands when opened",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
     }
    ],
-   "reread": true
+   "stories": [
+    {
+     "at": "2026-12-28T03:04:29Z",
+     "id": "1535b36aa7",
+     "headline": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+    },
+    {
+     "at": "2026-12-31T08:15:23Z",
+     "id": "eec837a818",
+     "headline": "Vim flaw lets a crafted text file run commands when opened",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+    }
+   ],
+   "merged": [
+    "eec837a818"
+   ],
+   "text_at": "2026-12-31T08:15:23Z",
+   "proven": true,
+   "source_title": "Vim flaw lets a crafted text file run commands when opened",
+   "text_marks": [
+    "e575e144",
+    "6f296f3f",
+    "ab7fa0b1",
+    "e6a09b2d",
+    "b1016f38",
+    "24a98329",
+    "c4c5bc72",
+    "7d2ffef8",
+    "22aad915",
+    "c8b1f530",
+    "c279ee62",
+    "ddfee494",
+    "078c9882",
+    "c2ad8dee",
+    "55393f35",
+    "12bde4c6",
+    "e14983c4",
+    "e93ecee7",
+    "294e1692",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ]
   },
   {
    "id": "b00665d20c",
