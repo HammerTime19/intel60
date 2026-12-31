@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:00:38Z",
+ "updated": "2026-12-31T07:30:52Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -515,7 +515,8 @@
    "why": [
     "Halo has confirmed limited exploitation of Halo2Shell in the wild."
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "9328bc3880",
@@ -16398,148 +16399,6 @@
      "headline": "Critical Barracuda ESG flaw exploited to gain root access",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-     "at": "2026-12-18T08:56:08Z",
-     "id": "73d77e45cf",
-     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "merged": [
-    "73d77e45cf"
-   ]
-  },
-  {
-   "id": "d8320cc8fc",
-   "headline": "Drupal JSON:API critical flaw actively exploited in wild",
-   "summary": "A critical vulnerability in Drupal's JSON:API module is being actively exploited to expose restricted site data without authentication. The flaw stems from insufficient access checks. Fixed versions released for Drupal 11, 12, and a one-off patch for end-of-life Drupal 10. Sites should update immediately or uninstall the JSON:API module until patching is possible. Affects all sites with the module installed.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-154269"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "published": "2026-12-17T07:14:15Z",
-   "added": "2026-12-17T07:30:35Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-154269": {
-     "kev": true,
-     "cvss": 5.3,
-     "sev": "medium",
-     "desc": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
-     "epss0": 0.00604,
-     "epss": 0.23955,
-     "pct": 0.9796,
-     "disclosed": "2026-12-17",
-     "vendor": "Drupal",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Drupal core",
-       "affected": [
-        "0.0.0 to before 10.6.24",
-        "11.0.0 to before 11.4.15",
-        "11.5.0 to before 11.5.1",
-        "12.0.0 to before 12.0.1"
-       ],
-       "fixed": [
-        "10.6.24",
-        "11.4.15",
-        "11.5.1",
-        "12.0.1"
-       ]
-      }
-     ],
-     "affects": "Drupal core 0.0.0 to before 10.6.24, 11.0.0 to before 11.4.15, 11.5.0 to before 11.5.1, 12.0.0 to before 12.0.1",
-     "fixed_in": "10.6.24, 11.4.15, 11.5.1, 12.0.1",
-     "advisory": "https://www.drupal.org/sa-core-2026-020",
-     "cna_cvss": 5.3,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-24T07:01:04Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false,
-     "jump": {
-      "from": 0.00604,
-      "to": 0.23955,
-      "at": "2026-12-26T20:02:59Z"
-     }
-    }
-   },
-   "cve_checked": "2026-12-18T02:05:04Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-17T07:14:15Z",
-    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-154269",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 5.3",
-    "no login needed",
-    "24% exploit odds"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "exploited",
-     "text": "Drupal JSON:API critical flaw actively exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 20"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    },
-    {
-     "at": "2026-12-26",
-     "type": "epss",
-     "text": "Exploit odds jumped from 0.6% to 24%"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-17T07:14:15Z",
-     "id": "d8320cc8fc",
-     "headline": "Drupal JSON:API critical flaw actively exploited in wild",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
     },
     {
      "at": "2026-12-18T08:56:08Z",
