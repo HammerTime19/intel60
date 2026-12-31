@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:30:36Z",
+ "updated": "2026-12-31T20:00:46Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -775,7 +775,8 @@
    "why": [
     "Sensitive personal data platform, impact unclear, temporary disruptions possible"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "c925fe82a2",
@@ -16314,116 +16315,6 @@
    "added": "2026-12-17T20:30:44Z",
    "also": [],
    "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "abc6c2fe5d",
-   "headline": "Critical Node.js 26 JSON.parse flaw could allow remote code execution",
-   "summary": "A critical memory corruption bug in Node.js 26's JSON.parse() lets unauthenticated remote attackers crash applications using malformed nested JSON; one reported exploit also ran code under specific conditions. The flaw (CVE-2026-143945, CVSS 9.8) affects all 26.x releases before 26.15.1. Node.js 22 and 24 are unaffected. Organizations should immediately upgrade to 26.15.1 or later and restart services.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-143945"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "published": "2026-12-17T19:48:21Z",
-   "added": "2026-12-17T21:00:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-143945": {
-     "kev": false,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A…",
-     "epss0": 0.01224,
-     "epss": 0.17705,
-     "pct": 0.97337,
-     "disclosed": "2026-12-17",
-     "vendor": "nodejs",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "node",
-       "affected": [
-        "26.0.0 to before 26.15.1"
-       ],
-       "fixed": [
-        "26.15.1"
-       ]
-      }
-     ],
-     "affects": "node 26.0.0 to before 26.15.1",
-     "fixed_in": "26.15.1",
-     "advisory": "https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-17T21:00:39Z",
-   "thread": "CVE-2026-143945",
-   "ai_severity": "critical",
-   "why": [
-    "CVSS 9.8",
-    "no login needed",
-    "18% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "story",
-     "text": "Critical Node.js 26 JSON.parse flaw could allow remote code execution",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-    }
-   ]
-  },
-  {
-   "id": "6ced31b4e4",
-   "headline": "Suspected Iranian hackers target think tank experts",
-   "summary": "Likely Iranian government-linked hackers impersonated CBS News and Atlantic Council to lure former officials and academics into installing the DotNetAgent backdoor. In the campaign, dubbed RandApp, domain registrations ran from February to late July, and delivery dates stretch back to July. Infrastructure activity tracked the US-Israel war with Iran. Meeting or guest-booking pages requesting terminal commands should be treated as malicious.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/",
-   "published": "2026-12-17T19:41:41Z",
-   "added": "2026-12-17T20:00:51Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    },
     {
      "id": "T1566",
      "name": "Phishing"
