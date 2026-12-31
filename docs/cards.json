@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:01:03Z",
+ "updated": "2026-12-31T16:31:14Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -53,6 +53,96 @@
   ]
  },
  "cards": [
+  {
+   "id": "e18599940c",
+   "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "summary": "Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two Gemini AI models. Reuters cited a person familiar who said there was no evidence of theft or impact to Anthropic's source code, customer or employee data, models or model weights. CEO Dario Amodei said the company avoided compromise but must greatly increase security investment, even if it slows model development.",
+   "severity": "info",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "published": "2026-12-31T08:51:31Z",
+   "added": "2026-12-31T09:01:29Z",
+   "also": [
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    }
+   ],
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Failed attempts; Anthropic CEO says the company avoided being compromised"
+   ],
+   "timeline": [
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-31T08:51:31Z",
+     "id": "e18599940c",
+     "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "at": "2026-12-31T16:14:11Z",
+     "id": "8270ffa0d3",
+     "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    }
+   ],
+   "merged": [
+    "8270ffa0d3"
+   ],
+   "text_at": "2026-12-31T16:14:11Z",
+   "proven": true,
+   "source_title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "text_marks": [
+    "89ced479",
+    "f608cf85",
+    "95888739",
+    "70380e9e",
+    "c2272f5e",
+    "c4cb3adf",
+    "4b144f2f",
+    "10ad9b7b",
+    "0cb9f078",
+    "7c7bf3d2",
+    "6a115c51",
+    "1ec694a2",
+    "7ab5ca23",
+    "14691157",
+    "2ca273d0",
+    "213aa1fc",
+    "fe2879ba",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Failed attempts; Anthropic CEO says the company avoided being compromised",
+   "updated": "2026-12-31T16:14:11Z"
+  },
   {
    "id": "278b500f7d",
    "headline": "Vail Resorts data breach exposed 8.9 million unique email addresses",
@@ -784,46 +874,6 @@
      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
     }
    ]
-  },
-  {
-   "id": "e18599940c",
-   "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "summary": "Anthropic detected and blocked attempts to breach its systems in a cyberattack similar to the incident Google disclosed this week, Reuters reported. Reuters, citing a source, reported the attempts. There is no evidence of material impact, with no source code, customer or employee data, models or model weights stolen or accessed without authorization.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-   "published": "2026-12-31T08:51:31Z",
-   "added": "2026-12-31T09:01:29Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-   "text_marks": [
-    "d8896fa1",
-    "789d9218",
-    "03d51305",
-    "8ecca248",
-    "3bb7fb1f",
-    "5532bbcf",
-    "941b056c",
-    "9179e8d0",
-    "c52bd15e",
-    "2a22b4b1",
-    "9d31547b"
-   ],
-   "reason": "Attempt blocked, no evidence of data theft",
-   "roundup": true,
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Attempt blocked, no evidence of data theft"
-   ],
-   "timeline": [],
-   "reread": true
   },
   {
    "id": "8e0376cbfe",
@@ -1561,7 +1611,7 @@
   {
    "id": "419584889c",
    "headline": "European banks shut off online services as cyberattacks surge",
-   "summary": "At least 18 banks in six European countries restricted online services over two weeks, some after breaches and others as a precaution. In the Netherlands, BNG Bank confirmed a security incident, and its portal stays down until at least December 31, leaving some municipal allowance recipients unpaid. In Italy, CSE confirmed a Christmas cyberattack that blocked about five million customers from online banking.",
+   "summary": "At least 18 banks in six European countries restricted online services over two weeks. In the Netherlands, BNG Bank confirmed a security incident and its portal stays down until at least December 31; NOS reported 116 Wageningen residents missed their allowance. Malta's Bank of Valletta confirmed a cyber incident affecting customer information, but found no unauthorized transactions.",
    "severity": "critical",
    "category": "Breach",
    "cves": [],
@@ -1574,13 +1624,13 @@
    "proven": true,
    "source_title": "European banks shut off online services as cyberattacks surge",
    "text_marks": [
-    "bdfbf075",
+    "313331dc",
     "b972d76e",
-    "313ef0f1",
+    "7ad2629d",
     "fb35459c",
     "95dac091",
-    "c09d56ca",
-    "7230d798",
+    "05b7fea7",
+    "820aeb67",
     "505e8c1d",
     "777eca31",
     "5fafd17f",
@@ -1590,13 +1640,13 @@
     "0324f7dc",
     "6bccaadd",
     "feb48d5b",
-    "985ed5e5",
+    "316dbd7f",
     "7571bbd9",
     "3f5b7809",
     "db715671",
     "84c1d980",
     "7ded0429",
-    "b3e09ff7",
+    "0e0d23ac",
     "aae8b1ac",
     "764c6995",
     "ffd126b7",
@@ -1616,7 +1666,7 @@
     "401f4293",
     "57faed2f"
    ],
-   "reason": "Ongoing disruption of banking services in Europe and of some municipal payments ",
+   "reason": "NOS reported 116 Wageningen residents missed allowances, and Bank of Valletta co",
    "roundup": true,
    "attack": [
     {
@@ -1627,9 +1677,10 @@
    "ai_severity": "critical",
    "rated_by": "ai",
    "why": [
-    "Ongoing disruption of banking services in Europe and of some municipal payments "
+    "NOS reported 116 Wageningen residents missed allowances, and Bank of Valletta co"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "9328bc3880",
