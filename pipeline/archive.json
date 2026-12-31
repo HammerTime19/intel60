@@ -9974,6 +9974,13 @@
 "sev": "critical",
 "summary": "Adobe released patches for eight critical vulnerabilities in Campaign Classic, including CVE-2026-104351 (CVSS 9.9) enabling arbitrary code execution, security bypass, and privilege escalation. No exploitation in the wild has been confirmed yet. Organizations running Campaign Classic should apply these patches immediately to prevent remote code execution attacks on email marketing infrastructure."
 },
+"42b02de652": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "How to decide what to patch in a same-day exploitation era",
+"sev": "info",
+"summary": "Stingrai counts 124,307 valid CVEs published through Dec. 22, nearly 2.7 times the 2025 pace, while CISA's KEV catalog listed only 285 (0.23%). A sbomify test found CVSS and KEV both weak patch guides: one in 282 flaws from January–August 2025 reached KEV within 90 days, and only one in 416 from 2026."
+},
 "42c3c152ce": {
 "cves": [
 "CVE-2026-137688"
@@ -14056,6 +14063,13 @@
 "headline": "Node.js HTTP/2 flaws crash servers and leak connection data",
 "sev": "critical",
 "summary": "Node.js 24.x and 26.x releases contain two HTTP/2 vulnerabilities: one allowing unauthenticated clients to crash servers, and another enabling servers to leak memory including responses from other connections. Fixed versions 22.23.5, 24.22.3, and 26.13.1 are available. Administrators should update immediately to prevent availability loss and data exposure."
+},
+"c2f91f5b1a": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+"sev": "critical",
+"summary": "France took its tax website offline and, after an intrusion into France Titres, which issues passports, IDs and licenses, suspended driver's license applications. Online tax services are suspended until January 5. The tax authority also confirmed a land registry breach detected December 23 that compromised user account details. Prime Minister Lecornu called the wave of attacks unprecedented."
 },
 "c33ac200ed": {
 "cves": [],

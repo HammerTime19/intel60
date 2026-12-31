@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:00:46Z",
+ "updated": "2026-12-31T14:31:13Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -54,6 +54,62 @@
  },
  "cards": [
   {
+   "id": "c2f91f5b1a",
+   "headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "summary": "France took its tax website offline and, after an intrusion into France Titres, which issues passports, IDs and licenses, suspended driver's license applications. Online tax services are suspended until January 5. The tax authority also confirmed a land registry breach detected December 23 that compromised user account details. Prime Minister Lecornu called the wave of attacks unprecedented.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/france-cyberattacks-website-offline",
+   "published": "2026-12-31T14:15:00Z",
+   "added": "2026-12-31T14:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "text_marks": [
+    "ea7f9a32",
+    "19276043",
+    "4f470793",
+    "d6717855",
+    "674236e1",
+    "ee4a5f2e",
+    "97aa2964",
+    "3e4b4b2d",
+    "91ec474a",
+    "673869db",
+    "51362dee",
+    "dd6900b8",
+    "a9cd16bf",
+    "63499b6d",
+    "4d81cae2",
+    "b3ba3aff",
+    "944d41ca",
+    "c08412fe",
+    "a25eaa89",
+    "e426e1ae",
+    "2c015a2a",
+    "d1ca6722",
+    "ef09b26f",
+    "590eb6a0",
+    "bc73bf41",
+    "5cd90c1d",
+    "3cbf9b4e",
+    "6d79f2a7",
+    "401f4293",
+    "57faed2f"
+   ],
+   "reason": "Ongoing attacks are disrupting government public services",
+   "roundup": true,
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Ongoing attacks are disrupting government public services"
+   ],
+   "timeline": []
+  },
+  {
    "id": "48e72d6236",
    "headline": "The Good News: Cybersecurity's Bright Spots in 2026",
    "summary": "Industry leaders point to AI-driven patching gains, communitywide collaboration and a heightened public conversation about security as positives in a difficult year.",
@@ -74,6 +130,82 @@
    "rated_by": "ai",
    "why": [
     "Industry leaders highlight silver linings in a rocky year"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "42b02de652",
+   "headline": "How to decide what to patch in a same-day exploitation era",
+   "summary": "Stingrai counts 124,307 valid CVEs published through Dec. 22, nearly 2.7 times the 2025 pace, while CISA's KEV catalog listed only 285 (0.23%). A sbomify test found CVSS and KEV both weak patch guides: one in 282 flaws from January–August 2025 reached KEV within 90 days, and only one in 416 from 2026.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [
+    "Palo Alto"
+   ],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/",
+   "published": "2026-12-31T14:00:00Z",
+   "added": "2026-12-31T14:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "How to decide what to patch in a same-day exploitation era",
+   "text_marks": [
+    "1bf87d1c",
+    "5c44f4fe",
+    "48c0883b",
+    "2650cb7a",
+    "1f480ae2",
+    "565e881c",
+    "c7bf65c8",
+    "9123ba79",
+    "f0642f2e",
+    "d3689c88",
+    "c9a87cad",
+    "68e1c562",
+    "6dab2be4",
+    "94677ca8",
+    "3cadd07a",
+    "3fc92124",
+    "30d9a49f",
+    "7a17ad3b",
+    "cdc77f9b",
+    "9bf627bb",
+    "9e12ca9e",
+    "dcbd3fa4",
+    "d141a477",
+    "01728d86",
+    "c87b39d6",
+    "1c91ca6b",
+    "94d51ff5",
+    "6c48c9ec",
+    "ee1abf54",
+    "a0841b76",
+    "024cf368",
+    "609de2c4",
+    "93292566",
+    "e2fdebb1",
+    "d7b02c36",
+    "f129f4f5",
+    "c1168bad",
+    "027a9139",
+    "f5a9a306",
+    "35e7b0fa",
+    "6cc3fe86",
+    "95c5d06a",
+    "6313f10f",
+    "5baa96b5",
+    "41f52b1b",
+    "aefd3964",
+    "623cf735",
+    "c5b6242c"
+   ],
+   "reason": "Analysis of patching trends, no single incident",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Analysis of patching trends, no single incident"
    ],
    "timeline": []
   },
@@ -2277,7 +2409,7 @@
      "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T02:31:00Z",
+     "rec_at": "2026-12-31T14:31:10Z",
      "epss0": 0.01011
     }
    },
@@ -16299,30 +16431,6 @@
     {
      "id": "T1195",
      "name": "Supply Chain Compromise"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "83d6fe601a",
-   "headline": "Emperador ransomware group claims attacks on Italian fashion houses",
-   "summary": "Ransomware group Emperador claimed it stole data from Brunello Cucinelli, Loro Piana, Gucci, and Prada Group, demanding $1.55 million combined. Brunello Cucinelli found a cyberattack on a server hosting its investor relations website; Loro Piana has so far found no indication sensitive data was compromised. The unverified claims include employee records and payment card information. Emperador, a ransomware-as-a-service operation, has claimed over 70 victims.",
-   "severity": "high",
-   "category": "Ransomware",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
-   "published": "2026-12-17T14:15:00Z",
-   "added": "2026-12-17T14:30:39Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1486",
-     "name": "Data Encrypted for Impact"
     }
    ],
    "ai_severity": "high",
