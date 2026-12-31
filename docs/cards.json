@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:30:36Z",
+ "updated": "2026-12-31T21:00:48Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -54,6 +54,48 @@
   ]
  },
  "cards": [
+  {
+   "id": "11193879d5",
+   "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "summary": "Virginia Governor Abigail Spanberger declared a 45-day state of emergency in response to ongoing cyberattacks on state agencies, which the executive order says AI is making faster and more effective. The declaration authorizes up to $12 million in emergency funding and activates the Virginia National Guard. Recent incidents hit the Department of Social Services applications and a third-party vendor hosting the Wildlife Resources website.",
+   "severity": "info",
+   "category": "Policy",
+   "cves": [],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "published": "2026-12-31T20:56:54Z",
+   "added": "2026-12-31T21:00:46Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "text_marks": [
+    "447bc652",
+    "d548f386",
+    "05666477",
+    "1685fe70",
+    "fc21b159",
+    "71b4f7ca",
+    "c9c90582",
+    "cc01950b",
+    "d66a26ef",
+    "81a96555",
+    "c5669de2",
+    "b77ff3bf",
+    "98e35a40",
+    "53cdefa9",
+    "88a96622",
+    "9868e69b",
+    "47e8f836",
+    "e9dca462"
+   ],
+   "reason": "Ongoing state government attacks, AI-driven; no data loss stated",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [],
+   "timeline": []
+  },
   {
    "id": "d489a311f6",
    "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
@@ -623,7 +665,8 @@
    "why": [
     "Ongoing attacks are disrupting government public services"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "48e72d6236",
