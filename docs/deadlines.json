@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:30:36Z",
+ "updated": "2026-12-31T00:00:40Z",
  "items": [
   {
    "cve": "CVE-2026-160616",
@@ -789,28 +789,6 @@
    "name": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
    "added": "2026-12-03",
    "due": "2026-12-17",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
-   "card": null
-  },
-  {
-   "cve": "CVE-2026-125160",
-   "vendor": "TYPO3",
-   "product": "TYPO3 CMS",
-   "name": "TYPO3 CMS Information Disclosure Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-14",
-   "ransomware": false,
-   "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
-   "card": null
-  },
-  {
-   "cve": "CVE-2026-61500",
-   "vendor": "Rejetto",
-   "product": "HTTP File Server (HFS)",
-   "name": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "added": "2026-11-30",
-   "due": "2026-12-03",
    "ransomware": false,
    "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see ",
    "card": null

@@ -1,37 +1,27 @@
 {
- "updated": "2026-12-30T23:30:36Z",
+ "updated": "2026-12-31T00:00:40Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
    "CVE-2026-132165",
    "CVE-2026-125615",
    "CVE-2024-37152",
-   "CVE-2026-142383",
    "CVE-2020-15175",
-   "CVE-2026-145717",
-   "CVE-2026-131524",
-   "CVE-2026-147577",
    "CVE-2026-139968",
    "CVE-2026-161211",
-   "CVE-2026-138442",
    "CVE-2026-156441",
    "CVE-2026-152654",
    "CVE-2026-160619",
    "CVE-2026-13403",
    "CVE-2026-154269",
-   "CVE-2026-131530",
    "CVE-2026-52728",
    "CVE-2026-145459",
    "CVE-2026-155261",
    "CVE-2026-149358",
-   "CVE-2026-125812",
    "CVE-2026-149118",
    "CVE-2026-149407",
-   "CVE-2026-155101",
-   "CVE-2026-141110",
    "CVE-2026-114015",
    "CVE-2026-160777",
-   "CVE-2026-142621",
    "CVE-2026-126983",
    "CVE-2026-160591",
    "CVE-2026-160620",
@@ -39,7 +29,6 @@
    "CVE-2026-46422",
    "CVE-2026-159651",
    "CVE-2026-137688",
-   "CVE-2026-146388",
    "CVE-2026-136270"
   ],
   "older": [
@@ -52,7 +41,6 @@
    "CVE-2026-0740",
    "CVE-2025-53771",
    "CVE-2026-32475",
-   "CVE-2022-0434",
    "CVE-2026-15748",
    "CVE-2026-5718",
    "CVE-2026-13001",
@@ -16214,134 +16202,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "36f091734c",
-   "headline": "Switzerland reports surge in cyberattacks on critical infrastructure",
-   "summary": "Switzerland's cybersecurity agency received 101 cyberattack reports from critical infrastructure operators in December's first two weeks, up from 82 in November. The NCSC blamed the surge at least partly on AI agents, saying attacks almost certainly used free tools like Artex and CyberStrikeAI to exploit known vulnerabilities. Organizations should be prepared to take systems offline to contain attacks. The agency found evidence of over 1,000 incidents involving AI agents.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure",
-   "published": "2026-12-17T00:00:00Z",
-   "added": "2026-12-17T11:00:47Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1595",
-     "name": "Active Scanning"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "549ea2e5d4",
-   "headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
-   "summary": "Ping Identity PingAM contains an incomplete input validation flaw allowing attackers to register reserved usernames and gain temporary elevated access on default deployments with self-service registration exposed. The vulnerability affects PingIDM and ForgeOps deployments. CISA added it to the Known Exploited Vulnerabilities catalog with a federal patching deadline of December 20. Administrators should apply vendor mitigations immediately per BOD 26-04 guidance.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-133146"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "published": "2026-12-17T00:00:00Z",
-   "added": "2026-12-17T20:30:44Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-133146": {
-     "kev": true,
-     "cvss": 9.5,
-     "sev": "critical",
-     "desc": "An improper validation vulnerability exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
-     "epss0": 0.0085,
-     "epss": 0.02874,
-     "pct": 0.87665,
-     "disclosed": "2026-12-17",
-     "vendor": "Ping Identity",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "PingAM",
-       "affected": [
-        "8.1.0 to 8.1.1",
-        "8.0.0 to 8.0.2",
-        "7.5.0 to 7.5.3",
-        "7.4.0 to 7.4.2",
-        "7.3.0 to 7.3.3",
-        "7.2.0 to 7.2.2"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "PingAM 8.1.0 to 8.1.1, 8.0.0 to 8.0.2, 7.5.0 to 7.5.3, 7.4.0 to 7.4.2 and 4 more",
-     "advisory": "https://support.pingidentity.com/s/article/SECADV202609-Privilege-Escalation-through-Self-Service-Registration-in-PingAM-and-ForgeOps-Platform-deployments",
-     "cna_cvss": 9.5,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
-     "rec_at": "2026-12-23T22:00:51Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-17T20:30:44Z",
-   "thread": "CVE-2026-133146",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.5",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-17",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 20"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-17T00:00:00Z",
-     "id": "549ea2e5d4",
-     "headline": "CISA adds Ping Identity PingAM flaw to KEV catalog",
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146"
-    },
-    {
-     "at": "2026-12-18T08:56:08Z",
-     "id": "73d77e45cf",
-     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "merged": [
-    "73d77e45cf"
-   ]
   }
  ]
 }
