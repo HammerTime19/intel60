@@ -9802,6 +9802,13 @@
 "sev": "critical",
 "summary": "An attacker compromised 4,837 GitHub accounts and injected a secret stealer into at least 1,806 repositories. The malicious code targeted CI workflow credentials and cloud secrets accessible to those pipelines. GitHub and the security community are investigating the scope of compromised repositories and affected organizations. Users should rotate compromised credentials and review repository access logs immediately."
 },
+"419584889c": {
+"cves": [],
+"date": "2026-12-31",
+"headline": "European banks shut off online services as cyberattacks surge",
+"sev": "critical",
+"summary": "At least 18 banks in six European countries restricted online services over two weeks, some after breaches and others as a precaution. In the Netherlands, BNG Bank confirmed a security incident, and its portal stays down until at least December 31, leaving some municipal allowance recipients unpaid. In Italy, CSE confirmed a Christmas cyberattack that blocked about five million customers from online banking."
+},
 "4197e6ee02": {
 "cves": [
 "CVE-2026-113960",

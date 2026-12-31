@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:00:43Z",
+ "updated": "2026-12-31T10:30:45Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -489,7 +489,12 @@
    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
    "published": "2026-12-31T01:18:44Z",
    "added": "2026-12-31T02:30:59Z",
-   "also": [],
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+    }
+   ],
    "proven": true,
    "source_title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
    "text_marks": [
@@ -818,6 +823,79 @@
    ],
    "timeline": [],
    "reread": true
+  },
+  {
+   "id": "419584889c",
+   "headline": "European banks shut off online services as cyberattacks surge",
+   "summary": "At least 18 banks in six European countries restricted online services over two weeks, some after breaches and others as a precaution. In the Netherlands, BNG Bank confirmed a security incident, and its portal stays down until at least December 31, leaving some municipal allowance recipients unpaid. In Italy, CSE confirmed a Christmas cyberattack that blocked about five million customers from online banking.",
+   "severity": "critical",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Record",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+   "published": "2026-12-31T00:00:00Z",
+   "added": "2026-12-31T10:30:43Z",
+   "also": [],
+   "proven": true,
+   "source_title": "European banks shut off online services as cyberattacks surge",
+   "text_marks": [
+    "bdfbf075",
+    "b972d76e",
+    "313ef0f1",
+    "fb35459c",
+    "95dac091",
+    "c09d56ca",
+    "7230d798",
+    "505e8c1d",
+    "777eca31",
+    "5fafd17f",
+    "2f7de67c",
+    "362a979d",
+    "8d6c4e6e",
+    "0324f7dc",
+    "6bccaadd",
+    "feb48d5b",
+    "985ed5e5",
+    "7571bbd9",
+    "3f5b7809",
+    "db715671",
+    "84c1d980",
+    "7ded0429",
+    "b3e09ff7",
+    "aae8b1ac",
+    "764c6995",
+    "ffd126b7",
+    "da3458c6",
+    "fd525abf",
+    "8ce89ad4",
+    "aa7cf36d",
+    "5fbc62f6",
+    "b321d794",
+    "84d40bbc",
+    "c62815fd",
+    "6d43fd86",
+    "5396d99f",
+    "62755ba1",
+    "d65c9f48",
+    "6d79f2a7",
+    "401f4293",
+    "57faed2f"
+   ],
+   "reason": "Ongoing disruption of banking services in Europe and of some municipal payments ",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "critical",
+   "rated_by": "ai",
+   "why": [
+    "Ongoing disruption of banking services in Europe and of some municipal payments "
+   ],
+   "timeline": []
   },
   {
    "id": "9328bc3880",
@@ -7738,7 +7816,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-30T22:00:44Z",
+     "rec_at": "2026-12-31T10:30:43Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
