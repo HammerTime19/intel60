@@ -5266,8 +5266,9 @@
 "CVE-2026-149118": {
 "advisory": "https://lists.apache.org/thread.html/6lfpmrkq32xy9k93md6k12jyjo7fnltq",
 "affects": "Apache ActiveMQ HTTP and 3 more products",
+"cna_cvss": 8.1,
 "cvss": 8.1,
-"date": "2026-12-28",
+"date": "2026-12-31",
 "desc": "Apache ActiveMQ does not sufficiently restrict transport-factory selection during WebSocket subprotocol negotiation. A remote, unauthenticated attacker with access to an enabled WebSocket (WS or WSS) connector can submit a crafted HTTP upgrade request that causes the broker to invoke unintended transport factories and load attacker-controlled broker configuration. This may lead to arbitrary code execution with the privileges of the broker process. The vulnerable processing occurs before broker authentication and authorization, so those controls do not prevent exploitation. A WS or WSS…",
 "disclosed": "2026-12-27",
 "epss": 0.29311,
@@ -5328,6 +5329,7 @@
 ],
 "rec_at": true,
 "sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
 "vendor": "Apache Software Foundation"
 },
 "CVE-2026-149137": {
@@ -6678,7 +6680,7 @@
 "affects": "NG, MF before 26.0.8, before 25.0.15",
 "cna_cvss": 7.5,
 "cvss": 7.5,
-"date": "2026-12-29",
+"date": "2026-12-31",
 "desc": "Installations upgraded from versions earlier than 22.1.1 may retain a legacy configuration that allows card number conversion scripts to run that have not been explicitly allowlisted. This allows an attacker who can supply and enable a card number conversion script in any allowed location to execute arbitrary code with the privileges of the Application Server account.",
 "disclosed": "2026-12-28",
 "epss": 0.00844,
@@ -6709,7 +6711,7 @@
 "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
 "cna_cvss": 9.3,
 "cvss": 9.8,
-"date": "2026-12-29",
+"date": "2026-12-31",
 "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
 "disclosed": "2026-12-28",
 "epss": 0.01446,
@@ -6733,6 +6735,36 @@
 "rec_at": true,
 "sev": "critical",
 "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+"vendor": "Halo Service Solutions"
+},
+"CVE-2026-160778": {
+"advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+"affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
+"cna_cvss": 9.2,
+"cvss": 8.1,
+"date": "2026-12-31",
+"desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains a missing authorization vulnerability in the anonymous /api/kbarticle/vote endpoint, where the ticket created from negative knowledge base article feedback accepts additional actions supplied in the request and processes them with permission checks skipped. Unauthenticated attackers can exploit this on instances with the required feedback configuration to perform privileged actions without authentication.",
+"disclosed": "2026-12-28",
+"epss": 0.01049,
+"fixed_in": "2.250.115, 2.264.9",
+"kev": false,
+"product_count": 1,
+"products": [
+{
+"affected": [
+"before 2.250.115",
+"2.251.0 to before 2.264.9"
+],
+"fixed": [
+"2.250.115",
+"2.264.9"
+],
+"name": "HaloPSA"
+}
+],
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
 "vendor": "Halo Service Solutions"
 },
 "CVE-2026-161211": {
@@ -6910,6 +6942,61 @@
 "solution": "Update the WordPress Elementor Pro Plugin to the latest available version (at least 4.2.2).",
 "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
 "vendor": "Elementor"
+},
+"CVE-2026-34197": {
+"advisory": "https://activemq.apache.org/security-advisories.data/CVE-2026-34197-announcement.txt",
+"affects": "Apache ActiveMQ Broker and 2 more products",
+"cna_cvss": 8.8,
+"cvss": 8.8,
+"date": "2026-12-31",
+"desc": "Improper Input Validation, Improper Control of Generation of Code ('Code Injection') vulnerability in Apache ActiveMQ Broker, Apache ActiveMQ. Apache ActiveMQ Classic exposes the Jolokia JMX-HTTP bridge at /api/jolokia/ on the web console. The default Jolokia access policy permits exec operations on all ActiveMQ MBeans (org.apache.activemq:*), including BrokerService.addNetworkConnector(String) and BrokerService.addConnector(String). An authenticated attacker can invoke these operations with a crafted discovery URI that triggers the VM transport's brokerConfig parameter to load a remote…",
+"disclosed": "2026-04-07",
+"due": "2026-04-30",
+"epss": 0.98559,
+"fixed_in": "5.19.4, 6.2.3",
+"kev": true,
+"kev_added": "2026-04-16",
+"product_count": 3,
+"products": [
+{
+"affected": [
+"before 5.19.4",
+"6.0.0 to before 6.2.3"
+],
+"fixed": [
+"5.19.4",
+"6.2.3"
+],
+"name": "Apache ActiveMQ Broker"
+},
+{
+"affected": [
+"before 5.19.4",
+"6.0.0 to before 6.2.3"
+],
+"fixed": [
+"5.19.4",
+"6.2.3"
+],
+"name": "Apache ActiveMQ All"
+},
+{
+"affected": [
+"before 5.19.4",
+"6.0.0 to before 6.2.3"
+],
+"fixed": [
+"5.19.4",
+"6.2.3"
+],
+"name": "Apache ActiveMQ"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Apache Software Foundation"
 },
 "CVE-2026-35273": {
 "cvss": 9.8,
@@ -12324,6 +12411,19 @@
 "headline": "HMRC breach: 8.5M unnotified after unpatched Oracle flaw exploited",
 "sev": "critical",
 "summary": "British tax agency HMRC learned in March 2023 of an unpatched Oracle WebLogic flaw, CVE-2017-10271, disclosed in 2017, and decided not to fix it then. Attackers later exploited it to steal names and addresses of 8.5 million people from call center records. HMRC was alerted to the breach in January 2024 and has not notified those affected. The Information Commission reprimanded HMRC for violating data protection law."
+},
+"928245ecb2": {
+"cves": [
+"CVE-2026-160777",
+"CVE-2026-160778",
+"CVE-2026-160621",
+"CVE-2026-34197",
+"CVE-2026-149118"
+],
+"date": "2026-12-31",
+"headline": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+"sev": "high",
+"summary": "An AI-assisted operation abused HaloPSA's anonymous ticket-creation API on December 3, 2026, 24 days before the Halo2Shell exploit chain was disclosed. Threat intelligence firm Lupovis linked the activity to Numa, an AI agent harness likely used by a Russian-speaking operator. Organizations are advised to patch to the latest version, and Halo recommends keeping unauthenticated functionality disabled as a precaution while hardening continues."
 },
 "92db407f26": {
 "cves": [
