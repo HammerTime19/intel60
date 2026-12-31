@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:31:14Z",
+ "updated": "2026-12-31T09:02:11Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -53,17 +53,311 @@
  },
  "cards": [
   {
+   "id": "e18599940c",
+   "headline": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "summary": "Anthropic detected and blocked attempts to breach its systems in a cyberattack similar to the incident Google disclosed this week, Reuters reported. Reuters, citing a source, reported the attempts. There is no evidence of material impact, with no source code, customer or employee data, models or model weights stolen or accessed without authorization.",
+   "severity": "high",
+   "category": "Threat actor",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "published": "2026-12-31T08:51:31Z",
+   "added": "2026-12-31T09:01:29Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "text_marks": [
+    "d8896fa1",
+    "789d9218",
+    "03d51305",
+    "8ecca248",
+    "3bb7fb1f",
+    "5532bbcf",
+    "941b056c",
+    "9179e8d0",
+    "c52bd15e",
+    "2a22b4b1",
+    "9d31547b"
+   ],
+   "reason": "Attempt blocked, no evidence of data theft",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Attempt blocked, no evidence of data theft"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "8e0376cbfe",
+   "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "summary": "CISA added eight actively exploited flaws to its KEV catalog, covering Trellix HX Console, VMware vCenter and PaperCut NG and MF. Three Trellix HX flaws, including CVE-2026-13403 with CVSS 10.0, can be chained for unauthenticated code execution, and Trellix says they were used as zero-days against a small number of customers.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-13403",
+    "CVE-2026-107105",
+    "CVE-2026-107101"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "published": "2026-12-23T06:47:22Z",
+   "added": "2026-12-23T07:00:54Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ],
+   "reason": "Critical flaws exploited in the wild on security appliances",
+   "thread": "CVE-2026-13403",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-23T06:47:22Z",
+    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-13403": {
+     "kev": true,
+     "epss": 0.00679,
+     "pct": 0.54019,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+     "rec_at": "2026-12-31T09:02:04Z",
+     "epss0": 0.00679,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-107105": {
+     "kev": true,
+     "epss": 0.00798,
+     "pct": 0.58412,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-31T09:02:04Z",
+     "epss0": 0.00702,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    },
+    "CVE-2026-107101": {
+     "kev": true,
+     "epss": 0.00808,
+     "pct": 0.58717,
+     "cvss": 9.2,
+     "sev": "critical",
+     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
+     "disclosed": "2026-12-14",
+     "vendor": "Trellix",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "Trellix HX Console",
+       "affected": [
+        "10.0.5 and all prior versions"
+       ],
+       "fixed": []
+      }
+     ],
+     "affects": "Trellix HX Console 10.0.5 and all prior versions",
+     "advisory": "https://support.trellix.com/s/article/000015975",
+     "cna_cvss": 9.2,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
+     "rec_at": "2026-12-31T09:02:04Z",
+     "epss0": 0.00699,
+     "kev_added": "2026-12-30",
+     "due": "2027-01-02",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-23T07:01:07Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 10.0",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-23",
+     "type": "exploited",
+     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24",
+     "type": "story",
+     "text": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "at": "2026-12-30",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 2"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-23T06:47:22Z",
+     "id": "8e0376cbfe",
+     "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "at": "2026-12-24T09:24:16Z",
+     "id": "d888781c5a",
+     "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    },
+    {
+     "at": "2026-12-31T08:48:35Z",
+     "id": "1ac00fd234",
+     "headline": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    }
+   ],
+   "merged": [
+    "d888781c5a",
+    "1ac00fd234"
+   ],
+   "text_at": "2026-12-31T08:48:35Z",
+   "updated": "2026-12-31T08:48:35Z",
+   "proven": true,
+   "source_title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "text_marks": [
+    "285b3818",
+    "4c869ab4",
+    "188c664e",
+    "18e785f2",
+    "ccd7f0d7",
+    "7236267b",
+    "52ca96a4",
+    "3f2a6be6",
+    "03db0803",
+    "6246ac05",
+    "1289e0a5",
+    "8ad89cac",
+    "56ac44b1",
+    "1944cd0a",
+    "99f72191"
+   ]
+  },
+  {
+   "id": "b0f0f1532c",
+   "headline": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "summary": "Google is rolling out hybrid post-quantum key exchange X25519MLKEM768 as the preferred TLS 1.3 key exchange on supported Android 12 and newer devices. When the hybrid method cannot be negotiated, Android will fall back to P-384, X25519 and P-256, and will phase out trust in public P-256 CA roots and intermediates shortly after Chrome's March 15, 2027 change.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "published": "2026-12-31T08:34:19Z",
+   "added": "2026-12-31T09:01:29Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "text_marks": [
+    "6dcb730e",
+    "f0d4756d",
+    "74d3facc",
+    "45929b6f",
+    "2b1ece15",
+    "4ad66f58",
+    "167d64dd",
+    "b8a70c6b",
+    "f00be7b4",
+    "e35d4d6b",
+    "82e2b48b",
+    "2fd1e25a"
+   ],
+   "reason": "Vendor post-quantum migration update",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Vendor post-quantum migration update"
+   ],
+   "timeline": []
+  },
+  {
    "id": "8eed2712fa",
-   "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
-   "summary": "NIST has deprecated P-256 and Ed25519 and will disallow them for new signatures and key establishment after December 31, 2027, eight years earlier than its October plan. Five US agencies say DSA, deprecated Diffie-Hellman groups and elliptic-curve pairing cryptography should be mitigated immediately. The statement cites discoveries by US AI labs as a risk, but names no labs or findings and documents no attack on a deployed system.",
+   "headline": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "summary": "The NSA, CISA, NIST, ONCD and ODNI named public-key algorithms that organizations should replace first after OpenAI and Anthropic said AI-assisted research found weaknesses in their underlying mathematics. The government considers DSA, deprecated Diffie-Hellman groups and elliptic curve pairing-based cryptography the most vulnerable and recommends immediate mitigation. They also urged faster migration from prime-field curves other than P-384 and P-521.",
    "severity": "info",
    "category": "Policy",
    "cves": [],
    "watch": [
     "Exchange"
    ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
    "published": "2026-12-30T22:00:00Z",
    "added": "2026-12-30T22:30:54Z",
    "also": [
@@ -78,13 +372,17 @@
     {
      "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
     }
    ],
    "roundup": true,
    "ai_severity": "info",
    "rated_by": "ai",
    "why": [
-    "Policy guidance; no attack on deployed systems is documented"
+    "Government guidance on cryptographic migration; the AI companies previously said"
    ],
    "timeline": [
     {
@@ -107,6 +405,13 @@
      "text": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "story",
+     "text": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
     }
    ],
    "stories": [
@@ -130,52 +435,47 @@
      "headline": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
      "source": "The Hacker News",
      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+     "at": "2026-12-31T08:33:19Z",
+     "id": "d5d62ae291",
+     "headline": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
     }
    ],
    "merged": [
     "22494c23da",
-    "d5dcffe004"
+    "d5dcffe004",
+    "d5d62ae291"
    ],
-   "text_at": "2026-12-31T02:17:50Z",
-   "updated": "2026-12-31T02:17:50Z",
+   "text_at": "2026-12-31T08:33:19Z",
+   "updated": "2026-12-31T08:33:19Z",
    "proven": true,
-   "source_title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "source_title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
    "text_marks": [
-    "fd705e52",
-    "03af352e",
-    "2fb90088",
-    "a2399bd9",
-    "3a566d4e",
-    "be725cf1",
-    "019c3982",
-    "a2287d5a",
-    "be197f7f",
-    "994d6bb5",
-    "d5466382",
-    "bd705b50",
-    "2bb915d7",
-    "d7e40300",
-    "91caa704",
-    "f802f2f6",
-    "ff9bf4de",
-    "cee057d4",
-    "89870833",
-    "5d72f554",
-    "bb81d626",
-    "743888a2",
-    "8c61b70f",
-    "750bc4e5",
-    "3e2aa07e",
-    "2a26ffea",
-    "7dc2b6b0",
-    "5020be00",
-    "39f71977",
-    "e560fb8d",
-    "1ee256b4",
-    "ea14d69a",
-    "c14b9b50"
+    "1a5d5373",
+    "bea788c3",
+    "c4adc7f6",
+    "59b7c44e",
+    "f4c19a46",
+    "55186a41",
+    "08a7f9c2",
+    "2d82d81c",
+    "84097efb",
+    "3d9b38e4",
+    "5d83453c",
+    "49ae6389",
+    "e1dabcdb",
+    "6854b6d9",
+    "cc4550e9",
+    "313ea476",
+    "07f2b0ba",
+    "ddadfbde",
+    "019778bb",
+    "044ae2c5"
    ],
-   "reason": "Policy guidance; no attack on deployed systems is documented"
+   "reason": "Government guidance on cryptographic migration; the AI companies previously said"
   },
   {
    "id": "f4e48ab6d4",
@@ -1020,187 +1320,6 @@
    ],
    "timeline": [],
    "reread": true
-  },
-  {
-   "id": "8e0376cbfe",
-   "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-   "summary": "Trellix HX appliances are under active exploitation, according to European cybersecurity agencies. Three critical flaws are affected: CVE-2026-13403 (CVSS 10.0, SSRF enabling command execution on the HX Console), CVE-2026-107105 and CVE-2026-107101 (CVSS 9.2, authentication bypasses). All can be exploited without authentication. Trellix confirmed zero-day exploitation on December 5, cited reports from a small number of customers, and released patches.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-13403",
-    "CVE-2026-107105",
-    "CVE-2026-107101"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-   "published": "2026-12-23T06:47:22Z",
-   "added": "2026-12-23T07:00:54Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    }
-   ],
-   "reason": "Critical flaws exploited in the wild on security appliances",
-   "thread": "CVE-2026-13403",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-23T06:47:22Z",
-    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-13403": {
-     "kev": true,
-     "epss": 0.00679,
-     "pct": 0.54019,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "An unauthenticated user executes arbitrary commands on the Trellix HX Console 10.0.5, it exposes a PDF generation endpoint and that can be accessed without authentication by supplying an arbitrary code query parameter which causes the server side request forgery.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.00679,
-     "kev_added": "2026-12-30",
-     "due": "2027-01-02",
-     "ransomware": false
-    },
-    "CVE-2026-107105": {
-     "kev": true,
-     "epss": 0.00798,
-     "pct": 0.58412,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An unauthenticated remote attacker with access to an HX Console 10.0.5, may send specially-crafted data to the HX console which bypasses all authorization controls across the application. This bypass enables uploading arbitrary files to the security content update directory with no restrictions.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.00702,
-     "kev_added": "2026-12-30",
-     "due": "2027-01-02",
-     "ransomware": false
-    },
-    "CVE-2026-107101": {
-     "kev": true,
-     "epss": 0.00808,
-     "pct": 0.58717,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "An authentication bypass via host header injection vulnerability, exists in HX version 10.0.5. It leads to the attacker gaining the protected information.",
-     "disclosed": "2026-12-14",
-     "vendor": "Trellix",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Trellix HX Console",
-       "affected": [
-        "10.0.5 and all prior versions"
-       ],
-       "fixed": []
-      }
-     ],
-     "affects": "Trellix HX Console 10.0.5 and all prior versions",
-     "advisory": "https://support.trellix.com/s/article/000015975",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:N/SC:N/SI:H/SA:N",
-     "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.00699,
-     "kev_added": "2026-12-30",
-     "due": "2027-01-02",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-23T07:01:07Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 10.0",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-23",
-     "type": "exploited",
-     "text": "Trellix HX appliances hit by zero-day; critical flaws patched",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24",
-     "type": "story",
-     "text": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    },
-    {
-     "at": "2026-12-30",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Jan 2"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-23T06:47:22Z",
-     "id": "8e0376cbfe",
-     "headline": "Trellix HX appliances hit by zero-day; critical flaws patched",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-    },
-    {
-     "at": "2026-12-24T09:24:16Z",
-     "id": "d888781c5a",
-     "headline": "Attackers exploit three critical Trellix HX flaws, one CVSS 10.0",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
-    }
-   ],
-   "merged": [
-    "d888781c5a"
-   ],
-   "text_at": "2026-12-24T09:24:16Z",
-   "updated": "2026-12-30T16:01:02Z"
   },
   {
    "id": "365b839985",
@@ -2298,7 +2417,7 @@
      "affects": "UI-TARS-desktop",
      "cna_cvss": 10.0,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.00534
     },
     "CVE-2026-95855": {
@@ -2323,7 +2442,7 @@
      "affects": "mcp-server-circleci < 0.17.0",
      "cna_cvss": 9.0,
      "vector": "CVSS:4.0/AV:N/AC:H/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.004
     },
     "CVE-2026-77359": {
@@ -2348,7 +2467,7 @@
      "affects": "jupyter-mcp-server < 1.0.3",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.01097
     },
     "CVE-2025-66414": {
@@ -2373,7 +2492,7 @@
      "affects": "typescript-sdk < 1.24.0",
      "cna_cvss": 7.6,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.00544
     }
    },
@@ -7972,7 +8091,7 @@
      "affects": "Ninja Forms - File Uploads 3.3.26 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.63992
     },
     "CVE-2026-5718": {
@@ -7997,7 +8116,7 @@
      "affects": "Drag and Drop Multiple File Upload for Contact Form 7 1.3.9.7 and earlier",
      "cna_cvss": 8.1,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.05288
     },
     "CVE-2026-13001": {
@@ -8022,7 +8141,7 @@
      "affects": "Podlove Podcast Publisher 4.5.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.03771
     },
     "CVE-2026-18351": {
@@ -8047,7 +8166,7 @@
      "affects": "Drag and Drop File Upload for Elementor Forms 1.6.0 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.03734
     },
     "CVE-2026-15748": {
@@ -8072,7 +8191,7 @@
      "affects": "Forminator Forms – Contact Form, Payment Form & Custom Form Builder 1.56.1 and earlier",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T21:00:36Z",
+     "rec_at": "2026-12-31T09:02:04Z",
      "epss0": 0.06138
     },
     "CVE-2026-32475": {
@@ -16307,135 +16426,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "7829509fb2",
-   "headline": "Critical Barracuda ESG flaw exploited to gain root access",
-   "summary": "Attackers exploited CVE-2026-151754 (CVSS 9.2) in Barracuda Email Security Gateway appliances to gain root access, install malware, and erase logs without authentication. The command injection flaw affects all firmware versions before 9.4.0.033 and requires network access to the appliance's web interface. Barracuda released patches and is contacting affected customers to check for signs of compromise including unexpected files, tasks, and log gaps.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-151754"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "published": "2026-12-17T08:36:28Z",
-   "added": "2026-12-17T09:31:02Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-151754": {
-     "kev": true,
-     "cvss": 9.2,
-     "sev": "critical",
-     "desc": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands with the privileges of the web service via causing crafted mail metadata to appear in a log processed by this endpoint. Exploitation requires the crafted log entry to be accepted and processed.",
-     "epss0": 0.01145,
-     "epss": 0.07256,
-     "pct": 0.94683,
-     "disclosed": "2026-12-16",
-     "vendor": "Barracuda Networks",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Email Security Gateway (ESG)",
-       "affected": [
-        "before 9.4.0.033"
-       ],
-       "fixed": [
-        "9.4.0.033"
-       ]
-      }
-     ],
-     "affects": "Email Security Gateway (ESG) before 9.4.0.033",
-     "fixed_in": "9.4.0.033",
-     "advisory": "https://trust.barracuda.com/security/cve-2026-151754",
-     "cna_cvss": 9.2,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-17",
-     "due": "2026-12-20",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-17T09:31:15Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-17T08:36:28Z",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-    "state": "yes"
-   },
-   "thread": "CVE-2026-151754",
-   "ai_severity": "critical",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.2",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-16",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "exploited",
-     "text": "Critical Barracuda ESG flaw exploited to gain root access",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-     "at": "2026-12-17",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Dec 20"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-17T08:36:28Z",
-     "id": "7829509fb2",
-     "headline": "Critical Barracuda ESG flaw exploited to gain root access",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-    },
-    {
-     "at": "2026-12-18T08:56:08Z",
-     "id": "73d77e45cf",
-     "headline": "CISA adds Ping Identity, Barracuda, Drupal flaws to KEV",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-    }
-   ],
-   "merged": [
-    "73d77e45cf"
-   ]
   }
  ]
 }
