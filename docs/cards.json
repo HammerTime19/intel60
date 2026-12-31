@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:31:13Z",
+ "updated": "2026-12-31T15:00:58Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -54,6 +54,63 @@
  },
  "cards": [
   {
+   "id": "d5f6fd2bba",
+   "headline": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "summary": "Italian luxury brand Brunello Cucinelli confirmed hackers stole corporate files and demanded a ransom not to publish them. The company received the demand on December 30 and is investigating links to Emperador's claimed data theft from brands including Gucci and Prada. An earlier notice said customer names, delivery addresses and order details were stolen; payment cards and logins did not appear compromised.",
+   "severity": "high",
+   "category": "Ransomware",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Record",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+   "published": "2026-12-31T14:37:00Z",
+   "added": "2026-12-31T15:00:56Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "text_marks": [
+    "8cb475d7",
+    "4e1f46be",
+    "af0eff26",
+    "72b6c06d",
+    "2e001d9b",
+    "24c6cac7",
+    "dfe10264",
+    "87f9eef5",
+    "71736b6a",
+    "2747feb2",
+    "fbb13818",
+    "a19d4b9d",
+    "453ba5ad",
+    "afefc8c4",
+    "66519c0f",
+    "679ec538",
+    "c0c3e3ea",
+    "d212db22",
+    "abb22ea0",
+    "c498fb6a",
+    "463c2577",
+    "ac65f17e",
+    "b18a3602"
+   ],
+   "reason": "Ransom demand, corporate data stolen, customer and employee data likely",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1486",
+     "name": "Data Encrypted for Impact"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Ransom demand, corporate data stolen, customer and employee data likely"
+   ],
+   "timeline": []
+  },
+  {
    "id": "c2f91f5b1a",
    "headline": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
    "summary": "France took its tax website offline and, after an intrusion into France Titres, which issues passports, IDs and licenses, suspended driver's license applications. Online tax services are suspended until January 5. The tax authority also confirmed a land registry breach detected December 23 that compromised user account details. Prime Minister Lecornu called the wave of attacks unprecedented.",
@@ -65,7 +122,12 @@
    "url": "https://therecord.media/france-cyberattacks-website-offline",
    "published": "2026-12-31T14:15:00Z",
    "added": "2026-12-31T14:31:09Z",
-   "also": [],
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    }
+   ],
    "proven": true,
    "source_title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
    "text_marks": [
@@ -6058,7 +6120,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-31T08:31:14Z",
+   "cve_checked": "2026-12-31T15:00:56Z",
    "ai_severity": "high",
    "why": [
     "exploited (CISA)",
@@ -16407,30 +16469,6 @@
     {
      "id": "T1078",
      "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "d5942b39bf",
-   "headline": "Researcher-planted packages downloaded by Fortune 500 AI agents in test",
-   "summary": "Bloom Security disclosed skill rotsquatting: rotted references in AI agent skills let attackers claim dangling package names and deliver malicious code. It found 3,749 dangling references and 2,692 registerable names. Its harmless placeholder packages were downloaded by AI agents at multiple enterprises, including Fortune 500 companies, with over 200,000 downloads recorded in 48 hours.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "published": "2026-12-17T14:49:19Z",
-   "added": "2026-12-17T15:30:57Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1195",
-     "name": "Supply Chain Compromise"
     }
    ],
    "ai_severity": "high",
