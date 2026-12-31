@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:01:02Z",
+ "updated": "2026-12-31T11:30:47Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -53,6 +53,90 @@
   ]
  },
  "cards": [
+  {
+   "id": "372ca35634",
+   "headline": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+   "summary": "An opinion piece argues automated and agentic frameworks have cut the time to weaponize new flaws from about 60 days in 2018 to under 60 minutes, while standard patch cycles take 30 to 90 days. It cites recent disclosures weakening public-key encryption and an NSA advisory of Dec. 2 urging immediate move to NIST-approved post-quantum cryptography.",
+   "severity": "info",
+   "category": "Research",
+   "cves": [],
+   "watch": [
+    "Cisco"
+   ],
+   "source": "CyberScoop",
+   "url": "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/",
+   "published": "2026-12-31T11:00:00Z",
+   "added": "2026-12-31T11:30:45Z",
+   "also": [],
+   "proven": true,
+   "source_title": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+   "text_marks": [
+    "ff237d43",
+    "961dfc30",
+    "14d067a8",
+    "f3246cc7",
+    "b900efa7",
+    "bb3af523",
+    "606834ba",
+    "3205dac7",
+    "aeaf1d11",
+    "86e4eb77",
+    "1727578b",
+    "95edc02b",
+    "9c90ac7a",
+    "19cf6489",
+    "f9eaf8f6",
+    "167e4562",
+    "473017f9",
+    "1809ba71",
+    "c66b79c3",
+    "451b4b94",
+    "5c2920c0",
+    "f3cb8534",
+    "ef6cebdd",
+    "60fc522e",
+    "98550b6f",
+    "818f9237",
+    "f6658bb0",
+    "daca027c",
+    "b16e2d26",
+    "fb6d55c4",
+    "06dcfd8d",
+    "79cdbbef",
+    "d4a9ab96",
+    "3f0c7616",
+    "06058f40",
+    "a95341e2",
+    "1581c8d5",
+    "2649036d",
+    "ebc972ed",
+    "e63c1575",
+    "1712b540",
+    "d61c24bb",
+    "013c97ed",
+    "216f3c86",
+    "0439390f",
+    "cc35576f",
+    "937e6bbd",
+    "386a0d86",
+    "9a3765c7",
+    "feecc6ac",
+    "44b59ce2",
+    "7772aa48",
+    "a451188a",
+    "64058267",
+    "c4cb6ce1",
+    "c8cdbde1"
+   ],
+   "reason": "Opinion and analysis, no specific incident",
+   "roundup": true,
+   "ai_severity": "info",
+   "rated_by": "ai",
+   "why": [
+    "Opinion and analysis, no specific incident"
+   ],
+   "timeline": []
+  },
   {
    "id": "d3b684888d",
    "headline": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
@@ -16450,35 +16534,6 @@
      "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
     }
    ]
-  },
-  {
-   "id": "ec7ab52d85",
-   "headline": "Google to pay $1 billion FTC settlement over child privacy",
-   "summary": "Google agreed to pay $1 billion to settle FTC allegations that it enabled Gemini by default for children under 13 without clear notice or parental consent. The FTC calls it the largest amount obtained for a children's privacy rule violation. Google must offer under-13 users search without AI mode and delete their personal data collected through Gemini, unless parents permit retention or schools manage deletion.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [
-    "K-12"
-   ],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-   "published": "2026-12-17T11:30:39Z",
-   "added": "2026-12-17T14:00:51Z",
-   "also": [
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/google-ai-overview-ftc"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
-    }
-   ],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
