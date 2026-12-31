@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:30:32Z",
+ "updated": "2026-12-31T06:00:53Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -16547,35 +16547,6 @@
    "merged": [
     "73d77e45cf"
    ]
-  },
-  {
-   "id": "abbda4a40d",
-   "headline": "UAE, Saudi institutions targeted by hackers for hire",
-   "summary": "A mysterious threat group is collecting data on Gulf region policies and investment strategies on behalf of unknown clients. The hackers are targeting institutions in the UAE and Saudi Arabia. No victims or specific organizations have been named. Details on attack methods and scope remain limited. Organizations should monitor for unauthorized access attempts and data exfiltration.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "published": "2026-12-17T06:00:00Z",
-   "added": "2026-12-17T06:00:36Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1598",
-     "name": "Phishing for Information"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
