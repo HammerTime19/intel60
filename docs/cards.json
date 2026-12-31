@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:00:41Z",
+ "updated": "2026-12-31T22:30:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -505,7 +505,8 @@
    "why": [
     "8.9 million unique email addresses, partial card data exposed"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "96396d344e",
@@ -547,7 +548,8 @@
    "why": [
     "Unknown user count, possible controller key compromise"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "d5f6fd2bba",
@@ -5281,7 +5283,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2026-12-31T16:01:01Z",
+   "cve_checked": "2026-12-31T22:30:36Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
