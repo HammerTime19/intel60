@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:00:40Z",
+ "updated": "2026-12-31T00:30:39Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -572,7 +572,7 @@
      "ransomware": false
     }
    },
-   "cve_checked": "2026-12-30T18:01:42Z",
+   "cve_checked": "2026-12-31T00:30:38Z",
    "ai_severity": "high",
    "why": [
     "CVE-2020-15175",
@@ -582,7 +582,8 @@
     "70% exploit odds"
    ],
    "rated_by": "rules",
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "78977cfc8b",
@@ -4144,7 +4145,7 @@
      "affects": "Apache Struts 2.1.x series, 2.3.x series",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-30T12:00:59Z",
+     "rec_at": "2026-12-31T00:30:38Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": false,
@@ -4178,7 +4179,7 @@
      "advisory": "https://www.ibm.com/support/pages/node/6206875",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
-     "rec_at": "2026-12-30T12:00:59Z",
+     "rec_at": "2026-12-31T00:30:38Z",
      "epss0": 0.71951
     }
    },
