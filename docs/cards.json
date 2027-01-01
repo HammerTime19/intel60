@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:30:48Z",
+ "updated": "2027-01-01T17:00:35Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15538,29 +15538,6 @@
    ],
    "text_at": "2026-12-18T17:44:35Z",
    "updated": "2026-12-18T17:44:35Z"
-  },
-  {
-   "id": "e37449124d",
-   "headline": "Microsoft accelerates post-quantum cryptography migration to end 2027",
-   "summary": "Microsoft announced it is moving its critical products and services to post-quantum cryptography by end of 2027, accelerated from previous timelines. The shift responds to AI discoveries of new attacks on current encryption mathematics. Microsoft is adopting hybrid cryptography, running classical and post-quantum algorithms together. It joined the Post-Quantum Cryptography Alliance and signed a joint statement with Amazon, Apple, Google, Meta and others.",
-   "severity": "info",
-   "category": "Policy",
-   "cves": [],
-   "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
-   "published": "2026-12-18T17:00:00Z",
-   "added": "2026-12-18T17:01:00Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
-    }
-   ],
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
   }
  ]
 }
