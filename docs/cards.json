@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:34:30Z",
+ "updated": "2027-01-01T13:00:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15757,26 +15757,6 @@
      "name": "User Execution"
     }
    ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "f055506286",
-   "headline": "Microsoft security scan triggered major Azure outage",
-   "summary": "An internal Microsoft security scan exposed a dormant bug in Azure Host Agent on December 13-14, causing outages across multiple regions affecting Key Vault, Kubernetes, DevOps, VMs, and databases. Over 99.9% of affected data was accessible within roughly 11 hours; full recovery took about 18.5 hours. Microsoft found no evidence of malicious activity or unauthorized access. A permanent fix rollout is expected to complete by April 2027.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Microsoft 365"
-   ],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "published": "2026-12-18T12:53:57Z",
-   "added": "2026-12-18T13:00:50Z",
-   "also": [],
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [],
