@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:30:52Z",
+ "updated": "2027-01-01T14:01:27Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,143 @@
   ]
  },
  "cards": [
+  {
+   "id": "639d5646de",
+   "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "summary": "A new iOS exploit kit named d0wnp0ur is being deployed on hacked websites in attempts to steal Safari session cookies and hijack online accounts. iVerify recommends updating to iOS or iPadOS 27.3.1 or later; older iPads that cannot upgrade to iPadOS 27 should install 26.7.4 or later.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [
+    "CVE-2026-132519"
+   ],
+   "watch": [],
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+   "published": "2027-01-01T13:31:39Z",
+   "added": "2027-01-01T14:00:49Z",
+   "also": [],
+   "proven": true,
+   "source_title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "text_marks": [
+    "82a81127",
+    "b1afe95f",
+    "2ea45ace",
+    "9a22761f",
+    "881048dd",
+    "ada376ee",
+    "0b5e2790",
+    "a18658ee",
+    "6f25c518",
+    "eed262af",
+    "24852518",
+    "1baf7cc8",
+    "a485bc7a",
+    "90b1ab81",
+    "6d4bb1e9",
+    "0629e630",
+    "ef1c8a81",
+    "dd63bdcc",
+    "9e505bf7",
+    "8980d8e6",
+    "6a57aeeb",
+    "bdaa5e4b",
+    "821544c8",
+    "c7f9d4a3",
+    "928e6a88",
+    "591d004d",
+    "e27eb1a6",
+    "b4bf0a50",
+    "0f669019",
+    "6f165904",
+    "4bae7d40",
+    "4f2f55c2"
+   ],
+   "reason": "Active exploit kit targeting iOS, attempted cookie theft, limited scale",
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-132519": {
+     "kev": false,
+     "epss": 0.00778,
+     "pct": 0.57714,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+     "disclosed": "2026-12-14",
+     "vendor": "Apple",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iPadOS",
+       "affected": [
+        "before 26.7.4"
+       ],
+       "fixed": [
+        "26.7.4"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "visionOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      }
+     ],
+     "affects": "Safari and 4 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://support.apple.com/en-us/150141",
+     "cna_cvss": 8.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "rec_at": "2027-01-01T14:01:24Z",
+     "epss0": 0.00778
+    }
+   },
+   "cve_checked": "2027-01-01T14:01:18Z",
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Active exploit kit targeting iOS, attempted cookie theft, limited scale"
+   ],
+   "timeline": []
+  },
   {
    "id": "24307db3be",
    "headline": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
@@ -201,7 +338,7 @@
   {
    "id": "e11e4fb4ad",
    "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "summary": "Foxit says attackers exploited a cross-tenant authorization flaw in its Admin Console to access customer integration settings and credentials, with the first sign of unauthorized activity dating to November 24, 2026. An emergency hotfix is out, but it does not revoke existing credentials. Customers must revoke the client secret on the Foxit SSO app registration and any older unused Foxit secrets, and check for sign-ins from 149.88.98[.]71.",
+   "summary": "Foxit says attackers exploited a cross-tenant authorization flaw in Admin Console to access customer integration settings and credentials, first seen November 24, 2026. Huntress reports one address signed in with client secrets to Foxit apps in 100 tenants on December 31. A hotfix is out but does not revoke existing credentials.",
    "severity": "high",
    "category": "Breach",
    "cves": [],
@@ -221,8 +358,9 @@
     "7ce87036",
     "f9de466f",
     "ccb3f1fb",
-    "0538690c",
-    "b35757f0",
+    "7720a9c5",
+    "bf6b4f56",
+    "9d122e48",
     "cfdff13e",
     "0af18811",
     "5fa6c1d4",
@@ -231,7 +369,8 @@
     "62cc9cb5",
     "9c9950d6",
     "d89b55ad",
-    "7a7eab4e",
+    "a5955e25",
+    "501ecfdc",
     "a3e6377f",
     "4a6bb2af",
     "ec4373a6",
@@ -245,7 +384,7 @@
     "5fcddf47",
     "d85a1dcb"
    ],
-   "reason": "Credential abuse across many Entra tenants, scope unknown",
+   "reason": "Huntress reports sign-ins to Foxit apps in 100 tenants.",
    "roundup": true,
    "attack": [
     {
@@ -256,9 +395,10 @@
    "ai_severity": "high",
    "rated_by": "ai",
    "why": [
-    "Credential abuse across many Entra tenants, scope unknown"
+    "Huntress reports sign-ins to Foxit apps in 100 tenants."
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "2d88ff376e",
@@ -315,7 +455,8 @@
    "why": [
     "Customer records and possibly exposed credentials, number unknown"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "935949db59",
@@ -622,7 +763,7 @@
      "advisory": "https://support.apple.com/en-us/150141",
      "cna_cvss": 8.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-31T19:00:51Z",
+     "rec_at": "2027-01-01T14:01:24Z",
      "epss0": 0.00778
     }
    },
@@ -2710,15 +2851,16 @@
     },
     "CVE-2026-149358": {
      "kev": true,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.3,
+     "sev": "critical",
      "rec_at": "2027-01-01T07:00:36Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026."
     }
    },
-   "cve_checked": "2027-01-01T08:00:32Z",
+   "cve_checked": "2027-01-01T14:01:24Z",
    "ai_severity": "high",
    "why": [
     "CVE-2020-15175",

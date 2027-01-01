@@ -3269,7 +3269,7 @@
 "affects": "Safari and 4 more products",
 "cna_cvss": 8.8,
 "cvss": 8.8,
-"date": "2026-12-31",
+"date": "2027-01-01",
 "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
 "disclosed": "2026-12-14",
 "epss": 0.00778,
@@ -5592,13 +5592,16 @@
 "vendor": "Apache Software Foundation"
 },
 "CVE-2026-149358": {
+"cvss": 9.3,
 "date": "2026-12-30",
+"desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
 "due": "2027-01-01",
 "kev": true,
 "kev_added": "2026-12-29",
 "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
 "ransomware": false,
-"rec_at": true
+"rec_at": true,
+"sev": "critical"
 },
 "CVE-2026-149407": {
 "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
@@ -11138,6 +11141,15 @@
 "sev": "high",
 "summary": "Three zero-click attacks called ReLeak bypass prompt injection defenses in Microsoft 365 Copilot, extracting confidential emails without user interaction. Malicious emails contain hidden instructions that Copilot parses when processing legitimate requests, exfiltrating data via image URLs, OneDrive links, or direct code execution. Microsoft patched all three paths between September and November."
 },
+"639d5646de": {
+"cves": [
+"CVE-2026-132519"
+],
+"date": "2027-01-01",
+"headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+"sev": "high",
+"summary": "A new iOS exploit kit named d0wnp0ur is being deployed on hacked websites in attempts to steal Safari session cookies and hijack online accounts. iVerify recommends updating to iOS or iPadOS 27.3.1 or later; older iPads that cannot upgrade to iPadOS 27 should install 26.7.4 or later."
+},
 "63cdf286f0": {
 "cves": [],
 "date": "2026-11-04",
@@ -14978,7 +14990,7 @@
 "date": "2027-01-01",
 "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
 "sev": "high",
-"summary": "Foxit says attackers exploited a cross-tenant authorization flaw in its Admin Console to access customer integration settings and credentials, with the first sign of unauthorized activity dating to November 24, 2026. An emergency hotfix is out, but it does not revoke existing credentials. Customers must revoke the client secret on the Foxit SSO app registration and any older unused Foxit secrets, and check for sign-ins from 149.88.98[.]71."
+"summary": "Foxit says attackers exploited a cross-tenant authorization flaw in Admin Console to access customer integration settings and credentials, first seen November 24, 2026. Huntress reports one address signed in with client secrets to Foxit apps in 100 tenants on December 31. A hotfix is out but does not revoke existing credentials."
 },
 "e12779d580": {
 "cves": [],
