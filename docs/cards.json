@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:00:42Z",
+ "updated": "2027-01-01T16:30:48Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -6891,19 +6891,20 @@
    "cve_info": {
     "CVE-2026-149358": {
      "kev": true,
-     "cvss": null,
-     "sev": null,
+     "cvss": 9.3,
+     "sev": "critical",
      "rec_at": "2027-01-01T07:00:36Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
-     "ransomware": false
+     "ransomware": false,
+     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026."
     }
    },
-   "cve_checked": "2027-01-01T10:00:44Z",
+   "cve_checked": "2027-01-01T16:30:48Z",
    "ai_severity": "high",
    "why": [
     "exploited (CISA)",
-    "not scored yet"
+    "CVSS 9.3"
    ],
    "rated_by": "rules",
    "timeline": [
