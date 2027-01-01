@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:00:54Z",
+ "updated": "2027-01-01T12:30:34Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15778,34 +15778,6 @@
    "added": "2026-12-18T13:00:50Z",
    "also": [],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "3ae866dfdd",
-   "headline": "LiteLLM proxy flaws could allow admin takeover, key theft",
-   "summary": "Five security advisories for the LiteLLM AI gateway, two rated critical (9.9 and 9.8), disclose flaws that could let attackers with any valid key gain full administrative control and read provider API keys and the master key. One critical path needed no key on older versions. Releases 1.108.33, 1.112.9, 1.113.7, and 1.114.1 fix the full set. Organizations should upgrade.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "published": "2026-12-18T12:02:23Z",
-   "added": "2026-12-18T13:00:50Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1552",
-     "name": "Unsecured Credentials"
-    },
-    {
-     "id": "T1078",
-     "name": "Valid Accounts"
-    }
-   ],
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
