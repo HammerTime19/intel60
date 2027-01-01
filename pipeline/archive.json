@@ -5592,16 +5592,63 @@
 "vendor": "Apache Software Foundation"
 },
 "CVE-2026-149358": {
+"advisory": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+"affects": "boss and 3 more products",
+"cna_cvss": 9.3,
 "cvss": 9.3,
 "date": "2026-12-30",
 "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+"disclosed": "2027-01-01",
 "due": "2027-01-01",
+"fixed_in": "Depends on the product",
 "kev": true,
 "kev_added": "2026-12-29",
 "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+"product_count": 4,
+"products": [
+{
+"affected": [
+"before 1.15.0"
+],
+"fixed": [
+"1.15.0"
+],
+"name": "boss"
+},
+{
+"affected": [
+"before 1.15.0"
+],
+"fixed": [
+"1.15.0"
+],
+"name": "boss one"
+},
+{
+"affected": [
+"before 1.15.0"
+],
+"fixed": [
+"1.15.0"
+],
+"name": "boss micro"
+},
+{
+"affected": [
+"before 1.15.0 hotfix 20260501"
+],
+"fixed": [
+"1.15.0 hotfix 20260501"
+],
+"name": "boss mini"
+}
+],
 "ransomware": false,
 "rec_at": true,
-"sev": "critical"
+"sev": "critical",
+"solution": "Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels.",
+"vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y",
+"vendor": "CAREL Industries S.p.A."
 },
 "CVE-2026-149407": {
 "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
@@ -8443,7 +8490,7 @@
 ],
 "date": "2026-12-29",
 "headline": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
-"sev": "high",
+"sev": "critical",
 "summary": "CISA added CVE-2026-149358, a use of weak credentials flaw in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog. A remote attacker with access to the web management interface can use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set points, schedules and alarms, potentially disrupting refrigeration and HVAC supervision. CISA's federal deadline is 2027-01-01."
 },
 "0bc09b4235": {

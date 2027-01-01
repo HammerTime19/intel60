@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:00:36Z",
+ "updated": "2027-01-01T19:30:33Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -11,11 +11,11 @@
    "CVE-2026-160619",
    "CVE-2026-13403",
    "CVE-2026-160777",
+   "CVE-2026-149358",
    "CVE-2026-149566",
    "CVE-2026-52728",
    "CVE-2026-145459",
    "CVE-2026-155261",
-   "CVE-2026-149358",
    "CVE-2026-149118",
    "CVE-2026-149407",
    "CVE-2026-114015",
@@ -49,6 +49,112 @@
   ]
  },
  "cards": [
+  {
+   "id": "0b1415a131",
+   "headline": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
+   "summary": "CISA added CVE-2026-149358, a use of weak credentials flaw in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog. A remote attacker with access to the web management interface can use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set points, schedules and alarms, potentially disrupting refrigeration and HVAC supervision. CISA's federal deadline is 2027-01-01.",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-149358"
+   ],
+   "watch": [],
+   "source": "CISA KEV",
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "published": "2026-12-29T00:00:00Z",
+   "added": "2026-12-29T18:31:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
+   "reason": "Listed in KEV; potential disruption of refrigeration and HVAC supervision",
+   "thread": "CVE-2026-149358",
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-149358": {
+     "kev": true,
+     "cvss": 9.3,
+     "sev": "critical",
+     "rec_at": "2027-01-01T19:30:32Z",
+     "kev_added": "2026-12-29",
+     "due": "2027-01-01",
+     "ransomware": false,
+     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+     "disclosed": "2027-01-01",
+     "vendor": "CAREL Industries S.p.A.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "boss",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss one",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss micro",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss mini",
+       "affected": [
+        "before 1.15.0 hotfix 20260501"
+       ],
+       "fixed": [
+        "1.15.0 hotfix 20260501"
+       ]
+      }
+     ],
+     "affects": "boss and 3 more products",
+     "fixed_in": "Depends on the product",
+     "solution": "Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels.",
+     "advisory": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y"
+    }
+   },
+   "cve_checked": "2027-01-01T16:30:48Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.3",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-29",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
+    },
+    {
+     "at": "2027-01-01",
+     "type": "disclosed",
+     "text": "CVE published"
+    }
+   ],
+   "updated": "2027-01-01T19:30:32Z"
+  },
   {
    "id": "639d5646de",
    "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -2748,7 +2854,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -2817,7 +2923,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -2845,7 +2951,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -2855,11 +2961,58 @@
      "kev": true,
      "cvss": 9.3,
      "sev": "critical",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
-     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026."
+     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026.",
+     "disclosed": "2027-01-01",
+     "vendor": "CAREL Industries S.p.A.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "boss",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss one",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss micro",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss mini",
+       "affected": [
+        "before 1.15.0 hotfix 20260501"
+       ],
+       "fixed": [
+        "1.15.0 hotfix 20260501"
+       ]
+      }
+     ],
+     "affects": "boss and 3 more products",
+     "fixed_in": "Depends on the product",
+     "solution": "Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels.",
+     "advisory": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y"
     }
    },
    "cve_checked": "2027-01-01T14:01:24Z",
@@ -4426,7 +4579,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4454,7 +4607,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4462,12 +4615,59 @@
     },
     "CVE-2026-149358": {
      "kev": true,
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
      "cvss": null,
-     "sev": null
+     "sev": null,
+     "disclosed": "2027-01-01",
+     "vendor": "CAREL Industries S.p.A.",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "boss",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss one",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss micro",
+       "affected": [
+        "before 1.15.0"
+       ],
+       "fixed": [
+        "1.15.0"
+       ]
+      },
+      {
+       "name": "boss mini",
+       "affected": [
+        "before 1.15.0 hotfix 20260501"
+       ],
+       "fixed": [
+        "1.15.0 hotfix 20260501"
+       ]
+      }
+     ],
+     "affects": "boss and 3 more products",
+     "fixed_in": "Depends on the product",
+     "solution": "Install Service Pack 1.15.0 (boss, boss one, boss micro; released on 10 April 2026) or Service Pack 1.15.0 hotfix 20260501 (boss mini; released on 26 May 2026), or a later release containing the fix, available through CAREL official channels.",
+     "advisory": "https://cmslr.carel.com/documents/d/global/202673_security_advisory",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:A/AU:Y"
     },
     "CVE-2026-161211": {
      "kev": true,
@@ -4498,7 +4698,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -4526,7 +4726,7 @@
      "affects": "formcreator >= 2.9.0, < 2.13.11",
      "cna_cvss": 7.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "epss0": 0.00559
     }
    },
@@ -5157,7 +5357,7 @@
      "advisory": "https://access.redhat.com/security/cve/CVE-2026-137688",
      "cna_cvss": 8.2,
      "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "epss0": 0.00303
     }
    },
@@ -5889,7 +6089,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false,
@@ -6866,58 +7066,6 @@
    "reread": true
   },
   {
-   "id": "0b1415a131",
-   "headline": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
-   "summary": "CISA added CVE-2026-149358, a use of weak credentials flaw in CAREL boss supervisors, to its Known Exploited Vulnerabilities catalog. A remote attacker with access to the web management interface can use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to set points, schedules and alarms, potentially disrupting refrigeration and HVAC supervision. CISA's federal deadline is 2027-01-01.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-149358"
-   ],
-   "watch": [],
-   "source": "CISA KEV",
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
-   "published": "2026-12-29T00:00:00Z",
-   "added": "2026-12-29T18:31:09Z",
-   "also": [],
-   "proven": true,
-   "source_title": "CISA adds CVE-2026-149358 (CAREL boss Supervisors) to KEV catalog",
-   "reason": "Listed in KEV; potential disruption of refrigeration and HVAC supervision",
-   "thread": "CVE-2026-149358",
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-149358": {
-     "kev": true,
-     "cvss": 9.3,
-     "sev": "critical",
-     "rec_at": "2027-01-01T07:00:36Z",
-     "kev_added": "2026-12-29",
-     "due": "2027-01-01",
-     "ransomware": false,
-     "desc": "CAREL boss, boss one and boss micro before Service Pack 1.15.0, and CAREL boss mini before Service Pack 1.15.0 hotfix 20260501, contain a built-in privileged service account with predictable credentials. An unauthenticated remote attacker with network access to the web management interface can obtain administrative access to the supervisor. Exploitation was observed in November 2026."
-    }
-   },
-   "cve_checked": "2027-01-01T16:30:48Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.3"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-29",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Jan 1"
-    }
-   ]
-  },
-  {
    "id": "958ed86e79",
    "headline": "CISA adds CVE-2020-15175 (GLPI Project / Teclib GLPI) to KEV catalog",
    "summary": "CISA added CVE-2020-15175, a Teclib GLPI flaw, to its Known Exploited Vulnerabilities catalog. An unauthenticated remote attacker can submit crafted parameters in the pluginimage.send.php endpoint to remove the .htaccess file protecting GLPI's files directory. This can potentially expose logs and user sessions and enable theft of administrator session credentials. CISA's federal deadline is 2027-01-01.",
@@ -6969,7 +7117,7 @@
      "affects": "glpi < 9.5.2",
      "cna_cvss": 7.4,
      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -7046,7 +7194,7 @@
      "affects": "genericobject >= 2.12.0, < 2.14.15",
      "cna_cvss": 8.9,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -7128,7 +7276,7 @@
      "affects": "validator and 1 more product",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-29",
      "due": "2027-01-01",
      "ransomware": false,
@@ -7264,7 +7412,7 @@
      "advisory": "https://psirt.global.sonicwall.com/vuln-detail/SNWLID-2026-0024",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-12-28",
      "due": "2026-12-31",
      "ransomware": false
@@ -7857,7 +8005,7 @@
      "affects": "react-server-dom-webpack and 2 more products",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2025-12-05",
      "due": "2025-12-12",
      "ransomware": true,
@@ -7885,7 +8033,7 @@
      "affects": "litellm >= 1.81.16, < 1.83.7",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-05-08",
      "due": "2026-05-11",
      "ransomware": false,
@@ -7913,7 +8061,7 @@
      "affects": "litellm >= 1.74.2, < 1.83.7",
      "cna_cvss": 8.7,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:N/SA:N",
-     "rec_at": "2027-01-01T07:00:36Z",
+     "rec_at": "2027-01-01T19:30:32Z",
      "kev_added": "2026-06-08",
      "due": "2026-06-22",
      "ransomware": false,
