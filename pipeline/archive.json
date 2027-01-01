@@ -9179,6 +9179,13 @@
 "sev": "high",
 "summary": "A new variant of SYS01 infostealer malware, distributed via Meta ads, enrolls browsers into enterprise management to force installation of a credential-stealing extension. The malware targets Gmail and Outlook credentials. Defenders should monitor for unusual browser management enrollment and block malicious Meta ads."
 },
+"24307db3be": {
+"cves": [],
+"date": "2027-01-01",
+"headline": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+"sev": "high",
+"summary": "Bradley Duncan reports a campaign distributing malware through sites impersonating legitimate software companies, including a site posing as NVIDIA Broadcast. Fake software sites served a zip archive containing a malicious Windows installer. In lab testing, the malware used an initial C2 domain over HTTPS, plus encoded/encrypted C2 traffic over TCP ports 3333 and 3334."
+},
 "2464fd9dd1": {
 "cves": [
 "CVE-2026-123218"

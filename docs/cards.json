@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:00:36Z",
+ "updated": "2027-01-01T13:30:52Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,54 @@
   ]
  },
  "cards": [
+  {
+   "id": "24307db3be",
+   "headline": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "summary": "Bradley Duncan reports a campaign distributing malware through sites impersonating legitimate software companies, including a site posing as NVIDIA Broadcast. Fake software sites served a zip archive containing a malicious Windows installer. In lab testing, the malware used an initial C2 domain over HTTPS, plus encoded/encrypted C2 traffic over TCP ports 3333 and 3334.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "SANS ISC",
+   "url": "https://isc.sans.edu/diary/rss/33666",
+   "published": "2027-01-01T13:20:57Z",
+   "added": "2027-01-01T13:30:51Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Another site impersonating a legitimate software company to distribute malware, (Fri, Jan 1st)",
+   "text_marks": [
+    "b70896bf",
+    "98b7466e",
+    "58f0eaf2",
+    "28c67905",
+    "428d1212",
+    "0f2af18e",
+    "2ca79292",
+    "8ddfeecf",
+    "d909d083",
+    "1c79d29b",
+    "ebdc5ae2",
+    "5c2194a4"
+   ],
+   "reason": "Malware campaign impersonating legitimate software companies, with at least one ",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1204",
+     "name": "User Execution"
+    },
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Malware campaign impersonating legitimate software companies, with at least one "
+   ],
+   "timeline": []
+  },
   {
    "id": "90eb99858e",
    "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
@@ -6062,7 +6110,7 @@
      "affects": "Apache Struts 2.1.x series, 2.3.x series",
      "cna_cvss": 9.8,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T01:00:36Z",
+     "rec_at": "2027-01-01T13:30:51Z",
      "kev_added": "2022-02-10",
      "due": "2022-08-10",
      "ransomware": false,
@@ -6096,7 +6144,7 @@
      "advisory": "https://www.ibm.com/support/pages/node/6206875",
      "cna_cvss": 10.0,
      "vector": "CVSS:3.0/S:C/AV:N/A:H/AC:L/PR:N/C:H/I:H/UI:N/RC:C/RL:O/E:U",
-     "rec_at": "2027-01-01T01:00:36Z",
+     "rec_at": "2027-01-01T13:30:51Z",
      "epss0": 0.71951
     }
    },
