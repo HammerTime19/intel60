@@ -1,20 +1,16 @@
 {
- "updated": "2026-12-31T23:30:55Z",
+ "updated": "2027-01-01T00:00:41Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
-   "CVE-2026-132165",
-   "CVE-2026-125615",
    "CVE-2024-37152",
    "CVE-2020-15175",
    "CVE-2026-139968",
    "CVE-2026-152654",
    "CVE-2026-161211",
    "CVE-2026-160619",
-   "CVE-2026-156441",
    "CVE-2026-13403",
    "CVE-2026-160777",
-   "CVE-2026-154269",
    "CVE-2026-149566",
    "CVE-2026-52728",
    "CVE-2026-145459",
@@ -23,7 +19,6 @@
    "CVE-2026-149118",
    "CVE-2026-149407",
    "CVE-2026-114015",
-   "CVE-2026-126983",
    "CVE-2026-160778",
    "CVE-2026-160591",
    "CVE-2026-160620",
@@ -16243,54 +16238,6 @@
     "no known attacks"
    ],
    "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "8f64ba1416",
-   "headline": "Crypto thefts hit record $10 billion, North Korea behind most",
-   "summary": "Cryptocurrency theft topped $10 billion in 2026, with North Korean groups responsible for most losses, Chainalysis says. The October Binance breach alone accounted for $6.4 billion, making it the largest cryptocurrency theft on record. Attackers relied heavily on social engineering and moved stolen stablecoins quickly to evade freezing. Authorities and private companies have frozen over $2.7 billion stolen from Binance.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
-   "published": "2026-12-18T00:00:00Z",
-   "added": "2026-12-18T09:30:45Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1203",
-     "name": "Exploitation for Client Execution"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "da5dc26b98",
-   "headline": "At least 22 UK brands report breaches in 10 days",
-   "summary": "At least 22 British brands including Sainsbury's, Boots, and Travelodge notified customers of cyber incidents in December, with hackers potentially obtaining personal data, from home addresses to medical prescriptions, often through compromised third-party service providers. Major breaches involved marketing platform Yotpo and payment processor Apexx, affecting airlines including Ryanair and Virgin Atlantic. The UK's NCSC reported a surge in AI-assisted cyberattacks since September.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Record",
-   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
-   "published": "2026-12-18T00:00:00Z",
-   "added": "2026-12-18T11:30:49Z",
-   "also": [],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
    "timeline": []
   }
  ]
