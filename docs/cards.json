@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:00:35Z",
+ "updated": "2027-01-01T17:30:31Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -333,7 +333,8 @@
    "why": [
     "Unintended data sharing with a fraud detection vendor."
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "e11e4fb4ad",
@@ -5644,7 +5645,7 @@
     "CVE-2026-157642": {
      "kev": false,
      "epss": 0.00835,
-     "pct": 0.59633,
+     "pct": 0.59658,
      "cvss": null,
      "sev": null,
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack_reasm: do not set transport header to fragment header nf_ct_frag6_reasm() resets the transport header to the fragment header, this is confusing the stack in case an IPv6 extension header precedes the fragment header. Do not use the transport header when dealing with fragments, simply adjust the transport header after the frag_hdr is removed on reassembly if it was set. Heavily based on patch by Ryosuke Iwahashi.",
@@ -5677,7 +5678,7 @@
     "CVE-2026-139281": {
      "kev": false,
      "epss": 0.01743,
-     "pct": 0.79197,
+     "pct": 0.79216,
      "cvss": 9.1,
      "sev": "critical",
      "desc": "In the Linux kernel, the following vulnerability has been resolved: netfilter: nf_conntrack: avoid truncating IPv6 nexthdr offset find_prev_fhdr() returns the offset of the Next Header field before an IPv6 Fragment header through an int pointer, but stores the offset in a u8 local. An extension header chain can put this field beyond byte 255, causing the offset to wrap before it is saved in the fragment queue. Reassembly later uses the wrapped value to update the preceding Next Header field. This overwrites another byte in the IPv6 header chain and can make conntrack parse a different…",
@@ -5708,7 +5709,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2027-01-01T11:01:03Z",
+   "cve_checked": "2027-01-01T17:30:31Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
