@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:00:36Z",
+ "updated": "2027-01-01T18:30:44Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -280,7 +280,8 @@
    "why": [
     "Malicious signed templates in the Nuclei scanner, credentials exfiltrated"
    ],
-   "timeline": []
+   "timeline": [],
+   "reread": true
   },
   {
    "id": "0897eed15c",
