@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:00:44Z",
+ "updated": "2027-01-01T10:30:31Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15860,65 +15860,6 @@
    ],
    "rated_by": "rules",
    "timeline": []
-  },
-  {
-   "id": "35d88e5af9",
-   "headline": "Deloitte breach exposes 389,000 employee payroll records",
-   "summary": "Deloitte confirmed attackers stole payroll data for 389,450 employees in a September breach discovered on September 21, 2026. Exposed information includes names, Social Security numbers, dates of birth, compensation, and banking details. No clients or client systems were affected. Deloitte immediately blocked access, investigated with external cybersecurity experts, and notified law enforcement. No extortion group has claimed responsibility.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "published": "2026-12-14T10:40:07Z",
-   "added": "2026-12-14T11:00:45Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": [
-    {
-     "at": "2026-12-14",
-     "type": "story",
-     "text": "Deloitte breach exposes US employee payroll and personal data",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-    },
-    {
-     "at": "2026-12-18",
-     "type": "story",
-     "text": "Deloitte breach exposes 389,000 employee payroll records",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-14T10:40:07Z",
-     "id": "35d88e5af9",
-     "headline": "Deloitte breach exposes US employee payroll and personal data",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/"
-    },
-    {
-     "at": "2026-12-18T10:20:40Z",
-     "id": "f23de44869",
-     "headline": "Deloitte breach exposes 389,000 employee payroll records",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
-    }
-   ],
-   "merged": [
-    "f23de44869"
-   ],
-   "text_at": "2026-12-18T10:20:40Z",
-   "updated": "2026-12-18T10:20:40Z"
   }
  ]
 }
