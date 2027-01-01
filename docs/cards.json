@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:01:27Z",
+ "updated": "2027-01-01T14:30:41Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -3616,7 +3616,7 @@
      "advisory": "https://sourceware.org/git/?p=glibc.git;a=blob_plain;f=advisories/GLIBC-SA-2026-0033;hb=HEAD",
      "cna_cvss": 7.8,
      "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T02:30:32Z",
+     "rec_at": "2027-01-01T14:30:41Z",
      "epss0": 0.00229
     }
    },
@@ -15915,41 +15915,6 @@
     "100% exploit odds"
    ],
    "rated_by": "rules",
-   "timeline": []
-  },
-  {
-   "id": "f0c924e34c",
-   "headline": "FBI warns of fake CITA Lab North Korean crypto front",
-   "summary": "The FBI identified CITA Lab as a fake blockchain infrastructure company used by North Korean hacking group TraderTraitor to target cryptocurrency and DevOps employees since July 2026. Victims were lured through fraudulent job interviews and code review tests that installed malware, enabling credential theft and cryptocurrency theft. The campaign compromised employees at multiple crypto firms with access to critical systems.",
-   "severity": "high",
-   "category": "Threat actor",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "The Record",
-   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
-   "published": "2026-12-18T14:20:00Z",
-   "added": "2026-12-18T14:30:43Z",
-   "also": [
-    {
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1204",
-     "name": "User Execution"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
    "timeline": []
   }
  ]
