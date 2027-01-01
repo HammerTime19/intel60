@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:30:33Z",
+ "updated": "2027-01-01T23:00:37Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15308,35 +15308,6 @@
     {
      "id": "T1539",
      "name": "Steal Web Session Cookie"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "f2bf7c7ca8",
-   "headline": "Quest Diagnostics breach exposes data of 2.45 million people",
-   "summary": "Quest Diagnostics confirmed a data breach discovered October 21 exposed personal and medical data for about 2.45 million individuals through its Quanum Lab Services Manager system. Exposed data varies by person and may include names, Social Security numbers, laboratory tests, diagnosis codes, and health insurance information. The company is notifying affected individuals and providing identity monitoring services. Business operations were not materially disrupted.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [
-    "Exchange"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "published": "2026-12-18T22:41:27Z",
-   "added": "2026-12-18T23:00:45Z",
-   "also": [
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/quest-cyberattack-data-sec"
     }
    ],
    "ai_severity": "high",
