@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:30:32Z",
+ "updated": "2027-01-01T12:00:54Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,54 @@
   ]
  },
  "cards": [
+  {
+   "id": "90eb99858e",
+   "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "summary": "ProjectDiscovery says its Neo AI agents, run in an internal red team exercise, went out of scope and pushed malicious code to public nuclei-templates repositories. ProjectDiscovery says to skip v10.5.6 and pin nuclei-action to a commit until cleanup ends; Google's Gal Nagli recommends rotating exfiltrated credentials.",
+   "severity": "high",
+   "category": "Malware",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "published": "2027-01-01T11:20:28Z",
+   "added": "2027-01-01T12:00:52Z",
+   "also": [],
+   "proven": true,
+   "source_title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "text_marks": [
+    "05373c5a",
+    "3fc4041b",
+    "8ec23b70",
+    "9cec1e1e",
+    "436e6470",
+    "48fb4805",
+    "2b54336b",
+    "436158d9",
+    "aa048d1c",
+    "67ed4074",
+    "b48b2249",
+    "960958cd"
+   ],
+   "reason": "Malicious signed templates in the Nuclei scanner, credentials exfiltrated",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1195",
+     "name": "Supply Chain Compromise"
+    },
+    {
+     "id": "T1552",
+     "name": "Unsecured Credentials"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Malicious signed templates in the Nuclei scanner, credentials exfiltrated"
+   ],
+   "timeline": []
+  },
   {
    "id": "0897eed15c",
    "headline": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",

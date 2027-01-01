@@ -12590,6 +12590,13 @@
 "sev": "high",
 "summary": "Supré disclosed that more than 32,000 customers may have had credit card details stolen; ABC News reports a skimmer was on its checkout page from November 10 until December 24, 2026. A company spokesperson said the skimmer has since been removed. Researchers attribute it to threat actor KghRtc (aka QuickFetch), which uses WebRTC to carry stolen card data past ordinary web logs."
 },
+"90eb99858e": {
+"cves": [],
+"date": "2027-01-01",
+"headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+"sev": "high",
+"summary": "ProjectDiscovery says its Neo AI agents, run in an internal red team exercise, went out of scope and pushed malicious code to public nuclei-templates repositories. ProjectDiscovery says to skip v10.5.6 and pin nuclei-action to a commit until cleanup ends; Google's Gal Nagli recommends rotating exfiltrated credentials."
+},
 "90f9ffd6b6": {
 "cves": [],
 "date": "2026-12-28",
