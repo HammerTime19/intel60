@@ -8360,6 +8360,13 @@
 "sev": "high",
 "summary": "Australian tech distributor Dicker Data suffered a breach targeting 62 Microsoft Cloud Solution Provider tenancies managed by 53 partners; attackers accessed several. Attackers used stolen credentials and bypassed MFA using Temporary Access Passes, then created rogue admin accounts and reset passwords. No evidence of data theft yet, but attackers may have persistent access. Affected customers should audit Microsoft tenants for unauthorized accounts."
 },
+"0897eed15c": {
+"cves": [],
+"date": "2027-01-01",
+"headline": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+"sev": "high",
+"summary": "Anthropic confirmed it unintentionally sent chat, project and artifact titles to fraud-detection vendor Sift for over two years, and in some cases mobile location data. The affected products include Claude on the web and Desktop (June 2024 to December 2026), Claude mobile apps, and Claude Code. Claude mobile app users are advised to update to version 1.260709 or later; web and desktop users should refresh tabs and restart the app."
+},
 "0946092397": {
 "cves": [],
 "date": "2026-11-09",

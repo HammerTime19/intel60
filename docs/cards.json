@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:30:31Z",
+ "updated": "2027-01-01T11:01:07Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,59 @@
   ]
  },
  "cards": [
+  {
+   "id": "0897eed15c",
+   "headline": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "summary": "Anthropic confirmed it unintentionally sent chat, project and artifact titles to fraud-detection vendor Sift for over two years, and in some cases mobile location data. The affected products include Claude on the web and Desktop (June 2024 to December 2026), Claude mobile apps, and Claude Code. Claude mobile app users are advised to update to version 1.260709 or later; web and desktop users should refresh tabs and restart the app.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "published": "2027-01-01T10:32:44Z",
+   "added": "2027-01-01T11:00:53Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "text_marks": [
+    "fbcb7675",
+    "9b22b94d",
+    "f5f0c00c",
+    "1280dd08",
+    "c06d1b63",
+    "041ef4eb",
+    "39fb159a",
+    "e38c99c0",
+    "bee5e4d7",
+    "9984d082",
+    "47531d75",
+    "8ae3e212",
+    "aed34b6f",
+    "04a854fb",
+    "608dfa9c",
+    "3617ec58",
+    "5cf87cbc",
+    "b0a6552c",
+    "1f355c6c",
+    "10f12c98",
+    "39e6994a",
+    "9ffda071",
+    "1ffd9047",
+    "12fcd90e",
+    "cbdaa6ba",
+    "e8074a2d",
+    "8a98bf0a"
+   ],
+   "reason": "Unintended data sharing with a fraud detection vendor.",
+   "roundup": true,
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Unintended data sharing with a fraud detection vendor."
+   ],
+   "timeline": []
+  },
   {
    "id": "e11e4fb4ad",
    "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -5417,7 +5470,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2027-01-01T05:00:35Z",
+   "cve_checked": "2027-01-01T11:01:03Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",
@@ -8944,7 +8997,7 @@
      "affects": "argo-cd >= 2.9.3, < 2.9.17, >= 2.10.0, < 2.10.12, >= 2.11.0, < 2.11.3",
      "cna_cvss": 5.3,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
-     "rec_at": "2026-12-31T22:49:03Z",
+     "rec_at": "2027-01-01T11:01:03Z",
      "kev_added": "2026-12-16",
      "due": "2026-12-19",
      "ransomware": false,
