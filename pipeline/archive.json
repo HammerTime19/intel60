@@ -12691,9 +12691,9 @@
 "CVE-2026-160777"
 ],
 "date": "2026-12-29",
-"headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+"headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
 "sev": "critical",
-"summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise."
+"summary": "CISA added the HaloPSA authentication bypass CVE-2026-160777 to its Known Exploited Vulnerabilities catalog, setting a January 3, 2027 federal patch deadline. Halo urges self-hosted customers to take their instances offline and update to versions 2.250.115 (stable) and 2.264.9 (beta)."
 },
 "935ffd840a": {
 "cves": [],

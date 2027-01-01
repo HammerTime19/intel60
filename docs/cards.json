@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:00:52Z",
+ "updated": "2027-01-01T06:30:43Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,148 @@
   ]
  },
  "cards": [
+  {
+   "id": "935949db59",
+   "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "summary": "CISA added the HaloPSA authentication bypass CVE-2026-160777 to its Known Exploited Vulnerabilities catalog, setting a January 3, 2027 federal patch deadline. Halo urges self-hosted customers to take their instances offline and update to versions 2.250.115 (stable) and 2.264.9 (beta).",
+   "severity": "critical",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "published": "2026-12-29T10:25:43Z",
+   "added": "2026-12-29T10:30:47Z",
+   "also": [
+    {
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    }
+   ],
+   "reason": "Exploited in the wild; self-hosted instances need patching",
+   "thread": "CVE-2026-160777",
+   "exploited": {
+    "by": "SecurityWeek",
+    "at": "2026-12-29T10:25:43Z",
+    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-160777": {
+     "kev": true,
+     "cvss": 9.8,
+     "sev": "critical",
+     "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
+     "disclosed": "2026-12-28",
+     "vendor": "Halo Service Solutions",
+     "product_count": 1,
+     "products": [
+      {
+       "name": "HaloPSA",
+       "affected": [
+        "before 2.250.115",
+        "2.251.0 to before 2.264.9"
+       ],
+       "fixed": [
+        "2.250.115",
+        "2.264.9"
+       ]
+      }
+     ],
+     "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
+     "fixed_in": "2.250.115, 2.264.9",
+     "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
+     "cna_cvss": 9.3,
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+     "rec_at": "2027-01-01T06:30:43Z",
+     "epss0": 0.00997,
+     "epss": 0.01446,
+     "pct": 0.74947,
+     "kev_added": "2026-12-31",
+     "due": "2027-01-03",
+     "ransomware": false
+    }
+   },
+   "cve_checked": "2026-12-29T10:30:47Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (CISA)",
+    "CVSS 9.8",
+    "no login needed"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-28",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-29",
+     "type": "exploited",
+     "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "kev",
+     "text": "CISA confirmed attacks, federal patch deadline Jan 3"
+    },
+    {
+     "at": "2027-01-01",
+     "type": "story",
+     "text": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    }
+   ],
+   "updated": "2027-01-01T05:47:13Z",
+   "stories": [
+    {
+     "at": "2026-12-29T10:25:43Z",
+     "id": "935949db59",
+     "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "source": "SecurityWeek",
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    },
+    {
+     "at": "2027-01-01T05:47:13Z",
+     "id": "8b38d9f6c3",
+     "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    }
+   ],
+   "merged": [
+    "8b38d9f6c3"
+   ],
+   "text_at": "2027-01-01T05:47:13Z",
+   "proven": true,
+   "source_title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "text_marks": [
+    "35394ab7",
+    "e38dbb4a",
+    "9a7cf1a7",
+    "1e6074e9",
+    "219e6a1d",
+    "db8dcc28",
+    "db355e97",
+    "1e41b5c5",
+    "9164e607",
+    "a32e2d33",
+    "c8e9badc",
+    "9a63f5ed"
+   ]
+  },
   {
    "id": "11193879d5",
    "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -238,129 +380,6 @@
     }
    ],
    "reread": true
-  },
-  {
-   "id": "935949db59",
-   "headline": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "summary": "Threat actors began exploiting a HaloPSA zero-day, dubbed Halo2Shell and tracked as CVE-2026-160777, one day after researcher Sean Bales published a public exploit. The unauthenticated RCE chain grants SYSTEM shell access and can reset the linked administrator password. Updating to 2.250.115 (Stable) or 2.264.9 (Beta) does not protect against previous intrusions, so check self-hosted instances for compromise.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-160777"
-   ],
-   "watch": [],
-   "source": "SecurityWeek",
-   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-   "published": "2026-12-29T10:25:43Z",
-   "added": "2026-12-29T10:30:47Z",
-   "also": [],
-   "proven": true,
-   "source_title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "text_marks": [
-    "09c42ec3",
-    "1de89d71",
-    "6be292a2",
-    "5409bb27",
-    "a2108779",
-    "8bd1268c",
-    "32af7147",
-    "6cd70a9e",
-    "4e73757a",
-    "06821658",
-    "e4be270c",
-    "947b625a",
-    "bfd55a93",
-    "b0ece278",
-    "efddce1b",
-    "b85a4cc6",
-    "082728c8",
-    "f1bd127f",
-    "fc0f065d",
-    "96823f93",
-    "b36c62e4",
-    "83bc5713",
-    "2b1a7c18",
-    "b0fcd235"
-   ],
-   "reason": "Exploited in the wild; self-hosted instances need patching",
-   "thread": "CVE-2026-160777",
-   "exploited": {
-    "by": "SecurityWeek",
-    "at": "2026-12-29T10:25:43Z",
-    "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-160777": {
-     "kev": true,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "HaloPSA prior to 2.250.115, and beta builds prior to 2.264.9, contains an authentication bypass vulnerability in the /api/Tickets endpoint, where setting the Slack import flags _isimport and _importtype to slack causes an anonymous request to be treated as a trusted import. Unauthenticated attackers can submit nested extra_actions, including asset records with caller-defined custom fields whose sqllookup value runs arbitrary SQL as the HaloPSA database login, to create an Administrator API application, reset administrator passwords, and delete tickets.",
-     "disclosed": "2026-12-28",
-     "vendor": "Halo Service Solutions",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "HaloPSA",
-       "affected": [
-        "before 2.250.115",
-        "2.251.0 to before 2.264.9"
-       ],
-       "fixed": [
-        "2.250.115",
-        "2.264.9"
-       ]
-      }
-     ],
-     "affects": "HaloPSA before 2.250.115, 2.251.0 to before 2.264.9",
-     "fixed_in": "2.250.115, 2.264.9",
-     "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
-     "cna_cvss": 9.3,
-     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-31T01:31:19Z",
-     "epss0": 0.00997,
-     "epss": 0.01446,
-     "pct": 0.74947,
-     "kev_added": "2026-12-31",
-     "due": "2027-01-03",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-29T10:30:47Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (CISA)",
-    "CVSS 9.8",
-    "no login needed"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-28",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-29",
-     "type": "exploited",
-     "text": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
-    },
-    {
-     "at": "2026-12-31",
-     "type": "kev",
-     "text": "CISA confirmed attacks, federal patch deadline Jan 3"
-    }
-   ],
-   "reread": true,
-   "updated": "2026-12-31T17:00:56Z"
   },
   {
    "id": "e18599940c",
@@ -1729,7 +1748,7 @@
      "advisory": "https://status.haloservicesolutions.com/pages/incident/63ef45da7ee94905308a1a4a/6b318584f2a4d403d2308306",
      "cna_cvss": 9.3,
      "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
-     "rec_at": "2026-12-31T01:31:19Z",
+     "rec_at": "2027-01-01T06:30:43Z",
      "epss0": 0.01446,
      "kev_added": "2026-12-31",
      "due": "2027-01-03",
@@ -15781,156 +15800,6 @@
    ],
    "text_at": "2026-12-18T10:20:40Z",
    "updated": "2026-12-18T10:20:40Z"
-  },
-  {
-   "id": "1cd8a463c6",
-   "headline": "1Password attacker stole customer account data via fake job interview",
-   "summary": "An attacker used a fake job interview coding exercise to compromise a 1Password developer's personal computer and, the investigation indicates, took a GitHub token from the developer's work device. Unreviewed malicious code then exported customer account records including names, emails, and authentication metadata. The company found no evidence that encrypted vaults or their keys were accessed. It has notified affected customers and set out pipeline fixes.",
-   "severity": "high",
-   "category": "Breach",
-   "cves": [],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-   "published": "2026-12-18T06:04:58Z",
-   "added": "2026-12-18T07:00:48Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1566",
-     "name": "Phishing"
-    },
-    {
-     "id": "T1105",
-     "name": "Ingress Tool Transfer"
-    }
-   ],
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "2621a25523",
-   "headline": "Acronis Backup cPanel flaws exploited for privilege escalation",
-   "summary": "Two high-severity privilege escalation flaws in the Acronis Backup plugin for cPanel & WHM are being exploited in limited targeted attacks. CVE-2026-152070 and CVE-2026-152079 require existing local access and low privileges to exploit. Fixed build 1.9.3.1039 is available. Affected hosting providers and their customers should update immediately and verify backup protection plans remain unchanged.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-152070",
-    "CVE-2026-152079"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-   "published": "2026-12-18T06:00:54Z",
-   "added": "2026-12-18T07:00:48Z",
-   "also": [
-    {
-     "source": "CISA KEV",
-     "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079"
-    },
-    {
-     "source": "SecurityWeek",
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1548",
-     "name": "Abuse Elevation Control Mechanism"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-152070": {
-     "kev": true,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "Local privilege escalation due to improper authorization in system log collection. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
-     "epss0": 0.0014,
-     "epss": 0.00916,
-     "pct": 0.62139,
-     "disclosed": "2026-12-17",
-     "vendor": "Acronis",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Acronis Backup plugin for cPanel & WHM",
-       "affected": [
-        "before 1.9.3.1039"
-       ],
-       "fixed": [
-        "1.9.3.1039"
-       ]
-      }
-     ],
-     "affects": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039",
-     "fixed_in": "1.9.3.1039",
-     "advisory": "https://security-advisory.acronis.com/advisories/SEC-12765",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2027-01-01",
-     "ransomware": false
-    },
-    "CVE-2026-152079": {
-     "kev": true,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "Local privilege escalation due to OS command injection vulnerability. The following products are affected: Acronis Backup plugin for cPanel & WHM (Linux) before build 1.9.3.1039.",
-     "epss0": 0.00818,
-     "epss": 0.03171,
-     "pct": 0.88822,
-     "disclosed": "2026-12-17",
-     "vendor": "Acronis",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Acronis Backup plugin for cPanel & WHM",
-       "affected": [
-        "before 1.9.3.1039"
-       ],
-       "fixed": [
-        "1.9.3.1039"
-       ]
-      }
-     ],
-     "affects": "Acronis Backup plugin for cPanel & WHM before 1.9.3.1039",
-     "fixed_in": "1.9.3.1039",
-     "advisory": "https://security-advisory.acronis.com/advisories/SEC-12778",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.0/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z",
-     "kev_added": "2026-12-18",
-     "due": "2027-01-01",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2026-12-18T07:00:58Z",
-   "exploited": {
-    "by": "The Hacker News",
-    "at": "2026-12-18T06:00:54Z",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-    "state": "yes"
-   },
-   "ai_severity": "high",
-   "why": [
-    "CVE-2026-152079",
-    "exploited (CISA)",
-    "CVSS 8.8"
-   ],
-   "rated_by": "rules",
-   "timeline": []
   }
  ]
 }
