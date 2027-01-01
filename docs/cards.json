@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:30:44Z",
+ "updated": "2027-01-01T19:00:36Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15207,38 +15207,6 @@
    "added": "2026-12-18T21:30:43Z",
    "also": [],
    "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [],
-   "timeline": []
-  },
-  {
-   "id": "60eaf6ccf8",
-   "headline": "Cisco, Barracuda edge device flaws under active attack",
-   "summary": "Cisco and Barracuda edge device vulnerabilities rated maximum severity are actively exploited. CISA added the flaws to the Known Exploited Vulnerabilities catalog. Organizations should patch or replace vulnerable edge devices immediately to prevent potential unauthorized access and network compromise.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [
-    "Cisco"
-   ],
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "published": "2026-12-18T18:38:26Z",
-   "added": "2026-12-18T19:00:48Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "exploited": {
-    "by": "Dark Reading",
-    "at": "2026-12-18T18:38:26Z",
-    "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-    "state": "yes"
-   },
-   "ai_severity": "critical",
    "rated_by": "ai",
    "why": [],
    "timeline": []
