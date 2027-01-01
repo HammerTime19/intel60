@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:00:36Z",
+ "updated": "2027-01-01T07:30:59Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -49,6 +49,125 @@
   ]
  },
  "cards": [
+  {
+   "id": "e11e4fb4ad",
+   "headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "summary": "Foxit says attackers exploited a cross-tenant authorization flaw in its Admin Console to access customer integration settings and credentials, with the first sign of unauthorized activity dating to November 24, 2026. An emergency hotfix is out, but it does not revoke existing credentials. Customers must revoke the client secret on the Foxit SSO app registration and any older unused Foxit secrets, and check for sign-ins from 149.88.98[.]71.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Entra",
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "published": "2027-01-01T07:02:29Z",
+   "added": "2027-01-01T07:30:55Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "text_marks": [
+    "9f1b3e32",
+    "7ce87036",
+    "f9de466f",
+    "ccb3f1fb",
+    "0538690c",
+    "b35757f0",
+    "cfdff13e",
+    "0af18811",
+    "5fa6c1d4",
+    "6d622bd6",
+    "a212d65a",
+    "62cc9cb5",
+    "9c9950d6",
+    "d89b55ad",
+    "7a7eab4e",
+    "a3e6377f",
+    "4a6bb2af",
+    "ec4373a6",
+    "27db796a",
+    "75fa1d2c",
+    "983f349b",
+    "dceaa6a7",
+    "0832fad2",
+    "8662d4b2",
+    "9dbd3f40",
+    "5fcddf47",
+    "d85a1dcb"
+   ],
+   "reason": "Credential abuse across many Entra tenants, scope unknown",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Credential abuse across many Entra tenants, scope unknown"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "2d88ff376e",
+   "headline": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "summary": "Zapier disclosed that an attacker used a team member's account to query its Looker analytics tool and access customer records and Zap configuration data between March 30 and July 27, 2026. Exposed data includes names, email addresses, hashed passwords and some support ticket content. Zapier advises customers to rotate and revoke any credentials entered directly into Zap steps.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [
+    "Exchange"
+   ],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "published": "2027-01-01T06:54:38Z",
+   "added": "2027-01-01T07:30:55Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "text_marks": [
+    "bba0e3f3",
+    "eb23fa64",
+    "a08d29be",
+    "29d3477a",
+    "8ffcf8e5",
+    "055d6e25",
+    "f11cb9e2",
+    "082e727c",
+    "c5c492b4",
+    "82d9ea55",
+    "efc58902",
+    "8a0c01b4",
+    "314fe318",
+    "7c6b4794",
+    "7416b966",
+    "8fd13f12",
+    "fe0de6a9",
+    "3c5c94e1",
+    "8004a2be",
+    "e83c107a",
+    "ee9cdb46",
+    "b3528bb5",
+    "90423cf1"
+   ],
+   "reason": "Customer records and possibly exposed credentials, number unknown",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Customer records and possibly exposed credentials, number unknown"
+   ],
+   "timeline": []
+  },
   {
    "id": "935949db59",
    "headline": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",

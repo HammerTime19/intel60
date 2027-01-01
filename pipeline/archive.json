@@ -9430,6 +9430,13 @@
 "sev": "info",
 "summary": "Yale New Haven Health agreed to pay $7 million and overhaul its cybersecurity after a March 2025 breach, state attorneys general said. A hacker allegedly gained access after a firewall engineer temporarily disabled multifactor authentication on the VPN in October 2024. Data for about 5.83 million patients may have been accessed, including Social Security numbers."
 },
+"2d88ff376e": {
+"cves": [],
+"date": "2027-01-01",
+"headline": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+"sev": "high",
+"summary": "Zapier disclosed that an attacker used a team member's account to query its Looker analytics tool and access customer records and Zap configuration data between March 30 and July 27, 2026. Exposed data includes names, email addresses, hashed passwords and some support ticket content. Zapier advises customers to rotate and revoke any credentials entered directly into Zap steps."
+},
 "2da8441cf1": {
 "cves": [],
 "date": "2026-12-08",
@@ -14944,6 +14951,13 @@
 "headline": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
 "sev": "high",
 "summary": "Halo confirmed limited exploitation of the Halo2Shell zero-day in unpatched self-hosted HaloPSA servers, after researcher Sean Bales published a proof of concept. The flaw, which has no CVE, grants administrator access and command execution on the Windows server; researcher Sean Bales says up to SYSTEM. Hosted instances were patched. Upgrade to 2.250.115 (stable) or 2.264.9 (beta) and check for compromise; upgrading does not remove an attacker who already got in."
+},
+"e11e4fb4ad": {
+"cves": [],
+"date": "2027-01-01",
+"headline": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+"sev": "high",
+"summary": "Foxit says attackers exploited a cross-tenant authorization flaw in its Admin Console to access customer integration settings and credentials, with the first sign of unauthorized activity dating to November 24, 2026. An emergency hotfix is out, but it does not revoke existing credentials. Customers must revoke the client secret on the Foxit SSO app registration and any older unused Foxit secrets, and check for sign-ins from 149.88.98[.]71."
 },
 "e12779d580": {
 "cves": [],
