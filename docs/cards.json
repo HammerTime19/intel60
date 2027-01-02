@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:46:47Z",
+ "updated": "2027-01-02T17:52:47Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -22,7 +22,6 @@
    "CVE-2026-160778",
    "CVE-2026-160591",
    "CVE-2026-160620",
-   "CVE-2026-113897",
    "CVE-2026-160621",
    "CVE-2026-157642",
    "CVE-2026-46422",
@@ -32,13 +31,11 @@
   ],
   "older": [
    "CVE-2025-53770",
-   "CVE-2026-31431",
    "CVE-2025-55182",
    "CVE-2017-9791",
    "CVE-2026-34197",
    "CVE-2026-42271",
    "CVE-2026-42208",
-   "CVE-2026-46300",
    "CVE-2020-4429",
    "CVE-2025-53771",
    "CVE-2026-81735"
@@ -338,6 +335,290 @@
     }
    ],
    "updated": "2027-01-01T19:30:32Z"
+  },
+  {
+   "id": "d489a311f6",
+   "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released.",
+   "severity": "high",
+   "category": "Vulnerability",
+   "cves": [
+    "CVE-2026-132519",
+    "CVE-2026-113897"
+   ],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "published": "2026-12-31T18:34:16Z",
+   "added": "2026-12-31T19:00:50Z",
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    }
+   ],
+   "thread": "CVE-2026-132519",
+   "exploited": {
+    "by": "CyberScoop",
+    "at": "2026-12-31T18:34:16Z",
+    "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+    "state": "yes"
+   },
+   "attack": [
+    {
+     "id": "T1189",
+     "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
+    }
+   ],
+   "cve_info": {
+    "CVE-2026-132519": {
+     "kev": false,
+     "epss": 0.0115,
+     "pct": 0.68801,
+     "cvss": 8.8,
+     "sev": "high",
+     "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
+     "disclosed": "2026-12-14",
+     "vendor": "Apple",
+     "product_count": 5,
+     "products": [
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "iPadOS",
+       "affected": [
+        "before 26.7.4"
+       ],
+       "fixed": [
+        "26.7.4"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      },
+      {
+       "name": "visionOS",
+       "affected": [
+        "before 27.3"
+       ],
+       "fixed": [
+        "27.3"
+       ]
+      }
+     ],
+     "affects": "Safari and 4 more products",
+     "fixed_in": "Depends on the product",
+     "advisory": "https://support.apple.com/en-us/150141",
+     "cna_cvss": 8.8,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "rec_at": "2027-01-02T03:01:05Z",
+     "epss0": 0.00778
+    },
+    "CVE-2026-113897": {
+     "kev": false,
+     "epss": 0.00922,
+     "pct": 0.62314,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "This issue was addressed by removing the vulnerable code. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. A remote attacker may be able to break out of Web Content sandbox.",
+     "disclosed": "2026-10-26",
+     "vendor": "Apple",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "visionOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      }
+     ],
+     "affects": "Safari and 3 more products",
+     "fixed_in": "27.2",
+     "advisory": "https://support.apple.com/en-us/149230",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "rec_at": "2027-01-02T03:01:05Z",
+     "epss0": 0.00922
+    }
+   },
+   "cve_checked": "2026-12-31T19:00:51Z",
+   "ai_severity": "high",
+   "why": [
+    "exploited (reported by CyberScoop)",
+    "CVSS 8.8"
+   ],
+   "rated_by": "rules",
+   "timeline": [
+    {
+     "at": "2026-12-14",
+     "type": "disclosed",
+     "text": "CVE published"
+    },
+    {
+     "at": "2026-12-31",
+     "type": "exploited",
+     "text": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "at": "2027-01-01",
+     "type": "story",
+     "text": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "at": "2027-01-02",
+     "type": "story",
+     "text": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ],
+   "stories": [
+    {
+     "at": "2026-12-31T18:34:16Z",
+     "id": "d489a311f6",
+     "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "at": "2027-01-01T13:31:39Z",
+     "id": "639d5646de",
+     "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "at": "2027-01-02T01:52:58Z",
+     "id": "6f107b622a",
+     "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ],
+   "merged": [
+    "639d5646de",
+    "6f107b622a"
+   ],
+   "text_at": "2027-01-01T13:31:39Z",
+   "proven": true,
+   "source_title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "text_marks": [
+    "a276c953",
+    "4b06f768",
+    "746c5cf8",
+    "abf53ee7",
+    "13fb121b",
+    "23296676",
+    "0bec86c4",
+    "276b5119",
+    "1ea2ed77",
+    "b3d88b10",
+    "7af8df48",
+    "c4577954",
+    "42a127cb",
+    "6a35a4cd",
+    "8196519f",
+    "f0f2b578",
+    "c0c133e7",
+    "c06b25bd",
+    "1696f39a",
+    "0c1ac5ba",
+    "e8bf05b3",
+    "7da8fe91",
+    "aaef8837",
+    "1b488d75",
+    "e8511132",
+    "b25f40f2",
+    "2e3f11de",
+    "3db14eef",
+    "526f33cf",
+    "e61e8acd",
+    "d3fc6a5d",
+    "ef2d528e",
+    "33dc43b2",
+    "0d5d1134",
+    "4f1d9f27",
+    "2c58aebf",
+    "6bcde558",
+    "28e0e583",
+    "35badfd9",
+    "9e0e0547",
+    "c4a13a55",
+    "aacabc86",
+    "b53d55d5",
+    "0ef220c5",
+    "f1e40cdb",
+    "19eb28f7",
+    "c5c65c0c",
+    "9fb4e92c"
+   ],
+   "reread": true,
+   "reason": "Active exploitation of iOS flaws, limited compromised sites so far",
+   "updated": "2027-01-01T13:31:39Z"
   },
   {
    "id": "24307db3be",
@@ -797,290 +1078,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "d489a311f6",
-   "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released.",
-   "severity": "high",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-132519",
-    "CVE-2026-113897"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-   "published": "2026-12-31T18:34:16Z",
-   "added": "2026-12-31T19:00:50Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
-    }
-   ],
-   "thread": "CVE-2026-132519",
-   "exploited": {
-    "by": "CyberScoop",
-    "at": "2026-12-31T18:34:16Z",
-    "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
-    "state": "yes"
-   },
-   "attack": [
-    {
-     "id": "T1189",
-     "name": "Drive-by Compromise"
-    },
-    {
-     "id": "T1539",
-     "name": "Steal Web Session Cookie"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-132519": {
-     "kev": false,
-     "epss": 0.0115,
-     "pct": 0.68801,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
-     "disclosed": "2026-12-14",
-     "vendor": "Apple",
-     "product_count": 5,
-     "products": [
-      {
-       "name": "Safari",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "iOS and iPadOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "iPadOS",
-       "affected": [
-        "before 26.7.4"
-       ],
-       "fixed": [
-        "26.7.4"
-       ]
-      },
-      {
-       "name": "macOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "visionOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      }
-     ],
-     "affects": "Safari and 4 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.apple.com/en-us/150141",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T03:01:05Z",
-     "epss0": 0.00778
-    },
-    "CVE-2026-113897": {
-     "kev": false,
-     "epss": 0.00922,
-     "pct": 0.62314,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "This issue was addressed by removing the vulnerable code. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. A remote attacker may be able to break out of Web Content sandbox.",
-     "disclosed": "2026-10-26",
-     "vendor": "Apple",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "Safari",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "iOS and iPadOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "macOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "visionOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      }
-     ],
-     "affects": "Safari and 3 more products",
-     "fixed_in": "27.2",
-     "advisory": "https://support.apple.com/en-us/149230",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T03:01:05Z",
-     "epss0": 0.00922
-    }
-   },
-   "cve_checked": "2026-12-31T19:00:51Z",
-   "ai_severity": "high",
-   "why": [
-    "exploited (reported by CyberScoop)",
-    "CVSS 8.8"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-12-14",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-31",
-     "type": "exploited",
-     "text": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
-    },
-    {
-     "at": "2027-01-01",
-     "type": "story",
-     "text": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-     "at": "2027-01-02",
-     "type": "story",
-     "text": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2026-12-31T18:34:16Z",
-     "id": "d489a311f6",
-     "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
-     "source": "CyberScoop",
-     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
-    },
-    {
-     "at": "2027-01-01T13:31:39Z",
-     "id": "639d5646de",
-     "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-     "at": "2027-01-02T01:52:58Z",
-     "id": "6f107b622a",
-     "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
-    }
-   ],
-   "merged": [
-    "639d5646de",
-    "6f107b622a"
-   ],
-   "text_at": "2027-01-01T13:31:39Z",
-   "proven": true,
-   "source_title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "text_marks": [
-    "a276c953",
-    "4b06f768",
-    "746c5cf8",
-    "abf53ee7",
-    "13fb121b",
-    "23296676",
-    "0bec86c4",
-    "276b5119",
-    "1ea2ed77",
-    "b3d88b10",
-    "7af8df48",
-    "c4577954",
-    "42a127cb",
-    "6a35a4cd",
-    "8196519f",
-    "f0f2b578",
-    "c0c133e7",
-    "c06b25bd",
-    "1696f39a",
-    "0c1ac5ba",
-    "e8bf05b3",
-    "7da8fe91",
-    "aaef8837",
-    "1b488d75",
-    "e8511132",
-    "b25f40f2",
-    "2e3f11de",
-    "3db14eef",
-    "526f33cf",
-    "e61e8acd",
-    "d3fc6a5d",
-    "ef2d528e",
-    "33dc43b2",
-    "0d5d1134",
-    "4f1d9f27",
-    "2c58aebf",
-    "6bcde558",
-    "28e0e583",
-    "35badfd9",
-    "9e0e0547",
-    "c4a13a55",
-    "aacabc86",
-    "b53d55d5",
-    "0ef220c5",
-    "f1e40cdb",
-    "19eb28f7",
-    "c5c65c0c",
-    "9fb4e92c"
-   ],
-   "reread": true,
-   "reason": "Active exploitation of iOS flaws, limited compromised sites so far",
-   "updated": "2027-01-01T13:31:39Z"
   },
   {
    "id": "e18599940c",
