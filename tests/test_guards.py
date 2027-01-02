@@ -106,5 +106,13 @@ class Tags(unittest.TestCase):
         self.assertEqual([i for i, _ in bad], ["b", "c"])
 
 
+class OneStoryTwoShapes(unittest.TestCase):
+    def test_a_single_cve_card_and_a_two_cve_card_are_compared(self):
+        base = {"source": "X", "category": "Vulnerability", "published": "2027-01-01T10:00:00Z", "summary": "Kit targets iOS."}
+        one = dict(base, id="a", headline="First exploit chain", cves=["CVE-2027-1111"], thread="CVE-2027-1111")
+        two = dict(base, id="b", headline="New exploit kit", cves=["CVE-2027-1111", "CVE-2027-2222"])
+        self.assertEqual([c["id"] for c in guards.same_incident_candidates(two, [one])], ["a"])
+        self.assertEqual(guards.same_incident_candidates(dict(two, cves=["CVE-2027-3333", "CVE-2027-4444"]), [one]), [])
+
 if __name__ == "__main__":
     unittest.main()

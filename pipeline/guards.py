@@ -89,8 +89,7 @@ def names(card):
 
 def same_incident_candidates(card, cards, days=10, most=6):
     """Earlier cards that might be about the same incident: they share a name that few other cards use."""
-    if threads.thread_key(card):  # stories about one CVE are joined by that CVE
-        return []
+    mine_key, my_cves = threads.thread_key(card), set(card.get("cves") or [])
     all_names = {c["id"]: names(c) for c in cards}
     mine = names(card)
     used = {}
@@ -99,9 +98,14 @@ def same_incident_candidates(card, cards, days=10, most=6):
             used[n] = used.get(n, 0) + 1
     scored = []
     for c in cards:
-        if c["id"] == card["id"] or threads.thread_key(c) or c["source"] == "CISA KEV":
+        if c["id"] == card["id"] or c["source"] == "CISA KEV":
             continue
         if threads.days_apart(card, c) > days:
+            continue
+        key = threads.thread_key(c)
+        if mine_key or key:  # one CVE's stories are joined by that CVE; also ask about a story naming it among others
+            if not (mine_key and key) and my_cves & set(c.get("cves") or []):
+                scored.append((1.0, c))
             continue
         shared = [n for n in mine & all_names[c["id"]] if used[n] <= 12]
         score = sum(1 / used[n] for n in shared)

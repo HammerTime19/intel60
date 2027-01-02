@@ -116,7 +116,8 @@ def merge_incident(old, new):
     merge(old, new)
     if newest:
         old["ai_severity"] = new.get("ai_severity") or new["severity"]
-        old["category"] = new["category"]
+        if not old.get("thread"):  # a card that follows one CVE stays a vulnerability card
+            old["category"] = new["category"]
         old.pop("reason", None)
         if new.get("reason"):
             old["reason"] = new["reason"]

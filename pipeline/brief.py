@@ -1357,6 +1357,9 @@ def main():
             headline, summary = clean(r.get("headline"), 300), guards.plain(clean(r.get("summary"), 700))
             if not headline or not summary:
                 continue
+            if summary == UNVERIFIED and it["source"] != "CISA KEV":  # CISA's entries are always shown: they are under attack
+                log(f"  not published, no summary could be verified: {it['title']} {it['url']}")
+                continue
             card = {
                 "id": it["id"], "headline": headline, "summary": summary,
                 "severity": r.get("severity") if r.get("severity") in SEVERITIES else "info",
