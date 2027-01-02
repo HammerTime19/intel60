@@ -1737,6 +1737,61 @@
 "name": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
 "sev": "medium"
 },
+"CVE-2026-113897": {
+"advisory": "https://support.apple.com/en-us/149230",
+"affects": "Safari and 3 more products",
+"cna_cvss": 10.0,
+"cvss": 10.0,
+"date": "2027-01-01",
+"desc": "This issue was addressed by removing the vulnerable code. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. A remote attacker may be able to break out of Web Content sandbox.",
+"disclosed": "2026-10-26",
+"epss": 0.00922,
+"fixed_in": "27.2",
+"kev": false,
+"product_count": 4,
+"products": [
+{
+"affected": [
+"before 27.2"
+],
+"fixed": [
+"27.2"
+],
+"name": "Safari"
+},
+{
+"affected": [
+"before 27.2"
+],
+"fixed": [
+"27.2"
+],
+"name": "iOS and iPadOS"
+},
+{
+"affected": [
+"before 27.2"
+],
+"fixed": [
+"27.2"
+],
+"name": "macOS"
+},
+{
+"affected": [
+"before 27.2"
+],
+"fixed": [
+"27.2"
+],
+"name": "visionOS"
+}
+],
+"rec_at": true,
+"sev": "critical",
+"vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+"vendor": "Apple"
+},
 "CVE-2026-113960": {
 "cvss": 6.5,
 "date": "2026-11-10",
@@ -11190,12 +11245,13 @@
 },
 "639d5646de": {
 "cves": [
-"CVE-2026-132519"
+"CVE-2026-132519",
+"CVE-2026-113897"
 ],
 "date": "2027-01-01",
-"headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+"headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
 "sev": "high",
-"summary": "A new iOS exploit kit named d0wnp0ur is being deployed on hacked websites in attempts to steal Safari session cookies and hijack online accounts. iVerify recommends updating to iOS or iPadOS 27.3.1 or later; older iPads that cannot upgrade to iPadOS 27 should install 26.7.4 or later."
+"summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released."
 },
 "63cdf286f0": {
 "cves": [],
