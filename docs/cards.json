@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:00:36Z",
+ "updated": "2027-01-02T07:30:31Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -15312,87 +15312,6 @@
    "rated_by": "ai",
    "why": [],
    "timeline": []
-  },
-  {
-   "id": "a325a7c33d",
-   "headline": "Linux kernel TCP flaw triggered without Multipath TCP",
-   "summary": "A Google researcher triggered a critical Linux kernel flaw (CVE-2026-98432, CVSS 9.8) over ordinary TCP without Multipath TCP, in a lab test on a modified kernel; no code execution was claimed. The use-after-free affects unpatched kernels from 4.4. Fixes are in 5.10.272, 5.15.223, 6.1.190, 6.6.159, 6.12.113, 6.18.56 and 7.2.10. Reboot into a patched kernel; disabling MPTCP is incomplete protection.",
-   "severity": "critical",
-   "category": "Vulnerability",
-   "cves": [
-    "CVE-2026-98432"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "published": "2026-12-19T07:23:54Z",
-   "added": "2026-12-19T08:29:18Z",
-   "also": [],
-   "attack": [
-    {
-     "id": "T1190",
-     "name": "Exploit Public-Facing Application"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-98432": {
-     "kev": false,
-     "epss": 0.84795,
-     "pct": 0.99716,
-     "cvss": 9.8,
-     "sev": "critical",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: ipv4: free inet_opt and ireq_opt after an RCU grace period tcp_v4_syn_recv_sock() transfers ownership of ireq->ireq_opt to the child socket (newinet->inet_opt) without copying it. Another cpu can concurrently process a retransmitted SYN for the same request socket, and send a SYNACK from tcp_check_req(). tcp_v4_send_synack() and inet_csk_route_req() read ireq->ireq_opt under rcu_read_lock() only, and ip_build_and_send_pkt() and ip_options_build() then read opt->optlen twice. Note that the SYNACK timer itself is not an issue…",
-     "epss0": 0.86655,
-     "disclosed": "2026-10-15",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "4.4 onwards"
-       ],
-       "fixed": [
-        "5.10.272",
-        "5.15.223",
-        "6.1.190",
-        "6.6.159",
-        "6.12.113",
-        "6.18.56"
-       ]
-      }
-     ],
-     "affects": "Linux 4.4 onwards",
-     "fixed_in": "5.10.272, 5.15.223, 6.1.190, 6.6.159 and 4 more",
-     "cna_cvss": 9.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2026-12-22T21:49:37Z"
-    }
-   },
-   "cve_checked": "2026-12-19T08:29:19Z",
-   "thread": "CVE-2026-98432",
-   "ai_severity": "critical",
-   "why": [
-    "CVSS 9.8",
-    "no login needed",
-    "85% exploit odds",
-    "no known attacks"
-   ],
-   "rated_by": "rules",
-   "timeline": [
-    {
-     "at": "2026-10-15",
-     "type": "disclosed",
-     "text": "CVE published"
-    },
-    {
-     "at": "2026-12-19",
-     "type": "story",
-     "text": "Linux kernel TCP flaw triggered without Multipath TCP",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
-    }
-   ]
   }
  ]
 }
