@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:01:08Z",
+ "updated": "2027-01-02T03:30:54Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -291,7 +291,8 @@
     "9fb4e92c"
    ],
    "reason": "Active exploitation of iOS flaws, limited compromised sites so far",
-   "updated": "2027-01-02T01:52:58Z"
+   "updated": "2027-01-02T01:52:58Z",
+   "reread": true
   },
   {
    "id": "0b1415a131",
@@ -3627,7 +3628,7 @@
      "advisory": "https://lists.apache.org/thread.html/jy2o8tkp6qcq3wdsb5tjll7mprtpl8cj",
      "cna_cvss": 7.2,
      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-01T15:30:46Z",
+     "rec_at": "2027-01-02T03:30:54Z",
      "epss0": 0.01011
     }
    },
