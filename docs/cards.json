@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:30:46Z",
+ "updated": "2027-01-02T13:01:46Z",
  "patch": {
   "ranked": [
    "CVE-2026-90436",
@@ -43,6 +43,191 @@
   ]
  },
  "cards": [
+  {
+   "id": "13b462a739",
+   "headline": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "summary": "Attackers breached Alby systems and drained funds from some Alby Cloud customers, the company said, and took its services offline. Alby has not said how the attackers got in or how many customers lost money. There is no fix to install; Alby urges self-hosters with a linked Alby account to shut down their Hub for now.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+   "published": "2027-01-02T12:30:52Z",
+   "added": "2027-01-02T13:01:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "text_marks": [
+    "00a67d51",
+    "4212bd10",
+    "b1b53672",
+    "6876d372",
+    "878aed5e",
+    "bbfa4b01",
+    "1c7b0e0f",
+    "ad467b74",
+    "9f117fc7",
+    "78b9bf8f",
+    "4cfd9252",
+    "349f3c86",
+    "6e7bb41d",
+    "d2640804",
+    "01791528",
+    "d35317d9",
+    "69b59f17",
+    "60eb4e6a",
+    "50af6152",
+    "62e54d9f",
+    "9ab80a74",
+    "2ae71e11",
+    "5f5c0764",
+    "6bb6f96d",
+    "10df47dd",
+    "bd5ac899",
+    "70f6a501",
+    "f2795fb9",
+    "0fc74c01",
+    "d9f46719",
+    "ea4a6908",
+    "790e4ae0",
+    "25d72b5a",
+    "c00b71e6"
+   ],
+   "reason": "Theft of bitcoin from some Alby Cloud customers",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1657",
+     "name": "Financial Theft"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Theft of bitcoin from some Alby Cloud customers"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "8a7c0776a5",
+   "headline": "Campaign Collects 23,900+ Tokens That Could Impersonate Businesses on WhatsApp",
+   "summary": "An ongoing campaign's records list at least 23,926 Meta access tokens, at least 68,471 WhatsApp Business Account IDs and at least 60,000 phone numbers that could be misused, CloudSEK says. At least 16,000 organizations could be affected, though it does not claim every credential is valid. By default, a valid token works without a password or SIM, and some never expire; CloudSEK advises revoking and replacing tokens, starting with those.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+   "published": "2027-01-02T12:25:16Z",
+   "added": "2027-01-02T13:01:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "text_marks": [
+    "870fd76f",
+    "1f106d3d",
+    "26b6601f",
+    "6b6755c3",
+    "6d6fec8d",
+    "293d61c4",
+    "22d8ee90",
+    "116e3c3e",
+    "ed08d62a",
+    "35d88842",
+    "177ad998",
+    "e16a9de0",
+    "8f35dee9",
+    "20b4d088",
+    "e7d617d8",
+    "16e8afb1",
+    "fe1d5c54",
+    "df2d8f6d",
+    "40c55fbb",
+    "9e157c25",
+    "3ab1ee72",
+    "54e34489",
+    "e31a95d7",
+    "3b1f8a14",
+    "48aeeed3",
+    "71513cd3",
+    "417679cd",
+    "453fa720",
+    "965222e1",
+    "5fd6fa58",
+    "00c6adc5"
+   ],
+   "reason": "Tens of thousands of credentials collected, real businesses could be impersonate",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1078",
+     "name": "Valid Accounts"
+    },
+    {
+     "id": "T1566",
+     "name": "Phishing"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Tens of thousands of credentials collected, real businesses could be impersonate"
+   ],
+   "timeline": []
+  },
+  {
+   "id": "aff5ac26ca",
+   "headline": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "summary": "Attackers breached AlmaLinux's public bug tracker by exploiting a suspected zero-day flaw in MantisBT. Every account that ever signed in to the tracker had its password reset, so users must set a new password before signing in again. AlmaLinux believes the MantisBT flaw had not been reported to its maintainers and therefore couldn't have been patched.",
+   "severity": "high",
+   "category": "Breach",
+   "cves": [],
+   "watch": [],
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+   "published": "2027-01-02T12:00:38Z",
+   "added": "2027-01-02T13:01:09Z",
+   "also": [],
+   "proven": true,
+   "source_title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "text_marks": [
+    "519c32d7",
+    "78ec1f93",
+    "3a01f535",
+    "812d4011",
+    "a18a0bc8",
+    "142912bf",
+    "95cbc19c",
+    "1cdd3b23",
+    "68af2675",
+    "01c31108",
+    "f123fbc6",
+    "57117a4e",
+    "fb6a8d12",
+    "22b6c209",
+    "cb10f6cc",
+    "00069ccf",
+    "eba71d97",
+    "a9ec3068",
+    "3c3016e9",
+    "ef3ae6f4"
+   ],
+   "reason": "Infrastructure breach, credentials reset, suspected zero-day in MantisBT",
+   "roundup": true,
+   "attack": [
+    {
+     "id": "T1190",
+     "name": "Exploit Public-Facing Application"
+    }
+   ],
+   "ai_severity": "high",
+   "rated_by": "ai",
+   "why": [
+    "Infrastructure breach, credentials reset, suspected zero-day in MantisBT"
+   ],
+   "timeline": []
+  },
   {
    "id": "639d5646de",
    "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
@@ -6020,7 +6205,7 @@
      "epss0": 0.01625
     }
    },
-   "cve_checked": "2027-01-02T06:30:53Z",
+   "cve_checked": "2027-01-02T13:01:39Z",
    "ai_severity": "high",
    "why": [
     "no known attacks",

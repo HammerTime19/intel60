@@ -8786,6 +8786,13 @@
 "sev": "critical",
 "summary": "JetBrains disclosed CVE-2026-136858 (CVSS 9.1), a critical vulnerability in on-premises TeamCity allowing unauthenticated attackers to impersonate build agents over HTTP(S). Exploited, attackers intercept builds, access secrets, and tamper with artifacts; downstream builds executing attacker code. Patches released for versions 2026.1.7, 2026.2.3, 2026.3. No active exploitation reported. Users should update immediately or deploy security patch plugin for earlier versions."
 },
+"13b462a739": {
+"cves": [],
+"date": "2027-01-02",
+"headline": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+"sev": "high",
+"summary": "Attackers breached Alby systems and drained funds from some Alby Cloud customers, the company said, and took its services offline. Alby has not said how the attackers got in or how many customers lost money. There is no fix to install; Alby urges self-hosters with a linked Alby account to shut down their Hub for now."
+},
 "13f39e1091": {
 "cves": [
 "CVE-2026-139281"
@@ -12532,6 +12539,13 @@
 "sev": "high",
 "summary": "Microsoft warned that Windows 11 virtual desktop (VDI) devices without TPM 2.0, or with certain third-party virtual TPMs, may see high CPU usage, startup or sign-in delays and freezes after November 2026 security updates. Event Viewer might report KeyPreGenTask failures. Microsoft recommends enabling TPM 2.0 or temporarily using Known Issue Rollback. December update failures are also under investigation."
 },
+"8a7c0776a5": {
+"cves": [],
+"date": "2027-01-02",
+"headline": "Campaign Collects 23,900+ Tokens That Could Impersonate Businesses on WhatsApp",
+"sev": "high",
+"summary": "An ongoing campaign's records list at least 23,926 Meta access tokens, at least 68,471 WhatsApp Business Account IDs and at least 60,000 phone numbers that could be misused, CloudSEK says. At least 16,000 organizations could be affected, though it does not claim every credential is valid. By default, a valid token works without a password or SIM, and some never expire; CloudSEK advises revoking and replacing tokens, starting with those."
+},
 "8afc2fab59": {
 "cves": [],
 "date": "2026-11-03",
@@ -13763,6 +13777,13 @@
 "headline": "UK AI Security Institute warns AI cyberattacks growing more capable",
 "sev": "high",
 "summary": "Britain's AI Security Institute tested OpenAI's GPT-6 Astra and GPT-6.2 Astra models in a cyber range simulation and reported they successfully completed cyberattack challenges in every test run. The findings underscore the increasing sophistication of AI-driven attack capabilities. Organizations should consider AI-assisted threats in security planning."
+},
+"aff5ac26ca": {
+"cves": [],
+"date": "2027-01-02",
+"headline": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+"sev": "high",
+"summary": "Attackers breached AlmaLinux's public bug tracker by exploiting a suspected zero-day flaw in MantisBT. Every account that ever signed in to the tracker had its password reset, so users must set a new password before signing in again. AlmaLinux believes the MantisBT flaw had not been reported to its maintainers and therefore couldn't have been patched."
 },
 "b002b83678": {
 "cves": [
