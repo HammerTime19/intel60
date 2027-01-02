@@ -46,229 +46,6 @@
  },
  "cards": [
   {
-   "id": "9fe2446d4f",
-   "headline": "The biggest cybersecurity and cyberattack stories of 2026",
-   "summary": "BleepingComputer's year-end review highlights 2026's most significant cybersecurity stories, including AI-powered autonomous attacks, software supply-chain compromises, major data breaches and a surge in discovered vulnerabilities. Notable events include law enforcement actions such as Operation Endgame and Operation Dystopia against ransomware and malware groups, OAuth integration breaches involving Vercel and Klue, a series of Linux kernel flaws granting root privileges, and leaked Windows zero-day exploits.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [
-    "CVE-2026-31431",
-    "CVE-2026-46300"
-   ],
-   "watch": [
-    "Google Workspace"
-   ],
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
-   "published": "2027-01-02T15:11:21Z",
-   "added": "2027-01-02T15:30:38Z",
-   "also": [],
-   "proven": true,
-   "source_title": "The biggest cybersecurity and cyberattack stories of 2026",
-   "text_marks": [
-    "3ca62278",
-    "27a8ef46",
-    "47a2f145",
-    "8d89c34d",
-    "d9e41cc2",
-    "4342552f",
-    "eaab099f",
-    "0370a84a",
-    "01e96833",
-    "c09f254d",
-    "659720b9",
-    "8cc4fd44",
-    "d30ccc55",
-    "abfb8076",
-    "70bd8599",
-    "7320ea0e",
-    "ebfdc1a3",
-    "b58c6cfe",
-    "85ec45ea",
-    "d4d5be0d",
-    "f5804170",
-    "dbe52281",
-    "7a8e5474",
-    "c97e46e4",
-    "0997f3a6",
-    "163d4d16",
-    "bd0eb852",
-    "21323511",
-    "8965f9b7",
-    "32430337",
-    "d7d96ac3",
-    "60fe3bb9",
-    "a6465899",
-    "7745a64e",
-    "f7629dab",
-    "8e29baa3",
-    "e2a3931f",
-    "9b535c51",
-    "bd362d43",
-    "606633b1",
-    "0c9b5760",
-    "360aeca7",
-    "358db3e2",
-    "09d02444",
-    "ed42a983",
-    "b0352d06",
-    "7283abec",
-    "b57eedae",
-    "d0cc5257",
-    "5c72da08",
-    "769f4b9a",
-    "7bcb37fa",
-    "a5aaa6c9",
-    "20765e12",
-    "ad7de0b6",
-    "4faacd63",
-    "7212dc76",
-    "2eba6e4f",
-    "a3e1fd43",
-    "2f3bd030",
-    "257d2835",
-    "7a5d9c87",
-    "e5d1ed20",
-    "4a813d99",
-    "e38b75b4",
-    "c934c0e8",
-    "7a4609d7",
-    "8dfeb579",
-    "a7ea3b27",
-    "fbf561a7",
-    "fb715e26",
-    "f4127d5f",
-    "cefd62dc",
-    "3e62e547",
-    "8c06ffd8",
-    "3ded04fb",
-    "3cb33515",
-    "17bad1aa",
-    "6ac3739f",
-    "cc61dded",
-    "fe4eeeb6",
-    "c43f014b",
-    "e9c977c2",
-    "f659391e",
-    "358ae4f7",
-    "d2835fcf",
-    "f9b46ce9",
-    "de5566c6",
-    "d2f03406",
-    "56debfbc",
-    "cad69fa2",
-    "db826d00",
-    "8528d705",
-    "68f73f55",
-    "0c8ed7a5",
-    "c29bc4b2",
-    "e7c8a436",
-    "d72d4687",
-    "536d1bd2",
-    "b3a8b2f2",
-    "31a5b14a",
-    "4e817d26",
-    "3922c6b9",
-    "9902d381",
-    "9b3d607b",
-    "6df13527",
-    "1e5aaa9e",
-    "372ed08a",
-    "a3287adc",
-    "8447c8f3",
-    "d31d5952",
-    "1ef396c1",
-    "ca2e0139",
-    "1292b2c0",
-    "e3e10db9",
-    "e97031e5",
-    "a1efbdb8",
-    "ae19b542",
-    "cba531e5"
-   ],
-   "reason": "Year-end retrospective, no new incident",
-   "roundup": true,
-   "cve_info": {
-    "CVE-2026-31431": {
-     "kev": true,
-     "epss": 0.99999,
-     "pct": 0.99997,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: crypto: algif_aead - Revert to operating out-of-place This mostly reverts commit 72548b093ee3 except for the copying of the associated data. There is no benefit in operating in-place in algif_aead since the source and destination come from different mappings. Get rid of all the complexity added for in-place operation and just copy the AD directly.",
-     "disclosed": "2026-04-22",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "4.14 onwards"
-       ],
-       "fixed": [
-        "5.10.254",
-        "5.15.204",
-        "6.1.170",
-        "6.6.137",
-        "6.12.85",
-        "6.18.22"
-       ]
-      }
-     ],
-     "affects": "Linux 4.14 onwards",
-     "fixed_in": "5.10.254, 5.15.204, 6.1.170, 6.6.137 and 4 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T15:30:54Z",
-     "kev_added": "2026-05-01",
-     "due": "2026-05-15",
-     "ransomware": false
-    },
-    "CVE-2026-46300": {
-     "kev": true,
-     "epss": 0.23941,
-     "pct": 0.97963,
-     "cvss": 7.8,
-     "sev": "high",
-     "desc": "In the Linux kernel, the following vulnerability has been resolved: net: skbuff: preserve shared-frag marker during coalescing skb_try_coalesce() can attach paged frags from @from to @to. If @from has SKBFL_SHARED_FRAG set, the resulting @to skb can contain the same externally-owned or page-cache-backed frags, but the shared-frag marker is currently lost. That breaks the invariant relied on by later in-place writers. In particular, ESP input checks skb_has_shared_frag() before deciding whether an uncloned nonlinear skb can skip skb_cow_data(). If TCP receive coalescing has moved shared frags…",
-     "disclosed": "2026-05-23",
-     "vendor": "Linux",
-     "product_count": 1,
-     "products": [
-      {
-       "name": "Linux",
-       "affected": [
-        "3.9 onwards"
-       ],
-       "fixed": [
-        "5.10.257",
-        "5.15.208",
-        "6.1.174",
-        "6.6.141",
-        "6.12.91",
-        "6.18.33"
-       ]
-      }
-     ],
-     "affects": "Linux 3.9 onwards",
-     "fixed_in": "5.10.257, 5.15.208, 6.1.174, 6.6.141 and 4 more",
-     "cna_cvss": 7.8,
-     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T15:30:54Z",
-     "kev_added": "2026-10-28",
-     "due": "2026-10-31",
-     "ransomware": false
-    }
-   },
-   "cve_checked": "2027-01-02T15:30:54Z",
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Year-end retrospective, no new incident"
-   ],
-   "timeline": []
-  },
-  {
    "id": "13b462a739",
    "headline": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
    "summary": "Attackers breached Alby systems and drained funds from some Alby Cloud customers, the company said, and took its services offline. Alby has not said how the attackers got in or how many customers lost money. There is no fix to install; Alby urges self-hosters with a linked Alby account to shut down their Hub for now.",
@@ -452,258 +229,6 @@
     "Infrastructure breach, credentials reset, suspected zero-day in MantisBT"
    ],
    "timeline": []
-  },
-  {
-   "id": "639d5646de",
-   "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released.",
-   "severity": "high",
-   "category": "Malware",
-   "cves": [
-    "CVE-2026-132519",
-    "CVE-2026-113897"
-   ],
-   "watch": [],
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
-   "published": "2027-01-01T13:31:39Z",
-   "added": "2027-01-01T14:00:49Z",
-   "also": [
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    }
-   ],
-   "attack": [
-    {
-     "id": "T1189",
-     "name": "Drive-by Compromise"
-    },
-    {
-     "id": "T1539",
-     "name": "Steal Web Session Cookie"
-    }
-   ],
-   "cve_info": {
-    "CVE-2026-132519": {
-     "kev": false,
-     "epss": 0.0115,
-     "pct": 0.68801,
-     "cvss": 8.8,
-     "sev": "high",
-     "desc": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in Safari 27.3, iOS 27.3 and iPadOS 27.3, iPadOS 26.7.4, macOS Golden Gate 27.3, visionOS 27.3. Processing maliciously crafted web content may lead to memory corruption.",
-     "disclosed": "2026-12-14",
-     "vendor": "Apple",
-     "product_count": 5,
-     "products": [
-      {
-       "name": "Safari",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "iOS and iPadOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "iPadOS",
-       "affected": [
-        "before 26.7.4"
-       ],
-       "fixed": [
-        "26.7.4"
-       ]
-      },
-      {
-       "name": "macOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      },
-      {
-       "name": "visionOS",
-       "affected": [
-        "before 27.3"
-       ],
-       "fixed": [
-        "27.3"
-       ]
-      }
-     ],
-     "affects": "Safari and 4 more products",
-     "fixed_in": "Depends on the product",
-     "advisory": "https://support.apple.com/en-us/150141",
-     "cna_cvss": 8.8,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T03:01:05Z",
-     "epss0": 0.00778
-    },
-    "CVE-2026-113897": {
-     "kev": false,
-     "epss": 0.00922,
-     "pct": 0.62314,
-     "cvss": 10.0,
-     "sev": "critical",
-     "desc": "This issue was addressed by removing the vulnerable code. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. A remote attacker may be able to break out of Web Content sandbox.",
-     "disclosed": "2026-10-26",
-     "vendor": "Apple",
-     "product_count": 4,
-     "products": [
-      {
-       "name": "Safari",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "iOS and iPadOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "macOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      },
-      {
-       "name": "visionOS",
-       "affected": [
-        "before 27.2"
-       ],
-       "fixed": [
-        "27.2"
-       ]
-      }
-     ],
-     "affects": "Safari and 3 more products",
-     "fixed_in": "27.2",
-     "advisory": "https://support.apple.com/en-us/149230",
-     "cna_cvss": 10.0,
-     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
-     "rec_at": "2027-01-02T03:01:05Z",
-     "epss0": 0.00922
-    }
-   },
-   "cve_checked": "2027-01-01T14:01:18Z",
-   "ai_severity": "high",
-   "rated_by": "ai",
-   "why": [
-    "Active exploitation of iOS flaws, limited compromised sites so far"
-   ],
-   "timeline": [
-    {
-     "at": "2027-01-01",
-     "type": "story",
-     "text": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-     "at": "2027-01-02",
-     "type": "story",
-     "text": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
-    }
-   ],
-   "stories": [
-    {
-     "at": "2027-01-01T13:31:39Z",
-     "id": "639d5646de",
-     "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
-    },
-    {
-     "at": "2027-01-02T01:52:58Z",
-     "id": "6f107b622a",
-     "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-     "source": "The Hacker News",
-     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
-    }
-   ],
-   "merged": [
-    "6f107b622a"
-   ],
-   "text_at": "2027-01-02T01:52:58Z",
-   "proven": true,
-   "source_title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-   "text_marks": [
-    "a276c953",
-    "4b06f768",
-    "746c5cf8",
-    "abf53ee7",
-    "13fb121b",
-    "23296676",
-    "0bec86c4",
-    "276b5119",
-    "1ea2ed77",
-    "b3d88b10",
-    "7af8df48",
-    "c4577954",
-    "42a127cb",
-    "6a35a4cd",
-    "8196519f",
-    "f0f2b578",
-    "c0c133e7",
-    "c06b25bd",
-    "1696f39a",
-    "0c1ac5ba",
-    "e8bf05b3",
-    "7da8fe91",
-    "aaef8837",
-    "1b488d75",
-    "e8511132",
-    "b25f40f2",
-    "2e3f11de",
-    "3db14eef",
-    "526f33cf",
-    "e61e8acd",
-    "d3fc6a5d",
-    "ef2d528e",
-    "33dc43b2",
-    "0d5d1134",
-    "4f1d9f27",
-    "2c58aebf",
-    "6bcde558",
-    "28e0e583",
-    "35badfd9",
-    "9e0e0547",
-    "c4a13a55",
-    "aacabc86",
-    "b53d55d5",
-    "0ef220c5",
-    "f1e40cdb",
-    "19eb28f7",
-    "c5c65c0c",
-    "9fb4e92c"
-   ],
-   "reason": "Active exploitation of iOS flaws, limited compromised sites so far",
-   "updated": "2027-01-02T01:52:58Z",
-   "reread": true
   },
   {
    "id": "0b1415a131",
@@ -1275,49 +800,29 @@
   },
   {
    "id": "d489a311f6",
-   "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
-   "summary": "Attackers are actively using a new exploit kit, d0wnp0ur, against iOS 27 Safari, according to iVerify. It targets the flaw CVE-2026-132519, which Apple patched in iOS 27.3 two weeks before the exploit code was published. The kit loads from sites including Turkish-language streaming and Arabic adult sites, some possibly compromised, and checks the iOS version; attackers are interested in data theft, especially cookies.",
+   "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released.",
    "severity": "high",
    "category": "Vulnerability",
    "cves": [
-    "CVE-2026-132519"
+    "CVE-2026-132519",
+    "CVE-2026-113897"
    ],
    "watch": [],
-   "source": "CyberScoop",
-   "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
    "published": "2026-12-31T18:34:16Z",
    "added": "2026-12-31T19:00:50Z",
-   "also": [],
-   "proven": true,
-   "source_title": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
-   "text_marks": [
-    "4088daa6",
-    "de5b67ea",
-    "384b6909",
-    "89f0cccc",
-    "d482ffec",
-    "f9ed01ff",
-    "0747cc4c",
-    "d72c7ea5",
-    "7d55c15a",
-    "fc00ed1a",
-    "0d196dd9",
-    "53cd3c50",
-    "eec17eb5",
-    "c1d65490",
-    "95228b68",
-    "d5520109",
-    "4cf6bcbd",
-    "d87349db",
-    "74187429",
-    "240f8097",
-    "89a06d92",
-    "add49796",
-    "caa159b4",
-    "02fffe9e",
-    "781372aa"
+   "also": [
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    }
    ],
-   "reason": "Exploited in the wild; in November, about one in three iPhones ran the iOS versi",
    "thread": "CVE-2026-132519",
    "exploited": {
     "by": "CyberScoop",
@@ -1329,6 +834,10 @@
     {
      "id": "T1189",
      "name": "Drive-by Compromise"
+    },
+    {
+     "id": "T1539",
+     "name": "Steal Web Session Cookie"
     }
    ],
    "cve_info": {
@@ -1396,10 +905,66 @@
      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
      "rec_at": "2027-01-02T03:01:05Z",
      "epss0": 0.00778
+    },
+    "CVE-2026-113897": {
+     "kev": false,
+     "epss": 0.00922,
+     "pct": 0.62314,
+     "cvss": 10.0,
+     "sev": "critical",
+     "desc": "This issue was addressed by removing the vulnerable code. This issue is fixed in Safari 27.2, iOS 27.2 and iPadOS 27.2, macOS Golden Gate 27.2, visionOS 27.2. A remote attacker may be able to break out of Web Content sandbox.",
+     "disclosed": "2026-10-26",
+     "vendor": "Apple",
+     "product_count": 4,
+     "products": [
+      {
+       "name": "Safari",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "iOS and iPadOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "macOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      },
+      {
+       "name": "visionOS",
+       "affected": [
+        "before 27.2"
+       ],
+       "fixed": [
+        "27.2"
+       ]
+      }
+     ],
+     "affects": "Safari and 3 more products",
+     "fixed_in": "27.2",
+     "advisory": "https://support.apple.com/en-us/149230",
+     "cna_cvss": 10.0,
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "rec_at": "2027-01-02T03:01:05Z",
+     "epss0": 0.00922
     }
    },
    "cve_checked": "2026-12-31T19:00:51Z",
-   "ai_severity": "critical",
+   "ai_severity": "high",
    "why": [
     "exploited (reported by CyberScoop)",
     "CVSS 8.8"
@@ -1417,9 +982,105 @@
      "text": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
      "source": "CyberScoop",
      "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "at": "2027-01-01",
+     "type": "story",
+     "text": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "at": "2027-01-02",
+     "type": "story",
+     "text": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     }
    ],
-   "reread": true
+   "stories": [
+    {
+     "at": "2026-12-31T18:34:16Z",
+     "id": "d489a311f6",
+     "headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+     "source": "CyberScoop",
+     "url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "at": "2027-01-01T13:31:39Z",
+     "id": "639d5646de",
+     "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "at": "2027-01-02T01:52:58Z",
+     "id": "6f107b622a",
+     "headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+     "source": "The Hacker News",
+     "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
+    }
+   ],
+   "merged": [
+    "639d5646de",
+    "6f107b622a"
+   ],
+   "text_at": "2027-01-01T13:31:39Z",
+   "proven": true,
+   "source_title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "text_marks": [
+    "a276c953",
+    "4b06f768",
+    "746c5cf8",
+    "abf53ee7",
+    "13fb121b",
+    "23296676",
+    "0bec86c4",
+    "276b5119",
+    "1ea2ed77",
+    "b3d88b10",
+    "7af8df48",
+    "c4577954",
+    "42a127cb",
+    "6a35a4cd",
+    "8196519f",
+    "f0f2b578",
+    "c0c133e7",
+    "c06b25bd",
+    "1696f39a",
+    "0c1ac5ba",
+    "e8bf05b3",
+    "7da8fe91",
+    "aaef8837",
+    "1b488d75",
+    "e8511132",
+    "b25f40f2",
+    "2e3f11de",
+    "3db14eef",
+    "526f33cf",
+    "e61e8acd",
+    "d3fc6a5d",
+    "ef2d528e",
+    "33dc43b2",
+    "0d5d1134",
+    "4f1d9f27",
+    "2c58aebf",
+    "6bcde558",
+    "28e0e583",
+    "35badfd9",
+    "9e0e0547",
+    "c4a13a55",
+    "aacabc86",
+    "b53d55d5",
+    "0ef220c5",
+    "f1e40cdb",
+    "19eb28f7",
+    "c5c65c0c",
+    "9fb4e92c"
+   ],
+   "reread": true,
+   "reason": "Active exploitation of iOS flaws, limited compromised sites so far",
+   "updated": "2027-01-01T13:31:39Z"
   },
   {
    "id": "e18599940c",
@@ -5294,70 +4955,6 @@
    ],
    "reason": "Four KEV flaws, one CVSS 9.8 exploited in W3C breach",
    "cve_checked": "2026-12-30T06:01:23Z"
-  },
-  {
-   "id": "46ddb5d571",
-   "headline": "Happy 17th Birthday to KrebsOnSecurity.com",
-   "summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source.",
-   "severity": "info",
-   "category": "Research",
-   "cves": [],
-   "watch": [
-    "AWS"
-   ],
-   "source": "Krebs on Security",
-   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
-   "published": "2026-12-29T23:17:21Z",
-   "added": "2026-12-29T23:30:53Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Happy 17th Birthday to KrebsOnSecurity.com",
-   "text_marks": [
-    "eedf4572",
-    "a858dfc5",
-    "c836df3e",
-    "09d00b95",
-    "4fa3f27b",
-    "bd4c484d",
-    "23e4c73d",
-    "df473420",
-    "639354c1",
-    "d5c8625a",
-    "674b1afc",
-    "81e31c4d",
-    "65ccd123",
-    "65211259",
-    "2ff33f24",
-    "6cb55224",
-    "8cde146d",
-    "aeb82691",
-    "916c5be8",
-    "1135f9e7",
-    "afca3d64",
-    "7b374778",
-    "d354d798",
-    "97fa7620",
-    "38500a63",
-    "e6c34b2f",
-    "eb8f03b3",
-    "64d1ae9e",
-    "b7c077ff",
-    "ed145725",
-    "8fc5393c",
-    "00249229",
-    "4ad1d6a5",
-    "166d8366",
-    "ba79ffa8",
-    "3f2386fc"
-   ],
-   "reason": "Anniversary retrospective, no new incident",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Anniversary retrospective, no new incident"
-   ],
-   "timeline": []
   },
   {
    "id": "739dd3f235",
@@ -9844,30 +9441,6 @@
      "text": "CISA confirmed attacks, federal patch deadline Dec 31"
     }
    ]
-  },
-  {
-   "id": "4e6c566bfd",
-   "headline": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-   "summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source.",
-   "severity": "info",
-   "category": "Vulnerability",
-   "cves": [],
-   "watch": [],
-   "source": "SANS ISC",
-   "url": "https://isc.sans.edu/diary/rss/33656",
-   "published": "2026-12-27T09:37:43Z",
-   "added": "2026-12-27T10:00:42Z",
-   "also": [],
-   "proven": true,
-   "source_title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-   "reason": "Release fixes 17 vulnerabilities and 8 bugs",
-   "roundup": true,
-   "ai_severity": "info",
-   "rated_by": "ai",
-   "why": [
-    "Release fixes 17 vulnerabilities and 8 bugs"
-   ],
-   "timeline": []
   },
   {
    "id": "14fef82b56",

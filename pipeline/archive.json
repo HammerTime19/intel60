@@ -10376,13 +10376,6 @@
 "sev": "high",
 "summary": "Chinese state-sponsored threat actor Vapor Panda has deployed a Go-based AI-powered penetration testing framework called ARTEX against high-value targets worldwide. CrowdStrike identified the campaign targeting multiple organizations simultaneously. No patch or mitigation specifics are mentioned in available details. Organizations should enhance monitoring for ARTEX indicators and apply principle of least privilege to critical systems."
 },
-"46ddb5d571": {
-"cves": [],
-"date": "2026-12-29",
-"headline": "Happy 17th Birthday to KrebsOnSecurity.com",
-"sev": "info",
-"summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source."
-},
 "46f2978c7d": {
 "cves": [],
 "date": "2026-11-17",
@@ -10637,13 +10630,6 @@
 "headline": "Demon Cookies phishing kit steals M365 accounts bypassing MFA",
 "sev": "high",
 "summary": "Researchers disclosed an adversary-in-the-middle phishing kit called Demon Cookies that's used to steal Microsoft 365 access despite multi-factor authentication. The attack uses fake Adobe Sign requests to redirect victims to fake pages, then to lookalike M365 login portals. Admin panels were identified in France, Turkey, Germany, Netherlands, Romania, Spain, and Singapore. Separately, researchers detailed an AI-themed phishing service and a bank-targeting phishing kit."
-},
-"4e6c566bfd": {
-"cves": [],
-"date": "2026-12-27",
-"headline": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
-"sev": "info",
-"summary": "Intel60 could not verify a summary of this story against its source. Read the full story at the source."
 },
 "4eafb481bf": {
 "cves": [],
@@ -11314,16 +11300,6 @@
 "headline": "Microsoft 365 Copilot ReLeak zero-click data theft",
 "sev": "high",
 "summary": "Three zero-click attacks called ReLeak bypass prompt injection defenses in Microsoft 365 Copilot, extracting confidential emails without user interaction. Malicious emails contain hidden instructions that Copilot parses when processing legitimate requests, exfiltrating data via image URLs, OneDrive links, or direct code execution. Microsoft patched all three paths between September and November."
-},
-"639d5646de": {
-"cves": [
-"CVE-2026-132519",
-"CVE-2026-113897"
-],
-"date": "2027-01-01",
-"headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
-"sev": "high",
-"summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released."
 },
 "63cdf286f0": {
 "cves": [],
@@ -13320,16 +13296,6 @@
 "sev": "high",
 "summary": "A cyberattack on Wellington IT, an IT provider, exposed sensitive information of members across approximately 50 credit unions, with the majority located in Ireland. The breach affected multiple financial institutions that relied on the provider's services. Credit union members should monitor accounts for fraudulent activity. Organizations should assess their own vendor relationships and consider incident response protocols."
 },
-"9fe2446d4f": {
-"cves": [
-"CVE-2026-31431",
-"CVE-2026-46300"
-],
-"date": "2027-01-02",
-"headline": "The biggest cybersecurity and cyberattack stories of 2026",
-"sev": "info",
-"summary": "BleepingComputer's year-end review highlights 2026's most significant cybersecurity stories, including AI-powered autonomous attacks, software supply-chain compromises, major data breaches and a surge in discovered vulnerabilities. Notable events include law enforcement actions such as Operation Endgame and Operation Dystopia against ransomware and malware groups, OAuth integration breaches involving Vercel and Klue, a series of Linux kernel flaws granting root privileges, and leaked Windows zero-day exploits."
-},
 "9fe769e3c9": {
 "cves": [],
 "date": "2026-11-06",
@@ -14809,12 +14775,13 @@
 },
 "d489a311f6": {
 "cves": [
-"CVE-2026-132519"
+"CVE-2026-132519",
+"CVE-2026-113897"
 ],
 "date": "2026-12-31",
-"headline": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+"headline": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
 "sev": "high",
-"summary": "Attackers are actively using a new exploit kit, d0wnp0ur, against iOS 27 Safari, according to iVerify. It targets the flaw CVE-2026-132519, which Apple patched in iOS 27.3 two weeks before the exploit code was published. The kit loads from sites including Turkish-language streaming and Arabic adult sites, some possibly compromised, and checks the iOS version; attackers are interested in data theft, especially cookies."
+"summary": "Researchers at iVerify and Report URI found a new exploit kit, d0wnp0ur, that targets iOS 27 Safari users through compromised websites with no user interaction. It chains CVE-2026-132519, patched by Apple in iOS 27.3, with CVE-2026-113897, patched in iOS 27.2, to read data outside the browser sandbox. Attackers are said to have weaponized it about 14 hours after the public exploit was released."
 },
 "d51a92f2bc": {
 "cves": [],
