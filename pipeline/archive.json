@@ -7210,6 +7210,41 @@
 "kev": false,
 "sev": "critical"
 },
+"CVE-2026-31431": {
+"affects": "Linux 4.14 onwards",
+"cna_cvss": 7.8,
+"cvss": 7.8,
+"date": "2027-01-02",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: crypto: algif_aead - Revert to operating out-of-place This mostly reverts commit 72548b093ee3 except for the copying of the associated data. There is no benefit in operating in-place in algif_aead since the source and destination come from different mappings. Get rid of all the complexity added for in-place operation and just copy the AD directly.",
+"disclosed": "2026-04-22",
+"due": "2026-05-15",
+"epss": 0.99999,
+"fixed_in": "5.10.254, 5.15.204, 6.1.170, 6.6.137 and 4 more",
+"kev": true,
+"kev_added": "2026-05-01",
+"product_count": 1,
+"products": [
+{
+"affected": [
+"4.14 onwards"
+],
+"fixed": [
+"5.10.254",
+"5.15.204",
+"6.1.170",
+"6.6.137",
+"6.12.85",
+"6.18.22"
+],
+"name": "Linux"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
+},
 "CVE-2026-32475": {
 "affects": "Elementor Pro 4.2.1 and earlier",
 "cna_cvss": 9.0,
@@ -7511,13 +7546,40 @@
 "vendor": "Linux"
 },
 "CVE-2026-46300": {
+"affects": "Linux 3.9 onwards",
+"cna_cvss": 7.8,
 "cvss": 7.8,
-"date": "2026-10-28",
+"date": "2027-01-02",
+"desc": "In the Linux kernel, the following vulnerability has been resolved: net: skbuff: preserve shared-frag marker during coalescing skb_try_coalesce() can attach paged frags from @from to @to. If @from has SKBFL_SHARED_FRAG set, the resulting @to skb can contain the same externally-owned or page-cache-backed frags, but the shared-frag marker is currently lost. That breaks the invariant relied on by later in-place writers. In particular, ESP input checks skb_has_shared_frag() before deciding whether an uncloned nonlinear skb can skip skb_cow_data(). If TCP receive coalescing has moved shared frags…",
+"disclosed": "2026-05-23",
 "due": "2026-10-31",
-"epss": 0.10192,
+"epss": 0.23941,
+"fixed_in": "5.10.257, 5.15.208, 6.1.174, 6.6.141 and 4 more",
 "kev": true,
+"kev_added": "2026-10-28",
 "name": "Linux Kernel Missing Initialization of a Variable Vulnerability",
-"sev": "high"
+"product_count": 1,
+"products": [
+{
+"affected": [
+"3.9 onwards"
+],
+"fixed": [
+"5.10.257",
+"5.15.208",
+"6.1.174",
+"6.6.141",
+"6.12.91",
+"6.18.33"
+],
+"name": "Linux"
+}
+],
+"ransomware": false,
+"rec_at": true,
+"sev": "high",
+"vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+"vendor": "Linux"
 },
 "CVE-2026-46422": {
 "affects": "formcreator >= 2.9.0, < 2.13.11",
@@ -13257,6 +13319,16 @@
 "headline": "Wellington IT breach impacts 50 Irish credit unions",
 "sev": "high",
 "summary": "A cyberattack on Wellington IT, an IT provider, exposed sensitive information of members across approximately 50 credit unions, with the majority located in Ireland. The breach affected multiple financial institutions that relied on the provider's services. Credit union members should monitor accounts for fraudulent activity. Organizations should assess their own vendor relationships and consider incident response protocols."
+},
+"9fe2446d4f": {
+"cves": [
+"CVE-2026-31431",
+"CVE-2026-46300"
+],
+"date": "2027-01-02",
+"headline": "The biggest cybersecurity and cyberattack stories of 2026",
+"sev": "info",
+"summary": "BleepingComputer's year-end review highlights 2026's most significant cybersecurity stories, including AI-powered autonomous attacks, software supply-chain compromises, major data breaches and a surge in discovered vulnerabilities. Notable events include law enforcement actions such as Operation Endgame and Operation Dystopia against ransomware and malware groups, OAuth integration breaches involving Vercel and Klue, a series of Linux kernel flaws granting root privileges, and leaked Windows zero-day exploits."
 },
 "9fe769e3c9": {
 "cves": [],
