@@ -96,7 +96,7 @@ RENEWALS = [
     ("Anthropic API key", "2027-05-31",
      "console.anthropic.com > API Keys > Create Key, then update the ANTHROPIC_API_KEY repo secret "
      "(gh secret set ANTHROPIC_API_KEY -R HammerTime19/intel60)."),
-    ("cron-job.org GitHub token", "2027-01-05",
+    ("cron-job.org GitHub token", "2028-01-02",
      "github.com/settings/personal-access-tokens: regenerate the cyberbrief-timer token, "
      "then paste it into the cron-job's Authorization header after 'Bearer '."),
     ("intel60.app domain", "2027-10-28",
